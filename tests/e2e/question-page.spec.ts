@@ -4,7 +4,10 @@ test("home lists questions and opens a question page", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
-  await page.getByRole("link", { name: /Does God exist\?/ }).click();
+  await page
+    .getByRole("link", { name: /Does God exist\?/ })
+    .first()
+    .click();
 
   await expect(page.getByRole("heading", { level: 1, name: "Does God exist?" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Start here" })).toBeVisible();

@@ -15,6 +15,7 @@ export type QuestionSummary = {
   title: string;
   slug: string;
   categoryName: string | null;
+  categorySlug: string | null;
 };
 
 export async function listPublishedQuestions(): Promise<QuestionSummary[]> {
@@ -25,6 +26,7 @@ export async function listPublishedQuestions(): Promise<QuestionSummary[]> {
       title: question.title,
       slug: question.slug,
       categoryName: category.name,
+      categorySlug: category.slug,
     })
     .from(question)
     .leftJoin(category, eq(question.categoryId, category.id))
@@ -43,8 +45,11 @@ export async function getPublishedQuestionBySlug(slug: string) {
       shortAnswer: question.shortAnswer,
       publishedAt: question.publishedAt,
       updatedAt: question.updatedAt,
+      categoryName: category.name,
+      categorySlug: category.slug,
     })
     .from(question)
+    .leftJoin(category, eq(question.categoryId, category.id))
     .where(and(eq(question.slug, slug), eq(question.status, "published")))
     .limit(1);
 
@@ -86,6 +91,7 @@ export async function listRecentQuestions(limit = 6): Promise<QuestionSummary[]>
       title: question.title,
       slug: question.slug,
       categoryName: category.name,
+      categorySlug: category.slug,
     })
     .from(question)
     .leftJoin(category, eq(question.categoryId, category.id))
