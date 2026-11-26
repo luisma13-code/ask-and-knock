@@ -153,7 +153,7 @@ Each milestone ends with a demo, its checks, and one thing to be able to explain
 - Resource and question editors; link resources with role and rank; status workflow; publish revalidates pages.
 - Done when: you add and publish a real resource in under 10 minutes, and non-editors are blocked (tested).
 
-### M5: Search and suggest — ⬜
+### M5: Search and suggest — 🟡 (search done)
 
 - `services/search.ts` as in flow 2; `/search` page (the home form already submits to it).
 - Suggest form: Zod (`suggestionInputSchema` exists), Turnstile, rate limit, Resend email, submissions inbox.

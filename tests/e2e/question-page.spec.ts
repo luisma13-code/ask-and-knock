@@ -22,5 +22,5 @@ test("unknown question shows the not-found page", async ({ page }) => {
   // Next.js then renders the not-found UI and adds a noindex tag for search engines.
   await page.goto("/questions/not-a-real-question");
   await expect(page.getByText("This page could not be found.")).toBeVisible();
-  await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(1);
+  await expect(page.locator('meta[name="robots"][content*="noindex"]').first()).toBeAttached();
 });

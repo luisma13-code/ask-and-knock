@@ -1,7 +1,7 @@
 import { Search } from "lucide-react";
 
 /** Big pill search box. Submits to /search as a plain GET (results page arrives in M5). */
-export function SearchBox() {
+export function SearchBox({ defaultValue }: { defaultValue?: string }) {
   return (
     <form
       action="/search"
@@ -16,6 +16,8 @@ export function SearchBox() {
         id="q"
         name="q"
         type="search"
+        defaultValue={defaultValue}
+        autoComplete="off"
         placeholder="Ask a question, e.g. Is the Bible reliable?"
         className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
       />
