@@ -64,9 +64,16 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
           <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">{q.title}</h1>
 
           <div className="border-highlight bg-card mt-8 rounded-2xl border-l-4 p-6 shadow-sm">
-            <p className="text-highlight-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
-              The short answer
-            </p>
+            <div className="mb-2 flex flex-wrap items-center gap-2">
+              <p className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
+                The short answer
+              </p>
+              {!q.answerReviewedAt && (
+                <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">
+                  Draft · not yet reviewed
+                </span>
+              )}
+            </div>
             <p className="text-lg leading-relaxed">{q.shortAnswer}</p>
           </div>
         </div>

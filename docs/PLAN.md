@@ -185,7 +185,7 @@ AI finds candidate resources; people stay the gatekeepers. This is an editor-onl
 
 - **Local Supabase ports moved to 553xx.** Another local Supabase project on this Mac already uses the default 543xx ports, so this project uses 55321 (API) and 55322 (database). See `supabase/config.toml`.
 - **Unused local Supabase services are skipped** (`npm run db:start` excludes Studio, Storage, Realtime and others) to save memory. Remove the `-x` list when you need Studio.
-- **Seed data:** short answers are still `[Placeholder]`. Resources are 38 real links from named ministries (`src/server/db/seed-data.ts`), found with AI-assisted search and link-checked on Nov 25, 2026; they are drafts awaiting reviewer approval, and the editor rewrites each summary. Theology, wording, and which ministries to list are yours and your reviewers' decisions, not the AI's.
+- **Seed data:** short answers are AI-assisted drafts, labelled on the page until `question.answer_reviewed_at` is set by a reviewer. Resources are 51 real links from named ministries and official YouTube channels (CrossExamined, Give Me An Answer, GodLogic Apologetics) (`src/server/db/seed-data.ts`), found with AI-assisted search and link-checked on Nov 25, 2026; they are drafts awaiting reviewer approval, and the editor rewrites each summary. Theology, wording, and which ministries to list are yours and your reviewers' decisions, not the AI's.
 - **Service tests skip without a database**, so CI is green before a database exists there.
 - **The DB connection is created lazily** (`getDb()`), so `next build` and unit tests don't need a database.
 

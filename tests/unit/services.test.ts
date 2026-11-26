@@ -33,8 +33,11 @@ describe.skipIf(!hasDb)("question and resource services (seeded local DB)", () =
       "leibniz-contingency-argument",
       "the-reason-for-god",
       "fine-tuning-of-the-universe",
+      "turek-does-truth-exist-does-god-exist",
+      "knechtle-what-is-enough-evidence-for-god",
     ]);
-    expect(page!.resources.otherView).toHaveLength(1);
+    expect(page!.resources.otherView).toHaveLength(2);
+    expect(page!.answerReviewedAt).toBeNull();
   });
 
   it("returns null for an unknown question", async () => {

@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { SEED_CREATORS, SEED_ORGS, SEED_RESOURCES } from "@/server/db/seed-data";
+import {
+  DRAFT_SHORT_ANSWERS,
+  SEED_CREATORS,
+  SEED_ORGS,
+  SEED_RESOURCES,
+} from "@/server/db/seed-data";
 import { externalUrlSchema, slugSchema } from "@/lib/schemas";
 
 describe("seed data", () => {
@@ -27,5 +32,17 @@ describe("seed data", () => {
     const questions = starts.map((l) => l.question);
     expect(new Set(questions).size).toBe(10);
     expect(questions).toHaveLength(10);
+  });
+});
+
+describe("draft short answers", () => {
+  it("covers every launch question with a brief answer", () => {
+    const questions = new Set(SEED_RESOURCES.flatMap((r) => r.links.map((l) => l.question)));
+    for (const q of questions) {
+      const answer = DRAFT_SHORT_ANSWERS[q];
+      expect(answer, q).toBeDefined();
+      const words = answer.split(/\s+/).length;
+      expect(words, q).toBeLessThanOrEqual(110);
+    }
   });
 });

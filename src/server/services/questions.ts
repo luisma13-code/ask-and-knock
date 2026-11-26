@@ -50,6 +50,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
       title: question.title,
       slug: question.slug,
       shortAnswer: question.shortAnswer,
+      answerReviewedAt: question.answerReviewedAt,
       publishedAt: question.publishedAt,
       updatedAt: question.updatedAt,
       categoryName: category.name,

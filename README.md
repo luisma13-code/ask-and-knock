@@ -14,7 +14,7 @@ The walking skeleton and most of the data layer (milestones M1 and M2):
 
 - Next.js 16 app (TypeScript strict, Tailwind, shadcn/ui) with a home page that lists questions from the database and a basic question page grouped into Start here / Go deeper / Common objections / Other perspectives.
 - The full MVP database schema in Drizzle, migrations, and row-level security policies.
-- A seed with the 10 launch questions and 38 real resources from named ministries (`src/server/db/seed-data.ts`). Short answers are still placeholders, and the resources are drafts that still need reviewer approval.
+- A seed with the 10 launch questions and 51 real resources from named ministries and YouTube apologists (`src/server/db/seed-data.ts`), plus draft short answers. Answers show a "Draft · not yet reviewed" label until a reviewer approves them, and the resources also still need reviewer approval.
 - Unit, service and end-to-end tests, plus a GitHub Actions CI workflow.
 
 ## Run it locally

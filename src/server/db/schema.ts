@@ -102,6 +102,8 @@ export const question = pgTable(
     slug: text("slug").notNull().unique(),
     /** The editor's own short answer (plain text / light markdown). */
     shortAnswer: text("short_answer").notNull().default(""),
+    /** Set when a theological reviewer approves the short answer; null = draft. */
+    answerReviewedAt: timestamp("answer_reviewed_at", { withTimezone: true }),
     status: contentStatus("status").notNull().default("draft"),
     publishedAt: timestamp("published_at", { withTimezone: true }),
     locale: text("locale").notNull().default("en"),

@@ -1,7 +1,8 @@
 /**
  * Local development seed: `npm run db:seed` (or `npm run db:reset`).
  *
- * - Short answers are PLACEHOLDERS; the editor writes the real ones in their own words.
+ * - Short answers are AI-assisted DRAFTS (seed-data.ts), shown as "not yet reviewed"
+ *   until a reviewer approves them; the editor rewrites them in their own voice.
  * - Resources are real links to named ministries (seed-data.ts), found with
  *   AI-assisted search. They are drafts awaiting human review before launch (M6).
  */
@@ -10,7 +11,7 @@ import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import * as schema from "./schema";
 import { slugify } from "../../lib/schemas";
-import { SEED_CREATORS, SEED_ORGS, SEED_RESOURCES } from "./seed-data";
+import { DRAFT_SHORT_ANSWERS, SEED_CREATORS, SEED_ORGS, SEED_RESOURCES } from "./seed-data";
 
 config({ path: ".env.local", quiet: true });
 
@@ -79,7 +80,8 @@ async function main() {
           title,
           slug: slugify(title),
           categoryId: categoryId(cat),
-          shortAnswer: PLACEHOLDER_ANSWER,
+          shortAnswer: DRAFT_SHORT_ANSWERS[slugify(title)] ?? PLACEHOLDER_ANSWER,
+          answerReviewedAt: null,
           status: "published" as const,
           publishedAt: now,
         })),
@@ -116,6 +118,7 @@ async function main() {
           summary: r.summary,
           audience: r.audience,
           tradition: r.tradition,
+          durationMinutes: r.durationMinutes ?? null,
           creatorId: creatorId(r.creator),
           organizationId: orgId(r.org),
           status: "published" as const,

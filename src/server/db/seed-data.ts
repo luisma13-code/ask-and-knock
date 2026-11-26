@@ -26,6 +26,7 @@ export type SeedResource = {
   creator?: string; // creator name
   audience: "beginner" | "intermediate" | "advanced";
   tradition: string;
+  durationMinutes?: number;
   summary: string;
   /** Question slug -> role on that question's page. */
   links: Array<{
@@ -67,6 +68,17 @@ export const SEED_ORGS: SeedOrg[] = [
     websiteUrl: "https://www.faraday.cam.ac.uk",
   },
   { slug: "bart-ehrman", name: "The Bart Ehrman Blog", websiteUrl: "https://ehrmanblog.org" },
+  { slug: "cross-examined", name: "CrossExamined", websiteUrl: "https://crossexamined.org" },
+  {
+    slug: "give-me-an-answer",
+    name: "Give Me An Answer",
+    websiteUrl: "https://www.youtube.com/@GiveMeAnAnswer",
+  },
+  {
+    slug: "godlogic",
+    name: "GodLogic Apologetics",
+    websiteUrl: "https://www.youtube.com/@GodLogicApologetics",
+  },
 ];
 
 /** Creator name -> organization slug. */
@@ -83,6 +95,9 @@ export const SEED_CREATORS: Record<string, string> = {
   "Lee Strobel": "lee-strobel",
   "Francis Collins": "faraday-institute",
   "Bart D. Ehrman": "bart-ehrman",
+  "Frank Turek": "cross-examined",
+  "Cliffe & Stuart Knechtle": "give-me-an-answer",
+  "Avery Austin (GodLogic)": "godlogic",
 };
 
 export const SEED_RESOURCES: SeedResource[] = [
@@ -596,4 +611,224 @@ export const SEED_RESOURCES: SeedResource[] = [
       "A debate transcript between a Christian philosopher and a secular philosopher who argues that moral rules are human conventions.",
     links: [{ question: "where-does-morality-come-from", role: "other_view" }],
   },
+  // ---------- YouTube apologists (added 2026-11-25) ----------
+  // Only videos uploaded by the official channels: Cross Examined (Frank Turek),
+  // Give Me An Answer (Cliffe & Stuart Knechtle) and GodLogic Apologetics.
+  // Channel and title confirmed with YouTube oEmbed; lengths from the video page.
+  {
+    slug: "turek-does-truth-exist-does-god-exist",
+    title: "Does Truth Exist? Does God Exist?",
+    url: "https://www.youtube.com/watch?v=G9pXJrJEUIs",
+    type: "video",
+    durationMinutes: 49,
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "A full talk that starts with whether truth can be known at all, then builds a step-by-step case that God exists, in the style of a college campus presentation.",
+    links: [{ question: "does-god-exist", role: "go_deeper", rank: 4 }],
+  },
+  {
+    slug: "turek-vs-hitchens-does-god-exist",
+    title: "Does God Exist? (Frank Turek vs Christopher Hitchens)",
+    url: "https://www.youtube.com/watch?v=S7WBEJJlYWU",
+    type: "video",
+    durationMinutes: 132,
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "intermediate",
+    tradition: "Evangelical",
+    summary:
+      "A full university debate between a Christian apologist and one of the best-known atheist writers, so both cases are heard at full strength.",
+    links: [{ question: "does-god-exist", role: "other_view", rank: 1 }],
+  },
+  {
+    slug: "knechtle-what-is-enough-evidence-for-god",
+    title: "What Is Enough Evidence for a God? (Ole Miss)",
+    url: "https://www.youtube.com/watch?v=ndx4_lw4HgY",
+    type: "video",
+    durationMinutes: 31,
+    org: "give-me-an-answer",
+    creator: "Cliffe & Stuart Knechtle",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "Open-air conversations with university students about doubt and what kind of evidence for God would be enough, answered patiently and live.",
+    links: [{ question: "does-god-exist", role: "go_deeper", rank: 5 }],
+  },
+  {
+    slug: "turek-if-god-why-evil",
+    title: "If God, Why Evil?",
+    url: "https://crossexamined.org/if-god-why-evil-honoring-the-life-legacy-of-my-friend-charlie-kirk/",
+    type: "video",
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "A recorded campus talk asking whether evil disproves God, why God would allow evil that seems pointless, and what God's final answer to evil is.",
+    links: [{ question: "why-does-god-allow-suffering-and-evil", role: "go_deeper", rank: 2 }],
+  },
+  {
+    slug: "knechtle-harvard-we-will-face-suffering",
+    title: "In This Life We Will Face Suffering (Harvard)",
+    url: "https://www.youtube.com/watch?v=wkbZ3v3fgqE",
+    type: "video",
+    durationMinutes: 33,
+    org: "give-me-an-answer",
+    creator: "Cliffe & Stuart Knechtle",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "Harvard students press on why so many people suffer and on whether Jesus really claimed to be God; the answers come in real time, not from a script.",
+    links: [
+      { question: "why-does-god-allow-suffering-and-evil", role: "go_deeper", rank: 3 },
+      { question: "is-jesus-really-god", role: "go_deeper", rank: 1 },
+    ],
+  },
+  {
+    slug: "turek-prove-resurrection-2-minutes",
+    title: "How to Prove the Resurrection in Less Than 2 Minutes",
+    url: "https://www.youtube.com/watch?v=tqeQpQdfnfc",
+    type: "video",
+    durationMinutes: 2,
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "A quick summary of the historical case for the resurrection and why it matters so much if it happened, or didn't.",
+    links: [{ question: "is-the-resurrection-historical", role: "go_deeper", rank: 3 }],
+  },
+  {
+    slug: "knechtle-resurrection-and-historical-jesus",
+    title: "Is Faith Just Blind Foolishness? (University of Texas)",
+    url: "https://www.youtube.com/watch?v=MG4BgCDFKlc",
+    type: "video",
+    durationMinutes: 39,
+    org: "give-me-an-answer",
+    creator: "Cliffe & Stuart Knechtle",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "Students ask about the resurrection and the historical evidence for Jesus, and whether believing is reasonable or just blind faith.",
+    links: [
+      { question: "is-the-resurrection-historical", role: "go_deeper", rank: 4 },
+      { question: "did-jesus-really-exist", role: "go_deeper", rank: 1 },
+    ],
+  },
+  {
+    slug: "godlogic-bible-study-jesus-is-god",
+    title: "The Ultimate Bible Study to Prove That Jesus Is God",
+    url: "https://www.youtube.com/watch?v=pOndWEohmkg",
+    type: "video",
+    durationMinutes: 126,
+    org: "godlogic",
+    creator: "Avery Austin (GodLogic)",
+    audience: "intermediate",
+    tradition: "Evangelical",
+    summary:
+      "A long livestream walking through the Bible passages Christians point to for the deity of Jesus, aimed at people who discuss this with Muslims and Jehovah's Witnesses.",
+    links: [{ question: "is-jesus-really-god", role: "go_deeper", rank: 2 }],
+  },
+  {
+    slug: "godlogic-debate-is-jesus-the-most-high-god",
+    title: "Debate: Is Jesus the Most High God? (GodLogic vs an Orthodox Muslim)",
+    url: "https://www.youtube.com/watch?v=-I2k2jtCpH0",
+    type: "video",
+    durationMinutes: 147,
+    org: "godlogic",
+    creator: "Avery Austin (GodLogic)",
+    audience: "advanced",
+    tradition: "Evangelical",
+    summary:
+      "A formal debate with a Muslim scholar on the deity of Jesus, useful for hearing the main Islamic objections and a Christian reply side by side.",
+    links: [{ question: "is-jesus-really-god", role: "other_view" }],
+  },
+  {
+    slug: "knechtle-what-is-a-false-religion",
+    title: "What Is a False Religion? (Rutgers)",
+    url: "https://www.youtube.com/watch?v=YfuhkE-iDrk",
+    type: "video",
+    durationMinutes: 31,
+    org: "give-me-an-answer",
+    creator: "Cliffe & Stuart Knechtle",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "Students ask how anyone can call a religion false and what makes Christianity different, in a respectful open-air conversation.",
+    links: [{ question: "do-all-religions-lead-to-the-same-god", role: "go_deeper", rank: 3 }],
+  },
+  {
+    slug: "godlogic-does-feeling-god-mean-religion-true",
+    title: "Does Feeling God Mean Your Religion Is True?",
+    url: "https://www.youtube.com/watch?v=s-ivfmGvjvk",
+    type: "video",
+    durationMinutes: 2,
+    org: "godlogic",
+    creator: "Avery Austin (GodLogic)",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "A short clip on why a strong spiritual experience, on its own, can't settle which religion is true.",
+    links: [{ question: "do-all-religions-lead-to-the-same-god", role: "objection", rank: 1 }],
+  },
+  {
+    slug: "turek-atheists-have-no-basis-for-morality",
+    title: "Atheists Have No Basis for Morality",
+    url: "https://crossexamined.org/atheists-have-no-basis-for-morality/",
+    type: "article",
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "A short post from a campus event: when asked, students struggled to name an objective basis for morality without God, and Turek explains why he thinks there isn't one.",
+    links: [{ question: "where-does-morality-come-from", role: "go_deeper", rank: 1 }],
+  },
+  {
+    slug: "turek-tomb-of-priest-from-jesus-trial",
+    title: "We Found the Tomb of the Priest from Jesus' Trial",
+    url: "https://www.youtube.com/watch?v=stKcjzfwmak",
+    type: "video",
+    durationMinutes: 15,
+    org: "cross-examined",
+    creator: "Frank Turek",
+    audience: "beginner",
+    tradition: "Evangelical",
+    summary:
+      "On location in Jerusalem with an Israeli archaeologist, visiting a tomb believed to belong to Annas, the high priest named in the Gospel accounts of Jesus' trial.",
+    links: [{ question: "can-we-trust-the-gospels", role: "go_deeper", rank: 2 }],
+  },
 ];
+
+/**
+ * DRAFT short answers, written with AI assistance on 2026-11-25 at the
+ * editor's request. They are deliberately brief and fair, and they show on the
+ * site with a "Draft, not yet reviewed" label until a theological reviewer
+ * approves them (question.answer_reviewed_at). The editor should rewrite them
+ * in their own voice.
+ */
+export const DRAFT_SHORT_ANSWERS: Record<string, string> = {
+  "does-god-exist":
+    "Christians believe God exists, and they think the evidence makes that belief reasonable, not just a leap in the dark. Three common lines of reasoning: the universe had a beginning and needs a cause; its laws seem finely tuned for life; and right and wrong feel binding in a way that points beyond us. Thoughtful atheists answer each of these, and no argument forces belief. But many people find that, taken together, they make God the best explanation of the world we live in.",
+  "why-does-god-allow-suffering-and-evil":
+    "This is the hardest question, and Christians don't claim a full answer. Many point to free will: a world where people can truly love also lets them do real harm. Others note that God may have reasons we can't see, and that evil only counts as evil if there is a real standard of good. Above all, Christianity doesn't explain suffering from a distance. It says God entered it in Jesus, suffered alongside us, and promises a day when every wrong is put right.",
+  "did-jesus-really-exist":
+    "Yes. Almost all historians, whatever their beliefs, agree that Jesus of Nazareth was a real person. Besides the New Testament, which includes letters written within about 20 to 30 years of his death, he is mentioned by the Jewish historian Josephus and the Roman historian Tacitus. Scholars debate who Jesus was and what he did. Whether he existed is not seriously disputed in the field. That is why the more important question is what we make of him.",
+  "is-the-resurrection-historical":
+    "Christians claim the resurrection really happened, and they argue it is the best explanation of facts most historians accept: Jesus was crucified, his followers sincerely believed they saw him alive afterward, and the church grew rapidly in the city where he died. Skeptics offer other explanations, such as visions or legend. Historians can weigh evidence but can't prove a miracle like a lab result. Still, many find the alternatives harder to believe than the event itself.",
+  "is-jesus-really-god":
+    "Christians believe Jesus is fully God and fully human. They don't base this on one verse but on how Jesus acted: he forgave sins, accepted worship, and spoke of himself in ways his Jewish listeners took as claims to divinity. His first followers, devout monotheists, worshiped him within a few years of his death. Muslims, Jehovah's Witnesses and others read the evidence differently, so it is worth looking at the passages for yourself. Either way, Jesus doesn't leave room to be just a good teacher.",
+  "is-the-bible-reliable":
+    "It depends on what you mean by reliable. On whether we have what was originally written, the evidence is strong: thousands of early manuscripts let scholars rebuild the text with high confidence, and most differences between copies are minor. On history, many people, places and events in the Bible have been confirmed by archaeology and other sources, though some parts are debated. Whether it is God's word is a further question of faith. Still, it rests on a text that has been handed down with real care.",
+  "can-we-trust-the-gospels":
+    "There are good reasons to take the Gospels seriously as history. They were written within living memory of Jesus, they fit what we know of first-century Palestine in their names, places and customs, and they include awkward details that inventors would likely have left out. Their differences read like independent witnesses telling the same story. Scholars still debate who wrote each one and how to read particular passages. But they are among the best-attested documents from the ancient world.",
+  "do-science-and-faith-conflict":
+    "Not in the way people often assume. Modern science grew up largely among people who believed God made an orderly world worth studying, and many scientists today are Christians. Science explains how nature works; faith asks why there is a nature at all and what it is for. Real questions remain, especially about origins, and Christians don't all agree on them. But most of the tension comes from how particular findings or passages are interpreted, not from science and faith as such.",
+  "do-all-religions-lead-to-the-same-god":
+    "It is a generous idea, but the major religions disagree on basic questions: whether God is personal, whether God is one or many, who Jesus is, and what salvation means. They can't all be right about those things at once. Christianity's claim is specific: that God came to us in Jesus, so the way to God is a person rather than a path we climb. Christians can still respect people of other faiths, learn from them, and find truths they share.",
+  "where-does-morality-come-from":
+    "Almost everyone believes some things are really wrong, like cruelty to children, and not just a matter of taste. The question is what makes them wrong. Evolution and culture can explain how we came to have moral feelings, but not whether those feelings are true. Christians argue that objective right and wrong fit best with a good God whose character is the standard. Atheists can be deeply moral people; the question is what grounds morality, not who keeps it.",
+};
