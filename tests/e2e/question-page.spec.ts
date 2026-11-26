@@ -1,0 +1,23 @@
+import { expect, test } from "@playwright/test";
+
+test("home lists questions and opens a question page", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+
+  await page.getByRole("link", { name: /Does God exist\?/ }).click();
+
+  await expect(page.getByRole("heading", { level: 1, name: "Does God exist?" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Start here" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Sample article: an introduction" })).toHaveAttribute(
+    "href",
+    "https://example.org/articles/introduction",
+  );
+});
+
+test("unknown question shows the not-found page", async ({ page }) => {
+  // The page streams, so the HTTP status is already 200 when the lookup fails.
+  // Next.js then renders the not-found UI and adds a noindex tag for search engines.
+  await page.goto("/questions/not-a-real-question");
+  await expect(page.getByText("This page could not be found.")).toBeVisible();
+  await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(1);
+});
