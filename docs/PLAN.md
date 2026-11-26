@@ -168,11 +168,24 @@ Each milestone ends with a demo, its checks, and one thing to be able to explain
 
 - Nightly link checker and weekly export (Vercel Cron, protected by `CRON_SECRET`), sitemap, Search Console, analytics, error monitoring, Lighthouse ≥ 90, remove the password, soft launch, public launch.
 
+### M8: AI-assisted resource discovery — ⬜
+
+AI finds candidate resources; people stay the gatekeepers. This is an editor-only tool, so it doesn't conflict with the MVP rule of "no AI features" on the public site. Start it after M4, when the admin review screens exist; it can run alongside M6 to speed up curation.
+
+1. **Ministry allowlist (chosen by people).** A new `source` table: `organization_id`, `kind` (website, youtube_channel, podcast_feed, book_list), `url`, `active`. The editor and reviewers decide which ministries are trusted; the AI never searches outside this list.
+2. **Discovery agent.** A script (and later a scheduled job) that, for each question, calls the Claude API with its web search tool limited to the allowlisted domains (`allowed_domains`). For each candidate it returns a structured object: title, URL, type (article, video, podcast, book), creator, ministry, duration, a draft 40–80 word summary in its own words, suggested section (Start here, Go deeper, Objection, Other view), audience level, and a one-line reason. The server validates it with Zod, follows the URL to confirm it loads (YouTube via oEmbed), normalizes and de-duplicates URLs, and stores only metadata, never the content.
+3. **Draft queue.** Suggestions are saved as `resource` rows with `status = 'draft'` plus an `ai_suggestion` row (question, suggested role and rank, reason, model, run id). The admin "Suggestions" inbox lets the editor accept (it moves to `in_review`), edit or reject. Nothing is ever published automatically, and the editor rewrites or approves every summary.
+4. **Upkeep.** A weekly job reads allowlisted RSS, YouTube channel feeds and sitemaps for new items and runs them through the same pipeline. The nightly link check from M7 covers broken links.
+5. **Guardrails.** Respect robots.txt and rate limits; cap spend per run; log every run (`discovery_run`: started, finished, cost, items found); keep the API key server-side only.
+
+- Done when: running discovery for one question produces 5 or more valid draft suggestions from allowlisted ministries in the admin inbox, and a rejected or unpublished suggestion never appears on the public site (tested).
+- Learn: tool use and structured output with an LLM, background jobs, and why humans stay in the loop.
+
 ## 9. Decisions made while scaffolding
 
 - **Local Supabase ports moved to 553xx.** Another local Supabase project on this Mac already uses the default 543xx ports, so this project uses 55321 (API) and 55322 (database). See `supabase/config.toml`.
 - **Unused local Supabase services are skipped** (`npm run db:start` excludes Studio, Storage, Realtime and others) to save memory. Remove the `-x` list when you need Studio.
-- **Seed data is placeholder only.** Short answers say `[Placeholder]` and sample resources point at example.org. Theology, wording, and which ministries to list are yours and your reviewers' decisions, not the AI's.
+- **Seed data:** short answers are still `[Placeholder]`. Resources are 38 real links from named ministries (`src/server/db/seed-data.ts`), found with AI-assisted search and link-checked on Nov 25, 2026; they are drafts awaiting reviewer approval, and the editor rewrites each summary. Theology, wording, and which ministries to list are yours and your reviewers' decisions, not the AI's.
 - **Service tests skip without a database**, so CI is green before a database exists there.
 - **The DB connection is created lazily** (`getDb()`), so `next build` and unit tests don't need a database.
 

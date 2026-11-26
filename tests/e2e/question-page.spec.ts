@@ -11,9 +11,9 @@ test("home lists questions and opens a question page", async ({ page }) => {
 
   await expect(page.getByRole("heading", { level: 1, name: "Does God exist?" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Start here" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Sample article: an introduction" })).toHaveAttribute(
+  await expect(page.getByRole("link", { name: "Does God exist?", exact: true })).toHaveAttribute(
     "href",
-    "https://example.org/articles/introduction",
+    "https://www.bethinking.org/does-god-exist/does-god-exist",
   );
 });
 

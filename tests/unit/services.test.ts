@@ -26,9 +26,15 @@ describe.skipIf(!hasDb)("question and resource services (seeded local DB)", () =
   it("loads a question page with resources grouped by role", async () => {
     const page = await getPublishedQuestionBySlug("does-god-exist");
     expect(page).not.toBeNull();
-    expect(page!.resources.startHere?.slug).toBe("sample-article-introduction");
-    expect(page!.resources.goDeeper).toHaveLength(1);
-    expect(page!.resources.objection).toHaveLength(1);
+    expect(page!.resources.startHere?.slug).toBe("bethinking-does-god-exist");
+    // Ordered by rank within the section.
+    expect(page!.resources.goDeeper.map((r) => r.slug)).toEqual([
+      "kalam-cosmological-argument-part-1",
+      "leibniz-contingency-argument",
+      "the-reason-for-god",
+      "fine-tuning-of-the-universe",
+    ]);
+    expect(page!.resources.otherView).toHaveLength(1);
   });
 
   it("returns null for an unknown question", async () => {
@@ -36,8 +42,8 @@ describe.skipIf(!hasDb)("question and resource services (seeded local DB)", () =
   });
 
   it("loads a resource with its credits", async () => {
-    const r = await getPublishedResourceBySlug("sample-video-longer-talk");
-    expect(r?.organizationName).toBe("Example Ministry");
-    expect(r?.creatorName).toBe("Sample Author");
+    const r = await getPublishedResourceBySlug("the-reason-for-god");
+    expect(r?.organizationName).toBe("Penguin Random House");
+    expect(r?.creatorName).toBe("Timothy Keller");
   });
 });

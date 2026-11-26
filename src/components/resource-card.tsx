@@ -10,6 +10,8 @@ export type ResourceCardData = {
   summary: string;
   audience: "beginner" | "intermediate" | "advanced";
   durationMinutes: number | null;
+  creatorName: string | null;
+  organizationName: string | null;
 };
 
 const AUDIENCE_LABEL = {
@@ -66,6 +68,11 @@ export function ResourceCard({
           {r.title}
         </a>
       </h3>
+      {(r.creatorName || r.organizationName) && (
+        <p className="text-highlight-foreground mt-1 text-sm font-medium">
+          {[...new Set([r.creatorName, r.organizationName].filter(Boolean))].join(" · ")}
+        </p>
+      )}
       <p
         className={cn(
           "text-muted-foreground mt-2 leading-relaxed",

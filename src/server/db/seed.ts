@@ -1,16 +1,16 @@
 /**
  * Local development seed: `npm run db:seed` (or `npm run db:reset`).
  *
- * IMPORTANT: everything here is PLACEHOLDER data for building the site.
- * - Short answers are stubs; the editor writes the real ones in their own words.
- * - Sample resources point at example.org, not at real ministries.
- * Real content is curated through the admin screen in milestone M6.
+ * - Short answers are PLACEHOLDERS; the editor writes the real ones in their own words.
+ * - Resources are real links to named ministries (seed-data.ts), found with
+ *   AI-assisted search. They are drafts awaiting human review before launch (M6).
  */
 import { config } from "dotenv";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import * as schema from "./schema";
 import { slugify } from "../../lib/schemas";
+import { SEED_CREATORS, SEED_ORGS, SEED_RESOURCES } from "./seed-data";
 
 config({ path: ".env.local", quiet: true });
 
@@ -86,70 +86,60 @@ async function main() {
       )
       .returning();
 
-    const [org] = await tx
+    // Real resources from named ministries (see seed-data.ts for caveats).
+    const orgs = await tx
       .insert(schema.organization)
-      .values({
-        name: "Example Ministry",
-        slug: "example-ministry",
-        websiteUrl: "https://example.org",
-      })
+      .values(SEED_ORGS.map((o) => ({ ...o, permissionStatus: "not_contacted" as const })))
       .returning();
+    const orgId = (slug: string) => orgs.find((o) => o.slug === slug)!.id;
 
-    const [person] = await tx
+    const creators = await tx
       .insert(schema.creator)
-      .values({ name: "Sample Author", slug: "sample-author", organizationId: org.id })
+      .values(
+        Object.entries(SEED_CREATORS).map(([name, org]) => ({
+          name,
+          slug: slugify(name),
+          organizationId: orgId(org),
+        })),
+      )
       .returning();
+    const creatorId = (name?: string) => (name ? creators.find((c) => c.name === name)!.id : null);
 
     const resources = await tx
       .insert(schema.resource)
       .values(
-        [
-          {
-            title: "Sample article: an introduction",
-            slug: "sample-article-introduction",
-            url: "https://example.org/articles/introduction",
-            type: "article" as const,
-            summary: "[Placeholder] A 40 to 80 word summary written by the editor.",
-            audience: "beginner" as const,
-            tradition: "General",
-            durationMinutes: 8,
-          },
-          {
-            title: "Sample video: a longer talk",
-            slug: "sample-video-longer-talk",
-            url: "https://example.org/videos/longer-talk",
-            type: "video" as const,
-            summary: "[Placeholder] A 40 to 80 word summary written by the editor.",
-            audience: "intermediate" as const,
-            tradition: "General",
-            durationMinutes: 45,
-          },
-          {
-            title: "Sample book: a common objection",
-            slug: "sample-book-common-objection",
-            url: "https://example.org/books/common-objection",
-            type: "book" as const,
-            summary: "[Placeholder] A 40 to 80 word summary written by the editor.",
-            audience: "advanced" as const,
-            tradition: "General",
-          },
-        ].map((r) => ({
-          ...r,
-          creatorId: person.id,
-          organizationId: org.id,
+        SEED_RESOURCES.map((r) => ({
+          slug: r.slug,
+          title: r.title,
+          url: r.url,
+          type: r.type,
+          summary: r.summary,
+          audience: r.audience,
+          tradition: r.tradition,
+          creatorId: creatorId(r.creator),
+          organizationId: orgId(r.org),
           status: "published" as const,
           publishedAt: now,
         })),
       )
       .returning();
+    const resourceId = (slug: string) => resources.find((r) => r.slug === slug)!.id;
+    const questionId = (slug: string) => {
+      const q = questions.find((x) => x.slug === slug);
+      if (!q) throw new Error(`Seed data links to unknown question "${slug}"`);
+      return q.id;
+    };
 
-    // Link the three samples to the first question, one per section.
-    const first = questions[0];
-    await tx.insert(schema.questionResource).values([
-      { questionId: first.id, resourceId: resources[0].id, role: "start_here", rank: 0 },
-      { questionId: first.id, resourceId: resources[1].id, role: "go_deeper", rank: 0 },
-      { questionId: first.id, resourceId: resources[2].id, role: "objection", rank: 0 },
-    ]);
+    await tx.insert(schema.questionResource).values(
+      SEED_RESOURCES.flatMap((r) =>
+        r.links.map((l) => ({
+          questionId: questionId(l.question),
+          resourceId: resourceId(r.slug),
+          role: l.role,
+          rank: l.rank ?? 0,
+        })),
+      ),
+    );
 
     console.log(
       `Seeded ${categories.length} categories, ${questions.length} questions, ${resources.length} resources.`,

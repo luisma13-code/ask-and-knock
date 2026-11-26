@@ -1,7 +1,14 @@
 import "server-only";
 import { and, asc, desc, eq, lt } from "drizzle-orm";
 import { getDb } from "@/server/db/client";
-import { category, question, questionResource, resource } from "@/server/db/schema";
+import {
+  category,
+  creator,
+  organization,
+  question,
+  questionResource,
+  resource,
+} from "@/server/db/schema";
 import { groupByRole } from "@/lib/question-page";
 
 /**
@@ -67,9 +74,13 @@ export async function getPublishedQuestionBySlug(slug: string) {
       summary: resource.summary,
       audience: resource.audience,
       durationMinutes: resource.durationMinutes,
+      creatorName: creator.name,
+      organizationName: organization.name,
     })
     .from(questionResource)
     .innerJoin(resource, eq(questionResource.resourceId, resource.id))
+    .leftJoin(creator, eq(resource.creatorId, creator.id))
+    .leftJoin(organization, eq(resource.organizationId, organization.id))
     .where(
       and(
         eq(questionResource.questionId, q.id),
