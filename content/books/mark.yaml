@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: mark
+name: Mark
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Gospel of Mark
+    source_url: https://www.gotquestions.org/Gospel-of-Mark.html
+    text: >-
+      Mark doesn't name its author, but GotQuestions notes the early church fathers' unanimous
+      testimony that it was Mark, a companion of the apostle Peter. It dates the Gospel to about AD
+      55–59, making it likely one of the first New Testament books, written mainly for Roman,
+      non-Jewish believers.
+  - source_name: BibleProject
+    source_title: Book of Mark
+    source_url: https://bibleproject.com/guides/book-of-mark/
+    text: >-
+      BibleProject points to an early church historian, Papias, who said Mark collected Peter's
+      eyewitness memories into this account. Mark is fast-paced and carefully designed. Its first
+      half asks who Jesus is, the turning point is Peter's confession that he is the Messiah, and
+      the second half shows Jesus heading to the cross.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

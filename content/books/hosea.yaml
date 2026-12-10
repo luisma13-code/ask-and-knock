@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: hosea
+name: Hosea
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Hosea
+    source_url: https://www.gotquestions.org/Book-of-Hosea.html
+    text: >-
+      The book names Hosea as its author (Hosea 1:1). He prophesied in the northern kingdom, and
+      GotQuestions dates the book to about 755–725 BC. Hosea's marriage to an unfaithful wife
+      becomes a living picture of God's loyal, long-suffering love for Israel despite its turn to
+      false gods.
+  - source_name: BibleProject
+    source_title: Book of Hosea
+    source_url: https://bibleproject.com/guides/book-of-hosea/
+    text: >-
+      BibleProject explains that Hosea is the first of "The Twelve," the shorter prophets that were
+      designed to be read as one book. Hosea spoke during the reign of Jeroboam II, when the north
+      was sliding into chaos. He accuses Israel of covenant unfaithfulness but ends with God's
+      promise to heal and restore them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

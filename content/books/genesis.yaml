@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: genesis
+name: Genesis
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Genesis
+    source_url: https://www.gotquestions.org/Book-of-Genesis.html
+    text: >-
+      Genesis doesn't name its author. Jewish and Christian tradition credits Moses, and
+      GotQuestions places it in Moses' lifetime, around 1440–1400 BC. It calls Genesis the Bible's
+      "seed-plot," because creation, the fall and God's first promise of rescue (Genesis 3:15) all
+      start here.
+  - source_name: BibleProject
+    source_title: Book of Genesis
+    source_url: https://bibleproject.com/guides/book-of-genesis/
+    text: >-
+      BibleProject reads Genesis in two parts: chapters 1–11 tell the story of God and the whole
+      world, and chapters 12–50 zoom in on Abraham and his family. The call of Abraham in chapter 12
+      is the hinge. The big idea is that God brings order and goodness out of chaos and stays
+      faithful even as people keep choosing evil.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

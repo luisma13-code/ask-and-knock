@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 2-thessalonians
+name: 2 Thessalonians
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 2 Thessalonians
+    source_url: https://www.gotquestions.org/Book-of-2-Thessalonians.html
+    text: >-
+      The letter names Paul as its author, with Silas and Timothy (2 Thessalonians 1:1).
+      GotQuestions dates it to about AD 51–52. Some in the church thought the day of the Lord had
+      already come and had stopped working. Paul writes to correct this and to comfort them under
+      heavy persecution.
+  - source_name: BibleProject
+    source_title: Book of 2 Thessalonians
+    source_url: https://bibleproject.com/guides/book-of-2-thessalonians/
+    text: >-
+      BibleProject explains that soon after his first letter, Paul learned the church's problems had
+      grown worse. The letter has three sections: hope in the middle of persecution (chapter 1),
+      clarity about Jesus' return (chapter 2), and a call to keep working and living responsibly
+      (chapter 3).
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

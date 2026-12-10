@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 2-peter
+name: 2 Peter
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 2 Peter
+    source_url: https://www.gotquestions.org/Book-of-2-Peter.html
+    text: >-
+      The letter names the apostle Peter as its author (2 Peter 1:1). GotQuestions acknowledges that
+      Peter's authorship has been challenged more than that of any other New Testament book, and it
+      defends it. The letter was written near the end of Peter's life, before his death under Nero,
+      to warn against false teachers.
+  - source_name: BibleProject
+    source_title: Book of 2 Peter
+    source_url: https://bibleproject.com/guides/book-of-2-peter/
+    text: >-
+      BibleProject notes that this letter goes to the same churches as 1 Peter and probably comes
+      from Rome. Peter knows he will die soon (2 Peter 1:14), so it works as his farewell speech. He
+      urges believers to keep growing and answers those who mocked the promise of Jesus' return.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

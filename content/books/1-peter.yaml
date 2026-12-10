@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 1-peter
+name: 1 Peter
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 1 Peter
+    source_url: https://www.gotquestions.org/Book-of-1-Peter.html
+    text: >-
+      The letter names the apostle Peter as its author (1 Peter 1:1), and GotQuestions dates it to
+      about AD 60–65. Peter writes to believers scattered across the region who were facing intense
+      persecution. He himself had been beaten, threatened and jailed for preaching, so he knew what
+      that meant.
+  - source_name: BibleProject
+    source_title: Book of 1 Peter
+    source_url: https://bibleproject.com/guides/book-of-1-peter/
+    text: >-
+      BibleProject recalls that Jesus renamed Simon "Kephas," or "rock" (Matthew 16:18), and that
+      Peter led the early Jerusalem church (Acts 1–10). In this letter, Peter encourages believers
+      to see themselves as exiles who belong to God, and to follow Jesus' example in suffering with
+      hope.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

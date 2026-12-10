@@ -64,5 +64,6 @@ describe("checkContent rules", () => {
     const { errors, warnings } = checkContent({ questions: [base], passages: [], books: [] });
     expect(errors).toEqual([]);
     expect(warnings.join(" ")).toMatch(/sources.*verses/);
+    expect(warnings.join(" ")).toMatch(/no study notes yet for Genesis/);
   });
 });

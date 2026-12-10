@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: haggai
+name: Haggai
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Haggai
+    source_url: https://www.gotquestions.org/Book-of-Haggai.html
+    text: >-
+      The book names Haggai as its author (Haggai 1:1), and GotQuestions dates it to about 520 BC.
+      Haggai challenged the returned exiles to get their priorities right and finish rebuilding the
+      temple despite opposition. He told them not to lose heart because it was less grand than
+      Solomon's.
+  - source_name: BibleProject
+    source_title: Book of Haggai
+    source_url: https://bibleproject.com/guides/book-of-haggai/
+    text: >-
+      BibleProject explains that Haggai is short but important. The prophets had warned of exile,
+      and now some Israelites had come home, but the temple still lay in ruins while people built
+      their own houses. Haggai urges them to rebuild and promises that God's glory will one day fill
+      his house.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

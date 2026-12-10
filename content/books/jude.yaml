@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: jude
+name: Jude
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Jude
+    source_url: https://www.gotquestions.org/Book-of-Jude.html
+    text: >-
+      The author calls himself Jude, the brother of James (Jude 1), and GotQuestions identifies him
+      as Jesus' half-brother (Matthew 13:55). Its date depends on how it relates to 2 Peter, which
+      shares much of its content. Jude warns about false teachers who had slipped into the church.
+  - source_name: BibleProject
+    source_title: Book of Jude
+    source_url: https://bibleproject.com/guides/book-of-jude/
+    text: >-
+      BibleProject notes that Jude's name is really Judah. Like his brothers, he didn't follow Jesus
+      before the crucifixion (John 7:5) but became a disciple after seeing him risen. His short
+      letter urges believers to "contend for the faith" and keep themselves in God's love while
+      waiting for Jesus' mercy.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

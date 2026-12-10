@@ -1,6 +1,6 @@
 # Apologetics Hub v1: design and implementation plan
 
-Dec 10, 2026 · Luis · Status: **approved Dec 10. Phase 1 done; phase 2 next.**
+Dec 10, 2026 · Luis · Status: **approved Dec 10. Phases 1 and 2 done; phase 3 next.**
 
 v1 moves content out of the database into plain files in `/content`, grows the library from 10 to 34 questions, adds full Bible verses with "Read in context" pages, and adds a Read the Bible page. The existing site (design, question pages, resources, search) stays. The database, admin and AI discovery work is parked, not deleted, for v2. This replaces milestones M3 to M7 in [PLAN.md](PLAN.md) for v1; M4 (admin) and M8 (AI discovery) move to v2.
 
@@ -175,7 +175,7 @@ For each question: an answer summary of about 100–150 words synthesized from 2
 Each phase ends with something you can click through, passing checks, and a commit.
 
 1. ✓ **Refactor to files (no new features).** Content schema, loader and checks; export the 10 questions and 51 resources to YAML; services read files; MiniSearch; static rendering; tag `v0-db-prototype`. _Done when_ every current page and test passes with Docker off.
-2. **Bible text and reader.** Import BSB, `/bible` pages, verse highlighting, 66 book files with cited notes. _Done when_ any chapter loads, "John 3:16" jumps to the verse, and every chapter shows 2–3 cited notes.
+2. ✓ **Bible text and reader.** Import BSB, `/bible` pages, verse highlighting, 66 book files with cited notes. _Done when_ any chapter loads, "John 3:16" jumps to the verse, and every chapter shows 2–3 cited notes.
 3. **Verses and context pages.** Verses section on question pages, `/passages/[slug]`, verse-text check against BSB. _Done when_ the 10 existing questions each have verses and working context pages.
 4. **Content: 24 new questions** in batches by category (about 6 per batch), with sources researched and link-checked and passages written. The existing 10 answers are rewritten with citations. _Done when_ all 34 pass `content:check` and `content:links`.
 5. **Docs and launch prep.** README with the content schema and "how to add a question", `_schema.yaml`, `/questions` and `/about` pages, CI content checks, Lighthouse pass, and Vercel deploy settings. _Done when_ a production build deploys with no database and you approve the content.

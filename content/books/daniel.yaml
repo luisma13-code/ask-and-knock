@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: daniel
+name: Daniel
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Daniel
+    source_url: https://www.gotquestions.org/Book-of-Daniel.html
+    text: >-
+      The book presents Daniel as its author (Daniel 9:2; 10:2), and Jesus refers to "Daniel the
+      prophet" (Matthew 24:15). GotQuestions dates it to about 540–530 BC. Daniel was taken to
+      Babylon in 605 BC and served several kings. The book records his faithfulness, prophecies and
+      visions. Many critical scholars date it later, a debate GotQuestions addresses.
+  - source_name: BibleProject
+    source_title: Book of Daniel
+    source_url: https://bibleproject.com/guides/book-of-daniel/
+    text: >-
+      BibleProject notes that Daniel and his three friends were from David's royal line and were
+      carried into exile. The first half tells stories of staying faithful in a foreign empire. The
+      second half contains visions of beastly empires and the coming of "one like a son of man" to
+      whom God gives an everlasting kingdom.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en
