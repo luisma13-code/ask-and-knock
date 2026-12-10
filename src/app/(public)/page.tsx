@@ -1,6 +1,5 @@
 import { ArrowRight, Library, ShieldCheck, Users } from "lucide-react";
 import Link from "next/link";
-import { connection } from "next/server";
 import { cache, Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
 import { SearchBox } from "@/components/search-box";
@@ -101,23 +100,14 @@ export default function HomePage() {
 }
 
 /**
- * Database reads happen per request for now. Milestone M3 switches to cached
- * rendering that the admin screen revalidates on publish.
+ * Content comes from the files in /content, so this page is rendered once at
+ * build time. React's cache() lets both sections below share one read.
  */
-// React's cache() makes both sections below share one query per request.
-const loadQuestions = cache(async (): Promise<QuestionSummary[] | null> => {
-  await connection();
-  try {
-    return await listPublishedQuestions();
-  } catch (err) {
-    console.error("Could not load questions", err);
-    return null;
-  }
-});
+const loadQuestions = cache((): Promise<QuestionSummary[]> => listPublishedQuestions());
 
 async function PopularQuestions() {
   const questions = await loadQuestions();
-  if (!questions?.length) return null;
+  if (!questions.length) return null;
   return (
     <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-sm">
       <span className="text-muted-foreground">Popular:</span>
@@ -137,13 +127,6 @@ async function PopularQuestions() {
 async function TopicGrid() {
   const questions = await loadQuestions();
 
-  if (questions === null) {
-    return (
-      <p role="status" className="rounded-2xl border border-dashed p-6 text-sm">
-        Could not reach the database. Is local Supabase running? See the README, “Run it locally”.
-      </p>
-    );
-  }
   if (questions.length === 0) {
     return <p className="text-muted-foreground">No published questions yet.</p>;
   }
@@ -191,7 +174,7 @@ async function TopicGrid() {
 function TopicGridSkeleton() {
   return (
     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3" aria-hidden>
-      {Array.from({ length: 6 }, (_, i) => (
+      {Array.from({ length: 7 }, (_, i) => (
         <div key={i} className="bg-card h-44 animate-pulse rounded-2xl border" />
       ))}
     </div>

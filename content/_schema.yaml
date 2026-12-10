@@ -1,0 +1,448 @@
+# GENERATED FILE. Edit src/content/schema.ts, then run `npm run content:schema`.
+$schema: http://json-schema.org/draft-07/schema#
+title: Apologetics Hub content files
+description: Generated from src/content/schema.ts by `npm run content:schema`. Do not edit by hand.
+definitions:
+  Question:
+    type: object
+    properties:
+      slug:
+        type: string
+        maxLength: 120
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        description: URL-safe id, unique within its folder. Must match the file name.
+      question:
+        type: string
+        minLength: 5
+        maxLength: 200
+        description: The question as a visitor would ask it.
+      category:
+        type: string
+        enum:
+          - gods-existence
+          - suffering-and-evil
+          - the-bible
+          - jesus-and-the-resurrection
+          - other-religions
+          - science-and-faith
+          - character-of-god
+      answer_summary:
+        type: string
+        minLength: 1
+        description: 100–150 words in our words, synthesized from the sources below.
+      sources:
+        type: array
+        items:
+          type: object
+          properties:
+            name:
+              type: string
+              minLength: 1
+              description: Ministry or site name, e.g. Stand to Reason.
+            title:
+              type: string
+              minLength: 1
+              description: Title of the page or video.
+            url:
+              type: string
+              maxLength: 2048
+              format: uri
+              description: https link to the original.
+          required:
+            - name
+            - title
+            - url
+        description: 2–3 sources the summary draws on.
+      verses:
+        type: array
+        items:
+          type: object
+          properties:
+            reference:
+              type: string
+              minLength: 1
+              description: e.g. John 8:58 or Romans 1:19–20
+            translation:
+              type: string
+              const: BSB
+              description: Berean Standard Bible (public domain).
+            text:
+              type: string
+              minLength: 1
+              description: Exact BSB text. content:check compares it to the Bible data.
+            context_page_slug:
+              type: string
+              maxLength: 120
+              pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+              description: Slug of the passage file for the Read in context link.
+          required:
+            - reference
+            - translation
+            - text
+            - context_page_slug
+        description: 2–4 key verses, quoted in full.
+      resources:
+        type: array
+        items:
+          type: object
+          properties:
+            slug:
+              type: string
+              maxLength: 120
+              pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+              description: URL-safe id, unique within its folder. Must match the file name.
+            title:
+              type: string
+              minLength: 1
+            url:
+              type: string
+              maxLength: 2048
+              format: uri
+              description: https link to the original.
+            type:
+              type: string
+              enum:
+                - article
+                - video
+                - podcast
+                - book
+            role:
+              type: string
+              enum:
+                - start_here
+                - go_deeper
+                - objection
+                - other_view
+              description: Page section. Exactly one start_here per question. Order in the file = order shown.
+            creator:
+              description: Person who made it, if known.
+              type:
+                - string
+                - "null"
+            organization:
+              type: string
+              minLength: 1
+              description: Ministry or publisher credited on the card.
+            audience:
+              type: string
+              enum:
+                - beginner
+                - intermediate
+                - advanced
+            tradition:
+              type: string
+              minLength: 1
+              description: e.g. Evangelical, Catholic, Skeptic
+            duration_minutes:
+              anyOf:
+                - type: integer
+                  exclusiveMinimum: 0
+                  maximum: 9007199254740991
+                - type: "null"
+            summary:
+              type: string
+              minLength: 1
+              maxLength: 600
+              description: 40–80 words, in our words, never copied.
+          required:
+            - slug
+            - title
+            - url
+            - type
+            - role
+            - creator
+            - organization
+            - audience
+            - tradition
+            - duration_minutes
+            - summary
+      related:
+        type: array
+        items:
+          type: object
+          properties:
+            slug:
+              type: string
+              maxLength: 120
+              pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+              description: URL-safe id, unique within its folder. Must match the file name.
+            title:
+              type: string
+              minLength: 1
+          required:
+            - slug
+            - title
+        description: Other questions to suggest. Titles are copied so the page renders on its own.
+      status:
+        type: string
+        enum:
+          - draft
+          - published
+        description: Only published files appear on the site. v1 marks everything published.
+      author:
+        type: string
+        minLength: 1
+        description: Who wrote or compiled this entry.
+      reviewed_by:
+        type: string
+        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+      reviewed_at:
+        anyOf:
+          - type: string
+            format: date
+            pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+            description: YYYY-MM-DD
+          - type: "null"
+      created_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      updated_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      locale:
+        type: string
+        const: en
+        description: Language. Only English in v1.
+    required:
+      - slug
+      - question
+      - category
+      - answer_summary
+      - sources
+      - verses
+      - resources
+      - related
+      - status
+      - author
+      - reviewed_by
+      - reviewed_at
+      - created_at
+      - updated_at
+      - locale
+    additionalProperties: false
+  Passage:
+    type: object
+    properties:
+      slug:
+        type: string
+        maxLength: 120
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        description: URL-safe id, unique within its folder. Must match the file name.
+      reference:
+        type: string
+        minLength: 1
+        description: e.g. John 8:48–59
+      book:
+        type: string
+        maxLength: 120
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        description: Book slug, e.g. john or 1-corinthians
+      chapter:
+        type: integer
+        exclusiveMinimum: 0
+        maximum: 9007199254740991
+      verse_start:
+        type: integer
+        exclusiveMinimum: 0
+        maximum: 9007199254740991
+      verse_end:
+        type: integer
+        exclusiveMinimum: 0
+        maximum: 9007199254740991
+      focus_verses:
+        type: array
+        items:
+          type: integer
+          exclusiveMinimum: 0
+          maximum: 9007199254740991
+        description: Verses to highlight.
+      translation:
+        type: string
+        const: BSB
+      passage_verses:
+        type: array
+        items:
+          type: object
+          properties:
+            number:
+              type: integer
+              exclusiveMinimum: 0
+              maximum: 9007199254740991
+            text:
+              type: string
+          required:
+            - number
+            - text
+      study_notes:
+        type: array
+        items:
+          type: object
+          properties:
+            source_name:
+              type: string
+              minLength: 1
+            source_title:
+              type: string
+              minLength: 1
+            source_url:
+              type: string
+              maxLength: 2048
+              format: uri
+              description: https link to the original.
+            text:
+              type: string
+              minLength: 1
+              maxLength: 900
+              description: 2–4 sentences, summarized in our words.
+          required:
+            - source_name
+            - source_title
+            - source_url
+            - text
+        description: 2–3 notes, each from a different source.
+      status:
+        type: string
+        enum:
+          - draft
+          - published
+        description: Only published files appear on the site. v1 marks everything published.
+      author:
+        type: string
+        minLength: 1
+        description: Who wrote or compiled this entry.
+      reviewed_by:
+        type: string
+        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+      reviewed_at:
+        anyOf:
+          - type: string
+            format: date
+            pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+            description: YYYY-MM-DD
+          - type: "null"
+      created_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      updated_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      locale:
+        type: string
+        const: en
+        description: Language. Only English in v1.
+    required:
+      - slug
+      - reference
+      - book
+      - chapter
+      - verse_start
+      - verse_end
+      - focus_verses
+      - translation
+      - passage_verses
+      - study_notes
+      - status
+      - author
+      - reviewed_by
+      - reviewed_at
+      - created_at
+      - updated_at
+      - locale
+    additionalProperties: false
+  Book:
+    type: object
+    properties:
+      slug:
+        type: string
+        maxLength: 120
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        description: URL-safe id, unique within its folder. Must match the file name.
+      name:
+        type: string
+        minLength: 1
+      testament:
+        type: string
+        enum:
+          - old
+          - new
+      study_notes:
+        type: array
+        items:
+          type: object
+          properties:
+            source_name:
+              type: string
+              minLength: 1
+            source_title:
+              type: string
+              minLength: 1
+            source_url:
+              type: string
+              maxLength: 2048
+              format: uri
+              description: https link to the original.
+            text:
+              type: string
+              minLength: 1
+              maxLength: 900
+              description: 2–4 sentences, summarized in our words.
+          required:
+            - source_name
+            - source_title
+            - source_url
+            - text
+      status:
+        type: string
+        enum:
+          - draft
+          - published
+        description: Only published files appear on the site. v1 marks everything published.
+      author:
+        type: string
+        minLength: 1
+        description: Who wrote or compiled this entry.
+      reviewed_by:
+        type: string
+        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+      reviewed_at:
+        anyOf:
+          - type: string
+            format: date
+            pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+            description: YYYY-MM-DD
+          - type: "null"
+      created_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      updated_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      locale:
+        type: string
+        const: en
+        description: Language. Only English in v1.
+    required:
+      - slug
+      - name
+      - testament
+      - study_notes
+      - status
+      - author
+      - reviewed_by
+      - reviewed_at
+      - created_at
+      - updated_at
+      - locale
+    additionalProperties: false

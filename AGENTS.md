@@ -3,48 +3,63 @@
 ## What this is
 
 A free, non-commercial website that helps people find trustworthy answers to
-hard questions about Christianity. Each question page has a short answer
-written by the editor and a curated set of linked resources (articles,
+hard questions about Christianity. Each question page has a short answer,
+synthesized from cited sources, full Bible verses, and curated resources (articles,
 YouTube videos, podcasts, books) from named ministries. We link and
 summarize; we never copy others' content.
 
 ## Current phase
 
-MVP. Read-only public site, one editor account, 10 questions.
-Out of scope: visitor accounts, comments, AI features, mobile app,
-YouTube auto-ingestion, Bible API. Do not add these.
-New ideas go in docs/ideas.md, not in code.
-
-The full design and milestone status is in docs/PLAN.md.
+v1: a read-only public site built from files. 34 questions in 7 categories,
+full Bible verses (Berean Standard Bible, public domain) with "Read in
+context" pages, and a Read the Bible page. No logins, roles, admin screen or
+database at runtime; those are v2. The v1 plan and phase status are in
+docs/V1-PLAN.md. New ideas go in docs/ideas.md, not in code.
 
 ## Stack
 
 Next.js 16 (App Router, Cache Components on) + TypeScript strict, Tailwind 4,
-shadcn/ui, Supabase Postgres + Auth, Drizzle ORM, Zod 4, Vitest, Playwright, Vercel.
+shadcn/ui, Zod 4, YAML content files, MiniSearch, Vitest, Playwright, Vercel.
+Parked for v2: Supabase Postgres + Auth and Drizzle ORM (src/server/db,
+drizzle/, supabase/; git tag v0-db-prototype).
 
 ## Structure
 
 ```text
-src/app        routes (public, admin, api/v1, api/cron)
-src/server     db schema, services, auth
-src/components shared UI
-src/lib        zod schemas and pure helpers
-drizzle/       SQL migrations (generated + hand-written RLS)
-tests/         unit and e2e
+content/           one YAML file per question, passage or Bible book
+content/_schema.yaml  generated from src/content/schema.ts; never edit by hand
+src/app            routes
+src/content        Zod schemas, categories, cross-file content rules
+src/server/content reads and validates /content (the ContentSource)
+src/server/services what pages call
+src/server/db      v2 only: database schema and seed (imports /content)
+src/components     shared UI
+src/lib            pure helpers
+tests/             unit and e2e
 ```
 
 ## Rules
 
-- Pages call functions in src/server/services; never query the DB from components.
-- Validate all input with Zod on the server.
-- Public reads only `published` rows; writes require the editor role (RLS + server check).
-- Never store copies of third-party content; YouTube uses the official embed.
+- Pages call functions in src/server/services; never read content files or the DB from components.
+- Content changes go in /content. Change the shape only in src/content/schema.ts, then run `npm run content:schema`.
+- Keep files self-contained and flat (one entity per file, simple typed fields) so they map 1:1 to CMS fields in v2.
+- `npm run content:check` must pass. Every question needs 2–3 cited sources (name, title, URL) and 2–4 verses with a context page.
+- Verse text is exact BSB text. Never type or paraphrase a verse from memory; copy it from the Bible data.
+- Answer summaries and study notes are short and in our own words, with a citation. Never copy paragraphs from a source. Link to the original.
+- AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed") until a person reviews them. Never fill in reviewed_by yourself.
+- Never store copies of third-party content; YouTube uses links or the official embed.
 - Every change includes or updates tests. CI must pass.
 - Keep changes small: one feature per pull request.
 - No new dependencies without explaining why and what the alternative is.
 - Prefer clear code over clever code. Add a short comment where intent isn't obvious.
 - Accessibility: semantic HTML, labels on inputs, keyboard navigation.
-- Never write theology or the public wording of answers. Leave [Placeholder] text for the editor.
+
+## v2 (not now)
+
+Login with editor, reviewer and admin roles (Supabase Auth, RLS); an admin
+screen or headless CMS that loads /content without restructuring; AI-assisted
+resource discovery that creates `status: draft` entries for review. Don't
+build these in v1.
 
 ## How to work with me
 
@@ -56,7 +71,7 @@ tests/         unit and e2e
 ## Commands
 
 ```text
-npm run dev | npm run test | npm run e2e | npm run db:reset | npm run lint | npm run typecheck
+npm run dev | npm run test | npm run e2e | npm run content:check | npm run content:schema | npm run lint | npm run typecheck
 ```
 
 <!-- BEGIN:nextjs-agent-rules -->

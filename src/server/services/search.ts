@@ -1,23 +1,22 @@
 import "server-only";
-import { sql } from "drizzle-orm";
-import { getDb } from "@/server/db/client";
+import MiniSearch from "minisearch";
+import { categoryName } from "@/content/categories";
+import type { QuestionFile } from "@/content/schema";
+import { content } from "@/server/content/source";
 
 /**
- * Site search (milestone M5).
+ * Site search over the content files, using MiniSearch (an in-memory index).
  *
- * Two passes in one query per table:
- * 1. Full-text search on the weighted `search` column (title = A, answer or
- *    summary = B) using `websearch_to_tsquery`, which understands quotes, OR
- *    and -minus like a search engine.
- * 2. Typo tolerance with pg_trgm `word_similarity`, so "ressurection" still
- *    finds "Is the resurrection historical?".
- * Full-text matches rank above fuzzy ones. Questions are shown before resources.
+ * - Questions match on their title (weighted most), category, answer and verses.
+ * - Resources match on title, summary, creator and ministry.
+ * - Prefix matching finds "resurr" and fuzzy matching tolerates typos, so
+ *   "ressurection" still finds "Is the resurrection historical?".
+ * Questions are shown before resources. The index is built from the content
+ * once per server (on every request in development), which is instant at
+ * this size.
  */
 
 export const MAX_QUERY_LENGTH = 100;
-
-/** Below this word similarity (0–1) a fuzzy title match is ignored. */
-const FUZZY_THRESHOLD = 0.4;
 
 export type QuestionHit = {
   id: string;
@@ -47,41 +46,126 @@ export function normalizeQuery(raw: string | string[] | undefined): string {
   return (value ?? "").replace(/\s+/g, " ").trim().slice(0, MAX_QUERY_LENGTH);
 }
 
+// Very common words carry no meaning for ranking ("is the bible reliable").
+const STOP_WORDS = new Set(
+  (
+    "a an and are as at be by can could did do does for from has have how i if in is it its of on " +
+    "or so that the this to was what when where who why will with would"
+  ).split(" "),
+);
+
+/** Splits on anything that isn't a letter, number or apostrophe. */
+function tokenize(text: string): string[] {
+  return text.split(/[^\p{L}\p{N}'’]+/u).filter(Boolean);
+}
+
+/** Lowercases, drops possessives and stop words. */
+function processTerm(term: string): string | null {
+  const t = term
+    .toLowerCase()
+    .replace(/['’]s$/, "")
+    .replace(/['’]/g, "");
+  return t && !STOP_WORDS.has(t) ? t : null;
+}
+
+const baseOptions = {
+  tokenize,
+  processTerm,
+  searchOptions: {
+    prefix: (term: string) => term.length >= 3,
+    fuzzy: (term: string) => (term.length >= 5 ? 0.2 : false),
+  },
+};
+
+const QUESTION_FIELDS = ["id", "title", "slug", "shortAnswer", "categoryName"] as const;
+const RESOURCE_FIELDS = [
+  "id",
+  "title",
+  "url",
+  "type",
+  "summary",
+  "audience",
+  "durationMinutes",
+  "creatorName",
+  "organizationName",
+] as const;
+
+function buildIndexes(questions: QuestionFile[]) {
+  const questionIndex = new MiniSearch({
+    ...baseOptions,
+    fields: ["title", "categoryName", "shortAnswer", "verses"],
+    storeFields: [...QUESTION_FIELDS],
+    searchOptions: {
+      ...baseOptions.searchOptions,
+      boost: { title: 4, categoryName: 2, verses: 0.5 },
+    },
+  });
+  questionIndex.addAll(
+    questions.map((q) => ({
+      id: q.slug,
+      title: q.question,
+      slug: q.slug,
+      shortAnswer: q.answer_summary,
+      categoryName: categoryName(q.category),
+      verses: q.verses.map((v) => `${v.reference} ${v.text}`).join(" "),
+    })),
+  );
+
+  // A resource can be listed under several questions; index it once.
+  const resources = new Map<string, ResourceHit & { credits: string }>();
+  for (const q of questions) {
+    for (const r of q.resources) {
+      if (resources.has(r.slug)) continue;
+      resources.set(r.slug, {
+        id: r.slug,
+        title: r.title,
+        url: r.url,
+        type: r.type,
+        summary: r.summary,
+        audience: r.audience,
+        durationMinutes: r.duration_minutes,
+        creatorName: r.creator,
+        organizationName: r.organization,
+        credits: [r.creator, r.organization].filter(Boolean).join(" "),
+      });
+    }
+  }
+  const resourceIndex = new MiniSearch({
+    ...baseOptions,
+    fields: ["title", "summary", "credits"],
+    storeFields: [...RESOURCE_FIELDS],
+    searchOptions: { ...baseOptions.searchOptions, boost: { title: 3, credits: 2 } },
+  });
+  resourceIndex.addAll([...resources.values()]);
+
+  return { questionIndex, resourceIndex };
+}
+
+// Cache the indexes for as long as the content array is the same object
+// (for the life of the server in production; per request in development).
+let built: { source: QuestionFile[]; indexes: ReturnType<typeof buildIndexes> } | null = null;
+
+function pick<K extends string>(hit: Record<string, unknown>, keys: readonly K[]) {
+  return Object.fromEntries(keys.map((k) => [k, hit[k]])) as Record<K, unknown>;
+}
+
 export async function search(rawQuery: string): Promise<SearchResults> {
   const query = normalizeQuery(rawQuery);
   if (!query) return { query, questions: [], resources: [] };
 
-  const db = getDb();
+  const questions = await content.listQuestions();
+  if (built?.source !== questions) built = { source: questions, indexes: buildIndexes(questions) };
+  const { questionIndex, resourceIndex } = built.indexes;
 
-  // Values are passed as bound parameters by the sql`` template, never pasted in.
-  const questions = await db.execute<QuestionHit>(sql`
-    SELECT q.id, q.title, q.slug, q.short_answer AS "shortAnswer", c.name AS "categoryName"
-    FROM question q
-    LEFT JOIN category c ON c.id = q.category_id,
-         websearch_to_tsquery('english', ${query}) tsq
-    WHERE q.status = 'published'
-      AND (q.search @@ tsq OR word_similarity(${query}, q.title) >= ${FUZZY_THRESHOLD})
-    ORDER BY (q.search @@ tsq) DESC,
-             ts_rank(q.search, tsq) DESC,
-             word_similarity(${query}, q.title) DESC
-    LIMIT 10
-  `);
-
-  const resources = await db.execute<ResourceHit>(sql`
-    SELECT r.id, r.title, r.url, r.type, r.summary, r.audience,
-           r.duration_minutes AS "durationMinutes",
-           cr.name AS "creatorName", o.name AS "organizationName"
-    FROM resource r
-    LEFT JOIN creator cr ON cr.id = r.creator_id
-    LEFT JOIN organization o ON o.id = r.organization_id,
-         websearch_to_tsquery('english', ${query}) tsq
-    WHERE r.status = 'published' AND r.link_fail_count < 2
-      AND (r.search @@ tsq OR word_similarity(${query}, r.title) >= ${FUZZY_THRESHOLD})
-    ORDER BY (r.search @@ tsq) DESC,
-             ts_rank(r.search, tsq) DESC,
-             word_similarity(${query}, r.title) DESC
-    LIMIT 12
-  `);
-
-  return { query, questions: [...questions], resources: [...resources] };
+  return {
+    query,
+    questions: questionIndex
+      .search(query)
+      .slice(0, 10)
+      .map((h) => pick(h, QUESTION_FIELDS) as QuestionHit),
+    resources: resourceIndex
+      .search(query)
+      .slice(0, 12)
+      .map((h) => pick(h, RESOURCE_FIELDS) as ResourceHit),
+  };
 }

@@ -1,6 +1,5 @@
-/** Search service tests. The DB-backed ones need a seeded local database. */
-import { afterAll, describe, expect, it } from "vitest";
-import { getDb } from "@/server/db/client";
+/** Search service tests, run against the real files in /content. */
+import { describe, expect, it } from "vitest";
 import { normalizeQuery, search } from "@/server/services/search";
 
 describe("normalizeQuery", () => {
@@ -12,11 +11,7 @@ describe("normalizeQuery", () => {
   });
 });
 
-describe.skipIf(!process.env.DATABASE_URL)("search (seeded local DB)", () => {
-  afterAll(async () => {
-    await getDb().$client.end();
-  });
-
+describe("search (content files)", () => {
   it("finds questions and resources for a plain word", async () => {
     const r = await search("Jesus");
     expect(r.questions.map((q) => q.slug)).toEqual(
@@ -33,6 +28,12 @@ describe.skipIf(!process.env.DATABASE_URL)("search (seeded local DB)", () => {
   it("tolerates a misspelling", async () => {
     const r = await search("ressurection");
     expect(r.questions.map((q) => q.slug)).toContain("is-the-resurrection-historical");
+  });
+
+  it("matches a prefix and a ministry name", async () => {
+    expect((await search("resurr")).questions[0]?.slug).toBe("is-the-resurrection-historical");
+    const r = await search("Knechtle");
+    expect(r.resources.some((x) => x.organizationName === "Give Me An Answer")).toBe(true);
   });
 
   it("returns nothing for gibberish or an empty query", async () => {

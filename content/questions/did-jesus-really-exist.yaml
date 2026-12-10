@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-jesus-really-exist
+question: Did Jesus really exist?
+category: jesus-and-the-resurrection
+status: published
+author: Luis Alvarado
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-10
+locale: en
+answer_summary: >-
+  Yes. Almost all historians, whatever their beliefs, agree that Jesus of Nazareth was a real
+  person. Besides the New Testament, which includes letters written within about 20 to 30 years of
+  his death, he is mentioned by the Jewish historian Josephus and the Roman historian Tacitus.
+  Scholars debate who Jesus was and what he did. Whether he existed is not seriously disputed in the
+  field. That is why the more important question is what we make of him.
+sources: []
+verses: []
+resources:
+  - slug: tgc-historical-evidence-jesus-existed
+    title: >-
+      Why a Skeptical Historian Was Shocked to Discover Some People Don't Believe That Jesus Ever
+      Existed
+    url: >-
+      https://www.thegospelcoalition.org/blogs/justin-taylor/the-historical-evidence-of-the-existence-of-jesus-of-nazareth/
+    type: article
+    role: start_here
+    creator: Justin Taylor
+    organization: The Gospel Coalition
+    audience: beginner
+    tradition: Reformed
+    duration_minutes: null
+    summary: >-
+      Explains why nearly all historians, including skeptical ones, agree that Jesus of Nazareth was
+      a real person, and points to the sources they rely on.
+  - slug: the-case-for-christ
+    title: The Case for Christ
+    url: https://leestrobel.com/books
+    type: book
+    role: go_deeper
+    creator: Lee Strobel
+    organization: Lee Strobel
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A former legal journalist and atheist interviews scholars about the evidence for Jesus,
+      written like an investigation. A popular first book for skeptics.
+  - slug: knechtle-resurrection-and-historical-jesus
+    title: Is Faith Just Blind Foolishness? (University of Texas)
+    url: https://www.youtube.com/watch?v=MG4BgCDFKlc
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 39
+    summary: >-
+      Students ask about the resurrection and the historical evidence for Jesus, and whether
+      believing is reasonable or just blind faith.
+  - slug: ehrman-did-jesus-exist
+    title: My Book "Did Jesus Exist?" (an answer to the mythicists)
+    url: https://ehrmanblog.org/my-book-did-jesus-exist-an-answer-to-the-mythicists/
+    type: article
+    role: other_view
+    creator: Bart D. Ehrman
+    organization: The Bart Ehrman Blog
+    audience: intermediate
+    tradition: Agnostic scholar
+    duration_minutes: null
+    summary: >-
+      A well-known agnostic New Testament scholar explains why he wrote a book defending the
+      historical existence of Jesus against those who deny it.
+related:
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?

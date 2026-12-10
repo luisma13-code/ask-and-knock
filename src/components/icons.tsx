@@ -1,10 +1,12 @@
 import { createElement } from "react";
+import type { CategorySlug } from "@/content/categories";
 import {
   BookOpen,
   CirclePlay,
   Compass,
   Cross,
   FileText,
+  Globe,
   HeartCrack,
   Mic,
   Scale,
@@ -14,17 +16,18 @@ import {
 } from "lucide-react";
 
 /** Icon per category slug (falls back to a compass). */
-const CATEGORY_ICONS: Record<string, LucideIcon> = {
-  god: Sparkles,
+const CATEGORY_ICONS: Record<CategorySlug, LucideIcon> = {
+  "gods-existence": Sparkles,
   "suffering-and-evil": HeartCrack,
-  jesus: Cross,
   "the-bible": BookOpen,
+  "jesus-and-the-resurrection": Cross,
+  "other-religions": Globe,
   "science-and-faith": Telescope,
-  "religions-and-morality": Scale,
+  "character-of-god": Scale,
 };
 
 export function categoryIcon(slug: string | null): LucideIcon {
-  return (slug && CATEGORY_ICONS[slug]) || Compass;
+  return (slug && CATEGORY_ICONS[slug as CategorySlug]) || Compass;
 }
 
 export const RESOURCE_TYPE_META: Record<

@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-god-exist
+question: Does God exist?
+category: gods-existence
+status: published
+author: Luis Alvarado
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-10
+locale: en
+answer_summary: >-
+  Christians believe God exists, and they think the evidence makes that belief reasonable, not just
+  a leap in the dark. Three common lines of reasoning: the universe had a beginning and needs a
+  cause; its laws seem finely tuned for life; and right and wrong feel binding in a way that points
+  beyond us. Thoughtful atheists answer each of these, and no argument forces belief. But many
+  people find that, taken together, they make God the best explanation of the world we live in.
+sources: []
+verses: []
+resources:
+  - slug: bethinking-does-god-exist
+    title: Does God exist?
+    url: https://www.bethinking.org/does-god-exist/does-god-exist
+    type: article
+    role: start_here
+    creator: null
+    organization: bethinking.org (UCCF)
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An accessible overview of the main reasons people give for believing in God, from the origin
+      of the universe to morality, written for students and first-time questioners.
+  - slug: kalam-cosmological-argument-part-1
+    title: "The Kalam Cosmological Argument, Part 1: Scientific"
+    url: https://www.youtube.com/watch?v=6CulBuMCLg0
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short animated video explaining the argument that the universe had a beginning and therefore
+      a cause, focusing on the scientific evidence for a beginning.
+  - slug: leibniz-contingency-argument
+    title: Leibniz' Contingency Argument
+    url: https://www.youtube.com/watch?v=FPCzEP0oD7I
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An animated walk-through of the classic question "why is there something rather than nothing?"
+      and why some philosophers think the answer points to God.
+  - slug: the-reason-for-god
+    title: The Reason for God
+    url: >-
+      https://www.penguinrandomhouse.com/books/301318/the-reason-for-god-by-timothy-keller/
+    type: book
+    role: go_deeper
+    creator: Timothy Keller
+    organization: Penguin Random House
+    audience: beginner
+    tradition: Reformed
+    duration_minutes: null
+    summary: >-
+      A New York pastor answers the most common doubts skeptics raise about Christianity, then lays
+      out reasons for belief, drawing on conversations with his congregation.
+  - slug: fine-tuning-of-the-universe
+    title: The Fine-Tuning of the Universe
+    url: https://www.youtube.com/watch?v=EE76nwimuT0
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An animated video on why the physical constants seem finely balanced for life, and what
+      explanations are on offer.
+  - slug: turek-does-truth-exist-does-god-exist
+    title: Does Truth Exist? Does God Exist?
+    url: https://www.youtube.com/watch?v=G9pXJrJEUIs
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 49
+    summary: >-
+      A full talk that starts with whether truth can be known at all, then builds a step-by-step
+      case that God exists, in the style of a college campus presentation.
+  - slug: knechtle-what-is-enough-evidence-for-god
+    title: What Is Enough Evidence for a God? (Ole Miss)
+    url: https://www.youtube.com/watch?v=ndx4_lw4HgY
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 31
+    summary: >-
+      Open-air conversations with university students about doubt and what kind of evidence for God
+      would be enough, answered patiently and live.
+  - slug: craig-pigliucci-debate
+    title: Does God Exist? The Craig–Pigliucci Debate
+    url: >-
+      https://www.reasonablefaith.org/media/debates/does-god-exist-the-craig-pigliucci-debate/
+    type: article
+    role: other_view
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A public debate between a Christian philosopher and an atheist philosopher of science, useful
+      for hearing the strongest case on both sides of the question.
+  - slug: turek-vs-hitchens-does-god-exist
+    title: Does God Exist? (Frank Turek vs Christopher Hitchens)
+    url: https://www.youtube.com/watch?v=S7WBEJJlYWU
+    type: video
+    role: other_view
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 132
+    summary: >-
+      A full university debate between a Christian apologist and one of the best-known atheist
+      writers, so both cases are heard at full strength.
+related:
+  - slug: where-does-morality-come-from
+    title: Where does morality come from?

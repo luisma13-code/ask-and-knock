@@ -1,0 +1,31 @@
+/**
+ * npm run content:check [-- --strict]
+ *
+ * Validates every file in /content against the schema and the cross-file
+ * rules in src/content/check.ts. Exits with an error code if anything is
+ * wrong, so CI stops a bad file from shipping.
+ */
+import { checkContent } from "../src/content/check";
+import { ContentError, readBooks, readPassages, readQuestions } from "../src/server/content/files";
+
+const strict = process.argv.includes("--strict");
+
+try {
+  const set = { questions: readQuestions(), passages: readPassages(), books: readBooks() };
+  const { errors, warnings } = checkContent(set);
+
+  for (const w of warnings) console.warn(`${strict ? "error" : "warning"}: ${w}`);
+  for (const e of errors) console.error(`error: ${e}`);
+
+  const failed = errors.length + (strict ? warnings.length : 0);
+  console.log(
+    `\nChecked ${set.questions.length} questions, ${set.passages.length} passages, ${set.books.length} books: ` +
+      `${errors.length} errors, ${warnings.length} warnings.`,
+  );
+  if (failed > 0) process.exitCode = 1;
+} catch (err) {
+  if (err instanceof ContentError) {
+    console.error(`error: ${err.message}`);
+    process.exitCode = 1;
+  } else throw err;
+}

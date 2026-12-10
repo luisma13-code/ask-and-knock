@@ -1,17 +1,29 @@
 import { ChevronRight, Sparkles } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { connection } from "next/server";
 import { Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
 import { ROLE_LABELS } from "@/lib/question-page";
-import { getPublishedQuestionBySlug } from "@/server/services/questions";
+import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 
 /**
  * Question page: short answer, a featured "Start here" resource, then the
- * other sections. Milestone M3 adds metadata, Open Graph tags and caching.
+ * other sections. Every question is rendered to static HTML at build time.
  */
+export async function generateStaticParams() {
+  const questions = await listPublishedQuestions();
+  return questions.map((q) => ({ slug: q.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps<"/questions/[slug]">): Promise<Metadata> {
+  const q = await getPublishedQuestionBySlug((await params).slug);
+  return q ? { title: q.title, description: q.shortAnswer.slice(0, 160) } : {};
+}
+
 export default function QuestionPage({ params }: PageProps<"/questions/[slug]">) {
   return (
     <Suspense fallback={<QuestionSkeleton />}>
@@ -27,7 +39,6 @@ const SECTION_INTROS = {
 } as const;
 
 async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, "params">) {
-  await connection();
   const { slug } = await params;
   const q = await getPublishedQuestionBySlug(slug);
   if (!q) notFound();
@@ -68,9 +79,9 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
               <p className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
                 The short answer
               </p>
-              {!q.answerReviewedAt && (
+              {!q.reviewedBy && (
                 <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">
-                  Draft · not yet reviewed
+                  Not yet reviewed
                 </span>
               )}
             </div>
