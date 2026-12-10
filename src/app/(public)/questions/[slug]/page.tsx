@@ -1,0 +1,166 @@
+import { ChevronRight, Sparkles } from "lucide-react";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { connection } from "next/server";
+import { Suspense } from "react";
+import { CategoryIcon } from "@/components/icons";
+import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
+import { ROLE_LABELS } from "@/lib/question-page";
+import { getPublishedQuestionBySlug } from "@/server/services/questions";
+
+/**
+ * Question page: short answer, a featured "Start here" resource, then the
+ * other sections. Milestone M3 adds metadata, Open Graph tags and caching.
+ */
+export default function QuestionPage({ params }: PageProps<"/questions/[slug]">) {
+  return (
+    <Suspense fallback={<QuestionSkeleton />}>
+      <QuestionContent params={params} />
+    </Suspense>
+  );
+}
+
+const SECTION_INTROS = {
+  go_deeper: "Longer treatments for when you want more.",
+  objection: "Strong challenges, and how people have responded.",
+  other_view: "Thoughtful voices from other points of view.",
+} as const;
+
+async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, "params">) {
+  await connection();
+  const { slug } = await params;
+  const q = await getPublishedQuestionBySlug(slug);
+  if (!q) notFound();
+
+  const { startHere, goDeeper, objection, otherView } = q.resources;
+
+  return (
+    <article>
+      <header className="relative overflow-hidden border-b">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(50rem_25rem_at_20%_-20%,var(--highlight-soft),transparent_70%)]"
+        />
+        <div className="mx-auto max-w-3xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14">
+          <nav aria-label="Breadcrumb" className="text-muted-foreground mb-6 text-sm">
+            <ol className="flex flex-wrap items-center gap-1">
+              <li>
+                <Link href="/" className="hover:text-foreground">
+                  Home
+                </Link>
+              </li>
+              <ChevronRight className="size-4" aria-hidden />
+              <li>
+                <Link
+                  href="/#questions"
+                  className="hover:text-foreground inline-flex items-center gap-1.5"
+                >
+                  <CategoryIcon slug={q.categorySlug} className="size-4" />
+                  {q.categoryName ?? "Questions"}
+                </Link>
+              </li>
+            </ol>
+          </nav>
+          <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">{q.title}</h1>
+
+          <div className="border-highlight bg-card mt-8 rounded-2xl border-l-4 p-6 shadow-sm">
+            <div className="mb-2 flex flex-wrap items-center gap-2">
+              <p className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
+                The short answer
+              </p>
+              {!q.answerReviewedAt && (
+                <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">
+                  Draft · not yet reviewed
+                </span>
+              )}
+            </div>
+            <p className="text-lg leading-relaxed">{q.shortAnswer}</p>
+          </div>
+        </div>
+      </header>
+
+      <div className="mx-auto max-w-3xl space-y-14 px-4 pt-12 sm:px-6">
+        {startHere && (
+          <section aria-labelledby="start-here" className="space-y-4">
+            <h2 id="start-here" className="inline-flex items-center gap-2 text-2xl font-semibold">
+              <Sparkles className="text-highlight size-5" aria-hidden />
+              {ROLE_LABELS.start_here}
+            </h2>
+            <ResourceCard resource={startHere as ResourceCardData} featured />
+          </section>
+        )}
+        <Section
+          id="go-deeper"
+          title={ROLE_LABELS.go_deeper}
+          intro={SECTION_INTROS.go_deeper}
+          items={goDeeper}
+        />
+        <Section
+          id="objections"
+          title={ROLE_LABELS.objection}
+          intro={SECTION_INTROS.objection}
+          items={objection}
+        />
+        <Section
+          id="other-views"
+          title={ROLE_LABELS.other_view}
+          intro={SECTION_INTROS.other_view}
+          items={otherView}
+        />
+
+        <aside className="bg-primary text-primary-foreground rounded-2xl p-8">
+          <p className="font-heading text-2xl font-semibold">Keep exploring</p>
+          <p className="mt-2 max-w-xl leading-relaxed opacity-85">
+            These resources are a starting point. Read the Scriptures for yourself, follow the
+            original teachers, and talk it over with people at a local church.
+          </p>
+          <Link
+            href="/#questions"
+            className="bg-primary-foreground text-primary mt-5 inline-flex rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          >
+            Browse more questions
+          </Link>
+        </aside>
+      </div>
+    </article>
+  );
+}
+
+function Section({
+  id,
+  title,
+  intro,
+  items,
+}: {
+  id: string;
+  title: string;
+  intro: string;
+  items: ResourceCardData[];
+}) {
+  if (items.length === 0) return null;
+  return (
+    <section aria-labelledby={id} className="space-y-4">
+      <div>
+        <h2 id={id} className="text-2xl font-semibold">
+          {title}
+        </h2>
+        <p className="text-muted-foreground mt-1 text-sm">{intro}</p>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        {items.map((r) => (
+          <ResourceCard key={r.id} resource={r} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function QuestionSkeleton() {
+  return (
+    <div className="mx-auto max-w-3xl space-y-6 px-4 py-14 sm:px-6" aria-hidden>
+      <div className="bg-muted h-12 w-3/4 animate-pulse rounded-lg" />
+      <div className="bg-muted h-32 animate-pulse rounded-2xl" />
+      <div className="bg-muted h-48 animate-pulse rounded-2xl" />
+    </div>
+  );
+}
