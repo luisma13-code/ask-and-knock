@@ -18,7 +18,6 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run format:check
-      # Database-backed service tests skip themselves when DATABASE_URL is unset.
-      # Adding a Postgres service here (and running e2e) is a later step.
+      - run: npm run content:check
       - run: npm test
       - run: npm run build

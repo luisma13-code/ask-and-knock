@@ -18,7 +18,10 @@ const slug = z
   .max(120)
   .describe("URL-safe id, unique within its folder. Must match the file name.");
 
-const url = z.url({ protocol: /^https$/ }).max(2048).describe("https link to the original.");
+const url = z
+  .url({ protocol: /^https$/ })
+  .max(2048)
+  .describe("https link to the original.");
 
 const isoDate = z.iso.date().describe("YYYY-MM-DD");
 
@@ -64,7 +67,9 @@ export const resourceSchema = z.object({
   type: z.enum(RESOURCE_TYPES),
   role: z
     .enum(RESOURCE_ROLES)
-    .describe("Page section. Exactly one start_here per question. Order in the file = order shown."),
+    .describe(
+      "Page section. Exactly one start_here per question. Order in the file = order shown.",
+    ),
   creator: z.string().nullable().describe("Person who made it, if known."),
   organization: z.string().min(1).describe("Ministry or publisher credited on the card."),
   audience: z.enum(AUDIENCES),

@@ -1,20 +1,13 @@
 import "server-only";
-import { and, asc, desc, eq, lt } from "drizzle-orm";
-import { getDb } from "@/server/db/client";
-import {
-  category,
-  creator,
-  organization,
-  question,
-  questionResource,
-  resource,
-} from "@/server/db/schema";
+import { categoryName, categoryOrder } from "@/content/categories";
+import type { QuestionFile } from "@/content/schema";
 import { groupByRole } from "@/lib/question-page";
+import { content } from "@/server/content/source";
 
 /**
- * Question reads for public pages.
- * Every query filters on status = 'published' even though RLS also does, because
- * the server connects with a role that bypasses RLS (see drizzle/0002_rls.sql).
+ * Question reads for public pages. Pages call these and never read content
+ * files directly, so the storage behind them can change (files in v1, a
+ * database in v2) without touching the pages.
  */
 
 export type QuestionSummary = {
@@ -25,89 +18,64 @@ export type QuestionSummary = {
   categorySlug: string | null;
 };
 
+function toSummary(q: QuestionFile): QuestionSummary {
+  return {
+    id: q.slug,
+    title: q.question,
+    slug: q.slug,
+    categoryName: categoryName(q.category),
+    categorySlug: q.category,
+  };
+}
+
+/** Published questions, grouped in category order, then alphabetical. */
 export async function listPublishedQuestions(): Promise<QuestionSummary[]> {
-  const db = getDb();
-  return db
-    .select({
-      id: question.id,
-      title: question.title,
-      slug: question.slug,
-      categoryName: category.name,
-      categorySlug: category.slug,
-    })
-    .from(question)
-    .leftJoin(category, eq(question.categoryId, category.id))
-    .where(eq(question.status, "published"))
-    .orderBy(asc(category.sortOrder), asc(question.title));
+  const questions = await content.listQuestions();
+  return questions
+    .toSorted(
+      (a, b) =>
+        categoryOrder(a.category) - categoryOrder(b.category) ||
+        a.question.localeCompare(b.question),
+    )
+    .map(toSummary);
 }
 
 export async function getPublishedQuestionBySlug(slug: string) {
-  const db = getDb();
-
-  const [q] = await db
-    .select({
-      id: question.id,
-      title: question.title,
-      slug: question.slug,
-      shortAnswer: question.shortAnswer,
-      answerReviewedAt: question.answerReviewedAt,
-      publishedAt: question.publishedAt,
-      updatedAt: question.updatedAt,
-      categoryName: category.name,
-      categorySlug: category.slug,
-    })
-    .from(question)
-    .leftJoin(category, eq(question.categoryId, category.id))
-    .where(and(eq(question.slug, slug), eq(question.status, "published")))
-    .limit(1);
-
+  const q = await content.getQuestion(slug);
   if (!q) return null;
 
-  const links = await db
-    .select({
-      role: questionResource.role,
-      rank: questionResource.rank,
-      id: resource.id,
-      title: resource.title,
-      slug: resource.slug,
-      url: resource.url,
-      type: resource.type,
-      summary: resource.summary,
-      audience: resource.audience,
-      durationMinutes: resource.durationMinutes,
-      creatorName: creator.name,
-      organizationName: organization.name,
-    })
-    .from(questionResource)
-    .innerJoin(resource, eq(questionResource.resourceId, resource.id))
-    .leftJoin(creator, eq(resource.creatorId, creator.id))
-    .leftJoin(organization, eq(resource.organizationId, organization.id))
-    .where(
-      and(
-        eq(questionResource.questionId, q.id),
-        eq(resource.status, "published"),
-        lt(resource.linkFailCount, 2),
-      ),
-    )
-    .orderBy(asc(questionResource.rank));
+  // The file's order is the display order, so rank = position in the file.
+  const links = q.resources.map((r, rank) => ({
+    role: r.role,
+    rank,
+    id: r.slug,
+    slug: r.slug,
+    title: r.title,
+    url: r.url,
+    type: r.type,
+    summary: r.summary,
+    audience: r.audience,
+    durationMinutes: r.duration_minutes,
+    creatorName: r.creator,
+    organizationName: r.organization,
+  }));
 
-  return { ...q, resources: groupByRole(links) };
+  return {
+    ...toSummary(q),
+    shortAnswer: q.answer_summary,
+    reviewedBy: q.reviewed_by || null,
+    reviewedAt: q.reviewed_at,
+    updatedAt: q.updated_at,
+    sources: q.sources,
+    verses: q.verses.map((v) => ({
+      reference: v.reference,
+      translation: v.translation,
+      text: v.text,
+      contextPageSlug: v.context_page_slug,
+    })),
+    related: q.related,
+    resources: groupByRole(links),
+  };
 }
 
-/** Most recently published questions, for the home page. */
-export async function listRecentQuestions(limit = 6): Promise<QuestionSummary[]> {
-  const db = getDb();
-  return db
-    .select({
-      id: question.id,
-      title: question.title,
-      slug: question.slug,
-      categoryName: category.name,
-      categorySlug: category.slug,
-    })
-    .from(question)
-    .leftJoin(category, eq(question.categoryId, category.id))
-    .where(eq(question.status, "published"))
-    .orderBy(desc(question.publishedAt))
-    .limit(limit);
-}
+export type QuestionPageData = NonNullable<Awaited<ReturnType<typeof getPublishedQuestionBySlug>>>;

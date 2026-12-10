@@ -1,17 +1,20 @@
 /**
- * Local development seed: `npm run db:seed` (or `npm run db:reset`).
+ * v2 (parked): loads the /content files into the local database.
+ * `npm run db:seed` (or `npm run db:reset`) with local Supabase running.
  *
- * - Short answers are AI-assisted DRAFTS (seed-data.ts), shown as "not yet reviewed"
- *   until a reviewer approves them; the editor rewrites them in their own voice.
- * - Resources are real links to named ministries (seed-data.ts), found with
- *   AI-assisted search. They are drafts awaiting human review before launch (M6).
+ * v1 doesn't use the database. This script is the start of v2's import from
+ * files into the database: it shows the content model maps onto the tables
+ * without restructuring. Organizations and creators are derived from the
+ * resource credits; an organization's website is the first link's origin
+ * until v2 gives organizations their own files.
  */
 import { config } from "dotenv";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import * as schema from "./schema";
+import { CATEGORIES } from "../../content/categories";
 import { slugify } from "../../lib/schemas";
-import { DRAFT_SHORT_ANSWERS, SEED_CREATORS, SEED_ORGS, SEED_RESOURCES } from "./seed-data";
+import { readQuestions } from "../content/files";
 
 config({ path: ".env.local", quiet: true });
 
@@ -25,32 +28,6 @@ if (!/@(127\.0\.0\.1|localhost)[:/]/.test(url)) {
 
 const sql = postgres(url, { max: 1 });
 const db = drizzle(sql, { schema });
-
-const CATEGORIES = [
-  "God",
-  "Suffering and evil",
-  "Jesus",
-  "The Bible",
-  "Science and faith",
-  "Religions and morality",
-] as const;
-
-/** The 10 launch questions from the MVP brief, with their category. */
-const QUESTIONS: Array<[string, (typeof CATEGORIES)[number]]> = [
-  ["Does God exist?", "God"],
-  ["Why does God allow suffering and evil?", "Suffering and evil"],
-  ["Did Jesus really exist?", "Jesus"],
-  ["Is the resurrection historical?", "Jesus"],
-  ["Is Jesus really God?", "Jesus"],
-  ["Is the Bible reliable?", "The Bible"],
-  ["Can we trust the Gospels?", "The Bible"],
-  ["Do science and faith conflict?", "Science and faith"],
-  ["Do all religions lead to the same God?", "Religions and morality"],
-  ["Where does morality come from?", "Religions and morality"],
-];
-
-const PLACEHOLDER_ANSWER =
-  "[Placeholder] The editor's short answer goes here, written in their own words and approved by a reviewer.";
 
 async function main() {
   console.log("Seeding local database...");
@@ -66,51 +43,75 @@ async function main() {
     await tx.delete(schema.category);
     await tx.delete(schema.submission);
 
+    const files = readQuestions();
+
     const categories = await tx
       .insert(schema.category)
-      .values(CATEGORIES.map((name, i) => ({ name, slug: slugify(name), sortOrder: i })))
+      .values(CATEGORIES.map((c, i) => ({ name: c.name, slug: c.slug, sortOrder: i })))
       .returning();
-    const categoryId = (name: string) => categories.find((c) => c.name === name)!.id;
+    const categoryId = (slug: string) => categories.find((c) => c.slug === slug)!.id;
 
     const now = new Date();
     const questions = await tx
       .insert(schema.question)
       .values(
-        QUESTIONS.map(([title, cat]) => ({
-          title,
-          slug: slugify(title),
-          categoryId: categoryId(cat),
-          shortAnswer: DRAFT_SHORT_ANSWERS[slugify(title)] ?? PLACEHOLDER_ANSWER,
-          answerReviewedAt: null,
-          status: "published" as const,
-          publishedAt: now,
+        files.map((q) => ({
+          title: q.question,
+          slug: q.slug,
+          categoryId: categoryId(q.category),
+          shortAnswer: q.answer_summary,
+          answerReviewedAt: q.reviewed_at ? new Date(q.reviewed_at) : null,
+          status: q.status,
+          publishedAt: q.status === "published" ? now : null,
         })),
       )
       .returning();
+    const questionId = (slug: string) => questions.find((x) => x.slug === slug)!.id;
 
-    // Real resources from named ministries (see seed-data.ts for caveats).
+    // Resources can appear in several question files; keep the first copy.
+    const allResources = files.flatMap((q) => q.resources);
+    const uniqueResources = allResources.filter(
+      (r, i) => allResources.findIndex((x) => x.slug === r.slug) === i,
+    );
+
+    const orgWebsite = new Map<string, string>();
+    for (const r of allResources) {
+      if (!orgWebsite.has(r.organization)) orgWebsite.set(r.organization, new URL(r.url).origin);
+    }
     const orgs = await tx
       .insert(schema.organization)
-      .values(SEED_ORGS.map((o) => ({ ...o, permissionStatus: "not_contacted" as const })))
+      .values(
+        [...orgWebsite].map(([name, websiteUrl]) => ({
+          name,
+          slug: slugify(name),
+          websiteUrl,
+          permissionStatus: "not_contacted" as const,
+        })),
+      )
       .returning();
-    const orgId = (slug: string) => orgs.find((o) => o.slug === slug)!.id;
+    const orgId = (name: string) => orgs.find((o) => o.name === name)!.id;
 
+    const creatorOrg = new Map<string, string>();
+    for (const r of allResources) {
+      if (r.creator && !creatorOrg.has(r.creator)) creatorOrg.set(r.creator, r.organization);
+    }
     const creators = await tx
       .insert(schema.creator)
       .values(
-        Object.entries(SEED_CREATORS).map(([name, org]) => ({
+        [...creatorOrg].map(([name, org]) => ({
           name,
           slug: slugify(name),
           organizationId: orgId(org),
         })),
       )
       .returning();
-    const creatorId = (name?: string) => (name ? creators.find((c) => c.name === name)!.id : null);
+    const creatorId = (name: string | null) =>
+      name ? creators.find((c) => c.name === name)!.id : null;
 
     const resources = await tx
       .insert(schema.resource)
       .values(
-        SEED_RESOURCES.map((r) => ({
+        uniqueResources.map((r) => ({
           slug: r.slug,
           title: r.title,
           url: r.url,
@@ -118,28 +119,23 @@ async function main() {
           summary: r.summary,
           audience: r.audience,
           tradition: r.tradition,
-          durationMinutes: r.durationMinutes ?? null,
+          durationMinutes: r.duration_minutes,
           creatorId: creatorId(r.creator),
-          organizationId: orgId(r.org),
+          organizationId: orgId(r.organization),
           status: "published" as const,
           publishedAt: now,
         })),
       )
       .returning();
     const resourceId = (slug: string) => resources.find((r) => r.slug === slug)!.id;
-    const questionId = (slug: string) => {
-      const q = questions.find((x) => x.slug === slug);
-      if (!q) throw new Error(`Seed data links to unknown question "${slug}"`);
-      return q.id;
-    };
 
     await tx.insert(schema.questionResource).values(
-      SEED_RESOURCES.flatMap((r) =>
-        r.links.map((l) => ({
-          questionId: questionId(l.question),
+      files.flatMap((q) =>
+        q.resources.map((r, rank) => ({
+          questionId: questionId(q.slug),
           resourceId: resourceId(r.slug),
-          role: l.role,
-          rank: l.rank ?? 0,
+          role: r.role,
+          rank,
         })),
       ),
     );

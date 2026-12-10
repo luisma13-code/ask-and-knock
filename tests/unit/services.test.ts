@@ -1,33 +1,21 @@
-/**
- * Service tests against the local Supabase database.
- * They need `supabase start` and a seeded database (`npm run db:reset`).
- * Without DATABASE_URL they are skipped, so CI stays green until we add a
- * database to CI.
- */
-import { afterAll, describe, expect, it } from "vitest";
-import { getDb } from "@/server/db/client";
+/** Service tests, run against the real files in /content. */
+import { describe, expect, it } from "vitest";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 import { getPublishedResourceBySlug } from "@/server/services/resources";
 
-const hasDb = Boolean(process.env.DATABASE_URL);
-
-describe.skipIf(!hasDb)("question and resource services (seeded local DB)", () => {
-  afterAll(async () => {
-    // Close the pool so Vitest can exit.
-    await getDb().$client.end();
-  });
-
-  it("lists the 10 published launch questions", async () => {
+describe("question and resource services (content files)", () => {
+  it("lists published questions in category order", async () => {
     const questions = await listPublishedQuestions();
-    expect(questions).toHaveLength(10);
+    expect(questions.length).toBeGreaterThanOrEqual(10);
     expect(questions.map((q) => q.slug)).toContain("is-the-resurrection-historical");
+    expect(questions[0]?.categorySlug).toBe("gods-existence");
   });
 
-  it("loads a question page with resources grouped by role", async () => {
+  it("loads a question page with resources grouped by role, in file order", async () => {
     const page = await getPublishedQuestionBySlug("does-god-exist");
     expect(page).not.toBeNull();
+    expect(page!.categoryName).toBe("God’s existence");
     expect(page!.resources.startHere?.slug).toBe("bethinking-does-god-exist");
-    // Ordered by rank within the section.
     expect(page!.resources.goDeeper.map((r) => r.slug)).toEqual([
       "kalam-cosmological-argument-part-1",
       "leibniz-contingency-argument",
@@ -37,7 +25,7 @@ describe.skipIf(!hasDb)("question and resource services (seeded local DB)", () =
       "knechtle-what-is-enough-evidence-for-god",
     ]);
     expect(page!.resources.otherView).toHaveLength(2);
-    expect(page!.answerReviewedAt).toBeNull();
+    expect(page!.reviewedBy).toBeNull();
   });
 
   it("returns null for an unknown question", async () => {

@@ -1,8 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
 
 /**
- * End-to-end tests run against `npm run dev` with a seeded local database
- * (`npm run db:start && npm run db:reset`).
+ * End-to-end tests run against `npm run dev`. Content comes from the files in
+ * /content, so no database is needed.
  */
 export default defineConfig({
   testDir: "./tests/e2e",
