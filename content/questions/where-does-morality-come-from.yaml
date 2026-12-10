@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: where-does-morality-come-from
+question: Where does morality come from?
+category: gods-existence
+status: published
+author: Luis Alvarado
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-10
+locale: en
+answer_summary: >-
+  Almost everyone believes some things are really wrong, like cruelty to children, and not just a
+  matter of taste. The question is what makes them wrong. Evolution and culture can explain how we
+  came to have moral feelings, but not whether those feelings are true. Christians argue that
+  objective right and wrong fit best with a good God whose character is the standard. Atheists can
+  be deeply moral people; the question is what grounds morality, not who keeps it.
+sources: []
+verses: []
+resources:
+  - slug: str-where-do-moral-laws-come-from
+    title: Where Do Moral Laws Come From?
+    url: https://www.str.org/w/where-do-moral-laws-come-from-
+    type: article
+    role: start_here
+    creator: null
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Introduces the "grounding problem": if moral rules are real, what makes them binding, and does
+      that point to a moral lawgiver?
+  - slug: moral-argument-animated
+    title: The Moral Argument
+    url: https://www.youtube.com/watch?v=OxiAikEk2vU
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An animated video explaining the argument that objective moral values and duties are best
+      explained by God.
+  - slug: turek-atheists-have-no-basis-for-morality
+    title: Atheists Have No Basis for Morality
+    url: https://crossexamined.org/atheists-have-no-basis-for-morality/
+    type: article
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short post from a campus event: when asked, students struggled to name an objective basis
+      for morality without God, and Turek explains why he thinks there isn't one.
+  - slug: bethinking-did-morals-evolve
+    title: Did Morals Evolve?
+    url: https://www.bethinking.org/morality/did-morals-evolve
+    type: article
+    role: objection
+    creator: null
+    organization: bethinking.org (UCCF)
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Considers the claim that evolution explains morality, and asks whether that explains where
+      morals came from or whether they are actually binding.
+  - slug: craig-taylor-debate-basis-of-morality
+    title: Is the Basis of Morality Natural or Supernatural? The Craig–Taylor Debate
+    url: >-
+      https://www.reasonablefaith.org/media/debates/is-the-basis-of-morality-natural-or-supernatural-the-craig-taylor-debate
+    type: article
+    role: other_view
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A debate transcript between a Christian philosopher and a secular philosopher who argues that
+      moral rules are human conventions.
+related:
+  - slug: does-god-exist
+    title: Does God exist?

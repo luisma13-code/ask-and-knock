@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-does-god-allow-suffering-and-evil
+question: Why does God allow suffering and evil?
+category: suffering-and-evil
+status: published
+author: Luis Alvarado
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-10
+locale: en
+answer_summary: >-
+  This is the hardest question, and Christians don't claim a full answer. Many point to free will: a
+  world where people can truly love also lets them do real harm. Others note that God may have
+  reasons we can't see, and that evil only counts as evil if there is a real standard of good. Above
+  all, Christianity doesn't explain suffering from a distance. It says God entered it in Jesus,
+  suffered alongside us, and promises a day when every wrong is put right.
+sources: []
+verses: []
+resources:
+  - slug: got-questions-why-does-god-allow-evil
+    title: Why does God allow evil?
+    url: https://www.gotquestions.org/God-allow-evil.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short answer centered on human free will, the consequences of sin, and the hope that God can
+      bring good out of suffering, while admitting we don't always know why.
+  - slug: suffering-and-evil-logical-problem
+    title: "Suffering and Evil: The Logical Problem"
+    url: >-
+      https://www.reasonablefaith.org/media/other-videos/suffering-and-evil-the-logical-problem
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An animated video that asks whether God and evil are logically incompatible, and explains why
+      many philosophers today think they are not.
+  - slug: walking-with-god-through-pain-and-suffering
+    title: Walking with God through Pain and Suffering
+    url: >-
+      https://www.penguinrandomhouse.com/books/305141/walking-with-god-through-pain-and-suffering-by-timothy-keller/9781594634406/
+    type: book
+    role: go_deeper
+    creator: Timothy Keller
+    organization: Penguin Random House
+    audience: intermediate
+    tradition: Reformed
+    duration_minutes: null
+    summary: >-
+      Combines the intellectual problem of evil with pastoral help for people who are hurting, and
+      includes stories from people walking through loss.
+  - slug: turek-if-god-why-evil
+    title: If God, Why Evil?
+    url: >-
+      https://crossexamined.org/if-god-why-evil-honoring-the-life-legacy-of-my-friend-charlie-kirk/
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A recorded campus talk asking whether evil disproves God, why God would allow evil that seems
+      pointless, and what God's final answer to evil is.
+  - slug: knechtle-harvard-we-will-face-suffering
+    title: In This Life We Will Face Suffering (Harvard)
+    url: https://www.youtube.com/watch?v=wkbZ3v3fgqE
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 33
+    summary: >-
+      Harvard students press on why so many people suffer and on whether Jesus really claimed to be
+      God; the answers come in real time, not from a script.
+  - slug: got-questions-bad-things-good-people
+    title: Why does God allow bad things to happen to good people?
+    url: https://www.gotquestions.org/bad-things-good-people.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Takes on the common objection that suffering seems unfair to innocent people, and questions
+      the assumption behind the phrase "good people."
+related: []
