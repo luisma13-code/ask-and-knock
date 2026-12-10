@@ -16,7 +16,28 @@ answer_summary: >-
   explanations, such as visions or legend. Historians can weigh evidence but can't prove a miracle
   like a lab result. Still, many find the alternatives harder to believe than the event itself.
 sources: []
-verses: []
+verses:
+  - reference: 1 Corinthians 15:3–8
+    translation: BSB
+    text:
+      "For what I received I passed on to you as of first importance: that Christ died for our sins
+      according to the Scriptures, that He was buried, that He was raised on the third day according
+      to the Scriptures, and that He appeared to Cephas and then to the Twelve. After that, He
+      appeared to more than five hundred brothers at once, most of whom are still living, though
+      some have fallen asleep. Then He appeared to James, then to all the apostles. And last of all
+      He appeared to me also, as to one of untimely birth."
+    context_page_slug: 1-corinthians-15-1-11
+  - reference: Matthew 28:5–6
+    translation: BSB
+    text:
+      But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus,
+      who was crucified. He is not here; He has risen, just as He said! Come, see the place where He
+      lay.
+    context_page_slug: matthew-28-1-10
+  - reference: 1 Corinthians 15:17
+    translation: BSB
+    text: And if Christ has not been raised, your faith is futile; you are still in your sins.
+    context_page_slug: 1-corinthians-15-12-20
 resources:
   - slug: str-resurrection-real-event
     title: The Resurrection Was a Real Event in History

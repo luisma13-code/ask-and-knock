@@ -16,7 +16,22 @@ answer_summary: >-
   Scholars debate who Jesus was and what he did. Whether he existed is not seriously disputed in the
   field. That is why the more important question is what we make of him.
 sources: []
-verses: []
+verses:
+  - reference: Galatians 1:18–19
+    translation: BSB
+    text:
+      Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him
+      fifteen days. But I saw none of the other apostles except James, the Lord’s brother.
+    context_page_slug: galatians-1-11-24
+  - reference: 1 Corinthians 15:3–6
+    translation: BSB
+    text:
+      "For what I received I passed on to you as of first importance: that Christ died for our sins
+      according to the Scriptures, that He was buried, that He was raised on the third day according
+      to the Scriptures, and that He appeared to Cephas and then to the Twelve. After that, He
+      appeared to more than five hundred brothers at once, most of whom are still living, though
+      some have fallen asleep."
+    context_page_slug: 1-corinthians-15-1-11
 resources:
   - slug: tgc-historical-evidence-jesus-existed
     title: >-

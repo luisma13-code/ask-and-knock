@@ -17,7 +17,23 @@ answer_summary: >-
   wrote each one and how to read particular passages. But they are among the best-attested documents
   from the ancient world.
 sources: []
-verses: []
+verses:
+  - reference: Luke 1:1–4
+    translation: BSB
+    text:
+      Many have undertaken to compose an account of the things that have been fulfilled among us,
+      just as they were handed down to us by the initial eyewitnesses and servants of the word.
+      Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+  - reference: John 20:30–31
+    translation: BSB
+    text:
+      Jesus performed many other signs in the presence of His disciples, which are not written in
+      this book. But these are written so that you may believe that Jesus is the Christ, the Son of
+      God, and that by believing you may have life in His name.
+    context_page_slug: john-20-24-31
 resources:
   - slug: crossway-how-did-jesus-stories-get-passed-on
     title: How Did Jesus's Stories Get Passed On?

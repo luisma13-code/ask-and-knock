@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-16-25-33
+reference: John 16:25–33
+book: john
+chapter: 16
+verse_start: 25
+verse_end: 33
+focus_verses:
+  - 33
+translation: BSB
+passage_verses:
+  - number: 25
+    text: >-
+      I have spoken these things to you in figures of speech. An hour is coming when I will no
+      longer speak to you this way, but will tell you plainly about the Father.
+  - number: 26
+    text: >-
+      In that day you will ask in My name. I am not saying that I will ask the Father on your behalf.
+  - number: 27
+    text: >-
+      For the Father Himself loves you, because you have loved Me and have believed that I came from
+      God.
+  - number: 28
+    text: >-
+      I came from the Father and entered the world. In turn, I will leave the world and go to the
+      Father.”
+  - number: 29
+    text: >-
+      His disciples said, “See, now You are speaking plainly and without figures of speech.
+  - number: 30
+    text: >-
+      Now we understand that You know all things and that You have no need for anyone to question
+      You. Because of this, we believe that You came from God.”
+  - number: 31
+    text: “Do you finally believe?” Jesus replied.
+  - number: 32
+    text: >-
+      “Look, an hour is coming and has already come when you will be scattered, each to his own
+      home, and you will leave Me all alone. Yet I am not alone, because the Father is with Me.
+  - number: 33
+    text: >-
+      I have told you these things so that in Me you may have peace. In the world you will have
+      tribulation. But take courage; I have overcome the world!”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 16
+    source_url: https://biblehub.com/commentaries/barnes/john/16.htm
+    text: >-
+      Barnes notes that Jesus doesn't promise his followers an easy life. They should expect trouble
+      and persecution in the world. But they can have peace "in" him, because through his death he
+      defeated the powers that work for humanity's ruin.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 16
+    source_url: https://biblehub.com/commentaries/mhc/john/16.htm
+    text: >-
+      Henry observes that the disciples felt sure of themselves here, though they would soon
+      scatter. True peace is found only in Christ: peace with God, and so peace of mind. Believers
+      can take courage because Christ has already overcome the world ahead of them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

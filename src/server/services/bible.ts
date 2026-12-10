@@ -1,7 +1,8 @@
 import "server-only";
 import { BIBLE_BOOKS, getBook } from "@/content/bible-books";
 import { allChapters, chapterCount, getChapter } from "@/server/content/bible";
-import { readBooks, readPassages } from "@/server/content/files";
+import { readBooks } from "@/server/content/files";
+import { content } from "@/server/content/source";
 
 /** Reads for the Read the Bible pages. */
 
@@ -39,11 +40,11 @@ export function getBookOverview(bookSlug: string) {
 }
 
 /** A chapter of the reader, with the book's notes and any curated passages in it. */
-export function getBibleChapter(bookSlug: string, chapter: number) {
+export async function getBibleChapter(bookSlug: string, chapter: number) {
   const ch = getChapter(bookSlug, chapter);
   if (!ch) return null;
-  const passages = readPassages()
-    .filter((p) => p.status === "published" && p.book === bookSlug && p.chapter === chapter)
+  const passages = (await content.listPassages())
+    .filter((p) => p.book === bookSlug && p.chapter === chapter)
     .map((p) => ({ slug: p.slug, reference: p.reference }));
   return { ...ch, bookNotes: getBookNotes(bookSlug), passages };
 }

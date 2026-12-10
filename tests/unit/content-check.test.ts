@@ -1,15 +1,19 @@
 import { describe, expect, it } from "vitest";
 import { checkContent } from "@/content/check";
 import type { QuestionFile } from "@/content/schema";
+import { getVerseText } from "@/server/content/bible";
 import { readBooks, readPassages, readQuestions } from "@/server/content/files";
 
 describe("content files", () => {
   it("are all valid with no cross-file errors", () => {
-    const { errors } = checkContent({
-      questions: readQuestions(),
-      passages: readPassages(),
-      books: readBooks(),
-    });
+    const { errors } = checkContent(
+      {
+        questions: readQuestions(),
+        passages: readPassages(),
+        books: readBooks(),
+      },
+      getVerseText,
+    );
     expect(errors).toEqual([]);
   });
 });
@@ -58,6 +62,22 @@ describe("checkContent rules", () => {
     };
     const { errors } = checkContent({ questions: [q], passages: [], books: [] });
     expect(errors).toHaveLength(3);
+  });
+
+  it("catches verse text that doesn't match the BSB", () => {
+    const q: QuestionFile = {
+      ...base,
+      verses: [
+        {
+          reference: "John 3:16",
+          translation: "BSB",
+          text: "For God so loved the world that he gave his only begotten Son",
+          context_page_slug: "john-3-16-21",
+        },
+      ],
+    };
+    const { errors } = checkContent({ questions: [q], passages: [], books: [] }, getVerseText);
+    expect(errors.join(" ")).toMatch(/John 3:16 text doesn't match the BSB/);
   });
 
   it("only warns about sources and verses that later phases add", () => {

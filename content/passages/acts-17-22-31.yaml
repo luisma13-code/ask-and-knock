@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-17-22-31
+reference: Acts 17:22–31
+book: acts
+chapter: 17
+verse_start: 22
+verse_end: 31
+focus_verses:
+  - 26
+  - 27
+translation: BSB
+passage_verses:
+  - number: 22
+    text: >-
+      Then Paul stood up in the meeting of the Areopagus and said, “Men of Athens, I see that in
+      every way you are very religious.
+  - number: 23
+    text: >-
+      For as I walked around and examined your objects of worship, I even found an altar with this
+      inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now
+      proclaim to you.
+  - number: 24
+    text: >-
+      The God who made the world and everything in it is the Lord of heaven and earth and does not
+      live in temples made by human hands.
+  - number: 25
+    text: >-
+      Nor is He served by human hands, as if He needed anything, because He Himself gives everyone
+      life and breath and everything else.
+  - number: 26
+    text: >-
+      From one man He made every nation of men, that they should inhabit the whole earth; and He
+      determined their appointed times and the boundaries of their lands.
+  - number: 27
+    text: >-
+      God intended that they would seek Him and perhaps reach out for Him and find Him, though He is
+      not far from each one of us.
+  - number: 28
+    text: >-
+      ‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are
+      His offspring.’
+  - number: 29
+    text: >-
+      Therefore, being offspring of God, we should not think that the Divine Being is like gold or
+      silver or stone, an image formed by man’s skill and imagination.
+  - number: 30
+    text: >-
+      Although God overlooked the ignorance of earlier times, He now commands all people everywhere
+      to repent.
+  - number: 31
+    text: >-
+      For He has set a day when He will judge the world with justice by the Man He has appointed. He
+      has given proof of this to everyone by raising Him from the dead.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 17
+    source_url: https://biblehub.com/commentaries/barnes/acts/17.htm
+    text: >-
+      Barnes notes that "from one man" means every nation shares one ancestry, whatever its
+      appearance or language, so Paul treats his Greek listeners as relatives. God placed people
+      where they live so that they would look at his works, seek him, and come to know him, because
+      he is never far from any of us.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Acts 17
+    source_url: https://biblehub.com/commentaries/mhc/acts/17.htm
+    text: >-
+      Henry points out that Paul preaches differently to pagan Athenians than to Jewish audiences.
+      With Jews he argued from prophecy; here he starts from creation and God's care in everyday
+      life, beginning with the Athenians' own altar "to an unknown God" and leading them toward the
+      Creator and the risen Jesus.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

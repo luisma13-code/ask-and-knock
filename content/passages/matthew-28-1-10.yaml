@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-28-1-10
+reference: Matthew 28:1–10
+book: matthew
+chapter: 28
+verse_start: 1
+verse_end: 10
+focus_verses:
+  - 5
+  - 6
+translation: BSB
+passage_verses:
+  - number: 1
+    text: >-
+      After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary
+      went to see the tomb.
+  - number: 2
+    text: >-
+      Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled
+      away the stone, and sat on it.
+  - number: 3
+    text: His appearance was like lightning, and his clothes were white as snow.
+  - number: 4
+    text: The guards trembled in fear of him and became like dead men.
+  - number: 5
+    text: >-
+      But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus,
+      who was crucified.
+  - number: 6
+    text: He is not here; He has risen, just as He said! Come, see the place where He lay.
+  - number: 7
+    text: >-
+      Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you
+      into Galilee. There you will see Him.’ See, I have told you.”
+  - number: 8
+    text: >-
+      So they hurried away from the tomb in fear and great joy, and ran to tell His disciples.
+  - number: 9
+    text: >-
+      Suddenly Jesus met them and said, “Greetings!” They came to Him, grasped His feet, and
+      worshiped Him.
+  - number: 10
+    text: >-
+      “Do not be afraid,” said Jesus. “Go and tell My brothers to go to Galilee. There they will see
+      Me.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 28
+    source_url: https://biblehub.com/commentaries/barnes/matthew/28.htm
+    text: >-
+      Barnes points out that Jesus had predicted his resurrection several times (Matthew 16:21;
+      20:19), yet the disciples hadn't understood or expected it. He also describes first-century
+      rock-cut tombs with niches for bodies, the kind of place where Jesus' body was laid.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 28
+    source_url: https://biblehub.com/commentaries/mhc/matthew/28.htm
+    text: >-
+      Henry notes that Jesus rose on the third day as he had said, on the first day of the week. The
+      angel's "Do not be afraid" shows that the resurrection, which terrified the guards, is good
+      news for Jesus' friends. The women are sent to tell the disciples.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

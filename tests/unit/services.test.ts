@@ -38,3 +38,16 @@ describe("question and resource services (content files)", () => {
     expect(r?.creatorName).toBe("Timothy Keller");
   });
 });
+
+describe("passage service (content files)", () => {
+  it("loads a passage with its notes and the questions that quote it", async () => {
+    const { getPublishedPassageBySlug } = await import("@/server/services/passages");
+    const p = await getPublishedPassageBySlug("1-corinthians-15-1-11");
+    expect(p?.book.name).toBe("1 Corinthians");
+    expect(p?.verses).toHaveLength(11);
+    expect(p?.notes.length).toBeGreaterThanOrEqual(2);
+    expect(p?.questions.map((q) => q.slug)).toEqual(
+      expect.arrayContaining(["did-jesus-really-exist", "is-the-resurrection-historical"]),
+    );
+  });
+});

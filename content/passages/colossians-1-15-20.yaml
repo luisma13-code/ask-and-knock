@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: colossians-1-15-20
+reference: Colossians 1:15–20
+book: colossians
+chapter: 1
+verse_start: 15
+verse_end: 20
+focus_verses:
+  - 16
+  - 17
+translation: BSB
+passage_verses:
+  - number: 15
+    text: The Son is the image of the invisible God, the firstborn over all creation.
+  - number: 16
+    text: >-
+      For in Him all things were created, things in heaven and on earth, visible and invisible,
+      whether thrones or dominions or rulers or authorities. All things were created through Him and
+      for Him.
+  - number: 17
+    text: He is before all things, and in Him all things hold together.
+  - number: 18
+    text: >-
+      And He is the head of the body, the church; He is the beginning and firstborn from among the
+      dead, so that in all things He may have preeminence.
+  - number: 19
+    text: For God was pleased to have all His fullness dwell in Him,
+  - number: 20
+    text: >-
+      and through Him to reconcile to Himself all things, whether things on earth or things in
+      heaven, by making peace through the blood of His cross.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Colossians 1
+    source_url: https://biblehub.com/commentaries/barnes/colossians/1.htm
+    text: >-
+      Barnes stresses that Paul's language is universal: everything, visible and invisible, in
+      heaven and on earth, was created by Christ. It isn't limited to a spiritual or church setting.
+      He compares John 1:3 and sees here a strong claim that Christ is divine.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Colossians 1
+    source_url: https://biblehub.com/commentaries/mhc/colossians/1.htm
+    text: >-
+      Henry reads the passage as saying Christ makes the invisible God visible. All things were made
+      through him and for him, and he keeps them in existence by his power. As head of the church,
+      he is also the source of all its life and strength.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

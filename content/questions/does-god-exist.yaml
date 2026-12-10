@@ -16,7 +16,26 @@ answer_summary: >-
   beyond us. Thoughtful atheists answer each of these, and no argument forces belief. But many
   people find that, taken together, they make God the best explanation of the world we live in.
 sources: []
-verses: []
+verses:
+  - reference: Romans 1:20
+    translation: BSB
+    text:
+      For since the creation of the world God’s invisible qualities, His eternal power and divine
+      nature, have been clearly seen, being understood from His workmanship, so that men are without
+      excuse.
+    context_page_slug: romans-1-18-23
+  - reference: Psalm 19:1
+    translation: BSB
+    text: For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
+      proclaim the work of His hands.
+    context_page_slug: psalm-19-1-6
+  - reference: Acts 17:26–27
+    translation: BSB
+    text: From one man He made every nation of men, that they should inhabit the whole earth; and He
+      determined their appointed times and the boundaries of their lands. God intended that they
+      would seek Him and perhaps reach out for Him and find Him, though He is not far from each one
+      of us.
+    context_page_slug: acts-17-22-31
 resources:
   - slug: bethinking-does-god-exist
     title: Does God exist?

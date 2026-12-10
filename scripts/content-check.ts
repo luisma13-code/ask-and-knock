@@ -6,13 +6,14 @@
  * wrong, so CI stops a bad file from shipping.
  */
 import { checkContent } from "../src/content/check";
+import { getVerseText } from "../src/server/content/bible";
 import { ContentError, readBooks, readPassages, readQuestions } from "../src/server/content/files";
 
 const strict = process.argv.includes("--strict");
 
 try {
   const set = { questions: readQuestions(), passages: readPassages(), books: readBooks() };
-  const { errors, warnings } = checkContent(set);
+  const { errors, warnings } = checkContent(set, getVerseText);
 
   for (const w of warnings) console.warn(`${strict ? "error" : "warning"}: ${w}`);
   for (const e of errors) console.error(`error: ${e}`);

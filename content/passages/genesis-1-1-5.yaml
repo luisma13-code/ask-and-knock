@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-1-1-5
+reference: Genesis 1:1–5
+book: genesis
+chapter: 1
+verse_start: 1
+verse_end: 5
+focus_verses:
+  - 1
+translation: BSB
+passage_verses:
+  - number: 1
+    text: In the beginning God created the heavens and the earth.
+  - number: 2
+    text: >-
+      Now the earth was formless and void, and darkness was over the surface of the deep. And the
+      Spirit of God was hovering over the surface of the waters.
+  - number: 3
+    text: And God said, “Let there be light,” and there was light.
+  - number: 4
+    text: >-
+      And God saw that the light was good, and He separated the light from the darkness.
+  - number: 5
+    text: >-
+      God called the light “day,” and the darkness He called “night.” And there was evening, and
+      there was morning—the first day.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Genesis 1
+    source_url: https://biblehub.com/commentaries/jfb/genesis/1.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary reads "in the beginning" as pointing to a remote,
+      unknown time, not a date. It notes that the Hebrew word for "created" stresses making
+      something that didn't exist before, not shaping existing material. The verse sets God apart
+      from and above everything he made.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 1
+    source_url: https://biblehub.com/commentaries/mhc/genesis/1.htm
+    text: >-
+      Henry calls the first verse of the Bible a satisfying account of where the heavens and earth
+      came from. What we see in creation teaches us the Creator's power. He also notes the New
+      Testament teaching that the Son was with the Father in creation (John 1:3).
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

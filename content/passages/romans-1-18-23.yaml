@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-1-18-23
+reference: Romans 1:18–23
+book: romans
+chapter: 1
+verse_start: 18
+verse_end: 23
+focus_verses:
+  - 20
+translation: BSB
+passage_verses:
+  - number: 18
+    text: >-
+      The wrath of God is being revealed from heaven against all the godlessness and wickedness of
+      men who suppress the truth by their wickedness.
+  - number: 19
+    text: >-
+      For what may be known about God is plain to them, because God has made it plain to them.
+  - number: 20
+    text: >-
+      For since the creation of the world God’s invisible qualities, His eternal power and divine
+      nature, have been clearly seen, being understood from His workmanship, so that men are without
+      excuse.
+  - number: 21
+    text: >-
+      For although they knew God, they neither glorified Him as God nor gave thanks to Him, but they
+      became futile in their thinking and darkened in their foolish hearts.
+  - number: 22
+    text: Although they claimed to be wise, they became fools,
+  - number: 23
+    text: >-
+      and exchanged the glory of the immortal God for images of mortal man and birds and animals and
+      reptiles.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 1
+    source_url: https://biblehub.com/commentaries/barnes/romans/1.htm
+    text: >-
+      Barnes explains that God's "invisible" qualities are ones our senses can't perceive directly,
+      yet they can still be known by reasoning from what God has made. Paul limits the claim to
+      God's eternal power and divine nature, and Barnes notes that this much is enough to leave
+      people without excuse for turning to idols.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 1
+    source_url: https://biblehub.com/commentaries/mhc/romans/1.htm
+    text: >-
+      Henry reads this passage as the start of Paul's case that everyone needs the gospel. No one
+      has fully lived up to the light they have, and creation shows God's power and divine nature so
+      clearly that even people who never had the Scriptures are accountable for exchanging God's
+      glory for idols.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

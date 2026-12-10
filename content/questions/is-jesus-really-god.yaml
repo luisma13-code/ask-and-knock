@@ -17,7 +17,22 @@ answer_summary: >-
   differently, so it is worth looking at the passages for yourself. Either way, Jesus doesn't leave
   room to be just a good teacher.
 sources: []
-verses: []
+verses:
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
+  - reference: John 8:58
+    translation: BSB
+    text: “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”
+    context_page_slug: john-8-48-59
+  - reference: Mark 2:5–7
+    translation: BSB
+    text:
+      When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some
+      of the scribes were sitting there and thinking in their hearts, “Why does this man speak like
+      this? He is blaspheming! Who can forgive sins but God alone?”
+    context_page_slug: mark-2-1-12
 resources:
   - slug: str-where-did-jesus-claim-to-be-god
     title: Where Did Jesus Claim to Be God?

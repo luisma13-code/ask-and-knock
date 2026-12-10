@@ -16,7 +16,20 @@ answer_summary: >-
   objective right and wrong fit best with a good God whose character is the standard. Atheists can
   be deeply moral people; the question is what grounds morality, not who keeps it.
 sources: []
-verses: []
+verses:
+  - reference: Romans 2:14–15
+    translation: BSB
+    text:
+      Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a
+      law to themselves, even though they do not have the law. So they show that the work of the law
+      is written on their hearts, their consciences also bearing witness, and their thoughts either
+      accusing or defending them
+    context_page_slug: romans-2-12-16
+  - reference: Micah 6:8
+    translation: BSB
+    text: He has shown you, O man, what is good. And what does the LORD require of you but to act
+      justly, to love mercy, and to walk humbly with your God?
+    context_page_slug: micah-6-6-8
 resources:
   - slug: str-where-do-moral-laws-come-from
     title: Where Do Moral Laws Come From?
