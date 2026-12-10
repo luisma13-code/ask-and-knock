@@ -19,6 +19,10 @@ test("an unknown reference shows a helpful message", async ({ page }) => {
 
 test("book page lists chapters and the reader links to the next chapter", async ({ page }) => {
   await page.goto("/bible/ruth");
+  await expect(page.getByRole("heading", { name: "About Ruth" })).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: /GotQuestions\.org: Summary of the Book of Ruth/ }),
+  ).toHaveAttribute("href", "https://www.gotquestions.org/Book-of-Ruth.html");
   await page.getByRole("link", { name: "4", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Ruth 4" })).toBeVisible();
   await page.getByRole("link", { name: "1 Samuel 1" }).click();

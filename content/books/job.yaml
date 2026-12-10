@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: job
+name: Job
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Job
+    source_url: https://www.gotquestions.org/Book-of-Job.html
+    text: >-
+      Job doesn't name its author, and its date is uncertain. GotQuestions lists Job, Elihu, Moses
+      and Solomon as possible writers. The book shows that suffering happens only within limits God
+      sets, and that the reasons behind suffering are often beyond human understanding.
+  - source_name: BibleProject
+    source_title: Book of Job
+    source_url: https://bibleproject.com/guides/book-of-job/
+    text: >-
+      BibleProject describes Job as dense Hebrew poetry that wrestles with whether God runs the
+      world justly. Job's friends insist he must be suffering for his sins, and Job demands an
+      answer from God. When God finally speaks, he doesn't explain Job's suffering. He invites Job
+      to trust his wisdom.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 2-chronicles
+name: 2 Chronicles
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 2 Chronicles
+    source_url: https://www.gotquestions.org/Book-of-2-Chronicles.html
+    text: >-
+      2 Chronicles doesn't name its author. Tradition credits Ezra, and GotQuestions dates it to
+      about 450–425 BC. It traces the kings of Judah from Solomon to the exile and is, in effect, an
+      evaluation of the nation's spiritual history: kings who seek God are blessed, and those who
+      abandon him bring ruin.
+  - source_name: BibleProject
+    source_title: Books of 1 & 2 Chronicles
+    source_url: https://bibleproject.com/guides/books-of-chronicles/
+    text: >-
+      BibleProject notes that Chronicles ends the Hebrew Bible with the Persian king Cyrus inviting
+      the exiles to go home and rebuild the temple. The book highlights kings who humble themselves
+      and seek God, and it leaves readers looking forward to the promised king from David's line.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

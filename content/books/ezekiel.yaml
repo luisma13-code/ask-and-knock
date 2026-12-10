@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: ezekiel
+name: Ezekiel
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Ezekiel
+    source_url: https://www.gotquestions.org/Book-of-Ezekiel.html
+    text: >-
+      The book names the priest Ezekiel as its author (Ezekiel 1:3), a contemporary of Jeremiah and
+      Daniel. GotQuestions dates it to about 593–565 BC, during the exile. Ezekiel spoke to a
+      generation that was both deeply sinful and without hope, calling them to repent and to trust
+      God's future.
+  - source_name: BibleProject
+    source_title: Book of Ezekiel
+    source_url: https://bibleproject.com/guides/book-of-ezekiel/
+    text: >-
+      BibleProject explains that Ezekiel was taken to Babylon in the first wave of exiles. The book
+      opens with his vision of God's glory by a canal in Babylon, a sign that God is not confined to
+      Jerusalem. After oracles of judgment, it promises new hearts, dry bones brought to life, and a
+      renewed temple.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

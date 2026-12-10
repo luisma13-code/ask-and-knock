@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: psalms
+name: Psalms
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Psalms
+    source_url: https://www.gotquestions.org/Book-of-Psalms.html
+    text: >-
+      Psalms has 150 poems written over many centuries. The titles connect 73 of them to King David,
+      and others to Asaph, the sons of Korah, Solomon and Moses. GotQuestions notes their wide range
+      of subjects: creation, worship, war, sin, justice and the coming Messiah.
+  - source_name: BibleProject
+    source_title: Book of Psalms
+    source_url: https://bibleproject.com/guides/book-of-psalms/
+    text: >-
+      BibleProject describes Psalms as Israel's collection of songs and prayers, many used by temple
+      choirs. It was shaped into five books and became a prayer book for God's people. Its laments
+      and praises show how to bring every emotion to God and to hope for the coming king.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

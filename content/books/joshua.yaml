@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: joshua
+name: Joshua
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Joshua
+    source_url: https://www.gotquestions.org/Book-of-Joshua.html
+    text: >-
+      Joshua doesn't name its author. GotQuestions thinks Joshua himself wrote much of it, around
+      1400–1370 BC, with later additions such as the account of his death. It records the campaigns
+      by which Israel entered and settled the land God had promised.
+  - source_name: BibleProject
+    source_title: Book of Joshua
+    source_url: https://bibleproject.com/guides/book-of-joshua/
+    text: >-
+      BibleProject places Joshua in the Bible's larger story: God chose Abraham's family to bring
+      blessing to the nations, rescued them from Egypt, and now brings them into the land. The book
+      shows God keeping his promises, and it challenges Israel to stay faithful so that they can
+      show the nations who God is.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

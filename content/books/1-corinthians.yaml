@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 1-corinthians
+name: 1 Corinthians
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 1 Corinthians
+    source_url: https://www.gotquestions.org/Book-of-1-Corinthians.html
+    text: >-
+      The letter names Paul as its author (1 Corinthians 1:1), and GotQuestions dates it to about AD
+      55. Paul had founded the church in Corinth, and a few years later he heard troubling reports:
+      pride, divisions, tolerated sexual immorality and misused spiritual gifts. The letter corrects
+      these problems.
+  - source_name: BibleProject
+    source_title: Book of 1 Corinthians
+    source_url: https://bibleproject.com/guides/book-of-1-corinthians/
+    text: >-
+      BibleProject describes Corinth as a busy port city and religious center in the Roman world,
+      where Paul spent about eighteen months starting the church (Acts 18). Paul addresses one issue
+      after another, calling the church to unity and love (chapter 13), and he ends with his key
+      defense of the resurrection (chapter 15).
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: luke
+name: Luke
+testament: new
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Gospel of Luke
+    source_url: https://www.gotquestions.org/Gospel-of-Luke.html
+    text: >-
+      Luke doesn't name its author, but the same writer clearly wrote Acts (Luke 1:1–4; Acts 1:1–3),
+      and tradition identifies him as Luke, a doctor and companion of Paul. GotQuestions dates it to
+      about AD 58–65. Luke presents his Gospel as a careful, orderly history based on eyewitness
+      accounts.
+  - source_name: BibleProject
+    source_title: Book of Luke
+    source_url: https://bibleproject.com/guides/book-of-luke/
+    text: >-
+      BibleProject explains that Luke is volume one of a two-part work, Luke–Acts. Luke opens with a
+      preface saying he investigated everything carefully. His Gospel highlights Jesus' concern for
+      the poor, outsiders, women and sinners, and shows how Jesus' life fulfills God's promises to
+      Israel for the sake of the whole world.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

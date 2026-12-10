@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 1-samuel
+name: 1 Samuel
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 1 Samuel
+    source_url: https://www.gotquestions.org/Book-of-1-Samuel.html
+    text: >-
+      1 Samuel doesn't name its author. GotQuestions notes that Samuel may have written part of it,
+      with prophets like Nathan and Gad as other possible contributors. It records Israel's move
+      from being led by judges to being a nation under kings, as Samuel anoints Saul and then David.
+  - source_name: BibleProject
+    source_title: Books of 1 and 2 Samuel
+    source_url: https://bibleproject.com/guides/books-of-samuel/
+    text: >-
+      BibleProject explains that 1 and 2 Samuel were originally one story, written to answer the
+      moral chaos of Judges. It follows three people, Samuel, Saul and David, and asks what kind of
+      leader Israel needs. A recurring theme is that God lifts up the humble and brings down the
+      proud.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

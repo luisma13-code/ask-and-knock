@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: song-of-solomon
+name: Song of Solomon
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Song of Solomon
+    source_url: https://www.gotquestions.org/Song-of-Solomon.html
+    text: >-
+      The first verse connects the Song to Solomon, and GotQuestions dates it to early in his reign,
+      around 965 BC. The title "Song of Songs" means the greatest of songs. GotQuestions reads it as
+      a poem celebrating love between a husband and wife as God's good design.
+  - source_name: BibleProject
+    source_title: Song of Songs
+    source_url: https://bibleproject.com/guides/book-of-song-of-songs/
+    text: >-
+      BibleProject describes the Song as eight chapters of ancient Israelite love poetry, meant to
+      be enjoyed as a whole rather than dissected. It celebrates romantic and sexual love as a gift
+      from God. Many readers have also seen in it a picture of God's love for his people.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

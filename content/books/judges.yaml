@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: judges
+name: Judges
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Judges
+    source_url: https://www.gotquestions.org/Book-of-Judges.html
+    text: >-
+      Judges doesn't name its author. Tradition credits Samuel, and GotQuestions dates it to about
+      1045–1000 BC. Chapters 1–16 tell of a series of deliverers, from the first battles to Samson.
+      Chapters 17–21 are an appendix showing how deeply the nation had fallen apart.
+  - source_name: BibleProject
+    source_title: Book of Judges
+    source_url: https://bibleproject.com/guides/book-of-judges/
+    text: >-
+      BibleProject warns that Judges is disturbing and violent on purpose. After Joshua dies, Israel
+      falls into a repeated cycle of turning from God, being oppressed, crying out and being
+      rescued. The "judges" were tribal military leaders, and they get worse as the book goes on,
+      showing Israel's need for a faithful king.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

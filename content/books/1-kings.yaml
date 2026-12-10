@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: 1-kings
+name: 1 Kings
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of 1 Kings
+    source_url: https://www.gotquestions.org/Book-of-1-Kings.html
+    text: >-
+      1 Kings doesn't name its author. Tradition credits the prophet Jeremiah, and GotQuestions
+      dates it to about 560–540 BC, during the exile. It continues the story from Samuel: Solomon's
+      rise and the building of the temple, then the split of the nation into two kingdoms, Israel in
+      the north and Judah in the south.
+  - source_name: BibleProject
+    source_title: Books of 1 and 2 Kings
+    source_url: https://bibleproject.com/guides/books-of-kings/
+    text: >-
+      BibleProject notes that 1 and 2 Kings were originally one book. God had promised that a king
+      from David's line would bring his kingdom to the nations, but the kings who follow David fail
+      that calling and run the nation into the ground. Prophets like Elijah confront them along the
+      way.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

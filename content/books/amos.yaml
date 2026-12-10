@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Book
+slug: amos
+name: Amos
+testament: old
+study_notes:
+  - source_name: GotQuestions.org
+    source_title: Summary of the Book of Amos
+    source_url: https://www.gotquestions.org/Book-of-Amos.html
+    text: >-
+      The book names Amos as its author (Amos 1:1), a shepherd and fruit grower from Tekoa in Judah
+      with no priestly training. GotQuestions dates it to about 760–753 BC. Amos was sent north to
+      Israel to warn of judgment and exile for its sins.
+  - source_name: BibleProject
+    source_title: Book of Amos
+    source_url: https://bibleproject.com/guides/book-of-amos/
+    text: >-
+      BibleProject explains that Israel was prosperous under Jeroboam II, but the wealthy were
+      oppressing the poor while keeping up religious rituals. Amos announces that God hates worship
+      without justice and calls for justice to "roll on like a river" (Amos 5:24). The book ends
+      with a promise to restore David's fallen house.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

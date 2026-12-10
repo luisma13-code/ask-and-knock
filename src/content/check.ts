@@ -6,6 +6,7 @@
  * Errors fail the check. Warnings flag content that later v1 phases will fill
  * in (sources, verses); `--strict` turns them into errors before launch.
  */
+import { BIBLE_BOOKS, getBook } from "./bible-books";
 import type { BookFile, PassageFile, QuestionFile } from "./schema";
 
 export type ContentSet = {
@@ -72,7 +73,22 @@ export function checkContent({ questions, passages, books }: ContentSet): CheckR
     checkNotes(at, p.study_notes, errors);
   }
 
-  for (const b of books) checkNotes(`books/${b.slug}`, b.study_notes, errors);
+  for (const b of books) {
+    const at = `books/${b.slug}`;
+    const known = getBook(b.slug);
+    if (!known) errors.push(`${at}: isn't one of the 66 Bible books.`);
+    else if (known.name !== b.name || known.testament !== b.testament) {
+      errors.push(`${at}: name and testament should be "${known.name}" and "${known.testament}".`);
+    }
+    checkNotes(at, b.study_notes, errors);
+  }
+  const bookSlugs = new Set(books.map((b) => b.slug));
+  const missingBooks = BIBLE_BOOKS.filter((b) => !bookSlugs.has(b.slug)).map((b) => b.name);
+  if (missingBooks.length)
+    warnings.push(`books: no study notes yet for ${missingBooks.join(", ")}.`);
+  for (const p of passages) {
+    if (!getBook(p.book)) errors.push(`passages/${p.slug}: unknown book "${p.book}".`);
+  }
 
   return { errors, warnings };
 }
