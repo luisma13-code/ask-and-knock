@@ -6,6 +6,7 @@
  * Errors fail the check. Warnings flag content that later v1 phases will fill
  * in (sources, verses); `--strict` turns them into errors before launch.
  */
+import { parseReference } from "@/lib/bible-reference";
 import { BIBLE_BOOKS, getBook } from "./bible-books";
 import type { BookFile, PassageFile, QuestionFile } from "./schema";
 
@@ -17,13 +18,23 @@ export type ContentSet = {
 
 export type CheckResult = { errors: string[]; warnings: string[] };
 
+/** Returns the exact BSB text of verses from–to in one chapter, or null if out of range. */
+export type BibleText = (book: string, chapter: number, from: number, to?: number) => string | null;
+
 const wordCount = (text: string) => text.trim().split(/\s+/).length;
 
-export function checkContent({ questions, passages, books }: ContentSet): CheckResult {
+/**
+ * `bible` is optional so the rules can be unit tested without the Bible data;
+ * `npm run content:check` always passes it, so verse text is always checked there.
+ */
+export function checkContent(
+  { questions, passages, books }: ContentSet,
+  bible?: BibleText,
+): CheckResult {
   const errors: string[] = [];
   const warnings: string[] = [];
   const questionTitles = new Map(questions.map((q) => [q.slug, q.question]));
-  const passageSlugs = new Set(passages.map((p) => p.slug));
+  const passagesBySlug = new Map(passages.map((p) => [p.slug, p]));
 
   for (const q of questions) {
     const at = `questions/${q.slug}`;
@@ -45,8 +56,32 @@ export function checkContent({ questions, passages, books }: ContentSet): CheckR
     }
 
     for (const v of q.verses) {
-      if (!passageSlugs.has(v.context_page_slug)) {
+      const ref = parseReference(v.reference);
+      if (!ref || ref.verse === null) {
+        errors.push(`${at}: can't read the reference "${v.reference}" (use e.g. John 3:16-17).`);
+        continue;
+      }
+      const from = ref.verse;
+      const to = ref.verseEnd ?? from;
+      if (bible) {
+        const expected = bible(ref.book.slug, ref.chapter, from, to);
+        if (expected === null) errors.push(`${at}: ${v.reference} doesn't exist in the BSB.`);
+        else if (expected !== v.text.trim()) {
+          errors.push(
+            `${at}: ${v.reference} text doesn't match the BSB. It should be:\n    ${expected}`,
+          );
+        }
+      }
+      const passage = passagesBySlug.get(v.context_page_slug);
+      if (!passage) {
         errors.push(`${at}: ${v.reference} links to missing passage "${v.context_page_slug}".`);
+      } else if (
+        passage.book !== ref.book.slug ||
+        passage.chapter !== ref.chapter ||
+        from < passage.verse_start ||
+        to > passage.verse_end
+      ) {
+        errors.push(`${at}: ${v.reference} isn't inside passage "${passage.slug}".`);
       }
     }
 
@@ -69,6 +104,17 @@ export function checkContent({ questions, passages, books }: ContentSet): CheckR
     }
     for (const f of p.focus_verses) {
       if (f < p.verse_start || f > p.verse_end) errors.push(`${at}: focus verse ${f} is outside.`);
+    }
+    if (bible) {
+      for (const v of p.passage_verses) {
+        const expected = bible(p.book, p.chapter, v.number);
+        if (expected === null) errors.push(`${at}: verse ${v.number} doesn't exist in the BSB.`);
+        else if (expected !== v.text.trim()) {
+          errors.push(
+            `${at}: verse ${v.number} doesn't match the BSB. It should be:\n    ${expected}`,
+          );
+        }
+      }
     }
     checkNotes(at, p.study_notes, errors);
   }

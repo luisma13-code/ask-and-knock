@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-timothy-3-14-17
+reference: 2 Timothy 3:14–17
+book: 2-timothy
+chapter: 3
+verse_start: 14
+verse_end: 17
+focus_verses:
+  - 16
+  - 17
+translation: BSB
+passage_verses:
+  - number: 14
+    text: >-
+      But as for you, continue in the things you have learned and firmly believed, since you know
+      from whom you have learned them.
+  - number: 15
+    text: >-
+      From infancy you have known the Holy Scriptures, which are able to make you wise for salvation
+      through faith in Christ Jesus.
+  - number: 16
+    text: >-
+      All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness,
+  - number: 17
+    text: so that the man of God may be complete, fully equipped for every good work.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Timothy 3
+    source_url: https://biblehub.com/commentaries/barnes/2_timothy/3.htm
+    text: >-
+      Barnes explains that "God-breathed" translates one Greek word, theopneustos, found nowhere
+      else in the New Testament. In context, "all Scripture" refers first to the Old Testament,
+      which Timothy had known since childhood. Paul is affirming that all of it came from God.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Timothy 3
+    source_url: https://biblehub.com/commentaries/mhc/2_timothy/3.htm
+    text: >-
+      Henry stresses that the prophets and apostles didn't speak on their own authority but passed
+      on what they received from God (compare 2 Peter 1:21). Scripture is useful for every part of
+      the Christian life, teaching, correcting and training, and its main subject is Jesus.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

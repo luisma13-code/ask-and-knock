@@ -1,4 +1,4 @@
-import { ChevronRight, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpenText, ChevronRight, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -86,11 +86,63 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
               )}
             </div>
             <p className="text-lg leading-relaxed">{q.shortAnswer}</p>
+            {q.sources.length > 0 && (
+              <div className="mt-5 border-t pt-4">
+                <p className="text-muted-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
+                  Drawn from
+                </p>
+                <ul className="space-y-1 text-sm">
+                  {q.sources.map((s) => (
+                    <li key={s.url}>
+                      <a
+                        href={s.url}
+                        rel="noopener"
+                        className="text-highlight-foreground inline-flex items-start gap-1 font-medium hover:underline"
+                      >
+                        <span>
+                          {s.name}: {s.title}
+                        </span>
+                        <ArrowUpRight className="mt-0.5 size-3.5 shrink-0" aria-hidden />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </div>
       </header>
 
       <div className="mx-auto max-w-3xl space-y-14 px-4 pt-12 sm:px-6">
+        {q.verses.length > 0 && (
+          <section aria-labelledby="verses" className="space-y-4">
+            <h2 id="verses" className="inline-flex items-center gap-2 text-2xl font-semibold">
+              <BookOpenText className="text-highlight size-5" aria-hidden />
+              What the Bible says
+            </h2>
+            <ul className="space-y-3">
+              {q.verses.map((v) => (
+                <li key={v.reference} className="bg-card rounded-2xl border p-5 shadow-sm">
+                  <blockquote className="font-heading text-lg leading-relaxed">{v.text}</blockquote>
+                  <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-sm">
+                    <p className="font-medium">
+                      {v.reference}{" "}
+                      <span className="text-muted-foreground font-normal">({v.translation})</span>
+                    </p>
+                    <Link
+                      href={`/passages/${v.contextPageSlug}`}
+                      className="text-primary inline-flex items-center gap-1 font-medium hover:underline"
+                    >
+                      Read in context
+                      <ArrowRight className="size-4" aria-hidden />
+                    </Link>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {startHere && (
           <section aria-labelledby="start-here" className="space-y-4">
             <h2 id="start-here" className="inline-flex items-center gap-2 text-2xl font-semibold">

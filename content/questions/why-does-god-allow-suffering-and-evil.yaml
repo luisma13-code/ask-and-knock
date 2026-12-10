@@ -16,7 +16,24 @@ answer_summary: >-
   all, Christianity doesn't explain suffering from a distance. It says God entered it in Jesus,
   suffered alongside us, and promises a day when every wrong is put right.
 sources: []
-verses: []
+verses:
+  - reference: Romans 8:18
+    translation: BSB
+    text:
+      I consider that our present sufferings are not comparable to the glory that will be revealed
+      in us.
+    context_page_slug: romans-8-18-25
+  - reference: John 16:33
+    translation: BSB
+    text: I have told you these things so that in Me you may have peace. In the world you will have
+      tribulation. But take courage; I have overcome the world!”
+    context_page_slug: john-16-25-33
+  - reference: Revelation 21:4
+    translation: BSB
+    text:
+      ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
+      crying or pain, for the former things have passed away.”
+    context_page_slug: revelation-21-1-5
 resources:
   - slug: got-questions-why-does-god-allow-evil
     title: Why does God allow evil?

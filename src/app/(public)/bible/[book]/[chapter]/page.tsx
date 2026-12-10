@@ -14,7 +14,7 @@ export function generateStaticParams() {
 async function load(params: PageProps<"/bible/[book]/[chapter]">["params"]) {
   const { book, chapter } = await params;
   const n = Number(chapter);
-  return Number.isInteger(n) ? getBibleChapter(book, n) : null;
+  return Number.isInteger(n) ? await getBibleChapter(book, n) : null;
 }
 
 export async function generateMetadata({

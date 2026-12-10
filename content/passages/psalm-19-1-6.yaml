@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-19-1-6
+reference: Psalm 19:1–6
+book: psalms
+chapter: 19
+verse_start: 1
+verse_end: 6
+focus_verses:
+  - 1
+translation: BSB
+passage_verses:
+  - number: 1
+    text: >-
+      For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
+      proclaim the work of His hands.
+  - number: 2
+    text: Day after day they pour forth speech; night after night they reveal knowledge.
+  - number: 3
+    text: Without speech or language, without a sound to be heard,
+  - number: 4
+    text: >-
+      their voice has gone out into all the earth, their words to the ends of the world. In the
+      heavens He has pitched a tent for the sun.
+  - number: 5
+    text: >-
+      Like a bridegroom emerging from his chamber, like a champion rejoicing to run his course,
+  - number: 6
+    text: >-
+      it rises at one end of the heavens and runs its circuit to the other; nothing is deprived of
+      its warmth.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 19
+    source_url: https://biblehub.com/commentaries/barnes/psalms/19.htm
+    text: >-
+      Barnes says the "heavens" here are the visible skies: the region of the sun, moon and stars.
+      They "declare" God's glory in the sense of announcing it openly to anyone who looks. Creation
+      is a message about its maker that reaches every nation without words.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Psalm 19
+    source_url: https://biblehub.com/commentaries/mhc/psalms/19.htm
+    text: >-
+      Henry reads verses 1–6 as creation preaching about God's wisdom, power and goodness. The
+      heavens present themselves as the work of God's hands and so point to an eternal, wise
+      Creator. He also sees the sun's daily course as a picture of Christ, the light of the world.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

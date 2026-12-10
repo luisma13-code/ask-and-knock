@@ -17,7 +17,20 @@ answer_summary: >-
   debated. Whether it is God's word is a further question of faith. Still, it rests on a text that
   has been handed down with real care.
 sources: []
-verses: []
+verses:
+  - reference: 2 Timothy 3:16–17
+    translation: BSB
+    text:
+      All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+  - reference: 2 Peter 1:16
+    translation: BSB
+    text:
+      For we did not follow cleverly devised fables when we made known to you the power and coming
+      of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
+    context_page_slug: 2-peter-1-16-21
 resources:
   - slug: got-questions-is-the-bible-reliable
     title: Is the Bible reliable?

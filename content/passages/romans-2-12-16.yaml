@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-2-12-16
+reference: Romans 2:12–16
+book: romans
+chapter: 2
+verse_start: 12
+verse_end: 16
+focus_verses:
+  - 14
+  - 15
+translation: BSB
+passage_verses:
+  - number: 12
+    text: >-
+      All who sin apart from the law will also perish apart from the law, and all who sin under the
+      law will be judged by the law.
+  - number: 13
+    text: >-
+      For it is not the hearers of the law who are righteous before God, but it is the doers of the
+      law who will be declared righteous.
+  - number: 14
+    text: >-
+      Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a
+      law to themselves, even though they do not have the law.
+  - number: 15
+    text: >-
+      So they show that the work of the law is written on their hearts, their consciences also
+      bearing witness, and their thoughts either accusing or defending them
+  - number: 16
+    text: >-
+      on the day when God will judge men’s secrets through Christ Jesus, as proclaimed by my gospel.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 2
+    source_url: https://biblehub.com/commentaries/barnes/romans/2.htm
+    text: >-
+      Barnes explains that Paul isn't claiming any non-Jews kept God's law perfectly. His point is
+      that people without the written law still know enough of God's will, through conscience and an
+      inner sense of right and wrong, that they have no excuse for sin. That moral knowledge is
+      "written on their hearts."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 2
+    source_url: https://biblehub.com/commentaries/mhc/romans/2.htm
+    text: >-
+      Henry stresses that God judges everyone, Jew or not, by their true character and the light
+      they had. Even in sin, people's own thoughts and consciences bear witness against them. That
+      shared moral sense is why every person needs genuine repentance and God's mercy.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en
