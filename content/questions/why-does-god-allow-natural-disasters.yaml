@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-does-god-allow-natural-disasters
+question: Why does God allow natural disasters?
+category: suffering-and-evil
+answer_summary: >-
+  Most natural disasters come from the same processes that make Earth livable. Earthquakes come from
+  moving tectonic plates, and storms come from weather systems; hurricanes also bring rain inland
+  and move heat away from the equator. A world with stable, predictable laws of nature is good for
+  us, even though those laws can also cause harm. Human choices often add to the damage, such as
+  building in high-risk places. The Bible also says all creation was damaged by human sin and is
+  waiting to be set free. Jesus warned against assuming that people killed in a disaster were worse
+  sinners than anyone else. Christians don't claim to know why God allows each disaster, but they
+  trust that God can bring good even out of tragedy.
+sources:
+  - name: Got Questions Ministries
+    title: >-
+      Why does God allow natural disasters, i.e. earthquakes, hurricanes, and tsunamis?
+    url: https://www.gotquestions.org/natural-disasters.html
+  - name: Reasons to Believe (Fazale Rana)
+    title: Why Would a Good God Allow Destructive Hurricanes?
+    url: >-
+      https://reasons.org/god/is-god-good/why-would-a-good-god-allow-destructive-hurricanes
+verses:
+  - reference: Romans 8:20–21
+    translation: BSB
+    text: >-
+      For the creation was subjected to futility, not by its own will, but because of the One who
+      subjected it, in hope that the creation itself will be set free from its bondage to decay and
+      brought into the glorious freedom of the children of God.
+    context_page_slug: romans-8-18-25
+  - reference: Luke 13:4–5
+    translation: BSB
+    text: >-
+      Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think
+      that they were more sinful than all the others living in Jerusalem? No, I tell you. But unless
+      you repent, you too will all perish.”
+    context_page_slug: luke-13-1-5
+resources:
+  - slug: got-questions-natural-disasters
+    title: Why does God allow natural disasters?
+    url: https://www.gotquestions.org/natural-disasters.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short answer: most disasters come from natural laws God set up, not every disaster is a
+      punishment, creation is affected by sin, and God can bring good out of tragedy.
+  - slug: turek-why-god-allows-natural-disasters
+    title: Why does God allow natural disasters?
+    url: https://www.youtube.com/watch?v=y0-s_jYZ-O0
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 6
+    summary: >-
+      Turek admits he can't see the good in a disaster himself, then asks whether God can, using the
+      idea of a ripple effect that only God can see.
+  - slug: turek-podcast-natural-disasters
+    title: Why does God allow natural disasters? (podcast)
+    url: https://www.youtube.com/watch?v=UvtZDD0BQa8
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 48
+    summary: >-
+      A longer podcast episode recorded after Hurricanes Harvey and Irma, walking through reasons
+      God may allow natural disasters.
+  - slug: rtb-destructive-hurricanes
+    title: Why Would a Good God Allow Destructive Hurricanes?
+    url: >-
+      https://reasons.org/god/is-god-good/why-would-a-good-god-allow-destructive-hurricanes
+    type: article
+    role: go_deeper
+    creator: Fazale Rana
+    organization: Reasons to Believe
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A scientist explains the good things hurricanes do for the planet and how human choices often
+      turn natural events into human disasters, starting from the gospel as the ultimate answer.
+related:
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

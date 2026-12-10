@@ -18,3 +18,13 @@ test("the chapter reader links to curated passages", async ({ page }) => {
   await page.getByRole("link", { name: "John 8:48–59 with study notes" }).click();
   await expect(page).toHaveURL(/\/passages\/john-8-48-59$/);
 });
+
+test("a question links to its related questions", async ({ page }) => {
+  await page.goto("/questions/why-does-god-allow-suffering-and-evil");
+  await expect(page.getByRole("heading", { name: "Related questions" })).toBeVisible();
+  await page.getByRole("link", { name: "Where is God when I'm suffering?" }).click();
+  await expect(page).toHaveURL(/\/questions\/where-is-god-when-i-am-suffering$/);
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Where is God when I'm suffering?" }),
+  ).toBeVisible();
+});
