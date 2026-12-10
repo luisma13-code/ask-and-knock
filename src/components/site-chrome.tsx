@@ -26,12 +26,20 @@ export function SiteHeader() {
         className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
       >
         <Logo />
-        <Link
-          href="/#questions"
-          className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-4 py-2 text-sm font-medium transition-colors"
-        >
-          Browse questions
-        </Link>
+        <div className="flex items-center gap-1">
+          <Link
+            href="/#questions"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-4"
+          >
+            Questions
+          </Link>
+          <Link
+            href="/bible"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-4"
+          >
+            Read the Bible
+          </Link>
+        </div>
       </nav>
     </header>
   );
