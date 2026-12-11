@@ -71,7 +71,7 @@ build these in v1.
 ## Commands
 
 ```text
-npm run dev | npm run test | npm run e2e | npm run content:check | npm run content:schema | npm run lint | npm run typecheck
+npm run dev | npm run test | npm run e2e | npm run content:check | npm run content:links | npm run content:schema | npm run lint | npm run typecheck
 ```
 
 <!-- BEGIN:nextjs-agent-rules -->
