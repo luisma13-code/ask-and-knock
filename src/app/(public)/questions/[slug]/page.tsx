@@ -63,7 +63,7 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
               <ChevronRight className="size-4" aria-hidden />
               <li>
                 <Link
-                  href="/#questions"
+                  href={`/questions#${q.categorySlug ?? ""}`}
                   className="hover:text-foreground inline-flex items-center gap-1.5"
                 >
                   <CategoryIcon slug={q.categorySlug} className="size-4" />
@@ -199,7 +199,7 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
             original teachers, and talk it over with people at a local church.
           </p>
           <Link
-            href="/#questions"
+            href="/questions"
             className="bg-primary-foreground text-primary mt-5 inline-flex rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
           >
             Browse more questions
