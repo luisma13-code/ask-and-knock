@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: isnt-it-arrogant-to-say-jesus-is-the-only-way
+question: Isn't it arrogant to say Jesus is the only way?
+category: other-religions
+answer_summary: >-
+  It can sound arrogant, and Christians can certainly say it arrogantly. But believing something is
+  true isn't arrogant in itself. Everyone thinks their own view is right, including the person who
+  says all religions are equal. The question is whether the claim is true. Christians didn't invent
+  it. Jesus said, "I am the way and the truth and the life." Michael Kruger notes that Christians
+  are passing on his claim, not boasting about their own. The Christian message is also humbling:
+  nobody earns salvation, and it is a gift received by faith, so no one can boast. Jonathan Noyes
+  compares it to a doctor's diagnosis. A hard diagnosis isn't mean if it's true and points to the
+  cure. Christians should share it with gentleness and respect.
+sources:
+  - name: Stand to Reason (Jonathan Noyes)
+    title: Four Common (and Unhelpful) Responses to the Exclusivity of Christ
+    url: >-
+      https://www.str.org/w/four-common-and-unhelpful-responses-to-the-exclusivity-of-christ
+  - name: Crossway (Michael J. Kruger)
+    title: Help! My Beliefs Are Viewed as Intolerant
+    url: https://www.crossway.org/articles/help-my-beliefs-are-viewed-as-intolerant/
+verses:
+  - reference: John 14:6
+    translation: BSB
+    text: >-
+      Jesus answered, “I am the way and the truth and the life. No one comes to the Father except
+      through Me.
+    context_page_slug: john-14-1-11
+  - reference: Ephesians 2:8–9
+    translation: BSB
+    text: >-
+      For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God, not by works, so that no one can boast.
+    context_page_slug: ephesians-2-4-10
+  - reference: 1 Peter 3:15
+    translation: BSB
+    text: >-
+      But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone
+      who asks you the reason for the hope that is in you. But respond with gentleness and respect,
+    context_page_slug: 1-peter-3-13-17
+resources:
+  - slug: str-four-responses-exclusivity
+    title: Four Common (and Unhelpful) Responses to the Exclusivity of Christ
+    url: >-
+      https://www.str.org/w/four-common-and-unhelpful-responses-to-the-exclusivity-of-christ
+    type: article
+    role: start_here
+    creator: Jonathan Noyes
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Shows why calling the claim arrogant or narrow-minded doesn't answer whether it's true.
+  - slug: crossway-beliefs-viewed-as-intolerant
+    title: Help! My Beliefs Are Viewed as Intolerant
+    url: https://www.crossway.org/articles/help-my-beliefs-are-viewed-as-intolerant/
+    type: article
+    role: go_deeper
+    creator: Michael J. Kruger
+    organization: Crossway
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Kruger explains that exclusivity comes from Jesus himself and asks: is there another savior
+      from sin?
+  - slug: knechtle-is-jesus-the-only-way
+    title: Is Jesus the Only Way?
+    url: https://www.youtube.com/watch?v=ZkvsKPdXRaA
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 28
+    summary: >-
+      Cliffe talks with college students about whether Jesus can really be the only way to God.
+  - slug: turek-muslim-all-religions-true
+    title: Friendly Muslim Asks Frank if All Religions Are True
+    url: https://www.youtube.com/watch?v=FwtyG4KP_VM
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 7
+    summary: >-
+      A friendly conversation on truth across religions and why Christians point to Jesus.
+  - slug: ligonier-arrogant-jesus-only-way
+    title: Is It Arrogant to Say Jesus Is the Only Way?
+    url: >-
+      https://learn.ligonier.org/podcasts/ultimately-with-rc-sproul/is-it-arrogant-to-say-jesus-is-the-only-way
+    type: podcast
+    role: go_deeper
+    creator: R. C. Sproul
+    organization: Ligonier Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Sproul recalls being asked this question in front of a college class and explains why
+      Christians should still affirm what Jesus said.
+related:
+  - slug: do-all-religions-lead-to-the-same-god
+    title: Do all religions lead to the same God?
+  - slug: what-about-people-who-never-hear-about-jesus
+    title: What about people who never hear about Jesus?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
