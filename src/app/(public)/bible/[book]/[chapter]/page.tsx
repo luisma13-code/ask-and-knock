@@ -2,6 +2,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ReaderSkeleton } from "@/components/reader-skeleton";
 import { BibleLookup } from "@/components/bible-lookup";
 import { StudyNotes } from "@/components/study-notes";
 import { getBibleChapter, listBibleChapterParams } from "@/server/services/bible";
@@ -24,7 +26,17 @@ export async function generateMetadata({
   return ch ? { title: `${ch.book.name} ${ch.chapter}` } : {};
 }
 
-export default async function ChapterPage({ params }: PageProps<"/bible/[book]/[chapter]">) {
+// Params are awaited inside Suspense so the static shell can prerender and
+// client navigations stay instant (Cache Components + Partial Prefetching).
+export default function ChapterPage({ params }: PageProps<"/bible/[book]/[chapter]">) {
+  return (
+    <Suspense fallback={<ReaderSkeleton />}>
+      <ChapterContent params={params} />
+    </Suspense>
+  );
+}
+
+async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter]">, "params">) {
   const ch = await load(params);
   if (!ch) notFound();
   const title = `${ch.book.name} ${ch.chapter}`;

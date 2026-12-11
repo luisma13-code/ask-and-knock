@@ -2,6 +2,8 @@ import { ArrowRight, BookOpenText, ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ReaderSkeleton } from "@/components/reader-skeleton";
 import { StudyNotes } from "@/components/study-notes";
 import { cn } from "@/lib/utils";
 import { getPublishedPassageBySlug, listPublishedPassageSlugs } from "@/server/services/passages";
@@ -18,7 +20,17 @@ export async function generateMetadata({
   return p ? { title: `${p.reference} in context` } : {};
 }
 
-export default async function PassagePage({ params }: PageProps<"/passages/[slug]">) {
+// Params are awaited inside Suspense so the static shell can prerender and
+// client navigations stay instant (Cache Components + Partial Prefetching).
+export default function PassagePage({ params }: PageProps<"/passages/[slug]">) {
+  return (
+    <Suspense fallback={<ReaderSkeleton />}>
+      <PassageContent params={params} />
+    </Suspense>
+  );
+}
+
+async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "params">) {
   const p = await getPublishedPassageBySlug((await params).slug);
   if (!p) notFound();
   const firstFocus = p.focusVerses[0] ?? p.verses[0]?.number;
