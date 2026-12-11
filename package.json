@@ -21,7 +21,8 @@
     "db:reset": "supabase db reset --local && npm run db:migrate && npm run db:seed",
     "content:check": "tsx scripts/content-check.ts",
     "content:schema": "tsx scripts/content-schema.ts",
-    "bible:import": "tsx scripts/import-bsb.ts"
+    "bible:import": "tsx scripts/import-bsb.ts",
+    "content:links": "tsx scripts/content-links.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
