@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: was-jesus-copied-from-pagan-myths
+question: Was Jesus copied from pagan myths?
+category: jesus-and-the-resurrection
+answer_summary: >-
+  Online videos claim gods like Horus or Mithras were born of virgins on December 25, had twelve
+  disciples, and died and rose again. When scholars check the ancient sources, most of these
+  parallels disappear. Horus's mother wasn't a virgin, and he wasn't crucified. Mithras was said to
+  be born from a rock. The pagan gods who die and return usually follow the yearly cycle of the
+  seasons, nothing like a single death and resurrection in recent history. Even when a real
+  similarity exists, coming first doesn't prove one story caused the other. The Gospels also read
+  differently: they name real rulers, towns and dates, and were written within living memory of the
+  events. Even skeptical New Testament scholars rarely defend the copycat theory.
+sources:
+  - name: Got Questions Ministries
+    title: >-
+      Is Jesus a myth? Is Jesus just a copy of the pagan gods of other ancient religions?
+    url: https://www.gotquestions.org/Jesus-myth.html
+  - name: The Gospel Coalition (Timothy Paul Jones)
+    title: Do the Gospels Borrow from Pagan Myths?
+    url: https://www.thegospelcoalition.org/article/gospels-borrow-pagan-myths/
+verses:
+  - reference: 2 Peter 1:16
+    translation: BSB
+    text: >-
+      For we did not follow cleverly devised fables when we made known to you the power and coming
+      of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
+    context_page_slug: 2-peter-1-16-21
+  - reference: Luke 1:1–4
+    translation: BSB
+    text: >-
+      Many have undertaken to compose an account of the things that have been fulfilled among us,
+      just as they were handed down to us by the initial eyewitnesses and servants of the word.
+      Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+resources:
+  - slug: tgc-gospels-borrow-pagan-myths
+    title: Do the Gospels Borrow from Pagan Myths?
+    url: https://www.thegospelcoalition.org/article/gospels-borrow-pagan-myths/
+    type: article
+    role: start_here
+    creator: Timothy Paul Jones
+    organization: The Gospel Coalition
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Compares the claimed parallels, like Mithras's birth, with the Gospels and shows why they
+      don't line up.
+  - slug: turek-jesus-copied-from-myths
+    title: Was the Jesus story copied from ancient myths?
+    url: https://www.youtube.com/watch?v=YLS_kxkG5eY
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 5
+    summary: Turek checks the common internet claims about dying and rising gods.
+  - slug: got-questions-jesus-myth
+    title: Is Jesus a myth? Is Jesus just a copy of the pagan gods?
+    url: https://www.gotquestions.org/Jesus-myth.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Goes through the Horus claims point by point and names the logical mistakes behind the copycat
+      theory.
+  - slug: str-jesus-recycled-redeemer
+    title: Jesus, Recycled Redeemer?
+    url: https://www.str.org/w/jesus-recycled-redeemer-
+    type: article
+    role: objection
+    creator: null
+    organization: Stand to Reason
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Responds to the claim that the resurrection story was borrowed from ancient dying-and-rising
+      god myths.
+related:
+  - slug: did-jesus-really-exist
+    title: Did Jesus really exist?
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
