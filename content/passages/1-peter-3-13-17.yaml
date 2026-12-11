@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-peter-3-13-17
+reference: 1 Peter 3:13–17
+book: 1-peter
+chapter: 3
+verse_start: 13
+verse_end: 17
+focus_verses:
+  - 15
+translation: BSB
+passage_verses:
+  - number: 13
+    text: Who can harm you if you are zealous for what is good?
+  - number: 14
+    text: >-
+      But even if you should suffer for what is right, you are blessed. “Do not fear what they fear;
+      do not be shaken.”
+  - number: 15
+    text: >-
+      But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone
+      who asks you the reason for the hope that is in you. But respond with gentleness and respect,
+  - number: 16
+    text: >-
+      keeping a clear conscience, so that those who slander you may be put to shame by your good
+      behavior in Christ.
+  - number: 17
+    text: >-
+      For it is better, if it is God’s will, to suffer for doing good than for doing evil.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Peter 3
+    source_url: https://biblehub.com/commentaries/barnes/1_peter/3.htm
+    text: >-
+      Barnes says being "prepared" means two things: having good, substantial reasons for our hope
+      that can be stated, and being willing to share them. No one should hold beliefs they can't
+      give a reason for. The Greek word for "defense" is apologia, which meant a reasoned defense,
+      not an apology for doing wrong.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Peter 3
+    source_url: https://biblehub.com/commentaries/mhc/1_peter/3.htm
+    text: >-
+      Henry notes that Peter writes to Christians facing hostility. We honor Christ as Lord before
+      others when our lives invite them to honor God too. Believers should be able to explain the
+      reasons for their hope, and do it with gentleness and reverence, keeping a clear conscience.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

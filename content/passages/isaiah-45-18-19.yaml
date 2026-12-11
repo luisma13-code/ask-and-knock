@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-45-18-19
+reference: Isaiah 45:18–19
+book: isaiah
+chapter: 45
+verse_start: 18
+verse_end: 19
+focus_verses:
+  - 18
+translation: BSB
+passage_verses:
+  - number: 18
+    text: >-
+      For thus says the LORD, who created the heavens—He is God; He formed the earth and fashioned
+      it; He established it; He did not create it to be empty, but formed it to be inhabited: “I am
+      the LORD, and there is no other.
+  - number: 19
+    text: >-
+      I have not spoken in secret, from a place in a land of darkness. I did not say to the
+      descendants of Jacob, ‘Seek Me in a wasteland.’ I, the LORD, speak the truth; I say what is
+      right.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Isaiah 45
+    source_url: https://biblehub.com/commentaries/barnes/isaiah/45.htm
+    text: >-
+      Barnes reads this verse as a reason to trust God completely: the prophet lists the great
+      things God has done to show that he alone is God. God "established" the earth and did not
+      create it to remain an empty wasteland. He made it on purpose, to be a home for living things.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Isaiah 45
+    source_url: https://biblehub.com/commentaries/jfb/isaiah/45.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary applies the verse first to Judah: the land left empty
+      during the Babylonian exile would be lived in again, because God did not form the earth for
+      nothing. Verse 19 adds that God's word is not like the hidden, riddling pagan oracles. He
+      speaks openly and truthfully.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -2,36 +2,42 @@
 slug: does-god-exist
 question: Does God exist?
 category: gods-existence
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  Christians believe God exists, and they think the evidence makes that belief reasonable, not just
-  a leap in the dark. Three common lines of reasoning: the universe had a beginning and needs a
-  cause; its laws seem finely tuned for life; and right and wrong feel binding in a way that points
-  beyond us. Thoughtful atheists answer each of these, and no argument forces belief. But many
-  people find that, taken together, they make God the best explanation of the world we live in.
-sources: []
+  Christians believe the evidence makes belief in God reasonable, even though it doesn't offer
+  mathematical proof. Very little in life is proven that way. Like a jury, we look for the
+  explanation that best fits the facts. Several clues point in the same direction. The universe
+  began to exist, and whatever begins to exist has a cause, so the universe needs a cause beyond
+  space and time. Its physical constants fall in a narrow range that allows life. And nearly
+  everyone senses that some things are truly right or wrong, which points to a moral standard beyond
+  us. Thoughtful atheists answer each argument, and no argument forces belief; a person's openness
+  matters too. But taken together, many find that God is the best explanation of the world we live
+  in.
+sources:
+  - name: Got Questions Ministries
+    title: Does God exist?
+    url: https://www.gotquestions.org/does-God-exist.html
+  - name: Reasonable Faith (William Lane Craig)
+    title: The Kalam Cosmological Argument
+    url: >-
+      https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-kalam-cosmological-argument
 verses:
   - reference: Romans 1:20
     translation: BSB
-    text:
+    text: >-
       For since the creation of the world God’s invisible qualities, His eternal power and divine
       nature, have been clearly seen, being understood from His workmanship, so that men are without
       excuse.
     context_page_slug: romans-1-18-23
   - reference: Psalm 19:1
     translation: BSB
-    text: For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
+    text: >-
+      For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
       proclaim the work of His hands.
     context_page_slug: psalm-19-1-6
   - reference: Acts 17:26–27
     translation: BSB
-    text: From one man He made every nation of men, that they should inhabit the whole earth; and He
+    text: >-
+      From one man He made every nation of men, that they should inhabit the whole earth; and He
       determined their appointed times and the boundaries of their lands. God intended that they
       would seek Him and perhaps reach out for Him and find Him, though He is not far from each one
       of us.
@@ -157,5 +163,18 @@ resources:
       A full university debate between a Christian apologist and one of the best-known atheist
       writers, so both cases are heard at full strength.
 related:
+  - slug: who-created-god
+    title: If everything needs a cause, who created God?
+  - slug: is-the-universe-fine-tuned-for-life
+    title: Is the universe fine-tuned for life?
   - slug: where-does-morality-come-from
     title: Where does morality come from?
+  - slug: isnt-faith-just-believing-without-evidence
+    title: Isn't faith just believing without evidence?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-11
+locale: en
