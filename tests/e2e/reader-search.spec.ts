@@ -43,3 +43,14 @@ test("the verse lookup suggests books and fills one in", async ({ page }) => {
   await box.press("Enter");
   await expect(page).toHaveURL(/\/bible\/romans\/8#v28$/);
 });
+
+test("the verse lookup walks from book to chapter to verse", async ({ page }) => {
+  await page.goto("/bible");
+  const box = page.getByRole("combobox", { name: "Bible reference" });
+  await box.fill("John 3");
+  await page.getByRole("option", { name: /^John 3\b.*36 verses/ }).click();
+  await expect(box).toHaveValue("John 3:");
+  await box.pressSequentially("16");
+  await page.getByRole("option", { name: "John 3:16" }).click();
+  await expect(page).toHaveURL(/\/bible\/john\/3#v16$/);
+});

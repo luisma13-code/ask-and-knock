@@ -4,16 +4,17 @@ import { BookOpenText } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
 import { BIBLE_BOOKS } from "@/content/bible-books";
-import { parseReference, referenceHref } from "@/lib/bible-reference";
-import { suggestBooks } from "@/lib/suggest";
+import verseCounts from "@/content/verse-counts.json";
+import { findBook, parseReference, referenceHref } from "@/lib/bible-reference";
+import { suggestReference } from "@/lib/suggest";
 import { SuggestionList } from "./suggestion-list";
 import { useCombobox } from "./use-combobox";
 
 /**
- * "Go to a verse" box. While you type a book name it suggests books (same
- * dropdown as the question search); picking one fills in "John " so you can
- * type the chapter. With JavaScript it jumps straight to the chapter;
- * without it, the form submits to /bible/lookup, which redirects.
+ * "Go to a verse" box with step-by-step suggestions (same dropdown as the
+ * question search): a book fills in "John ", a chapter fills in "John 3:",
+ * and a verse opens it. Enter at any point goes to what's typed so far.
+ * Without JavaScript, the form submits to /bible/lookup, which redirects.
  */
 export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
   const router = useRouter();
@@ -21,10 +22,29 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [value, setValue] = useState(defaultValue);
   const [error, setError] = useState<string | null>(null);
-  const matches = useMemo(() => suggestBooks(value, BIBLE_BOOKS), [value]);
-  const cb = useCombobox(matches, (b) => {
-    setValue(`${b.name} `);
-    inputRef.current?.focus();
+  const matches = useMemo(
+    () => suggestReference(value, BIBLE_BOOKS, findBook, verseCounts),
+    [value],
+  );
+
+  const go = (text: string) => {
+    const ref = parseReference(text);
+    if (!ref) {
+      setError(`We couldn’t find “${text}”. Try a reference like John 3:16 or Psalm 23.`);
+      return;
+    }
+    setError(null);
+    const href = referenceHref(ref);
+    const [path, hash = ""] = href.split("#");
+    // Same chapter, new verses: change only the hash so the highlight updates.
+    if (path === pathname) window.location.hash = hash;
+    else router.push(href);
+  };
+
+  const cb = useCombobox(matches, (s) => {
+    setValue(s.value);
+    if (s.kind === "verse") go(s.value);
+    else inputRef.current?.focus();
   });
 
   return (
@@ -33,17 +53,7 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
       role="search"
       onSubmit={(e) => {
         e.preventDefault();
-        const ref = parseReference(value);
-        if (!ref) {
-          setError(`We couldn’t find “${value}”. Try a reference like John 3:16 or Psalm 23.`);
-          return;
-        }
-        setError(null);
-        const href = referenceHref(ref);
-        const [path, hash = ""] = href.split("#");
-        // Same chapter, new verses: change only the hash so the highlight updates.
-        if (path === pathname) window.location.hash = hash;
-        else router.push(href);
+        go(value);
       }}
       className="relative z-30 w-full"
     >
@@ -82,8 +92,13 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
         optionId={cb.optionId}
         onPick={cb.pick}
         onHover={cb.setActive}
-        getKey={(b) => b.slug}
-        render={(b) => <span className="font-medium">{b.name}</span>}
+        getKey={(s) => s.value}
+        render={(s) => (
+          <span className="flex items-baseline justify-between gap-4">
+            <span className="font-medium">{s.label}</span>
+            {s.hint && <span className="text-muted-foreground text-xs">{s.hint}</span>}
+          </span>
+        )}
       />
       {error && (
         <p id="ref-error" role="alert" className="text-destructive mt-2 px-5 text-sm">

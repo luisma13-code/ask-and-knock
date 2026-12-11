@@ -6,3 +6,4 @@ supabase/.temp
 playwright-report
 test-results
 data/bible
+src/content/verse-counts.json

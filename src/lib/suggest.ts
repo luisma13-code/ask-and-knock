@@ -90,3 +90,71 @@ export function suggestBooks(
   }
   return [...starts, ...later].slice(0, limit);
 }
+
+export type ReferenceSuggestion = {
+  kind: "book" | "chapter" | "verse";
+  /** What goes in the box when picked, e.g. "John ", "John 3:", "John 3:16". */
+  value: string;
+  label: string;
+  hint?: string;
+};
+
+/**
+ * Suggestions for the Bible lookup, one step at a time:
+ *   "jo"       → books   (John, Job, …)        picking fills "John "
+ *   "John 1"   → chapters (John 1, John 10…)   picking fills "John 1:"
+ *   "John 3:1" → verses  (John 3:1, 3:10…)     picking opens the verse
+ * `counts` is verses per chapter for each book slug (src/content/verse-counts.json).
+ */
+export function suggestReference(
+  query: string,
+  books: readonly { slug: string; name: string; aliases: readonly string[] }[],
+  findBook: (name: string) => { slug: string; name: string } | null,
+  counts: Record<string, number[]>,
+  limit = 8,
+): ReferenceSuggestion[] {
+  const verseMode = /^(.+?)\s+(\d+)\s*:\s*(\d*)$/.exec(query.trim());
+  if (verseMode) {
+    const [, name, ch, typed] = verseMode;
+    const book = findBook(name);
+    const total = book ? counts[book.slug]?.[Number(ch) - 1] : undefined;
+    if (!book || !total) return [];
+    return numbersStartingWith(typed, total, limit).map((v) => ({
+      kind: "verse",
+      value: `${book.name} ${ch}:${v}`,
+      label: `${book.name} ${ch}:${v}`,
+    }));
+  }
+
+  // "John " or "John 1": the book is complete once a space or digit follows it.
+  const chapterMode = /^(.+?)\s+(\d*)$/.exec(query.replace(/^\s+/, ""));
+  if (chapterMode) {
+    const [, name, typed] = chapterMode;
+    const book = findBook(name);
+    const chapters = book ? counts[book.slug] : undefined;
+    if (book && chapters && (typed || query.endsWith(" "))) {
+      return numbersStartingWith(typed, chapters.length, limit).map((c) => ({
+        kind: "chapter",
+        value: `${book.name} ${c}:`,
+        label: `${book.name} ${c}`,
+        hint: `${chapters[c - 1]} verses`,
+      }));
+    }
+  }
+
+  return suggestBooks(query, books, limit).map((b) => ({
+    kind: "book",
+    value: `${b.name} `,
+    label: b.name,
+    hint: `${counts[b.slug]?.length ?? 0} chapters`,
+  }));
+}
+
+/** 1..max whose digits start with `typed` ("" → 1, 2, 3…; "1" → 1, 10, 11…). */
+function numbersStartingWith(typed: string, max: number, limit: number): number[] {
+  const out: number[] = [];
+  for (let n = 1; n <= max && out.length < limit; n++) {
+    if (String(n).startsWith(typed)) out.push(n);
+  }
+  return out;
+}

@@ -28,8 +28,15 @@ for (const b of BIBLE_BOOKS) {
   }
 }
 
+/** The book for a name, slug or abbreviation ("jn", "1 cor"), or null. */
+export function findBook(name: string): BibleBook | null {
+  return lookup.get(normalize(name)) ?? null;
+}
+
 /** Returns null when the book isn't recognized or the numbers are missing. */
 export function parseReference(input: string): ParsedReference | null {
+  // A trailing ":" (left by picking a chapter suggestion) means the whole chapter.
+  input = input.trim().replace(/:+$/, "");
   const match = normalize(input).match(/^(.+?)\s*(\d+)(?:\s*[:.\s]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?$/);
   if (!match) {
     // A book name on its own goes to chapter 1.
