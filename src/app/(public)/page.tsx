@@ -1,17 +1,13 @@
-import { ArrowRight, Library, ShieldCheck, Users } from "lucide-react";
+import { ArrowRight, Library, Users } from "lucide-react";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
 import { SearchBox } from "@/components/search-box";
 import { groupByCategory } from "@/lib/group-by-category";
+import { REVIEW_NOTICE } from "@/lib/review";
 import { listPublishedQuestions, type QuestionSummary } from "@/server/services/questions";
 
 const PROMISES = [
-  {
-    icon: ShieldCheck,
-    title: "Reviewed by people",
-    text: "Every resource is read and approved by a person before it appears.",
-  },
   {
     icon: Users,
     title: "Credited to its creator",
@@ -36,7 +32,7 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-3xl flex-col items-center px-4 pt-16 pb-14 text-center sm:px-6 sm:pt-24">
           <p className="bg-card/70 text-highlight-foreground mb-5 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium shadow-sm">
             <span className="bg-highlight size-1.5 rounded-full" aria-hidden />
-            Free · Human-reviewed · Linked to the source
+            Free · Linked to the source
           </p>
           <h1 className="text-4xl leading-[1.1] font-semibold sm:text-6xl">
             Honest starting points for{" "}
@@ -63,7 +59,7 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <ul className="grid gap-4 sm:grid-cols-3">
+        <ul className="grid gap-4 sm:grid-cols-2">
           {PROMISES.map(({ icon: Icon, title, text }) => (
             <li key={title} className="bg-card flex gap-4 rounded-2xl border p-5">
               <span className="bg-highlight-soft text-highlight-foreground grid size-10 shrink-0 place-items-center rounded-xl">
@@ -76,6 +72,9 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+        <p className="text-muted-foreground mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed">
+          {REVIEW_NOTICE}
+        </p>
       </section>
 
       <section

@@ -1,5 +1,6 @@
 import "server-only";
 import { getBook } from "@/content/bible-books";
+import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
 
 /** Reads for the "Read in context" pages. */
@@ -30,7 +31,7 @@ export async function getPublishedPassageBySlug(slug: string) {
       sourceUrl: n.source_url,
       text: n.text,
     })),
-    reviewedBy: p.reviewed_by || null,
+    review: toReview(p),
     questions,
   };
 }

@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { NOT_REVIEWED } from "@/lib/review";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "How Apologetics Hub chooses sources, writes answers and reviews them.",
+  description:
+    "How Apologetics Hub chooses sources and writes answers, and where ministerial review stands.",
 };
 
-/** A short, plain page on how answers are sourced and reviewed. Static text only. */
+/** A short, plain page on how answers are sourced, and where review stands. Static text only. */
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
@@ -27,8 +29,10 @@ export default function AboutPage() {
           </p>
           <p>
             The first drafts were written with help from AI, working only from the cited sources.
-            Until a person has checked an answer against its sources, it shows a{" "}
-            <strong>Not yet reviewed</strong> label. The label goes away once a reviewer signs off.
+            Ministerial review is coming soon. Until a minister has reviewed an answer, it shows{" "}
+            <strong>{NOT_REVIEWED}</strong> Once one has, it shows the reviewer&rsquo;s name, their
+            church or ministry, and the date. Until then, please read the linked sources and test
+            everything against Scripture.
           </p>
         </section>
 

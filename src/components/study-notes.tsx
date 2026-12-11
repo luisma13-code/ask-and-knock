@@ -1,4 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
+import { ReviewStatus } from "@/components/review-status";
+import type { Review } from "@/lib/review";
 
 export type StudyNote = {
   sourceName: string;
@@ -11,21 +13,17 @@ export type StudyNote = {
 export function StudyNotes({
   heading,
   notes,
-  reviewedBy,
+  review,
 }: {
   heading: string;
   notes: StudyNote[];
-  reviewedBy: string | null;
+  review: Review | null;
 }) {
   return (
     <section aria-label={heading} className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
         <h2 className="text-xl font-semibold">{heading}</h2>
-        {!reviewedBy && (
-          <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">
-            Not yet reviewed
-          </span>
-        )}
+        <ReviewStatus review={review} />
       </div>
       <ul className="space-y-3">
         {notes.map((n) => (

@@ -67,11 +67,7 @@ async function BookContent({ params }: Pick<PageProps<"/bible/[book]">, "params"
 
       {notes && (
         <div className="mt-12">
-          <StudyNotes
-            heading={`About ${book.name}`}
-            notes={notes.notes}
-            reviewedBy={notes.reviewedBy}
-          />
+          <StudyNotes heading={`About ${book.name}`} notes={notes.notes} review={notes.review} />
         </div>
       )}
     </div>

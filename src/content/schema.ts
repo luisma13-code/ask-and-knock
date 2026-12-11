@@ -33,8 +33,14 @@ const common = {
   author: z.string().min(1).describe("Who wrote or compiled this entry."),
   reviewed_by: z
     .string()
-    .describe('Reviewer\'s name. Empty means the page shows "Not yet reviewed".'),
-  reviewed_at: isoDate.nullable(),
+    .describe(
+      'Reviewing minister\'s name, without a title. Empty means the page shows "Not yet reviewed by a minister."',
+    ),
+  reviewer_title: z.string().optional().describe("Reviewer's title, e.g. Rev. or Dr."),
+  reviewer_organization: z.string().optional().describe("Reviewer's church or ministry."),
+  reviewed_at: isoDate
+    .nullable()
+    .describe("Date of the review, YYYY-MM-DD. null until it is reviewed."),
   created_at: isoDate,
   updated_at: isoDate,
   locale: z.literal("en").describe("Language. Only English in v1."),

@@ -1,5 +1,6 @@
 import "server-only";
 import { BIBLE_BOOKS, getBook } from "@/content/bible-books";
+import { toReview } from "@/lib/review";
 import { allChapters, chapterCount, getChapter } from "@/server/content/bible";
 import { readBooks } from "@/server/content/files";
 import { content } from "@/server/content/source";
@@ -29,7 +30,7 @@ export function getBookNotes(bookSlug: string) {
       sourceUrl: n.source_url,
       text: n.text,
     })),
-    reviewedBy: file.reviewed_by || null,
+    review: toReview(file),
   };
 }
 

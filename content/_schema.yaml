@@ -185,7 +185,14 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
+          reviewed by a minister."
+      reviewer_title:
+        description: Reviewer's title, e.g. Rev. or Dr.
+        type: string
+      reviewer_organization:
+        description: Reviewer's church or ministry.
+        type: string
       reviewed_at:
         anyOf:
           - type: string
@@ -193,6 +200,7 @@ definitions:
             pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
             description: YYYY-MM-DD
           - type: "null"
+        description: Date of the review, YYYY-MM-DD. null until it is reviewed.
       created_at:
         type: string
         format: date
@@ -316,7 +324,14 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
+          reviewed by a minister."
+      reviewer_title:
+        description: Reviewer's title, e.g. Rev. or Dr.
+        type: string
+      reviewer_organization:
+        description: Reviewer's church or ministry.
+        type: string
       reviewed_at:
         anyOf:
           - type: string
@@ -324,6 +339,7 @@ definitions:
             pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
             description: YYYY-MM-DD
           - type: "null"
+        description: Date of the review, YYYY-MM-DD. null until it is reviewed.
       created_at:
         type: string
         format: date
@@ -411,7 +427,14 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewer's name. Empty means the page shows "Not yet reviewed".
+        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
+          reviewed by a minister."
+      reviewer_title:
+        description: Reviewer's title, e.g. Rev. or Dr.
+        type: string
+      reviewer_organization:
+        description: Reviewer's church or ministry.
+        type: string
       reviewed_at:
         anyOf:
           - type: string
@@ -419,6 +442,7 @@ definitions:
             pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
             description: YYYY-MM-DD
           - type: "null"
+        description: Date of the review, YYYY-MM-DD. null until it is reviewed.
       created_at:
         type: string
         format: date

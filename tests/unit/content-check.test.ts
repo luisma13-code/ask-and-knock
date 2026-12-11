@@ -51,6 +51,23 @@ const base: QuestionFile = {
 };
 
 describe("checkContent rules", () => {
+  it("needs a church or ministry and a date with a reviewer's name, and a name with those", () => {
+    const check = (q: Partial<QuestionFile>) =>
+      checkContent({ questions: [{ ...base, ...q }], passages: [], books: [] }).errors;
+
+    expect(check({})).toEqual([]);
+    expect(check({ reviewed_by: "Jane Doe" })).toHaveLength(2);
+    expect(check({ reviewed_at: "2026-12-11" })).toHaveLength(1);
+    expect(
+      check({
+        reviewed_by: "Jane Doe",
+        reviewer_title: "Rev.",
+        reviewer_organization: "Example Church",
+        reviewed_at: "2026-12-11",
+      }),
+    ).toEqual([]);
+  });
+
   it("catches a missing start_here, a broken related link and a missing passage", () => {
     const q: QuestionFile = {
       ...base,

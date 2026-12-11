@@ -1,5 +1,6 @@
 import { BookOpen } from "lucide-react";
 import Link from "next/link";
+import { REVIEW_NOTICE } from "@/lib/review";
 
 export function Logo() {
   return (
@@ -52,9 +53,7 @@ export function SiteFooter() {
         <div className="space-y-3">
           <p className="font-heading text-xl font-semibold">Apologetics Hub</p>
           <p className="max-w-md text-sm leading-relaxed opacity-80">
-            A free library of trusted answers to hard questions about Christianity. Every resource
-            is chosen and checked by a person, credited to its creator, and links back to the
-            original ministry.
+            A free library of short answers to hard questions about Christianity. {REVIEW_NOTICE}
           </p>
         </div>
         <div className="space-y-2 text-sm opacity-80 md:text-right">

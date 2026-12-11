@@ -91,7 +91,7 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
       </Link>
 
       <div className="mt-12">
-        <StudyNotes heading="Study notes" notes={p.notes} reviewedBy={p.reviewedBy} />
+        <StudyNotes heading="Study notes" notes={p.notes} review={p.review} />
       </div>
 
       {p.questions.length > 0 && (

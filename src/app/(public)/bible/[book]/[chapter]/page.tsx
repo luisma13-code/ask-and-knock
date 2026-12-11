@@ -141,7 +141,7 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
           <StudyNotes
             heading={`About ${ch.book.name}`}
             notes={ch.bookNotes.notes}
-            reviewedBy={ch.bookNotes.reviewedBy}
+            review={ch.bookNotes.review}
           />
         </div>
       )}

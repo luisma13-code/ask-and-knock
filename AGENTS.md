@@ -46,7 +46,7 @@ tests/             unit and e2e
 - `npm run content:check` must pass. Every question needs 2–3 cited sources (name, title, URL) and 2–4 verses with a context page.
 - Verse text is exact BSB text. Never type or paraphrase a verse from memory; copy it from the Bible data.
 - Answer summaries and study notes are short and in our own words, with a citation. Never copy paragraphs from a source. Link to the original.
-- AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed") until a person reviews them. Never fill in reviewed_by yourself.
+- AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed by a minister.") until a minister reviews them. Never fill in reviewed_by, reviewer_title, reviewer_organization or reviewed_at yourself.
 - Never store copies of third-party content; YouTube uses links or the official embed.
 - Every change includes or updates tests. CI must pass.
 - Keep changes small: one feature per pull request.

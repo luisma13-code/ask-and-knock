@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
+import { ReviewStatus } from "@/components/review-status";
 import { ROLE_LABELS } from "@/lib/question-page";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 
@@ -79,11 +80,7 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
               <p className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
                 The short answer
               </p>
-              {!q.reviewedBy && (
-                <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">
-                  Not yet reviewed
-                </span>
-              )}
+              <ReviewStatus review={q.review} />
             </div>
             <p className="text-lg leading-relaxed">{q.shortAnswer}</p>
             {q.sources.length > 0 && (

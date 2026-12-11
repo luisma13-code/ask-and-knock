@@ -25,7 +25,7 @@ describe("question and resource services (content files)", () => {
       "knechtle-what-is-enough-evidence-for-god",
     ]);
     expect(page!.resources.otherView).toHaveLength(2);
-    expect(page!.reviewedBy).toBeNull();
+    expect(page!.review).toBeNull();
   });
 
   it("returns null for an unknown question", async () => {
