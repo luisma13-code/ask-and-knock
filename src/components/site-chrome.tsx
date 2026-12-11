@@ -28,7 +28,7 @@ export function SiteHeader() {
         <Logo />
         <div className="flex items-center gap-1">
           <Link
-            href="/#questions"
+            href="/questions"
             className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-4"
           >
             Questions
@@ -60,6 +60,11 @@ export function SiteFooter() {
         <div className="space-y-2 text-sm opacity-80 md:text-right">
           <p>We summarize and link. We never copy.</p>
           <p>Free, with no ads.</p>
+          <p>
+            <Link href="/about" className="underline underline-offset-4 hover:opacity-100">
+              How answers are made
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

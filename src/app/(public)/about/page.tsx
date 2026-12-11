@@ -1,0 +1,82 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: "How Apologetics Hub chooses sources, writes answers and reviews them.",
+};
+
+/** A short, plain page on how answers are sourced and reviewed. Static text only. */
+export default function AboutPage() {
+  return (
+    <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
+      <h1 className="text-4xl font-semibold sm:text-5xl">About Apologetics Hub</h1>
+      <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
+        A free, non-commercial library for people with hard questions about Christianity, whether
+        you are a seeker, a skeptic or a believer. There are no ads and no accounts.
+      </p>
+
+      <div className="mt-10 space-y-10 leading-relaxed [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-semibold [&_p+p]:mt-3">
+        <section aria-labelledby="answers">
+          <h2 id="answers">How answers are written</h2>
+          <p>
+            Each question has a short answer of about 150 words. It is a summary, in our own words,
+            of two or three articles from named ministries and scholars, and each one is cited with
+            a link so you can read the original. Where Christians disagree, such as on the age of
+            the earth, the answer describes the main views rather than picking one.
+          </p>
+          <p>
+            The first drafts were written with help from AI, working only from the cited sources.
+            Until a person has checked an answer against its sources, it shows a{" "}
+            <strong>Not yet reviewed</strong> label. The label goes away once a reviewer signs off.
+          </p>
+        </section>
+
+        <section aria-labelledby="resources">
+          <h2 id="resources">How resources are chosen</h2>
+          <p>
+            Below each answer are a few articles, videos, podcasts and books. Each names its author
+            and ministry and links to the original. We never copy anyone&rsquo;s work: we write a
+            one-line summary and send you to the source. Videos come only from the official channel
+            of the speaker or ministry.
+          </p>
+          <p>
+            Some questions include an <strong>Other perspectives</strong> section with a thoughtful
+            skeptic, so you can hear the strongest form of the objection.
+          </p>
+        </section>
+
+        <section aria-labelledby="bible">
+          <h2 id="bible">The Bible text and notes</h2>
+          <p>
+            Verses are quoted in full from the{" "}
+            <a href="https://berean.bible/" className="text-primary underline underline-offset-4">
+              Berean Standard Bible
+            </a>
+            , which is in the public domain. Each verse links to a &ldquo;Read in context&rdquo;
+            page with the surrounding passage. The study notes there summarize classic public-domain
+            commentaries (Albert Barnes, Matthew Henry, and Jamieson, Fausset and Brown). You can
+            also{" "}
+            <Link href="/bible" className="text-primary underline underline-offset-4">
+              read any chapter of the Bible
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section aria-labelledby="start">
+          <h2 id="start">Where to start</h2>
+          <p>
+            Browse{" "}
+            <Link href="/questions" className="text-primary underline underline-offset-4">
+              all questions by topic
+            </Link>
+            , or search from the home page. These pages are a starting point: read the Scriptures
+            for yourself, follow the original teachers, and talk it over with people at a local
+            church.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}
