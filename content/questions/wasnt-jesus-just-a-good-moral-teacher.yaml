@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: wasnt-jesus-just-a-good-moral-teacher
+question: Wasn't Jesus just a good moral teacher?
+category: jesus-and-the-resurrection
+answer_summary: >-
+  Almost everyone admires Jesus' teaching, and many religions honor him as a prophet or a wise man.
+  The trouble is the word "just." The Gospels, our main sources for what he taught, also show him
+  claiming things no ordinary teacher would: forgiving sins, saying "I and the Father are one," and
+  accepting worship. His opponents understood him and tried to stone him for blasphemy. C. S. Lewis
+  argued that a mere man who said these things wouldn't be a great moral teacher. If his claims were
+  false, he either knew it or was badly deluded. Greg Koukl adds that we can't keep the parts of the
+  Gospels we like and drop the rest. Jesus doesn't leave the "good teacher only" option open.
+sources:
+  - name: Got Questions Ministries
+    title: Who is Jesus Christ?
+    url: https://www.gotquestions.org/who-is-Jesus.html
+  - name: Stand to Reason (Greg Koukl)
+    title: Was Jesus Just a Great Teacher?
+    url: https://www.str.org/w/was-jesus-just-a-great-teacher-
+verses:
+  - reference: John 10:30–33
+    translation: BSB
+    text: >-
+      I and the Father are one.” At this, the Jews again picked up stones to stone Him. But Jesus
+      responded, “I have shown you many good works from the Father. For which of these do you stone
+      Me?” “We are not stoning You for any good work,” said the Jews, “but for blasphemy, because
+      You, who are a man, make Yourself out to be God.”
+    context_page_slug: john-10-22-33
+  - reference: Mark 14:61–64
+    translation: BSB
+    text: >-
+      But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You
+      the Christ, the Son of the Blessed One?” “I am,” said Jesus, “and you will see the Son of Man
+      sitting at the right hand of Power and coming with the clouds of heaven.” At this, the high
+      priest tore his clothes and declared, “Why do we need any more witnesses? You have heard the
+      blasphemy. What is your verdict?” And they all condemned Him as deserving of death.
+    context_page_slug: mark-14-55-64
+resources:
+  - slug: str-was-jesus-just-a-great-teacher
+    title: Was Jesus Just a Great Teacher?
+    url: https://www.str.org/w/was-jesus-just-a-great-teacher-
+    type: article
+    role: start_here
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short piece on why calling Jesus only a good teacher doesn't fit what he said about himself.
+  - slug: campbell-was-jesus-a-good-moral-teacher
+    title: Was Jesus a Good, Moral Teacher?
+    url: https://www.youtube.com/watch?v=HqviYdYA2PY
+    type: video
+    role: go_deeper
+    creator: Travis Campbell
+    organization: Reasons to Believe
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 3
+    summary: >-
+      A three-minute answer on whether "good moral teacher" is a fair description of Jesus.
+  - slug: knechtle-just-a-man-saying-what-was-right
+    title: Was Jesus Just a Man Trying to Say What He Thought Was Right?
+    url: https://www.youtube.com/watch?v=sUO5ibj_P0Q
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 28
+    summary: >-
+      A classic campus session where Cliffe answers students who see Jesus as only a wise man with
+      good ideas.
+  - slug: colson-was-jesus-just-a-good-teacher
+    title: Was Jesus Just a Good Teacher?
+    url: https://colsoncenter.org/breakpoint/was-jesus-just-a-good-teacher
+    type: article
+    role: go_deeper
+    creator: John Stonestreet and Timothy D. Padgett
+    organization: Colson Center (Breakpoint)
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Three points to keep in mind when someone describes Jesus only as a good teacher.
+related:
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: did-jesus-really-exist
+    title: Did Jesus really exist?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-13-1-5
+reference: Luke 13:1–5
+book: luke
+chapter: 13
+verse_start: 1
+verse_end: 5
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 1
+    text: >-
+      At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed
+      with their sacrifices.
+  - number: 2
+    text: >-
+      To this He replied, “Do you think that these Galileans were worse sinners than all the other
+      Galileans, because they suffered this way?
+  - number: 3
+    text: No, I tell you. But unless you repent, you too will all perish.
+  - number: 4
+    text: >-
+      Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think
+      that they were more sinful than all the others living in Jerusalem?
+  - number: 5
+    text: No, I tell you. But unless you repent, you too will all perish.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 13
+    source_url: https://biblehub.com/commentaries/barnes/luke/13.htm
+    text: >-
+      Barnes explains that Jesus' listeners assumed people who died suddenly and violently must have
+      been especially wicked. Jesus says plainly that this is the wrong conclusion. A sudden death
+      is no proof of special guilt. Instead he turns the news into a warning for everyone listening:
+      all need to repent.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 13
+    source_url: https://biblehub.com/commentaries/mhc/luke/13.htm
+    text: >-
+      Henry notes that Jesus mentions the tower in Siloam, an accident, alongside a killing by
+      Pilate. Jesus warns us not to treat people who suffer greatly as if they must be great
+      sinners. Instead, other people's sudden deaths should remind us that no place is safe from
+      death, and call us to turn to God.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: isnt-faith-just-believing-without-evidence
+question: Isn't faith just believing without evidence?
+category: gods-existence
+answer_summary: >-
+  Christian faith isn't believing something with no evidence or against the evidence. The New
+  Testament word for faith, pistis, means trust, and trust rests on what we have good reason to
+  believe. We trust a chair, a doctor or a friend because of what we know, even though we don't know
+  everything. In the Bible, God gave Moses signs so the people would believe, and the apostles
+  pointed to Jesus' resurrection as public evidence. Hebrews says Abraham reasoned that God could
+  raise Isaac from the dead, so his obedience wasn't blind. Peter tells Christians to be ready to
+  give reasons for their hope. Faith does go beyond what we can prove, as most important decisions
+  do. But it starts from evidence and then trusts the person the evidence points to.
+sources:
+  - name: Stand to Reason (Greg Koukl)
+    title: Faith Is Not Wishing
+    url: https://www.str.org/w/faith-is-not-wishing
+  - name: Got Questions Ministries
+    title: Does God expect us to have blind faith?
+    url: https://www.gotquestions.org/blind-faith.html
+verses:
+  - reference: Hebrews 11:1
+    translation: BSB
+    text: >-
+      Now faith is the assurance of what we hope for and the certainty of what we do not see.
+    context_page_slug: hebrews-11-1-6
+  - reference: 1 Peter 3:15
+    translation: BSB
+    text: >-
+      But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone
+      who asks you the reason for the hope that is in you. But respond with gentleness and respect,
+    context_page_slug: 1-peter-3-13-17
+  - reference: Acts 1:3
+    translation: BSB
+    text: >-
+      After His suffering, He presented Himself to them with many convincing proofs that He was
+      alive. He appeared to them over a span of forty days and spoke about the kingdom of God.
+    context_page_slug: acts-1-1-5
+resources:
+  - slug: str-faith-is-not-wishing
+    title: Faith Is Not Wishing
+    url: https://www.str.org/w/faith-is-not-wishing
+    type: article
+    role: start_here
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Argues that biblical faith is active trust based on knowledge, not a blind leap, using
+      examples from Moses to the apostles.
+  - slug: barnett-real-faith-isnt-blind
+    title: Real Faith Isn't Blind
+    url: https://www.youtube.com/watch?v=Ic1oHzXlfKM
+    type: video
+    role: go_deeper
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 4
+    summary: >-
+      A short video clearing up a common misunderstanding of what the Bible means by faith.
+  - slug: knechtle-is-it-good-to-have-blind-faith
+    title: Is It Good To Have Blind Faith?
+    url: https://www.youtube.com/watch?v=HMpuYY7x9U4
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 38
+    summary: >-
+      A campus conversation with students about agnosticism and blind faith, followed by questions
+      about the reliability of the New Testament.
+  - slug: lennox-is-faith-just-wishful-thinking
+    title: Is Faith Just Wishful Thinking?
+    url: https://www.youtube.com/watch?v=ckhMRHSf5b8
+    type: video
+    role: go_deeper
+    creator: John Lennox
+    organization: Oxford Centre for Christian Apologetics
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 41
+    summary: >-
+      An extended conversation with John Lennox on how faith relates to reason, science and evidence.
+  - slug: got-questions-blind-faith
+    title: Does God expect us to have blind faith?
+    url: https://www.gotquestions.org/blind-faith.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Uses Abraham and other biblical examples to show that faith in Scripture involves reasoning
+      about what we know of God.
+related:
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

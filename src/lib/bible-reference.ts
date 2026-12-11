@@ -28,8 +28,15 @@ for (const b of BIBLE_BOOKS) {
   }
 }
 
+/** The book for a name, slug or abbreviation ("jn", "1 cor"), or null. */
+export function findBook(name: string): BibleBook | null {
+  return lookup.get(normalize(name)) ?? null;
+}
+
 /** Returns null when the book isn't recognized or the numbers are missing. */
 export function parseReference(input: string): ParsedReference | null {
+  // A trailing ":" (left by picking a chapter suggestion) means the whole chapter.
+  input = input.trim().replace(/:+$/, "");
   const match = normalize(input).match(/^(.+?)\s*(\d+)(?:\s*[:.\s]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?$/);
   if (!match) {
     // A book name on its own goes to chapter 1.
@@ -49,5 +56,20 @@ export function parseReference(input: string): ParsedReference | null {
 
 /** The reader URL for a parsed reference, e.g. /bible/john/3#v16. */
 export function referenceHref(ref: ParsedReference): string {
-  return `/bible/${ref.book.slug}/${ref.chapter}${ref.verse ? `#v${ref.verse}` : ""}`;
+  return `/bible/${ref.book.slug}/${ref.chapter}${verseHash(ref.verse, ref.verseEnd)}`;
+}
+
+/** "#v16" for one verse, "#v16-18" for a range, "" for a whole chapter. */
+export function verseHash(verse: number | null, verseEnd?: number | null): string {
+  if (!verse) return "";
+  return verseEnd && verseEnd > verse ? `#v${verse}-${verseEnd}` : `#v${verse}`;
+}
+
+/** Reads a verseHash back: "#v16-18" → { from: 16, to: 18 }. Null if it isn't one. */
+export function parseVerseHash(hash: string): { from: number; to: number } | null {
+  const m = /^#v(\d+)(?:-(\d+))?$/.exec(hash);
+  if (!m) return null;
+  const from = Number(m[1]);
+  const to = m[2] ? Number(m[2]) : from;
+  return to >= from ? { from, to } : null;
 }

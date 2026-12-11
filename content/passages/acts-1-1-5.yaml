@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-1-1-5
+reference: Acts 1:1–5
+book: acts
+chapter: 1
+verse_start: 1
+verse_end: 5
+focus_verses:
+  - 3
+translation: BSB
+passage_verses:
+  - number: 1
+    text: >-
+      In my first book, O Theophilus, I wrote about all that Jesus began to do and to teach,
+  - number: 2
+    text: >-
+      until the day He was taken up to heaven, after giving instructions through the Holy Spirit to
+      the apostles He had chosen.
+  - number: 3
+    text: >-
+      After His suffering, He presented Himself to them with many convincing proofs that He was
+      alive. He appeared to them over a span of forty days and spoke about the kingdom of God.
+  - number: 4
+    text: >-
+      And while they were gathered together, He commanded them: “Do not leave Jerusalem, but wait
+      for the gift the Father promised, which you have heard Me discuss.
+  - number: 5
+    text: >-
+      For John baptized with water, but in a few days you will be baptized with the Holy Spirit.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 1
+    source_url: https://biblehub.com/commentaries/barnes/acts/1.htm
+    text: >-
+      Barnes points out that the Greek word for "convincing proofs" appears only here in the New
+      Testament and means evidence by which something can be known for certain. Jesus ate with the
+      disciples, talked with them and met them at different times and places over forty days. The
+      disciples hadn't expected him to rise, so they could not have imagined it out of hope.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Acts 1
+    source_url: https://biblehub.com/commentaries/jfb/acts/1.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary notes that Luke opens with the evidence for the
+      resurrection because it became the heart of the apostles' preaching. The disciples weren't
+      inclined to believe it. They were slow to accept it until repeated appearances convinced them
+      through their own senses.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

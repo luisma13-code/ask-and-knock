@@ -2,21 +2,21 @@
 slug: is-jesus-really-god
 question: Is Jesus really God?
 category: jesus-and-the-resurrection
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  Christians believe Jesus is fully God and fully human. They don't base this on one verse but on
-  how Jesus acted: he forgave sins, accepted worship, and spoke of himself in ways his Jewish
-  listeners took as claims to divinity. His first followers, devout monotheists, worshiped him
-  within a few years of his death. Muslims, Jehovah's Witnesses and others read the evidence
-  differently, so it is worth looking at the passages for yourself. Either way, Jesus doesn't leave
-  room to be just a good teacher.
-sources: []
+  Jesus never said the exact words "I am God," but he claimed it in ways his Jewish listeners
+  understood. He said "before Abraham was born, I am," using the name God gave himself to Moses, and
+  "I and the Father are one." Both times the crowd tried to stone him for blasphemy. He forgave
+  sins, which only God can do, and accepted worship, as when Thomas called him "my Lord and my God."
+  His followers, Jews who believed in one God, worshiped him within a few years of his death.
+  Muslims, Jehovah's Witnesses and others read these passages differently, so it is worth reading
+  them in context. Either way, Jesus doesn't leave room to be just a good teacher.
+sources:
+  - name: Got Questions Ministries
+    title: Is Jesus God? Why should I believe that Jesus is God?
+    url: https://www.gotquestions.org/is-Jesus-God.html
+  - name: Stand to Reason (Melinda Penner)
+    title: Where Did Jesus Claim to Be God?
+    url: https://www.str.org/w/where-did-jesus-claim-to-be-god-
 verses:
   - reference: John 1:1
     translation: BSB
@@ -28,7 +28,7 @@ verses:
     context_page_slug: john-8-48-59
   - reference: Mark 2:5–7
     translation: BSB
-    text:
+    text: >-
       When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some
       of the scribes were sitting there and thinking in their hearts, “Why does this man speak like
       this? He is blaspheming! Who can forgive sins but God alone?”
@@ -124,8 +124,29 @@ resources:
     summary: >-
       A formal debate with a Muslim scholar on the deity of Jesus, useful for hearing the main
       Islamic objections and a Christian reply side by side.
+  - slug: godlogic-prove-jesus-is-god-to-muslim
+    title: How to Prove That Jesus Is God to a Muslim
+    url: https://www.youtube.com/watch?v=-VA-M3hP01Q
+    type: video
+    role: go_deeper
+    creator: GodLogic
+    organization: GodLogic Apologetics
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 8
+    summary: >-
+      Compares the titles and attributes the Quran gives to God with those the Bible gives to Jesus.
 related:
-  - slug: did-jesus-really-exist
-    title: Did Jesus really exist?
+  - slug: wasnt-jesus-just-a-good-moral-teacher
+    title: Wasn't Jesus just a good moral teacher?
   - slug: is-the-resurrection-historical
     title: Is the resurrection historical?
+  - slug: did-jesus-fulfill-old-testament-prophecy
+    title: Did Jesus fulfill Old Testament prophecy?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-11
+locale: en

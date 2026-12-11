@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: exodus-34-5-9
+reference: Exodus 34:5–9
+book: exodus
+chapter: 34
+verse_start: 5
+verse_end: 9
+focus_verses:
+  - 6
+  - 7
+translation: BSB
+passage_verses:
+  - number: 5
+    text: >-
+      And the LORD descended in a cloud, stood with him there, and proclaimed His name, the LORD.
+  - number: 6
+    text: >-
+      Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is
+      compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,
+  - number: 7
+    text: >-
+      maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and
+      sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the
+      fathers on their children and grandchildren to the third and fourth generations.”
+  - number: 8
+    text: Moses immediately bowed down to the ground and worshiped.
+  - number: 9
+    text: >-
+      “O Lord,” he said, “if I have indeed found favor in Your sight, my Lord, please go with us.
+      Although this is a stiff-necked people, forgive our iniquity and sin, and take us as Your
+      inheritance.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Exodus 34
+    source_url: https://biblehub.com/commentaries/barnes/exodus/34.htm
+    text: >-
+      Barnes calls this the second great revelation of God's name to Moses. At the burning bush God
+      revealed himself as the self-existent one who would rescue his people. Here, after Israel's
+      sin with the golden calf, the same LORD reveals himself as a loving Savior who forgives, while
+      still taking sin seriously.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Exodus 34
+    source_url: https://biblehub.com/commentaries/mhc/exodus/34.htm
+    text: >-
+      Henry walks through each word of God's name: merciful, ready to forgive and help; gracious,
+      giving undeserved kindness; slow to anger, giving time to repent and punishing only when
+      necessary; and abounding in goodness and truth, so that even sinners receive his generosity.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

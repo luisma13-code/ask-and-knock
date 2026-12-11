@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-3-21-26
+reference: Romans 3:21–26
+book: romans
+chapter: 3
+verse_start: 21
+verse_end: 26
+focus_verses:
+  - 25
+  - 26
+translation: BSB
+passage_verses:
+  - number: 21
+    text: >-
+      But now, apart from the law, the righteousness of God has been revealed, as attested by the
+      Law and the Prophets.
+  - number: 22
+    text: >-
+      And this righteousness from God comes through faith in Jesus Christ to all who believe. There
+      is no distinction,
+  - number: 23
+    text: for all have sinned and fall short of the glory of God,
+  - number: 24
+    text: >-
+      and are justified freely by His grace through the redemption that is in Christ Jesus.
+  - number: 25
+    text: >-
+      God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate
+      His righteousness, because in His forbearance He had passed over the sins committed
+      beforehand.
+  - number: 26
+    text: >-
+      He did this to demonstrate His righteousness at the present time, so as to be just and to
+      justify the one who has faith in Jesus.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 3
+    source_url: https://biblehub.com/commentaries/barnes/romans/3.htm
+    text: >-
+      Barnes explains that "presented" means to put on public display. God publicly set Jesus forth
+      as the sacrifice that turns away his wrath against sin. In this way God shows he is just: he
+      does not simply overlook sin, yet he can forgive those who believe in Jesus.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 3
+    source_url: https://biblehub.com/commentaries/mhc/romans/3.htm
+    text: >-
+      Henry asks whether guilty people must remain under God's wrath forever, and answers no: God
+      has opened another way. It is a righteousness God planned, provided and accepts, received by
+      faith in Christ. Jews and Gentiles are equally welcome, and it is not just offered to
+      believers but given to them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

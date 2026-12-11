@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: who-decided-which-books-are-in-the-bible
+question: Who decided which books are in the Bible?
+category: the-bible
+answer_summary: >-
+  No council voted the Bible into existence. Christians believe the books were Scripture from the
+  moment God inspired them, and the church's job was to recognize them, not create them. Michael
+  Kruger compares the church to a thermometer, which reads the temperature, rather than a
+  thermostat, which sets it. Recognition started early: Peter calls Paul's letters Scripture, and by
+  the late 100s Irenaeus was citing 21 of the 27 New Testament books. Churches asked whether a book
+  came from an apostle or someone close to one, agreed with the faith already taught and was
+  accepted widely. A few books, like Hebrews and 2 Peter, took longer to be settled. Councils in the
+  late 300s confirmed a list the churches were already using.
+sources:
+  - name: Got Questions Ministries
+    title: How and when was the canon of the Bible put together?
+    url: https://www.gotquestions.org/canon-Bible.html
+  - name: Stand to Reason (Greg Koukl)
+    title: "The New Testament Canon: Which Books and Why?"
+    url: https://www.str.org/w/the-new-testament-canon-which-books-and-why-
+  - name: Ligonier Ministries (Michael Kruger)
+    title: Did the Church Decide Which Books Made It into the Bible?
+    url: https://www.ligonier.org/blog/did-church-decide-which-books-made-it-bible
+verses:
+  - reference: 2 Peter 3:15–16
+    translation: BSB
+    text: >-
+      Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also
+      wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in
+      them about such matters. Some parts of his letters are hard to understand, which ignorant and
+      unstable people distort, as they do the rest of the Scriptures, to their own destruction.
+    context_page_slug: 2-peter-3-14-18
+  - reference: John 14:26
+    translation: BSB
+    text: >-
+      But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all
+      things and will remind you of everything I have told you.
+    context_page_slug: john-14-25-27
+resources:
+  - slug: got-questions-canon
+    title: How and when was the canon of the Bible put together?
+    url: https://www.gotquestions.org/canon-Bible.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Traces how the Old and New Testament books were recognized and the tests early Christians used.
+  - slug: kruger-early-christians-view-books
+    title: How Did the Early Christians View the Books of the Bible?
+    url: https://www.youtube.com/watch?v=_9yJ2TMCAuE
+    type: video
+    role: go_deeper
+    creator: Michael Kruger
+    organization: Ligonier Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 3
+    summary: >-
+      Kruger explains why early Christians expected new Scripture after Jesus and quickly recognized
+      the New Testament books.
+  - slug: turek-did-councils-give-us-the-bible
+    title: Did church councils give us the Bible?
+    url: https://www.youtube.com/watch?v=2BQV10KMyog
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 3
+    summary: Turek corrects common myths about what church councils did and didn't do.
+  - slug: str-new-testament-canon
+    title: "The New Testament Canon: Which Books and Why?"
+    url: https://www.str.org/w/the-new-testament-canon-which-books-and-why-
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A longer article answering both the Da Vinci Code story and the claim that a church council
+      created the canon.
+  - slug: kruger-lost-books-of-the-bible
+    title: What About the Lost Books of the Bible?
+    url: https://www.youtube.com/watch?v=g42ddzS8d44
+    type: video
+    role: objection
+    creator: Michael Kruger
+    organization: The Gospel Coalition
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 2
+    summary: >-
+      Kruger responds to the claim that the church left out whole books, like the Gospel of Thomas.
+related:
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

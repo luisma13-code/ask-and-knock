@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: jeremiah-32-16-19
+reference: Jeremiah 32:16–19
+book: jeremiah
+chapter: 32
+verse_start: 16
+verse_end: 19
+focus_verses:
+  - 17
+translation: BSB
+passage_verses:
+  - number: 16
+    text: >-
+      After I had given the deed of purchase to Baruch son of Neriah, I prayed to the LORD:
+  - number: 17
+    text: >-
+      “Oh, Lord GOD! You have made the heavens and the earth by Your great power and outstretched
+      arm. Nothing is too difficult for You!
+  - number: 18
+    text: >-
+      You show loving devotion to thousands but lay the iniquity of the fathers into the laps of
+      their children after them, O great and mighty God whose name is the LORD of Hosts,
+  - number: 19
+    text: >-
+      the One great in counsel and mighty in deed, whose eyes are on all the ways of the sons of
+      men, to reward each one according to his ways and according to the fruit of his deeds.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Jeremiah 32
+    source_url: https://biblehub.com/commentaries/barnes/jeremiah/32.htm
+    text: >-
+      Barnes notes that "too difficult" literally means "too wonderful." Nothing is beyond the power
+      of the God who made the heavens and the earth. Later in the chapter (verse 27), God answers
+      Jeremiah's prayer with the same words, turning the statement into a question.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Jeremiah 32
+    source_url: https://biblehub.com/commentaries/mhc/jeremiah/32.htm
+    text: >-
+      Henry says that when we are puzzled by what God is doing, it helps to go back to first
+      principles: God is the source of all being, power and life; no difficulty is too great for
+      him; he is merciful and just; and he directs everything for the best.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

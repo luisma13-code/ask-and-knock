@@ -2,24 +2,26 @@
 slug: where-does-morality-come-from
 question: Where does morality come from?
 category: gods-existence
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  Almost everyone believes some things are really wrong, like cruelty to children, and not just a
-  matter of taste. The question is what makes them wrong. Evolution and culture can explain how we
-  came to have moral feelings, but not whether those feelings are true. Christians argue that
-  objective right and wrong fit best with a good God whose character is the standard. Atheists can
-  be deeply moral people; the question is what grounds morality, not who keeps it.
-sources: []
+  Almost everyone believes some things are really wrong, like torturing a child for fun, and not
+  just distasteful. The moral argument asks what makes that true. If there is no God, Christians
+  argue, nothing beyond human opinion makes cruelty wrong; morality would be a useful feeling, not a
+  fact. Moral laws point to a moral lawgiver. This doesn't mean atheists can't be good. Greg Koukl
+  compares it to reading: an atheist can read as well as anyone, but there would be nothing to read
+  unless someone wrote it. In the same way, anyone can do good, but there is only "good" to do if a
+  real standard exists. Christians also note that cultures everywhere share core moral values, as
+  the Bible says God's law is written on human hearts.
+sources:
+  - name: Stand to Reason (Greg Koukl)
+    title: Where Do Moral Laws Come From?
+    url: https://www.str.org/w/where-do-moral-laws-come-from-
+  - name: Got Questions Ministries
+    title: What is the moral argument for the existence of God?
+    url: https://www.gotquestions.org/moral-argument.html
 verses:
   - reference: Romans 2:14–15
     translation: BSB
-    text:
+    text: >-
       Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a
       law to themselves, even though they do not have the law. So they show that the work of the law
       is written on their hearts, their consciences also bearing witness, and their thoughts either
@@ -27,7 +29,8 @@ verses:
     context_page_slug: romans-2-12-16
   - reference: Micah 6:8
     translation: BSB
-    text: He has shown you, O man, what is good. And what does the LORD require of you but to act
+    text: >-
+      He has shown you, O man, what is good. And what does the LORD require of you but to act
       justly, to love mercy, and to walk humbly with your God?
     context_page_slug: micah-6-6-8
 resources:
@@ -100,3 +103,12 @@ resources:
 related:
   - slug: does-god-exist
     title: Does God exist?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-11
+locale: en

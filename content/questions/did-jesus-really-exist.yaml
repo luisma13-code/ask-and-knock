@@ -2,35 +2,40 @@
 slug: did-jesus-really-exist
 question: Did Jesus really exist?
 category: jesus-and-the-resurrection
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  Yes. Almost all historians, whatever their beliefs, agree that Jesus of Nazareth was a real
-  person. Besides the New Testament, which includes letters written within about 20 to 30 years of
-  his death, he is mentioned by the Jewish historian Josephus and the Roman historian Tacitus.
-  Scholars debate who Jesus was and what he did. Whether he existed is not seriously disputed in the
-  field. That is why the more important question is what we make of him.
-sources: []
+  Yes. Nearly all historians, whatever their beliefs, agree that Jesus of Nazareth was a real
+  person. Our earliest sources are the letters of Paul, written within about 20 to 30 years of
+  Jesus' death, and Paul says he met Peter and James, Jesus' brother. Outside the New Testament, the
+  Roman historian Tacitus mentions Christ being executed under Pontius Pilate, and the Jewish
+  historian Josephus refers to James as "the brother of Jesus, who was called Christ." Bart Ehrman,
+  a skeptical scholar, wrote a whole book arguing that Jesus existed. For an ancient figure from a
+  small corner of the Roman Empire, that is good evidence. The real debate is not whether Jesus
+  lived, but who he was.
+sources:
+  - name: Got Questions Ministries
+    title: Did Jesus really exist? Is there any historical evidence of Jesus Christ?
+    url: https://www.gotquestions.org/did-Jesus-exist.html
+  - name: The Gospel Coalition (Justin Taylor)
+    title: >-
+      Why a Skeptical Historian Was Shocked to Discover Some People Don't Believe That Jesus Ever
+      Existed
+    url: >-
+      https://www.thegospelcoalition.org/blogs/justin-taylor/the-historical-evidence-of-the-existence-of-jesus-of-nazareth/
 verses:
   - reference: Galatians 1:18–19
     translation: BSB
-    text:
+    text: >-
       Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him
       fifteen days. But I saw none of the other apostles except James, the Lord’s brother.
     context_page_slug: galatians-1-11-24
   - reference: 1 Corinthians 15:3–6
     translation: BSB
-    text:
-      "For what I received I passed on to you as of first importance: that Christ died for our sins
+    text: >-
+      For what I received I passed on to you as of first importance: that Christ died for our sins
       according to the Scriptures, that He was buried, that He was raised on the third day according
       to the Scriptures, and that He appeared to Cephas and then to the Twelve. After that, He
       appeared to more than five hundred brothers at once, most of whom are still living, though
-      some have fallen asleep."
+      some have fallen asleep.
     context_page_slug: 1-corinthians-15-1-11
 resources:
   - slug: tgc-historical-evidence-jesus-existed
@@ -88,8 +93,29 @@ resources:
     summary: >-
       A well-known agnostic New Testament scholar explains why he wrote a book defending the
       historical existence of Jesus against those who deny it.
+  - slug: got-questions-did-jesus-exist-video
+    title: Did Jesus really exist?
+    url: https://www.youtube.com/watch?v=A6uWSoxG_Fs
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 4
+    summary: >-
+      A short video on the historical evidence for Jesus, inside and outside the Bible.
 related:
   - slug: is-the-resurrection-historical
     title: Is the resurrection historical?
-  - slug: is-jesus-really-god
-    title: Is Jesus really God?
+  - slug: was-jesus-copied-from-pagan-myths
+    title: Was Jesus copied from pagan myths?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-11
+locale: en

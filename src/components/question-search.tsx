@@ -1,0 +1,74 @@
+"use client";
+
+import { Search } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useMemo, useState } from "react";
+import { type Suggestion, suggestQuestions } from "@/lib/suggest";
+import { SuggestionList } from "./suggestion-list";
+import { useCombobox } from "./use-combobox";
+
+/**
+ * Question search with suggestions. Picking a suggestion opens that question;
+ * pressing Search (or Enter with nothing highlighted) runs a full search.
+ */
+export function QuestionSearch({
+  questions,
+  defaultValue = "",
+}: {
+  questions: Suggestion[];
+  defaultValue?: string;
+}) {
+  const router = useRouter();
+  const [value, setValue] = useState(defaultValue);
+  const matches = useMemo(() => suggestQuestions(value, questions), [value, questions]);
+  const cb = useCombobox(matches, (s) => router.push(`/questions/${s.slug}`));
+
+  return (
+    <form action="/search" role="search" className="relative z-30 w-full">
+      <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
+        <Search className="text-muted-foreground size-5 shrink-0" aria-hidden />
+        <label htmlFor="q" className="sr-only">
+          Search questions
+        </label>
+        <input
+          id="q"
+          name="q"
+          type="search"
+          value={value}
+          placeholder="Ask a question, e.g. Is the Bible reliable?"
+          className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
+          {...cb.inputProps}
+          onChange={(e) => {
+            setValue(e.target.value);
+            cb.onType();
+          }}
+        />
+        <button
+          type="submit"
+          className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+        >
+          Search
+        </button>
+      </div>
+      <SuggestionList
+        id={cb.listId}
+        label="Suggested questions"
+        items={matches}
+        show={cb.showList}
+        active={cb.active}
+        optionId={cb.optionId}
+        onPick={cb.pick}
+        onHover={cb.setActive}
+        getKey={(s) => s.slug}
+        render={(s) => (
+          <>
+            <span className="font-medium">{s.title}</span>
+            {s.categoryName && (
+              <span className="text-muted-foreground text-xs">{s.categoryName}</span>
+            )}
+          </>
+        )}
+      />
+    </form>
+  );
+}

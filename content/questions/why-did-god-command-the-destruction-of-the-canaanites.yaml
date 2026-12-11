@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-did-god-command-the-destruction-of-the-canaanites
+question: Why did God command the destruction of the Canaanites?
+category: character-of-god
+answer_summary: >-
+  This is one of the hardest parts of the Bible, and even believers find it troubling. Christians
+  who have studied it point to several things. The Bible presents the conquest as judgment for
+  centuries of evil, including child sacrifice, after God waited over 400 years for the Canaanites
+  to turn back. It was not about ethnicity: Rahab, a Canaanite, and her family were spared, and
+  Israel was later judged for the same sins. The command was limited to one time and place, not a
+  pattern for later wars. Many scholars, like Paul Copan, also argue that phrases like "you must not
+  leave alive anything that breathes" were standard military exaggeration in ancient war reports,
+  and the aim was mainly driving people out. Others, like Clay Jones, read it more literally as
+  judgment. Both views hold that God alone has the right to give and take life.
+sources:
+  - name: Got Questions Ministries
+    title: >-
+      Why did God command the extermination / genocide of the Canaanites, women and children
+      included?
+    url: https://www.gotquestions.org/Canaanites-extermination.html
+  - name: Stand to Reason (Greg Koukl)
+    title: "The Canaanites: Genocide or Judgment?"
+    url: https://www.str.org/w/the-canaanites-genocide-or-judgment-
+verses:
+  - reference: Deuteronomy 9:4–5
+    translation: BSB
+    text: >-
+      When the LORD your God has driven them out before you, do not say in your heart, “Because of
+      my righteousness the LORD has brought me in to possess this land.” Rather, the LORD is driving
+      out these nations before you because of their wickedness. It is not because of your
+      righteousness or uprightness of heart that you are going in to possess their land, but it is
+      because of their wickedness that the LORD your God is driving out these nations before you, to
+      keep the promise He swore to your fathers, to Abraham, Isaac, and Jacob.
+    context_page_slug: deuteronomy-9-1-6
+  - reference: 2 Peter 3:9
+    translation: BSB
+    text: >-
+      The Lord is not slow in keeping His promise as some understand slowness, but is patient with
+      you, not wanting anyone to perish but everyone to come to repentance.
+    context_page_slug: 2-peter-3-8-10
+resources:
+  - slug: str-canaanites-genocide-or-judgment
+    title: "The Canaanites: Genocide or Judgment?"
+    url: https://www.str.org/w/the-canaanites-genocide-or-judgment-
+    type: article
+    role: start_here
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Lays out both the hyperbole view and the judgment view, and why the conquest was not about
+      ethnicity.
+  - slug: knechtle-killing-women-and-children-ot
+    title: Why Did God Command the Killing of Women and Children in the Old Testament?
+    url: https://www.youtube.com/watch?v=y7eJed5_AoI
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 14
+    summary: Cliffe takes on the hardest form of the question with college students.
+  - slug: turek-did-god-command-all-canaanites-killed
+    title: Did God Really Command That All the Canaanites Be Killed?
+    url: https://www.youtube.com/watch?v=GxSZXBrxOEY
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 7
+    summary: Turek looks again at what the commands meant and how they were carried out.
+  - slug: got-questions-canaanites
+    title: Why did God command the extermination of the Canaanites?
+    url: https://www.gotquestions.org/Canaanites-extermination.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Gives the limits on Israel's wars and the reasons Scripture gives for the command.
+  - slug: oconnor-bible-commands-genocide
+    title: '"The Bible Commands Genocide!" Cliffe and Stuart Knechtle Respond'
+    url: https://www.youtube.com/watch?v=B9bfq2ZzTG4
+    type: video
+    role: other_view
+    creator: Alex O'Connor
+    organization: Alex O'Connor
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 20
+    summary: >-
+      A skeptic presses the Knechtles on the conquest; useful for hearing the objection at full
+      strength.
+related:
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

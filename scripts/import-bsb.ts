@@ -60,6 +60,15 @@ async function main() {
     };
     writeFileSync(join(outDir, `${book.slug}.json`), JSON.stringify(data));
   }
+  // Verse counts per chapter, small enough to ship to the browser for the
+  // lookup box's chapter and verse suggestions.
+  const counts = Object.fromEntries(
+    BIBLE_BOOKS.map((b) => [b.slug, byBook.get(b.bsbName)!.map((c) => c.length)]),
+  );
+  writeFileSync(
+    join(process.cwd(), "src", "content", "verse-counts.json"),
+    JSON.stringify(counts) + "\n",
+  );
   if (byBook.size !== BIBLE_BOOKS.length) {
     throw new Error(`Expected ${BIBLE_BOOKS.length} books, found ${byBook.size}.`);
   }

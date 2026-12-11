@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-139-13-16
+reference: Psalm 139:13–16
+book: psalms
+chapter: 139
+verse_start: 13
+verse_end: 16
+focus_verses:
+  - 13
+  - 14
+translation: BSB
+passage_verses:
+  - number: 13
+    text: For You formed my inmost being; You knit me together in my mother’s womb.
+  - number: 14
+    text: >-
+      I praise You, for I am fearfully and wonderfully made. Marvelous are Your works, and I know
+      this very well.
+  - number: 15
+    text: >-
+      My frame was not hidden from You when I was made in secret, when I was woven together in the
+      depths of the earth.
+  - number: 16
+    text: >-
+      Your eyes saw my unformed body; all my days were written in Your book and ordained for me
+      before one of them came to be.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 139
+    source_url: https://biblehub.com/commentaries/barnes/psalms/139.htm
+    text: >-
+      Barnes explains that "fearfully" refers to things that inspire awe or reverence, and
+      "wonderfully made" means set apart or distinguished. The psalmist is saying his own body shows
+      marks of design that should move us to worship, and he responds not only with private wonder
+      but with public praise.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Psalm 139
+    source_url: https://biblehub.com/commentaries/mhc/psalms/139.htm
+    text: >-
+      Henry reflects that we cannot see God, but he sees us; no darkness hides anyone from him. For
+      the believer that is a comfort: God was present and at work even as we were formed, and his
+      care covers every part of our lives.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

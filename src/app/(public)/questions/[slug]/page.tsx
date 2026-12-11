@@ -171,6 +171,27 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
           items={otherView}
         />
 
+        {q.related.length > 0 && (
+          <section aria-labelledby="related" className="space-y-4">
+            <h2 id="related" className="text-2xl font-semibold">
+              Related questions
+            </h2>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {q.related.map((r) => (
+                <li key={r.slug}>
+                  <Link
+                    href={`/questions/${r.slug}`}
+                    className="bg-card hover:border-primary/50 focus-visible:ring-ring flex items-center justify-between gap-3 rounded-xl border p-4 font-medium transition-colors focus-visible:ring-2 focus-visible:outline-none"
+                  >
+                    {r.title}
+                    <ArrowRight className="text-muted-foreground size-4 shrink-0" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <aside className="bg-primary text-primary-foreground rounded-2xl p-8">
           <p className="font-heading text-2xl font-semibold">Keep exploring</p>
           <p className="mt-2 max-w-xl leading-relaxed opacity-85">

@@ -177,7 +177,7 @@ Each phase ends with something you can click through, passing checks, and a comm
 1. ✓ **Refactor to files (no new features).** Content schema, loader and checks; export the 10 questions and 51 resources to YAML; services read files; MiniSearch; static rendering; tag `v0-db-prototype`. _Done when_ every current page and test passes with Docker off.
 2. ✓ **Bible text and reader.** Import BSB, `/bible` pages, verse highlighting, 66 book files with cited notes. _Done when_ any chapter loads, "John 3:16" jumps to the verse, and every chapter shows 2–3 cited notes.
 3. ✓ **Verses and context pages.** Verses section on question pages, `/passages/[slug]`, verse-text check against BSB. _Done when_ the 10 existing questions each have verses and working context pages.
-4. **Content: 24 new questions** in batches by category (about 6 per batch), with sources researched and link-checked and passages written. The existing 10 answers are rewritten with citations. _Done when_ all 34 pass `content:check` and `content:links`.
+4. ✓ **Content: 24 new questions** in batches by category (about 6 per batch), with sources researched and link-checked and passages written. The existing 10 answers are rewritten with citations. _Done when_ all 34 pass `content:check` and `content:links`.
 5. **Docs and launch prep.** README with the content schema and "how to add a question", `_schema.yaml`, `/questions` and `/about` pages, CI content checks, Lighthouse pass, and Vercel deploy settings. _Done when_ a production build deploys with no database and you approve the content.
 
 Phases 1–3 are code; phase 4 is mostly research and writing and is the longest. I'd show you one finished category before writing the rest, so you can adjust tone and length early.

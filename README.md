@@ -10,10 +10,10 @@ A free website where someone types a hard question about Christianity and finds 
 
 ## What's in the repo today
 
-v1 is being built in phases (see [docs/V1-PLAN.md](docs/V1-PLAN.md)). Phases 1–3 are done:
+v1 is being built in phases (see [docs/V1-PLAN.md](docs/V1-PLAN.md)). Phases 1–4 are done:
 
 - Content lives in plain YAML files in [`content/`](content/), one file per question, checked against a schema. No database is needed to run or deploy the site.
-- 10 questions with draft answers and 51 real resources from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Answers show "Not yet reviewed" until a reviewer's name is in the file.
+- 34 questions in 7 categories, each with a short answer drawn from 2–3 cited sources (Got Questions, Stand to Reason, The Gospel Coalition, Crossway, BioLogos and others) and resource cards from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Where Christians disagree, such as the age of the earth, the answer lays out the main views. Answers show "Not yet reviewed" until a reviewer's name is in the file.
 - Home, question and search pages, rendered as static pages at build time. Search tolerates typos.
 - Each question quotes 2–3 full Bible verses, and each verse links to a "Read in context" page (`/passages/...`) with the surrounding passage and two cited study notes from classic public-domain commentaries (Barnes, Matthew Henry, Jamieson-Fausset-Brown). `content:check` fails if any verse text differs from the BSB.
 - Read the Bible (phase 2): every chapter of the Berean Standard Bible at `/bible`, a lookup box that understands "John 3:16" or "1 Cor 13:4-7", and two cited study notes for each of the 66 books.
@@ -70,6 +70,7 @@ The schema itself is in `src/content/schema.ts`. If you change it, run `npm run 
 | `npm test`               | Vitest unit, service and content tests                          |
 | `npm run e2e`            | Playwright end-to-end tests (starts the dev server for you)     |
 | `npm run content:check`  | Validate every file in `content/` (`-- --strict` before launch) |
+| `npm run content:links`  | Check every external URL in `content/` (needs the network)      |
 | `npm run content:schema` | Regenerate `content/_schema.yaml` from the Zod schema           |
 | `npm run bible:import`   | Re-import the Berean Standard Bible into `data/bible/bsb/`      |
 | `npm run db:start`       | v2 only: start local Supabase in Docker                         |
@@ -102,7 +103,7 @@ src/server/services/       what pages call; the only place that reads content
 src/server/db/             v2: database schema, client, seed
 src/components/            shared UI (shadcn components live in ui/)
 src/lib/                   pure helpers
-scripts/                   content:check and content:schema
+scripts/                   content:check, content:links, content:schema, bible:import
 drizzle/, supabase/        v2: migrations and local Supabase settings
 tests/unit, tests/e2e      Vitest and Playwright tests
 docs/                      plans, learning log, ideas
@@ -110,4 +111,4 @@ docs/                      plans, learning log, ideas
 
 ## Next steps
 
-Phase 4 of [docs/V1-PLAN.md](docs/V1-PLAN.md#7-implementation-phases): research and write the 24 new questions, and rewrite the first 10 answers from 2–3 cited sources.
+Phase 5 of [docs/V1-PLAN.md](docs/V1-PLAN.md#7-implementation-phases): README content guide and "how to add a question", the v2 roadmap, `/questions` and `/about` pages, CI content checks, a Lighthouse pass and Vercel deploy settings. Before launch, a person needs to review each answer and fill in `reviewed_by`.

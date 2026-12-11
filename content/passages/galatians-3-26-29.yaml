@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: galatians-3-26-29
+reference: Galatians 3:26–29
+book: galatians
+chapter: 3
+verse_start: 26
+verse_end: 29
+focus_verses:
+  - 28
+translation: BSB
+passage_verses:
+  - number: 26
+    text: You are all sons of God through faith in Christ Jesus.
+  - number: 27
+    text: >-
+      For all of you who were baptized into Christ have clothed yourselves with Christ.
+  - number: 28
+    text: >-
+      There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ
+      Jesus.
+  - number: 29
+    text: >-
+      And if you belong to Christ, then you are Abraham’s seed and heirs according to the promise.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Galatians 3
+    source_url: https://biblehub.com/commentaries/barnes/galatians/3.htm
+    text: >-
+      Barnes explains that in Christ everyone stands on the same level. All are saved the same way
+      and share the same privileges as God's children, with no favoritism based on birth, beauty or
+      ancestry. Jew and Gentile, slave and free, male and female alike confess they are sinners and
+      are saved by the same Savior.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Galatians 3
+    source_url: https://biblehub.com/commentaries/mhc/galatians/3.htm
+    text: >-
+      Henry notes that Christians are no longer treated as servants but as sons and daughters.
+      Through faith in Christ they become children of God, and this privilege doesn't depend on any
+      outward status, only on belonging to Christ.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

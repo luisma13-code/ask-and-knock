@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-14-25-27
+reference: John 14:25–27
+book: john
+chapter: 14
+verse_start: 25
+verse_end: 27
+focus_verses:
+  - 26
+translation: BSB
+passage_verses:
+  - number: 25
+    text: All this I have spoken to you while I am still with you.
+  - number: 26
+    text: >-
+      But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all
+      things and will remind you of everything I have told you.
+  - number: 27
+    text: >-
+      Peace I leave with you; My peace I give to you. I do not give to you as the world gives. Do
+      not let your hearts be troubled; do not be afraid.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 14
+    source_url: https://biblehub.com/commentaries/barnes/john/14.htm
+    text: >-
+      Barnes reads verse 26 as a full promise that the apostles would be inspired: the Holy Spirit
+      would teach them what they needed for their work and remind them of what Jesus had said. That
+      guidance, he argues, would extend to their founding of the church and to their recording of
+      the truths it needed.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 14
+    source_url: https://biblehub.com/commentaries/mhc/john/14.htm
+    text: >-
+      Henry notes that Jesus promised not to leave his disciples as orphans. The Spirit would come
+      to teach and comfort them, and Jesus leaves them a peace the world cannot give. Henry sees
+      this as the source of the apostles' confidence in passing on what Jesus taught.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

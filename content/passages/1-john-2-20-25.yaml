@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-john-2-20-25
+reference: 1 John 2:20–25
+book: 1-john
+chapter: 2
+verse_start: 20
+verse_end: 25
+focus_verses:
+  - 22
+  - 23
+translation: BSB
+passage_verses:
+  - number: 20
+    text: >-
+      You, however, have an anointing from the Holy One, and all of you know the truth.
+  - number: 21
+    text: >-
+      I have not written to you because you lack knowledge of the truth, but because you have it,
+      and because no lie comes from the truth.
+  - number: 22
+    text: >-
+      Who is the liar, if it is not the one who denies that Jesus is the Christ? This is the
+      antichrist, who denies the Father and the Son.
+  - number: 23
+    text: >-
+      Whoever denies the Son does not have the Father, but whoever confesses the Son has the Father
+      as well.
+  - number: 24
+    text: >-
+      As for you, let what you have heard from the beginning remain in you. If it does, you will
+      also remain in the Son and in the Father.
+  - number: 25
+    text: "And this is the promise that He Himself made to us: eternal life."
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 John 2
+    source_url: https://biblehub.com/commentaries/barnes/1_john/2.htm
+    text: >-
+      Barnes explains that to deny the Son is to lack a true knowledge of the Father, because it is
+      through the Son that the Father is made known and through him that we are reconciled to God.
+      Acknowledging the Son brings a person into a real relationship with the Father.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 John 2
+    source_url: https://biblehub.com/commentaries/mhc/1_john/2.htm
+    text: >-
+      Henry warns that anyone who denies who Christ is, or what he came to do, also denies the
+      Father and turns away from the salvation God offers. John's readers were to hold on to the
+      truth they had heard from the beginning and to the promise of eternal life.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

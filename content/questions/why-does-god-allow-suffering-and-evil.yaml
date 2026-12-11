@@ -2,35 +2,39 @@
 slug: why-does-god-allow-suffering-and-evil
 question: Why does God allow suffering and evil?
 category: suffering-and-evil
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  This is the hardest question, and Christians don't claim a full answer. Many point to free will: a
-  world where people can truly love also lets them do real harm. Others note that God may have
-  reasons we can't see, and that evil only counts as evil if there is a real standard of good. Above
-  all, Christianity doesn't explain suffering from a distance. It says God entered it in Jesus,
-  suffered alongside us, and promises a day when every wrong is put right.
-sources: []
+  Christians don't claim to know every reason, but they offer several. First, love requires real
+  freedom: God made people able to choose good or evil, and much suffering follows from human
+  choices whose effects spread to others. Second, a God who stopped every wrong would have to stop
+  all of us, since everyone does wrong. Third, our view is limited. A God who sees all of history
+  could have good reasons for permitting evils that look pointless to us. Christianity also says the
+  purpose of life isn't comfort but knowing God, and that this life isn't all there is. Above all,
+  God didn't stay distant from suffering. In Jesus he endured it, and he promises a day when every
+  wrong is put right.
+sources:
+  - name: Got Questions Ministries
+    title: Why does God allow evil?
+    url: https://www.gotquestions.org/God-allow-evil.html
+  - name: Reasonable Faith (William Lane Craig)
+    title: The Problem of Evil
+    url: >-
+      https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-problem-of-evil
 verses:
   - reference: Romans 8:18
     translation: BSB
-    text:
+    text: >-
       I consider that our present sufferings are not comparable to the glory that will be revealed
       in us.
     context_page_slug: romans-8-18-25
   - reference: John 16:33
     translation: BSB
-    text: I have told you these things so that in Me you may have peace. In the world you will have
+    text: >-
+      I have told you these things so that in Me you may have peace. In the world you will have
       tribulation. But take courage; I have overcome the world!”
     context_page_slug: john-16-25-33
   - reference: Revelation 21:4
     translation: BSB
-    text:
+    text: >-
       ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
       crying or pain, for the former things have passed away.”
     context_page_slug: revelation-21-1-5
@@ -90,6 +94,19 @@ resources:
     summary: >-
       A recorded campus talk asking whether evil disproves God, why God would allow evil that seems
       pointless, and what God's final answer to evil is.
+  - slug: turek-good-god-allow-evil-and-suffering
+    title: If There Is a Good God, Why Does He Allow Evil and Suffering?
+    url: https://www.youtube.com/watch?v=HN53uHzOoXs
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 5
+    summary: >-
+      A short clip in which Turek separates the logical problem of evil from the emotional one, a
+      good first video before his longer talk.
   - slug: knechtle-harvard-we-will-face-suffering
     title: In This Life We Will Face Suffering (Harvard)
     url: https://www.youtube.com/watch?v=wkbZ3v3fgqE
@@ -116,4 +133,15 @@ resources:
     summary: >-
       Takes on the common objection that suffering seems unfair to innocent people, and questions
       the assumption behind the phrase "good people."
-related: []
+related:
+  - slug: why-does-god-allow-natural-disasters
+    title: Why does God allow natural disasters?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-10
+locale: en

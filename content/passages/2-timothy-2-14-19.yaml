@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-timothy-2-14-19
+reference: 2 Timothy 2:14–19
+book: 2-timothy
+chapter: 2
+verse_start: 14
+verse_end: 19
+focus_verses:
+  - 15
+translation: BSB
+passage_verses:
+  - number: 14
+    text: >-
+      Remind the believers of these things, charging them before God to avoid quarreling over words,
+      which succeeds only in leading the listeners to ruin.
+  - number: 15
+    text: >-
+      Make every effort to present yourself approved to God, an unashamed workman who accurately
+      handles the word of truth.
+  - number: 16
+    text: But avoid irreverent, empty chatter, which will only lead to more ungodliness,
+  - number: 17
+    text: >-
+      and the talk of such men will spread like gangrene. Among them are Hymenaeus and Philetus,
+  - number: 18
+    text: >-
+      who have deviated from the truth. They say that the resurrection has already occurred, and
+      they undermine the faith of some.
+  - number: 19
+    text: >-
+      Nevertheless, God’s firm foundation stands, bearing this seal: “The Lord knows those who are
+      His,” and, “Everyone who calls on the name of the Lord must turn away from iniquity.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Timothy 2
+    source_url: https://biblehub.com/commentaries/barnes/2_timothy/2.htm
+    text: >-
+      Barnes explains that the word for "correctly handles" appears nowhere else in the New
+      Testament and literally means to cut straight. The picture may be of a steward giving each
+      person what they need. Paul wants Timothy to teach God's word skillfully and accurately,
+      aiming to please God rather than win popularity.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Timothy 2
+    source_url: https://biblehub.com/commentaries/mhc/2_timothy/2.htm
+    text: >-
+      Henry warns that people who love to argue usually fight over small things, and quarrels about
+      words can damage faith. Some in Timothy's day were distorting the teaching about the
+      resurrection. The remedy is careful, faithful handling of God's word, resting on the
+      foundation that God knows those who are his.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
