@@ -7,7 +7,7 @@ test("a question shows full verses that open a Read in context page", async ({ p
 
   await page.locator('a[href="/passages/john-8-48-59"]').click();
   await expect(page.getByRole("heading", { level: 1, name: "John 8:48–59" })).toBeVisible();
-  await expect(page.locator("#v58")).toContainText("before Abraham was born, I am!");
+  await expect(page.locator("#v58:visible")).toContainText("before Abraham was born, I am!");
   await expect(page.getByRole("heading", { name: "Study notes" })).toBeVisible();
   await expect(page.getByRole("link", { name: /Barnes' Notes on John 8/ })).toBeVisible();
   await expect(page.getByRole("link", { name: "Is Jesus really God?" })).toBeVisible();

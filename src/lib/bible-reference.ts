@@ -49,5 +49,20 @@ export function parseReference(input: string): ParsedReference | null {
 
 /** The reader URL for a parsed reference, e.g. /bible/john/3#v16. */
 export function referenceHref(ref: ParsedReference): string {
-  return `/bible/${ref.book.slug}/${ref.chapter}${ref.verse ? `#v${ref.verse}` : ""}`;
+  return `/bible/${ref.book.slug}/${ref.chapter}${verseHash(ref.verse, ref.verseEnd)}`;
+}
+
+/** "#v16" for one verse, "#v16-18" for a range, "" for a whole chapter. */
+export function verseHash(verse: number | null, verseEnd?: number | null): string {
+  if (!verse) return "";
+  return verseEnd && verseEnd > verse ? `#v${verse}-${verseEnd}` : `#v${verse}`;
+}
+
+/** Reads a verseHash back: "#v16-18" → { from: 16, to: 18 }. Null if it isn't one. */
+export function parseVerseHash(hash: string): { from: number; to: number } | null {
+  const m = /^#v(\d+)(?:-(\d+))?$/.exec(hash);
+  if (!m) return null;
+  const from = Number(m[1]);
+  const to = m[2] ? Number(m[2]) : from;
+  return to >= from ? { from, to } : null;
 }

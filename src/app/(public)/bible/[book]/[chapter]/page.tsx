@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { ReaderSkeleton } from "@/components/reader-skeleton";
 import { BibleLookup } from "@/components/bible-lookup";
 import { StudyNotes } from "@/components/study-notes";
+import { VerseHighlight } from "@/components/verse-highlight";
 import { getBibleChapter, listBibleChapterParams } from "@/server/services/bible";
 
 /** Every chapter of the Bible (1,189 pages) is rendered at build time. */
@@ -71,12 +72,12 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
         </h1>
         <p className="text-muted-foreground mt-2 text-sm">Berean Standard Bible</p>
 
-        <div className="mt-8 space-y-1 text-lg leading-relaxed">
+        <VerseHighlight className="mt-8 space-y-1 text-lg leading-relaxed">
           {ch.verses.map((v) => (
             <p
               key={v.number}
               id={`v${v.number}`}
-              className="target:bg-highlight-soft target:ring-highlight/50 scroll-mt-24 rounded-lg px-2 py-1 target:ring-1"
+              className="target:bg-highlight-soft target:ring-highlight/50 data-highlighted:bg-highlight-soft data-highlighted:ring-highlight/50 scroll-mt-24 rounded-lg px-2 py-1 target:ring-1 data-highlighted:ring-1"
             >
               <sup className="text-highlight-foreground mr-1.5 text-xs font-semibold">
                 {v.number}
@@ -89,7 +90,7 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
               )}
             </p>
           ))}
-        </div>
+        </VerseHighlight>
       </article>
 
       <nav aria-label="Chapters" className="mt-10 flex items-center justify-between gap-4 text-sm">

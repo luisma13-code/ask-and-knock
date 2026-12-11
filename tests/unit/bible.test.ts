@@ -12,7 +12,7 @@ describe("parseReference", () => {
   it("understands common ways of writing a reference", () => {
     expect(href("John 3:16")).toBe("/bible/john/3#v16");
     expect(href("jn 3.16")).toBe("/bible/john/3#v16");
-    expect(href("1 Cor 13:4-7")).toBe("/bible/1-corinthians/13#v4");
+    expect(href("1 Cor 13:4-7")).toBe("/bible/1-corinthians/13#v4-7");
     expect(href("1john 4:8")).toBe("/bible/1-john/4#v8");
     expect(href("II Kings 2")).toBe("/bible/2-kings/2");
     expect(href("Psalm 23")).toBe("/bible/psalms/23");
@@ -48,5 +48,20 @@ describe("BSB data", () => {
     expect(getChapter("malachi", 4)?.next?.book.slug).toBe("matthew");
     expect(getChapter("matthew", 1)?.previous).toMatchObject({ chapter: 4 });
     expect(getChapter("john", 22)).toBeNull();
+  });
+});
+
+describe("verse hashes", () => {
+  it("round-trips single verses and ranges", async () => {
+    const { verseHash, parseVerseHash, referenceHref, parseReference } =
+      await import("@/lib/bible-reference");
+    expect(verseHash(16)).toBe("#v16");
+    expect(verseHash(16, 18)).toBe("#v16-18");
+    expect(verseHash(null)).toBe("");
+    expect(parseVerseHash("#v16-18")).toEqual({ from: 16, to: 18 });
+    expect(parseVerseHash("#v7")).toEqual({ from: 7, to: 7 });
+    expect(parseVerseHash("#v9-3")).toBeNull();
+    expect(parseVerseHash("#top")).toBeNull();
+    expect(referenceHref(parseReference("John 3:16–18")!)).toBe("/bible/john/3#v16-18");
   });
 });

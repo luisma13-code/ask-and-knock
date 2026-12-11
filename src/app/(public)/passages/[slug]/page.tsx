@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ReaderSkeleton } from "@/components/reader-skeleton";
 import { StudyNotes } from "@/components/study-notes";
+import { verseHash } from "@/lib/bible-reference";
 import { cn } from "@/lib/utils";
 import { getPublishedPassageBySlug, listPublishedPassageSlugs } from "@/server/services/passages";
 
@@ -33,7 +34,6 @@ export default function PassagePage({ params }: PageProps<"/passages/[slug]">) {
 async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "params">) {
   const p = await getPublishedPassageBySlug((await params).slug);
   if (!p) notFound();
-  const firstFocus = p.focusVerses[0] ?? p.verses[0]?.number;
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
@@ -83,7 +83,7 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
       </div>
 
       <Link
-        href={`/bible/${p.book.slug}/${p.chapter}#v${firstFocus}`}
+        href={`/bible/${p.book.slug}/${p.chapter}${verseHash(p.verses[0]?.number ?? null, p.verses.at(-1)?.number)}`}
         className="text-primary mt-6 inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
       >
         <BookOpenText className="size-4" aria-hidden />

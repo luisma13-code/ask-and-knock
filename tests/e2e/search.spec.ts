@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("searching from the home page shows results", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("searchbox", { name: "Search questions" }).fill("Jesus");
+  await page.getByRole("combobox", { name: "Search questions" }).fill("Jesus");
   await page.getByRole("button", { name: "Search" }).click();
 
   await expect(page).toHaveURL(/\/search\?q=Jesus/);

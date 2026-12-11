@@ -27,7 +27,7 @@ const PROMISES = [
 export default function HomePage() {
   return (
     <>
-      <section className="relative overflow-hidden">
+      <section className="relative z-10">
         {/* Soft decorative glow behind the hero */}
         <div
           aria-hidden

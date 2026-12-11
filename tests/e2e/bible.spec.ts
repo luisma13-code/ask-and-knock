@@ -2,17 +2,17 @@ import { expect, test } from "@playwright/test";
 
 test("lookup jumps to a highlighted verse", async ({ page }) => {
   await page.goto("/bible");
-  await page.getByRole("textbox", { name: "Bible reference" }).fill("John 3:16");
+  await page.getByRole("combobox", { name: "Bible reference" }).fill("John 3:16");
   await page.getByRole("button", { name: "Go" }).click();
 
   await expect(page).toHaveURL(/\/bible\/john\/3#v16$/);
   await expect(page.getByRole("heading", { level: 1, name: "John 3" })).toBeVisible();
-  await expect(page.locator("#v16")).toContainText("For God so loved the world");
+  await expect(page.locator("#v16:visible")).toContainText("For God so loved the world");
 });
 
 test("an unknown reference shows a helpful message", async ({ page }) => {
   await page.goto("/bible");
-  await page.getByRole("textbox", { name: "Bible reference" }).fill("Hezekiah 4:1");
+  await page.getByRole("combobox", { name: "Bible reference" }).fill("Hezekiah 4:1");
   await page.getByRole("button", { name: "Go" }).click();
   await expect(page.getByText(/We couldn’t find “Hezekiah 4:1”/)).toBeVisible();
 });
