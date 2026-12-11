@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-evolution-disprove-god
+question: Does evolution disprove God?
+category: science-and-faith
+answer_summary: >-
+  No. Evolution, if true, describes how living things changed over time. It doesn't answer why there
+  is a universe at all, why it has laws that allow life, or where those laws came from. Even Darwin
+  didn't see his theory as disproving God. Christians disagree about evolution itself. Young-earth
+  creationists reject it, and many old-earth creationists accept an old earth but not common
+  descent. Evolutionary creationists, like those at BioLogos, accept evolution as the best
+  scientific explanation and see it as the way God created. They affirm the Bible's authority, the
+  resurrection and that humans are made in God's image. What would rule out God is not evolution but
+  naturalism, the belief that nature is all there is, and that is a philosophical claim, not a
+  scientific finding.
+sources:
+  - name: BioLogos
+    title: What is Evolutionary Creation?
+    url: https://biologos.org/common-questions/what-is-evolutionary-creation
+  - name: Got Questions Ministries
+    title: What does the Bible say about creation vs. evolution?
+    url: https://www.gotquestions.org/creation-evolution.html
+verses:
+  - reference: Genesis 2:7
+    translation: BSB
+    text: >-
+      Then the LORD God formed man from the dust of the ground and breathed the breath of life into
+      his nostrils, and the man became a living being.
+    context_page_slug: genesis-2-4-9
+  - reference: Psalm 139:13–14
+    translation: BSB
+    text: >-
+      For You formed my inmost being; You knit me together in my mother’s womb. I praise You, for I
+      am fearfully and wonderfully made. Marvelous are Your works, and I know this very well.
+    context_page_slug: psalm-139-13-16
+  - reference: Colossians 1:16–17
+    translation: BSB
+    text: >-
+      For in Him all things were created, things in heaven and on earth, visible and invisible,
+      whether thrones or dominions or rulers or authorities. All things were created through Him and
+      for Him. He is before all things, and in Him all things hold together.
+    context_page_slug: colossians-1-15-20
+resources:
+  - slug: turek-if-evolution-is-true
+    title: If Evolution Is True, Does That Disprove God?
+    url: https://www.youtube.com/watch?v=QP3Q4vROmjE
+    type: video
+    role: start_here
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 4
+    summary: A student at Sam Houston State asks whether God and evolution can both be true.
+  - slug: biologos-what-is-evolutionary-creation
+    title: What is Evolutionary Creation?
+    url: https://biologos.org/common-questions/what-is-evolutionary-creation
+    type: article
+    role: go_deeper
+    creator: null
+    organization: BioLogos
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Explains the view that God is the Creator and that evolution is the best scientific account of
+      how life developed.
+  - slug: got-questions-creation-vs-evolution
+    title: What does the Bible say about creation vs. evolution?
+    url: https://www.gotquestions.org/creation-evolution.html
+    type: article
+    role: other_view
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Explains why many Christians resist evolutionary theory and the worldview often attached to it.
+  - slug: knechtle-does-evolution-contradict-itself
+    title: Does the Evolution Theory Contradict Itself?
+    url: https://www.youtube.com/watch?v=oqpygrC_O4Q
+    type: video
+    role: go_deeper
+    creator: Stuart & Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 30
+    summary: >-
+      The Knechtles answer a seeking atheist and ask whether, on evolution alone, love and moral
+      outrage are illusions.
+  - slug: got-questions-theistic-evolution
+    title: What is theistic evolution?
+    url: https://www.gotquestions.org/theistic-evolution.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Describes the range of theistic evolution views and the theological questions critics raise
+      about them.
+related:
+  - slug: do-science-and-faith-conflict
+    title: Do science and faith conflict?
+  - slug: how-old-does-the-bible-say-the-earth-is
+    title: How old does the Bible say the earth is?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-2-22-24
+reference: Acts 2:22–24
+book: acts
+chapter: 2
+verse_start: 22
+verse_end: 24
+focus_verses:
+  - 22
+translation: BSB
+passage_verses:
+  - number: 22
+    text: >-
+      Men of Israel, listen to this message: Jesus of Nazareth was a man certified by God to you by
+      miracles, wonders, and signs, which God did among you through Him, as you yourselves know.
+  - number: 23
+    text: >-
+      He was delivered up by God’s set plan and foreknowledge, and you, by the hands of the lawless,
+      put Him to death by nailing Him to the cross.
+  - number: 24
+    text: >-
+      But God raised Him from the dead, releasing Him from the agony of death, because it was
+      impossible for death to keep Him in its grip.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 2
+    source_url: https://biblehub.com/commentaries/barnes/acts/2.htm
+    text: >-
+      Barnes explains Peter's three words: miracles are displays of power, wonders are events that
+      cause amazement, and signs are proofs that Jesus came from God. Peter's argument is that God
+      would not give such power to an impostor, and his hearers in Jerusalem had seen these works
+      themselves.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Acts 2
+    source_url: https://biblehub.com/commentaries/mhc/acts/2.htm
+    text: >-
+      Henry notes that Peter preached Jesus to the same crowds who had witnessed his death a few
+      weeks earlier. The death was both God's wise plan and the people's terrible sin. The
+      resurrection removed the shame of the cross and showed that Jesus is Lord and Messiah.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
