@@ -2,32 +2,34 @@
 slug: is-the-bible-reliable
 question: Is the Bible reliable?
 category: the-bible
-status: published
-author: Luis Alvarado (AI-assisted draft)
-reviewed_by: ""
-reviewed_at: null
-created_at: 2026-11-25
-updated_at: 2026-12-10
-locale: en
 answer_summary: >-
-  It depends on what you mean by reliable. On whether we have what was originally written, the
-  evidence is strong: thousands of early manuscripts let scholars rebuild the text with high
-  confidence, and most differences between copies are minor. On history, many people, places and
-  events in the Bible have been confirmed by archaeology and other sources, though some parts are
-  debated. Whether it is God's word is a further question of faith. Still, it rests on a text that
-  has been handed down with real care.
-sources: []
+  Reliability comes down to two questions: has the text been copied faithfully, and is it accurate
+  where we can check it? On the first, scholars have thousands of ancient manuscripts to compare,
+  far more than for other ancient books, and Peter Williams notes that ancient copying was usually
+  careful, not a game of telephone. On the second, archaeology has confirmed many people, places and
+  events once doubted, such as the Hittites and King David. Not every detail can be checked, which
+  is true of any ancient history. The fair test is whether a book is accurate where it can be
+  tested. Believing the Bible is God's word goes beyond history, but its track record gives good
+  reason to take its claims seriously.
+sources:
+  - name: Got Questions Ministries
+    title: Is the Bible reliable?
+    url: https://www.gotquestions.org/Bible-reliable.html
+  - name: Crossway (Peter J. Williams)
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: >-
+      https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
 verses:
   - reference: 2 Timothy 3:16–17
     translation: BSB
-    text:
+    text: >-
       All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
       and for training in righteousness, so that the man of God may be complete, fully equipped for
       every good work.
     context_page_slug: 2-timothy-3-14-17
   - reference: 2 Peter 1:16
     translation: BSB
-    text:
+    text: >-
       For we did not follow cleverly devised fables when we made known to you the power and coming
       of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
     context_page_slug: 2-peter-1-16-21
@@ -85,6 +87,32 @@ resources:
     summary: >-
       Addresses the common claim that the Bible was changed over the centuries, looking at how
       copies compare with one another.
+  - slug: turek-skeptic-bible-reliability
+    title: Skeptic Student Challenges Frank on Bible Reliability
+    url: https://www.youtube.com/watch?v=mOH2SOyfhJE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 10
+    summary: >-
+      A friendly skeptic challenges Turek with claims about the Bible found in a quick internet
+      search.
 related:
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+  - slug: does-archaeology-support-the-bible
+    title: Does archaeology support the Bible?
   - slug: can-we-trust-the-gospels
     title: Can we trust the Gospels?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-11
+locale: en

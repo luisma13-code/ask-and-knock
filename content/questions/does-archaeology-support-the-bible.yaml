@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-archaeology-support-the-bible
+question: Does archaeology support the Bible?
+category: the-bible
+answer_summary: >-
+  Archaeology can't prove the Bible's spiritual claims, but it can test its history, and it has
+  often confirmed it. A stone inscription found at Tel Dan in 1993 mentions the "house of David,"
+  after some scholars had treated David as a legend. Assyrian records describe King Sennacherib's
+  campaign against Judah and his siege of Lachish, events also told in 2 Kings 18. Purdue scholar
+  Lawrence Mykytiuk lists more than 50 Old Testament figures confirmed by inscriptions from their
+  own time, and an inscription found at Caesarea names Pontius Pilate. Archaeology has limits: much
+  remains unexcavated, finds must be interpreted, and some questions are still debated. But again
+  and again, the Bible's people and places have turned out to be real.
+sources:
+  - name: Got Questions Ministries
+    title: How does archaeology support the Bible?
+    url: https://www.gotquestions.org/archaeology-Bible.html
+  - name: Biblical Archaeology Society (Lawrence Mykytiuk)
+    title: 53 People in the Bible Confirmed Archaeologically
+    url: >-
+      https://www.biblicalarchaeology.org/daily/biblical-artifacts/50-people-in-the-bible-confirmed-archaeologically/
+verses:
+  - reference: Luke 3:1
+    translation: BSB
+    text: >-
+      In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of
+      Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and
+      Lysanias tetrarch of Abilene,
+    context_page_slug: luke-3-1-6
+  - reference: 2 Kings 18:13
+    translation: BSB
+    text: >-
+      In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured
+      all the fortified cities of Judah.
+    context_page_slug: 2-kings-18-13-16
+resources:
+  - slug: got-questions-archaeology-bible
+    title: How does archaeology support the Bible?
+    url: https://www.gotquestions.org/archaeology-Bible.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A short overview of discoveries that support the biblical record, with a note on archaeology's
+      limits.
+  - slug: turek-tel-dan
+    title: What Did Archaeologists Discover at Tel Dan?
+    url: https://www.youtube.com/watch?v=z1ZHqZFRERI
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 18
+    summary: >-
+      Filmed on location in Israel, Turek looks at the Tel Dan Stele and what it shows about King
+      David.
+  - slug: kennedy-11-bible-characters
+    title: Real or Fairy-Tale? 11 Bible Characters Found in the Dirt
+    url: https://www.youtube.com/watch?v=Do_nxA-6nxc
+    type: video
+    role: go_deeper
+    creator: Titus Kennedy
+    organization: CrossExamined
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 51
+    summary: >-
+      Archaeologist Titus Kennedy walks through archaeological evidence for eleven people named in
+      the Bible.
+  - slug: bas-53-people-confirmed
+    title: 53 People in the Bible Confirmed Archaeologically
+    url: >-
+      https://www.biblicalarchaeology.org/daily/biblical-artifacts/50-people-in-the-bible-confirmed-archaeologically/
+    type: article
+    role: go_deeper
+    creator: Lawrence Mykytiuk
+    organization: Biblical Archaeology Society
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A scholarly list of Old Testament figures identified in inscriptions from their own time, with
+      the evidence for each.
+related:
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
