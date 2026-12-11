@@ -14,7 +14,9 @@ export const metadata: Metadata = {
 
 export default function SearchPage({ searchParams }: PageProps<"/search">) {
   return (
-    <div className="mx-auto max-w-3xl px-4 pt-10 pb-4 sm:px-6 sm:pt-14">
+    // Results stream in after the skeleton. The min height keeps the footer below
+    // the fold meanwhile, so it doesn't jump down when results arrive (layout shift).
+    <div className="mx-auto min-h-[100dvh] max-w-3xl px-4 pt-10 pb-4 sm:px-6 sm:pt-14">
       <Suspense fallback={<SearchSkeleton />}>
         <SearchContent searchParams={searchParams} />
       </Suspense>
@@ -113,7 +115,7 @@ function EmptyState({ query }: { query: string }) {
         <h1 className="mt-4 text-2xl font-semibold">We don’t have an answer for that yet</h1>
         <p className="text-muted-foreground mx-auto mt-2 max-w-md">
           Nothing matched “{query}”. Try fewer or different words, or browse the questions below.
-          Our library is small and growing, and every page is reviewed by a person.
+          Our library is small and growing.
         </p>
       </div>
       <Suggestions heading="Questions people often start with" />

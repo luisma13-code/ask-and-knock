@@ -25,3 +25,12 @@ test("no results shows a friendly empty state with suggestions", async ({ page }
   ).toBeVisible();
   await expect(page.getByRole("link", { name: "Does God exist?" })).toBeVisible();
 });
+
+test("the footer starts below the fold so results don't push it (no layout shift)", async ({
+  page,
+}) => {
+  await page.goto("/search?q=hell");
+  const footer = await page.locator("footer").boundingBox();
+  const viewport = page.viewportSize()!;
+  expect(footer!.y).toBeGreaterThanOrEqual(viewport.height);
+});
