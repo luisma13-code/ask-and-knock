@@ -12,7 +12,7 @@ export default function BiblePage() {
   const books = listBibleBooks();
   return (
     <div>
-      <section className="relative overflow-hidden border-b">
+      <section className="relative z-10 border-b">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(50rem_25rem_at_50%_-20%,var(--highlight-soft),transparent_70%)]"

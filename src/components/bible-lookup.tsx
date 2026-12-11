@@ -2,29 +2,38 @@
 
 import { BookOpenText } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import { parseReference, referenceHref } from "@/lib/bible-reference";
+import { suggestBooks } from "@/lib/suggest";
+import { SuggestionList } from "./suggestion-list";
+import { useCombobox } from "./use-combobox";
 
 /**
- * "Go to a verse" box. With JavaScript it jumps straight to the chapter;
+ * "Go to a verse" box. While you type a book name it suggests books (same
+ * dropdown as the question search); picking one fills in "John " so you can
+ * type the chapter. With JavaScript it jumps straight to the chapter;
  * without it, the form submits to /bible/lookup, which redirects.
- * Book names are suggested with a native <datalist>: no extra code, works
- * with screen readers and on phones, but the browser decides how it looks.
  */
 export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
   const router = useRouter();
   const pathname = usePathname();
+  const inputRef = useRef<HTMLInputElement>(null);
+  const [value, setValue] = useState(defaultValue);
   const [error, setError] = useState<string | null>(null);
+  const matches = useMemo(() => suggestBooks(value, BIBLE_BOOKS), [value]);
+  const cb = useCombobox(matches, (b) => {
+    setValue(`${b.name} `);
+    inputRef.current?.focus();
+  });
 
   return (
     <form
       action="/bible/lookup"
       role="search"
       onSubmit={(e) => {
-        const value = new FormData(e.currentTarget).get("ref")?.toString() ?? "";
-        const ref = parseReference(value);
         e.preventDefault();
+        const ref = parseReference(value);
         if (!ref) {
           setError(`We couldn’t find “${value}”. Try a reference like John 3:16 or Psalm 23.`);
           return;
@@ -36,22 +45,26 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
         if (path === pathname) window.location.hash = hash;
         else router.push(href);
       }}
-      className="w-full"
+      className="relative z-30 w-full"
     >
-      <div className="bg-card ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-md transition-shadow focus-within:ring-4">
+      <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
         <BookOpenText className="text-muted-foreground size-5 shrink-0" aria-hidden />
         <label htmlFor="ref" className="sr-only">
           Bible reference
         </label>
         <input
+          ref={inputRef}
           id="ref"
           name="ref"
-          defaultValue={defaultValue}
-          autoComplete="off"
-          list="bible-books"
+          value={value}
           placeholder="Go to a passage, e.g. John 3:16"
           aria-describedby={error ? "ref-error" : undefined}
           className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
+          {...cb.inputProps}
+          onChange={(e) => {
+            setValue(e.target.value);
+            cb.onType();
+          }}
         />
         <button
           type="submit"
@@ -60,11 +73,18 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
           Go
         </button>
       </div>
-      <datalist id="bible-books">
-        {BIBLE_BOOKS.map((b) => (
-          <option key={b.slug} value={b.name} />
-        ))}
-      </datalist>
+      <SuggestionList
+        id={cb.listId}
+        label="Bible books"
+        items={matches}
+        show={cb.showList}
+        active={cb.active}
+        optionId={cb.optionId}
+        onPick={cb.pick}
+        onHover={cb.setActive}
+        getKey={(b) => b.slug}
+        render={(b) => <span className="font-medium">{b.name}</span>}
+      />
       {error && (
         <p id="ref-error" role="alert" className="text-destructive mt-2 px-5 text-sm">
           {error}

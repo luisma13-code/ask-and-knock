@@ -58,3 +58,35 @@ export function suggestQuestions(query: string, all: Suggestion[], limit = 6): S
     .slice(0, limit)
     .map((r) => r.s);
 }
+
+export type BookSuggestion = { slug: string; name: string };
+
+/**
+ * Book names for the Bible lookup while the reader is still typing the book
+ * ("jo" → Joshua, Job, Joel, Jonah, John, 1 John…). Once a chapter number
+ * follows the name ("John 3"), there is nothing left to suggest.
+ */
+export function suggestBooks(
+  query: string,
+  books: readonly { slug: string; name: string; aliases: readonly string[] }[],
+  limit = 6,
+): BookSuggestion[] {
+  const q = query.toLowerCase().replace(/\s+/g, " ").trimStart();
+  // Letters (with an optional leading 1/2/3) and nothing after the book yet.
+  if (!/^([1-3] ?)?[a-z][a-z ]*$/.test(q) || q.trim().length < 1) return [];
+  const squash = (s: string) => s.replace(/ /g, "");
+  const needle = squash(q);
+  const starts: BookSuggestion[] = [];
+  const later: BookSuggestion[] = [];
+  for (const b of books) {
+    const name = b.name.toLowerCase();
+    if (q.trim() === name) continue; // already typed in full
+    if ([name, ...b.aliases].some((n) => squash(n).startsWith(needle))) {
+      starts.push({ slug: b.slug, name: b.name });
+    } else if (/^[1-3] /.test(name) && squash(name.slice(2)).startsWith(needle)) {
+      // "jo" also offers 1 John, 2 John, 3 John after the plain matches.
+      later.push({ slug: b.slug, name: b.name });
+    }
+  }
+  return [...starts, ...later].slice(0, limit);
+}

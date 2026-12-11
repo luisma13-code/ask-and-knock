@@ -40,3 +40,34 @@ describe("suggestQuestions", () => {
     expect(suggestQuestions("g", all)).toEqual([]);
   });
 });
+
+describe("suggestBooks", () => {
+  it("suggests books by name prefix, then numbered books", async () => {
+    const { BIBLE_BOOKS } = await import("@/content/bible-books");
+    const { suggestBooks } = await import("@/lib/suggest");
+    expect(suggestBooks("jo", BIBLE_BOOKS, 10).map((b) => b.name)).toEqual([
+      "Joshua",
+      "Job",
+      "Joel",
+      "Jonah",
+      "John",
+      "1 John",
+      "2 John",
+      "3 John",
+    ]);
+    expect(suggestBooks("1 jo", BIBLE_BOOKS).map((b) => b.name)).toEqual(["1 John"]);
+    expect(suggestBooks("song of s", BIBLE_BOOKS).map((b) => b.name)).toEqual(["Song of Solomon"]);
+  });
+
+  it("stops suggesting once a chapter is typed or the name is complete", async () => {
+    const { BIBLE_BOOKS } = await import("@/content/bible-books");
+    const { suggestBooks } = await import("@/lib/suggest");
+    expect(suggestBooks("John 3", BIBLE_BOOKS)).toEqual([]);
+    expect(suggestBooks("john", BIBLE_BOOKS).map((b) => b.name)).toEqual([
+      "1 John",
+      "2 John",
+      "3 John",
+    ]);
+    expect(suggestBooks("", BIBLE_BOOKS)).toEqual([]);
+  });
+});

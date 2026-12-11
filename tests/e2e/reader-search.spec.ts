@@ -31,3 +31,15 @@ test("the search box suggests questions and opens one with the keyboard", async 
   await box.press("Enter");
   await expect(page).toHaveURL(/\/questions\/is-the-resurrection-historical$/);
 });
+
+test("the verse lookup suggests books and fills one in", async ({ page }) => {
+  await page.goto("/bible");
+  const box = page.getByRole("combobox", { name: "Bible reference" });
+  await box.fill("rom");
+  await page.getByRole("option", { name: "Romans" }).click();
+  await expect(box).toHaveValue("Romans ");
+  await expect(box).toBeFocused();
+  await box.pressSequentially("8:28");
+  await box.press("Enter");
+  await expect(page).toHaveURL(/\/bible\/romans\/8#v28$/);
+});
