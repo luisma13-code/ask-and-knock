@@ -2,6 +2,8 @@
 
 Nov 25, 2026 · Luis (editor and tech lead)
 
+> **Historical.** This was the first plan, with a database and human-reviewed resources. [V1-PLAN.md](V1-PLAN.md) replaced it. No minister has reviewed the content yet.
+
 This plan turns the MVP brief into a concrete design for this repository. The MVP brief wins wherever the two disagree. Status markers show what is already in the repo: ✅ done, 🟡 started, ⬜ not started.
 
 ## 1. Product in one line

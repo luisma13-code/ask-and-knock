@@ -37,3 +37,78 @@ test("the site says ministerial review is still to come", async ({ page }) => {
   await page.goto("/questions/does-god-exist");
   await expect(page.getByText("Not yet reviewed by a minister.").first()).toBeVisible();
 });
+
+test("visitors can reach the about page from the top bar and the home page", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "About" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "About Ask & Knock" })).toBeVisible();
+
+  await page.goto("/");
+  await page.getByRole("link", { name: "Learn more about Ask & Knock" }).click();
+  await expect(page).toHaveURL(/\/about$/);
+});
+
+test("the footer links to privacy, terms and GitHub", async ({ page }) => {
+  await page.goto("/");
+  const footer = page.getByRole("contentinfo");
+  await expect(footer.getByRole("link", { name: "Contribute on GitHub" })).toHaveAttribute(
+    "href",
+    "https://github.com/luisma13-code/ask-and-knock",
+  );
+  await expect(footer.getByText(/doesn’t mean they endorse this site/)).toBeVisible();
+  await expect(footer.getByRole("link", { name: "Support on Ko-fi" })).toHaveAttribute(
+    "href",
+    "https://ko-fi.com/askandknock",
+  );
+
+  await footer.getByRole("link", { name: "Privacy" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Privacy" })).toBeVisible();
+  await page.getByRole("contentinfo").getByRole("link", { name: "Terms of use" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Terms of use" })).toBeVisible();
+  await expect(page.getByRole("main").getByText(/not tax-deductible/)).toBeVisible();
+});
+
+test("the suffering answer shows the crisis line", async ({ page }) => {
+  await page.goto("/questions/where-is-god-when-i-am-suffering");
+  await expect(page.getByRole("complementary", { name: "If you are in crisis" })).toContainText(
+    "988",
+  );
+  await page.goto("/questions/does-god-exist");
+  await expect(page.getByRole("complementary", { name: "If you are in crisis" })).toHaveCount(0);
+});
+
+test("search engines get a sitemap and robots.txt on the .com domain", async ({ request }) => {
+  const robots = await (await request.get("/robots.txt")).text();
+  expect(robots).toContain("Sitemap: https://askandknock.com/sitemap.xml");
+  expect(robots).toContain("Disallow: /samples/");
+
+  const sitemap = await (await request.get("/sitemap.xml")).text();
+  expect(sitemap).toContain("<loc>https://askandknock.com/questions/does-god-exist</loc>");
+  expect(sitemap).not.toContain("/samples/");
+});
+
+test("a question has its own share preview", async ({ page, request }) => {
+  await page.goto("/questions/does-god-exist");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    "https://askandknock.com/questions/does-god-exist",
+  );
+  const image = await page.locator('meta[property="og:image"]').getAttribute("content");
+  expect(image).toContain("/questions/does-god-exist/opengraph-image");
+  const res = await request.get(new URL(image!).pathname);
+  expect(res.headers()["content-type"]).toBe("image/png");
+});
+
+test("the home page headline fits on a small phone", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto("/");
+  const width = await page.evaluate(() => document.documentElement.scrollWidth);
+  expect(width).toBeLessThanOrEqual(320);
+});
+
+test("a Bible chapter links to YouVersion to compare translations", async ({ page }) => {
+  await page.goto("/bible/john/3");
+  await expect(
+    page.getByRole("link", { name: /Compare translations on YouVersion/ }),
+  ).toHaveAttribute("href", "https://www.bible.com/bible/compare/JHN.3.1-36");
+});

@@ -1,0 +1,24 @@
+name: Suggest a question
+description: Ask for a new question to be answered on the site
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public, so please leave out anything personal.
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Write it the way you'd type it into the search box.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Why it matters (optional)
+      description: Where you heard it, or what makes it hard.
+  - type: textarea
+    id: resources
+    attributes:
+      label: Helpful resources (optional)
+      description: Links to articles, videos or books from trusted ministries.

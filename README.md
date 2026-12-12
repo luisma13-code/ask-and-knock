@@ -1,12 +1,13 @@
 # Ask & Knock
 
-The site for askandknock.app (not live yet). The name comes from Matthew 7:7. The code folder is still called `apologetics-hub`, the earlier working name.
+The site for askandknock.com. The name comes from Matthew 7:7. The code folder is still called `apologetics-hub`, the earlier working name.
 
 A free website where someone types a hard question about Christianity and finds a short answer plus a few trusted resources (articles, videos, podcasts, books) from named ministries, with links to the originals.
 
 **Question first, curated, credited, linked out.**
 
 - Design and milestones: [docs/PLAN.md](docs/PLAN.md)
+- How to help: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Brief for AI assistants: [AGENTS.md](AGENTS.md)
 - Your notes: [docs/learning-log.md](docs/learning-log.md), [docs/ideas.md](docs/ideas.md)
 
@@ -139,19 +140,37 @@ The key stays on the server (`src/server/services/translations.ts`). Publishers 
 
 4. Send yourself a message from `/contact`. Check the spam folder the first time.
 5. When you deploy, add both under Vercel's **Settings → Environment Variables** and redeploy. Without them, the live page says the form isn't open yet.
-6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.app>`, and receive at any address.
+6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.com>`, and receive at any address.
 
 **Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
 
-The privacy note is in `src/components/contact-form.tsx`. Update it if you change how messages are delivered or kept.
+The privacy note is in `src/components/contact-form.tsx`, and the full policy is the `/privacy` page. Update both, and `POLICIES_UPDATED` in `src/lib/legal.ts`, if you change how messages are delivered or kept, or add analytics.
 
 ## Deploy (Vercel)
 
-v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
 3. Before each deploy, run `npm run content:links`. CI runs everything else (lint, types, formatting, strict content check, unit tests, build and end-to-end tests) on every pull request.
+4. **Custom domain:** in the project's **Settings → Domains**, add `askandknock.com` and `www.askandknock.com`, then add the DNS records Vercel shows at your domain registrar. Set `askandknock.com` as the main domain and let `www` redirect to it. `SITE.url` in `src/lib/site.ts` must match, because the canonical links, sitemap and share previews use it.
+
+## Search engines and sharing
+
+- `/sitemap.xml` (`src/app/sitemap.ts`) lists every question, passage and Bible book. `/robots.txt` (`src/app/robots.ts`) points to it and keeps `/samples/`, `/search` and `/api/` out.
+- Every page has a title, a description and a canonical link on `askandknock.com`.
+- Share previews: `src/app/opengraph-image.tsx` for the site, and `src/app/(public)/questions/[slug]/opengraph-image.tsx`, which puts the question on the card. Both use `src/lib/share-image.tsx`.
+- After the domain is live, add it to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) and submit the sitemap.
+
+## Visit counts (Vercel Web Analytics)
+
+`<Analytics />` from `@vercel/analytics` (in `src/app/layout.tsx`) counts page views without cookies. It sends nothing until Web Analytics is turned on in the Vercel project: **Project → Analytics → Enable**, then redeploy. The dashboard shows top pages (each question is its own page), referrers, countries and devices. It's free on the Hobby plan within its monthly event limit. The `/privacy` page describes what it collects; update it if you add custom events.
+
+## Privacy, terms and giving
+
+- `/privacy` and `/terms` are linked in the footer. Their shared wording is in `src/lib/legal.ts`.
+- Answers about suffering show a crisis line (988 in the US). The list of questions is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
+- Giving goes through Ko-fi (`SITE.giving` in `src/lib/site.ts`, and `.github/FUNDING.yml` for GitHub's Sponsor button). Wherever the link appears, show `GIVING_NOTICE` next to it. It says gifts pay for hosting and upkeep and are not tax-deductible. Don't call them donations to a ministry or charity.
 
 ## v2 roadmap
 
@@ -183,6 +202,25 @@ tests/unit, tests/e2e      Vitest and Playwright tests
 docs/                      plans, learning log, ideas
 ```
 
+## Sample minister pages
+
+`/samples/ministers` and `/samples/reviewed-answer` show an invented minister, review and giving link, so real ministers can see the idea. Each has a banner saying it is made up, search engines are asked to skip them, and no other page links to them.
+
+They always show with `npm run dev`. On the live site one setting controls them:
+
+- **Show them:** in Vercel, open **Settings → Environment Variables**, set `SHOW_SAMPLE_PAGES` to `true`, and redeploy.
+- **Hide them:** delete that variable and redeploy. The addresses then say the page wasn't found.
+
+When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, `tests/unit/samples.test.ts` and `tests/e2e/samples.spec.ts`, and the sample link check in `tests/e2e/contact.spec.ts`.
+
+## License
+
+- **Code:** [MIT](LICENSE), © 2026 Luis Alvarado.
+- **Written content** in `content/` (answers, summaries and study notes): [Creative Commons Attribution-ShareAlike 4.0](content/LICENSE) (CC BY-SA 4.0). You may share and adapt it if you credit "Ask & Knock (askandknock.com)", link to the license, say what you changed, and share your version under the same license.
+- **Not covered by either license:**
+  - Scripture quotations and `data/bible/` are from the Berean Standard Bible, which is [in the public domain](https://berean.bible/terms.htm): "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee."
+  - Linked articles, videos, podcasts and books, their titles, and any short quotations from them belong to their authors and publishers. A link doesn't mean a ministry endorses this site.
+
 ## Next steps
 
-v1 is built. For demos, `/samples/reviewed-answer` and `/samples/ministers` show an invented minister, review and giving link; nothing else on the site links to them. **Before launch, delete `src/app/(public)/samples/` and `tests/e2e/samples.spec.ts`.** Also before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.
+v1 is built. Before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.

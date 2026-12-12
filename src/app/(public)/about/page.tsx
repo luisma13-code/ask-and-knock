@@ -1,13 +1,16 @@
+import { Heart } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
 import { contactHref } from "@/lib/contact";
+import { GIVING_NOTICE } from "@/lib/legal";
 import { NOT_REVIEWED } from "@/lib/review";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
   description: `What the name ${SITE.name} means, how we choose sources and write answers, and where ministerial review stands.`,
+  alternates: { canonical: "/about" },
 };
 
 /** A short, plain page on what the name means, how answers are sourced, and where review stands. Static text only. */
@@ -99,6 +102,48 @@ export default function AboutPage() {
             for yourself, follow the original teachers, and talk it over with people at a local
             church.
           </p>
+        </section>
+
+        <section aria-labelledby="contribute">
+          <h2 id="contribute">Help build it</h2>
+          <p>
+            {SITE.name} is open source. The code and every answer live in a public repository, so
+            anyone can suggest a fix, a new question or a better source. The team reviews each
+            change before it goes live.{" "}
+            <a
+              href={SITE.repo}
+              rel="noopener"
+              className="text-primary underline underline-offset-4"
+            >
+              Contribute on GitHub
+            </a>
+            .
+          </p>
+          <p>
+            The code is shared under the MIT license and the written answers under Creative Commons
+            Attribution-ShareAlike 4.0. See the{" "}
+            <Link href="/terms" className="text-primary underline underline-offset-4">
+              terms of use
+            </Link>{" "}
+            for details.
+          </p>
+        </section>
+
+        <section aria-labelledby="support">
+          <h2 id="support">Support the site</h2>
+          <p>
+            {SITE.name} is free and has no ads. If it has helped you, the best way to help cover
+            hosting and upkeep is a gift through Ko-fi.
+          </p>
+          <a
+            href={SITE.giving}
+            rel="noopener"
+            className="bg-primary text-primary-foreground mt-4 inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          >
+            <Heart className="size-4" aria-hidden />
+            Support on Ko-fi
+          </a>
+          <p className="text-muted-foreground mt-3 text-sm">{GIVING_NOTICE}</p>
         </section>
 
         <section aria-labelledby="contact">

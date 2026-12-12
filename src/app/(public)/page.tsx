@@ -1,4 +1,5 @@
 import { ArrowRight, BookOpenText, HandHeart, Library, MessagesSquare, Users } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
@@ -7,8 +8,10 @@ import { SearchBox } from "@/components/search-box";
 import { ThemeVerse } from "@/components/theme-verse";
 import { groupByCategory } from "@/lib/group-by-category";
 import { REVIEW_NOTICE } from "@/lib/review";
-import { THEME_VERSE } from "@/lib/site";
+import { SITE, THEME_VERSE } from "@/lib/site";
 import { listPublishedQuestions, type QuestionSummary } from "@/server/services/questions";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const PROMISES = [
   {
@@ -59,9 +62,13 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(45rem_32rem_at_85%_35%,var(--highlight-soft),transparent_75%)]"
         />
         <div className="mx-auto grid max-w-6xl items-center gap-x-12 px-4 pt-12 pb-16 sm:px-6 sm:pt-16 lg:grid-cols-[1fr_21rem]">
-          <div>
+          {/* min-w-0 lets this column shrink on small phones instead of widening the page. */}
+          <div className="min-w-0">
             <StepLabel>Ask</StepLabel>
-            <h1 id="ask" className="text-4xl leading-[1.1] font-semibold sm:text-6xl">
+            <h1
+              id="ask"
+              className="text-[clamp(1.75rem,9vw,2.25rem)] leading-[1.1] font-semibold sm:text-6xl"
+            >
               Bring your hard questions.{" "}
               <span className="text-primary relative whitespace-nowrap">
                 The door is open.
@@ -72,6 +79,18 @@ export default function HomePage() {
               </span>
             </h1>
             <ThemeVerse className="text-muted-foreground mt-6 max-w-xl text-lg" />
+            <p className="mt-4 max-w-xl leading-relaxed">
+              <strong className="font-semibold">What is {SITE.name}?</strong> A free library of
+              short, cited answers to hard questions about Christianity, with links to trusted
+              ministries.{" "}
+              <Link
+                href="/about"
+                className="text-primary inline-flex items-center gap-1 font-medium whitespace-nowrap underline-offset-4 hover:underline"
+              >
+                Learn more<span className="sr-only"> about {SITE.name}</span>
+                <ArrowRight className="size-4" aria-hidden />
+              </Link>
+            </p>
             <div className="mt-8 w-full max-w-xl">
               <SearchBox />
             </div>

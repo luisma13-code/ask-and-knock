@@ -20,7 +20,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/passages/[slug]">): Promise<Metadata> {
   const p = await getPublishedPassageBySlug((await params).slug);
-  return p ? { title: `${p.reference} in context` } : {};
+  if (!p) return {};
+  return {
+    title: `${p.reference} in context`,
+    description: `Read ${p.reference} (Berean Standard Bible) with the verses around it and short notes from classic commentaries.`,
+    alternates: { canonical: `/passages/${p.slug}` },
+  };
 }
 
 // Params are awaited inside Suspense so the static shell can prerender and
