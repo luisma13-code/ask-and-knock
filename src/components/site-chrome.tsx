@@ -73,6 +73,11 @@ export function SiteFooter() {
               How answers are made
             </Link>
           </p>
+          <p>
+            <Link href="/contact" className="underline underline-offset-4 hover:opacity-100">
+              Contact us
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
+import { contactHref } from "@/lib/contact";
 import { NOT_REVIEWED } from "@/lib/review";
 import { SITE } from "@/lib/site";
 
@@ -97,6 +98,37 @@ export default function AboutPage() {
             , or search from the home page. These pages are a starting point: read the Scriptures
             for yourself, follow the original teachers, and talk it over with people at a local
             church.
+          </p>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">Get in touch</h2>
+          <p>
+            Couldn&rsquo;t find your question?{" "}
+            <Link
+              href={contactHref("question")}
+              className="text-primary underline underline-offset-4"
+            >
+              Suggest it
+            </Link>
+            . Found something to correct or improve?{" "}
+            <Link
+              href={contactHref("feedback")}
+              className="text-primary underline underline-offset-4"
+            >
+              Send us feedback
+            </Link>
+            .
+          </p>
+          <p>
+            If you are a minister and would like to review or edit answers,{" "}
+            <Link
+              href={contactHref("review")}
+              className="text-primary underline underline-offset-4"
+            >
+              we would love to hear from you
+            </Link>
+            .
           </p>
         </section>
       </div>

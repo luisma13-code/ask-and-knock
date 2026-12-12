@@ -1,6 +1,7 @@
 import { ArrowUpRight, UserRound } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { contactHref } from "@/lib/contact";
 import { SITE } from "@/lib/site";
 import { SAMPLE_MINISTER as minister } from "../sample-minister";
 
@@ -58,6 +59,26 @@ export default function SampleMinistersPage() {
             <ArrowUpRight className="size-4" aria-hidden />
           </a>
         </div>
+      </section>
+
+      <section aria-labelledby="join" className="mt-10">
+        <h2 id="join" className="text-2xl font-semibold">
+          Are you a minister?
+        </h2>
+        <p className="mt-2 leading-relaxed">
+          We are looking for ministers to review and edit answers.{" "}
+          <Link href={contactHref("review")} className="text-primary underline underline-offset-4">
+            Offer to help
+          </Link>{" "}
+          or{" "}
+          <Link
+            href={contactHref("feedback")}
+            className="text-primary underline underline-offset-4"
+          >
+            send us feedback
+          </Link>
+          .
+        </p>
       </section>
     </div>
   );
