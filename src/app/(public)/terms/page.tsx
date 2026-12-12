@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmailLink } from "@/components/email-link";
 import { contactHref } from "@/lib/contact";
 import { GIVING_NOTICE, NO_ENDORSEMENT, POLICIES_UPDATED } from "@/lib/legal";
 import { formatReviewDate } from "@/lib/review";
@@ -104,7 +105,7 @@ export default function TermsPage() {
             <Link href={contactHref("feedback")} className={link}>
               contact us
             </Link>{" "}
-            and we will look at it quickly.
+            or write to <EmailLink />, and we will look at it quickly.
           </p>
         </section>
 

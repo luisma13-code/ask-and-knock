@@ -39,3 +39,12 @@ test("the footer and the sample ministers page link to the form", async ({ page 
   await page.getByRole("contentinfo").getByRole("link", { name: "Contact us" }).click();
   await expect(page).toHaveURL(/\/contact$/);
 });
+
+test("the contact, privacy and terms pages show the contact email", async ({ page }) => {
+  for (const path of ["/contact", "/privacy", "/terms"]) {
+    await page.goto(path);
+    await expect(
+      page.getByRole("main").getByRole("link", { name: "hello@askandknock.com" }).first(),
+    ).toHaveAttribute("href", "mailto:hello@askandknock.com");
+  }
+});

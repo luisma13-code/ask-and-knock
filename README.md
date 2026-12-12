@@ -140,7 +140,11 @@ The key stays on the server (`src/server/services/translations.ts`). Publishers 
 
 4. Send yourself a message from `/contact`. Check the spam folder the first time.
 5. When you deploy, add both under Vercel's **Settings → Environment Variables** and redeploy. Without them, the live page says the form isn't open yet.
-6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.com>`, and receive at any address.
+6. Once the site's domain is verified in Resend, set `CONTACT_FROM_EMAIL` to `Ask & Knock <hello@askandknock.com>` in the same two places and redeploy. Messages then come from the site's own address, and `CONTACT_TO_EMAIL` can be any address. Don't set it earlier: Resend refuses to send from a domain it hasn't verified.
+
+### Contact email
+
+The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` in `src/lib/site.ts`). Resend only sends mail, so receiving at that address needs a forwarding service. The domain uses Vercel's DNS, which has a ready-made preset for [ImprovMX](https://improvmx.com/guides/vercel). Create an alias from `hello` to the team's inbox there, add the preset to the domain in Vercel, and send a test email. Keep the records Resend asked for (`send` and `resend._domainkey`).
 
 **Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
 

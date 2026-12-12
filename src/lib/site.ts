@@ -2,6 +2,11 @@
 export const SITE = {
   name: "Ask & Knock",
   url: "https://askandknock.com",
+  /**
+   * The public contact address. Mail to it is forwarded to the team's inbox by a
+   * service set up in the domain's DNS (see "Contact email" in README.md).
+   */
+  email: "hello@askandknock.com",
   /** The open-source code and content. */
   repo: "https://github.com/luisma13-code/ask-and-knock",
   /** Where visitors can give toward hosting. Always show GIVING_NOTICE (src/lib/legal.ts) beside it. */
