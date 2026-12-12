@@ -6,6 +6,8 @@ describe("legal wording", () => {
   it("never lets gifts sound tax-deductible", () => {
     expect(GIVING_NOTICE).toMatch(/not tax-deductible/);
     expect(GIVING_NOTICE).toMatch(/not a church or a registered charity/);
+    expect(GIVING_NOTICE).toMatch(/hosting and upkeep/);
+    expect(GIVING_NOTICE).not.toMatch(/Luis/);
   });
 
   it("says linked ministries don't endorse the site", () => {

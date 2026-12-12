@@ -1,3 +1,4 @@
+import { Heart } from "lucide-react";
 import Link from "next/link";
 import { DoorMark } from "@/components/open-door";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -63,7 +64,6 @@ const FOOTER_LINKS = [
   { href: "/about", label: "How answers are made" },
   { href: "/contact", label: "Contact us" },
   { href: SITE.repo, label: "Contribute on GitHub", external: true },
-  { href: SITE.giving, label: "Support on Ko-fi", external: true },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms of use" },
 ];
@@ -85,6 +85,7 @@ export function SiteFooter() {
         <div className="space-y-2 text-sm opacity-80 md:text-right">
           <p>We summarize and link. We never copy.</p>
           <p>Free, with no ads.</p>
+          <SupportBox />
           <ul aria-label="Site links" className="space-y-2 pt-2">
             {FOOTER_LINKS.map((l) => (
               <li key={l.href}>
@@ -111,5 +112,26 @@ export function SiteFooter() {
         mental-health advice. {GIVING_NOTICE}
       </p>
     </footer>
+  );
+}
+
+/** The one place in the footer that asks for support: a gentle invitation, never a pop-up. */
+function SupportBox() {
+  return (
+    <div className="border-night-foreground/20 my-4 rounded-2xl border p-4 text-left opacity-100 md:ml-auto md:max-w-xs">
+      <p className="font-medium">Help keep {SITE.name} free</p>
+      <p className="mt-1 text-sm opacity-80">
+        The best way to give is through Ko-fi. Every gift goes to hosting and upkeep.
+      </p>
+      <a
+        href={SITE.giving}
+        rel="noopener"
+        className="bg-night-foreground text-night mt-3 inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90"
+      >
+        <Heart className="size-4" aria-hidden />
+        Support on Ko-fi
+      </a>
+      <p className="mt-2 text-xs opacity-70">Not tax-deductible.</p>
+    </div>
   );
 }

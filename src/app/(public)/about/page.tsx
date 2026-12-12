@@ -1,3 +1,4 @@
+import { Heart } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
@@ -131,17 +132,18 @@ export default function AboutPage() {
         <section aria-labelledby="support">
           <h2 id="support">Support the site</h2>
           <p>
-            {SITE.name} is free and has no ads. If it has helped you and you would like to cover
-            some of the hosting,{" "}
-            <a
-              href={SITE.giving}
-              rel="noopener"
-              className="text-primary underline underline-offset-4"
-            >
-              you can give on Ko-fi
-            </a>
-            . {GIVING_NOTICE}
+            {SITE.name} is free and has no ads. If it has helped you, the best way to help cover
+            hosting and upkeep is a gift through Ko-fi.
           </p>
+          <a
+            href={SITE.giving}
+            rel="noopener"
+            className="bg-primary text-primary-foreground mt-4 inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          >
+            <Heart className="size-4" aria-hidden />
+            Support on Ko-fi
+          </a>
+          <p className="text-muted-foreground mt-3 text-sm">{GIVING_NOTICE}</p>
         </section>
 
         <section aria-labelledby="contact">

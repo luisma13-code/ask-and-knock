@@ -8,11 +8,11 @@ export const NO_ENDORSEMENT =
   "Linking to a ministry, author or video doesn’t mean they endorse this site, and they aren’t responsible for our summaries.";
 
 /**
- * Put this next to any giving link, whichever platform is chosen. Gifts go to the
- * site's owner as a person, not to a church or charity, so they can't be tax-deductible.
+ * Put this next to any giving link. Gifts aren't to a church or charity, so they
+ * can't be tax-deductible, and the wording must never suggest they are.
  */
 export const GIVING_NOTICE =
-  "Gifts go to Luis Alvarado, who runs this site, to pay for hosting and upkeep. Ask & Knock is not a church or a registered charity, so gifts are not tax-deductible. Giving is never needed to use the site.";
+  "Gifts pay for the site’s hosting and upkeep. Ask & Knock is not a church or a registered charity, so gifts are not tax-deductible. Giving is never needed to use the site.";
 
 /** Questions about pain and suffering, which show the crisis line under the short answer. */
 export const CRISIS_LINE_QUESTIONS: readonly string[] = [

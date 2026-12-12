@@ -166,7 +166,7 @@ v1 needs no database or `vercel.json`, and its environment variables are optiona
 
 - `/privacy` and `/terms` are linked in the footer. Their shared wording is in `src/lib/legal.ts`.
 - Answers about suffering show a crisis line (988 in the US). The list of questions is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
-- Giving goes through Ko-fi (`SITE.giving` in `src/lib/site.ts`, and `.github/FUNDING.yml` for GitHub's Sponsor button). Wherever the link appears, show `GIVING_NOTICE` next to it. It says gifts go to Luis personally for hosting and are not tax-deductible. Don't call them donations to a ministry or charity.
+- Giving goes through Ko-fi (`SITE.giving` in `src/lib/site.ts`, and `.github/FUNDING.yml` for GitHub's Sponsor button). Wherever the link appears, show `GIVING_NOTICE` next to it. It says gifts pay for hosting and upkeep and are not tax-deductible. Don't call them donations to a ministry or charity.
 
 ## v2 roadmap
 
