@@ -147,7 +147,7 @@ The privacy note is in `src/components/contact-form.tsx`. Update it if you chang
 
 ## Deploy (Vercel)
 
-v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
@@ -183,6 +183,17 @@ tests/unit, tests/e2e      Vitest and Playwright tests
 docs/                      plans, learning log, ideas
 ```
 
+## Sample minister pages
+
+`/samples/ministers` and `/samples/reviewed-answer` show an invented minister, review and giving link, so real ministers can see the idea. Each has a banner saying it is made up, search engines are asked to skip them, and no other page links to them.
+
+They always show with `npm run dev`. On the live site one setting controls them:
+
+- **Show them:** in Vercel, open **Settings → Environment Variables**, set `SHOW_SAMPLE_PAGES` to `true`, and redeploy.
+- **Hide them:** delete that variable and redeploy. The addresses then say the page wasn't found.
+
+When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, `tests/unit/samples.test.ts` and `tests/e2e/samples.spec.ts`, and the sample link check in `tests/e2e/contact.spec.ts`.
+
 ## License
 
 - **Code:** [MIT](LICENSE), © 2026 Luis Alvarado.
@@ -193,4 +204,4 @@ docs/                      plans, learning log, ideas
 
 ## Next steps
 
-v1 is built. For demos, `/samples/reviewed-answer` and `/samples/ministers` show an invented minister, review and giving link; nothing else on the site links to them. **Before launch, delete `src/app/(public)/samples/` and `tests/e2e/samples.spec.ts`.** Also before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.
+v1 is built. Before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.

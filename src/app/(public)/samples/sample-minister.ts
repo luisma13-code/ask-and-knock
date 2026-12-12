@@ -1,6 +1,6 @@
 /**
  * An invented minister for demos. Not a real person, church or giving link.
- * Delete the whole `samples` folder before launch (see README, "Next steps").
+ * SHOW_SAMPLE_PAGES turns these pages on or off (see README, "Sample minister pages").
  */
 export const SAMPLE_MINISTER = {
   id: "jane-doe-sample",

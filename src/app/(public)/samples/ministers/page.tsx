@@ -2,12 +2,14 @@ import { ArrowUpRight, UserRound } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { contactHref } from "@/lib/contact";
+import { requireSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 import { SAMPLE_MINISTER as minister } from "../sample-minister";
 
 export const metadata: Metadata = { title: "About the ministers (sample)" };
 
 export default function SampleMinistersPage() {
+  requireSamplePages();
   return (
     <div className="mx-auto max-w-3xl px-4 pt-14 sm:px-6">
       <h1 className="text-4xl font-semibold sm:text-5xl">About the ministers</h1>
