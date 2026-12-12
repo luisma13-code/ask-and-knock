@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-4-32-37
+reference: Acts 4:32–37
+book: acts
+chapter: 4
+verse_start: 32
+verse_end: 37
+focus_verses:
+  - 32
+  - 34
+translation: BSB
+passage_verses:
+  - number: 32
+    text: >-
+      The multitude of believers was one in heart and soul. No one claimed that any of his
+      possessions was his own, but they shared everything they owned.
+  - number: 33
+    text: >-
+      With great power the apostles continued to give their testimony about the resurrection of the
+      Lord Jesus. And abundant grace was upon them all.
+  - number: 34
+    text: >-
+      There were no needy ones among them, because those who owned lands or houses would sell their
+      property, bring the proceeds from the sales,
+  - number: 35
+    text: and lay them at the apostles’ feet for distribution to anyone as he had need.
+  - number: 36
+    text: >-
+      Joseph, a Levite from Cyprus, whom the apostles called Barnabas (meaning Son of Encouragement),
+  - number: 37
+    text: sold a field he owned, brought the money, and laid it at the apostles’ feet.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 4
+    source_url: https://biblehub.com/commentaries/barnes/acts/4.htm
+    text: >-
+      Barnes focuses on the unity behind the sharing. Being of one heart and soul was a common way
+      to describe the closest friendship, and here it describes a whole community of thousands of
+      people.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Acts 4
+    source_url: https://biblehub.com/commentaries/mhc/acts/4.htm
+    text: >-
+      Matthew Henry notes that the believers didn't take anyone else's property; they simply held
+      their own loosely. The result was that nobody among them was in need. He adds that public
+      giving should be handled with care, so that it reaches those who truly need it.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

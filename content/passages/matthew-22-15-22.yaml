@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-22-15-22
+reference: Matthew 22:15–22
+book: matthew
+chapter: 22
+verse_start: 15
+verse_end: 22
+focus_verses:
+  - 21
+translation: BSB
+passage_verses:
+  - number: 15
+    text: Then the Pharisees went out and conspired to trap Jesus in His words.
+  - number: 16
+    text: >-
+      They sent their disciples to Him along with the Herodians. “Teacher,” they said, “we know that
+      You are honest and that You teach the way of God in accordance with the truth. You seek favor
+      from no one, because You pay no attention to external appearance.
+  - number: 17
+    text: "So tell us what You think: Is it lawful to pay taxes to Caesar or not?”"
+  - number: 18
+    text: >-
+      But Jesus knew their evil intent and said, “You hypocrites, why are you testing Me?
+  - number: 19
+    text: Show Me the coin used for the tax.” And they brought Him a denarius.
+  - number: 20
+    text: “Whose image is this,” He asked, “and whose inscription?”
+  - number: 21
+    text: >-
+      “Caesar’s,” they answered. So Jesus told them, “Give to Caesar what is Caesar’s, and to God
+      what is God’s.”
+  - number: 22
+    text: And when they heard this, they were amazed. So they left Him and went away.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 22
+    source_url: https://biblehub.com/commentaries/barnes/matthew/22.htm
+    text: >-
+      Barnes says the coin carried Caesar's image, so it was right to give it back when he asked for
+      it. But Jesus used the moment to remind his questioners of what they owed to God, which may
+      mean their hearts, lives and everything they had.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 22
+    source_url: https://biblehub.com/commentaries/mhc/matthew/22.htm
+    text: >-
+      Matthew Henry notes that two groups who disagreed with each other joined forces to trap Jesus.
+      He didn't act as a political judge, because his kingdom isn't of this world. But his answer
+      showed that following him doesn't make someone an enemy of government.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

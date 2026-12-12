@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: leviticus-19-32-37
+reference: Leviticus 19:32–37
+book: leviticus
+chapter: 19
+verse_start: 32
+verse_end: 37
+focus_verses:
+  - 33
+  - 34
+translation: BSB
+passage_verses:
+  - number: 32
+    text: >-
+      You are to rise in the presence of the elderly, honor the aged, and fear your God. I am the
+      LORD.
+  - number: 33
+    text: When a foreigner resides with you in your land, you must not oppress him.
+  - number: 34
+    text: >-
+      You must treat the foreigner living among you as native-born and love him as yourself, for you
+      were foreigners in the land of Egypt. I am the LORD your God.
+  - number: 35
+    text: You must not use dishonest measures of length, weight, or volume.
+  - number: 36
+    text: >-
+      You shall maintain honest scales and weights, an honest ephah, and an honest hin. I am the
+      LORD your God, who brought you out of the land of Egypt.
+  - number: 37
+    text: >-
+      You must keep all My statutes and all My ordinances and follow them. I am the LORD.”
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Leviticus 19
+    source_url: https://biblehub.com/commentaries/jfb/leviticus/19.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary says Israel was to welcome foreigners who settled among
+      them, treating them as friends and not as outsiders. The reason was their own history: Israel
+      had once been a stranger in Egypt, and at first had been received kindly there. The hope was
+      that newcomers would come to know God.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Leviticus 19
+    source_url: https://biblehub.com/commentaries/mhc/leviticus/19.htm
+    text: >-
+      Matthew Henry says most of the commands in this chapter explain the Ten Commandments and still
+      apply. He sees in them a pattern of honesty, fairness and special care for people who can't
+      easily defend themselves.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

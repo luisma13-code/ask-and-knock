@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-13-1-7
+reference: Romans 13:1–7
+book: romans
+chapter: 13
+verse_start: 1
+verse_end: 7
+focus_verses:
+  - 1
+  - 4
+translation: BSB
+passage_verses:
+  - number: 1
+    text: >-
+      Everyone must submit himself to the governing authorities, for there is no authority except
+      that which is from God. The authorities that exist have been appointed by God.
+  - number: 2
+    text: >-
+      Consequently, whoever resists authority is opposing what God has set in place, and those who
+      do so will bring judgment on themselves.
+  - number: 3
+    text: >-
+      For rulers are not a terror to good conduct, but to bad. Do you want to be unafraid of the one
+      in authority? Then do what is right, and you will have his approval.
+  - number: 4
+    text: >-
+      For he is God’s servant for your good. But if you do wrong, be afraid, for he does not carry
+      the sword in vain. He is God’s servant, an agent of retribution to the wrongdoer.
+  - number: 5
+    text: >-
+      Therefore it is necessary to submit to authority, not only to avoid punishment, but also as a
+      matter of conscience.
+  - number: 6
+    text: >-
+      This is also why you pay taxes. For the authorities are God’s servants, who devote themselves
+      to their work.
+  - number: 7
+    text: >-
+      Pay everyone what you owe him: taxes to whom taxes are due, revenue to whom revenue is due,
+      respect to whom respect is due, honor to whom honor is due.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 13
+    source_url: https://biblehub.com/commentaries/barnes/romans/13.htm
+    text: >-
+      Barnes says the sword was a sign of a ruler's authority and was also used to punish the
+      guilty, including by beheading. Paul's point is that the sign isn't for show: rulers are there
+      to carry out the law and to protect people's lives, property and freedom.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 13
+    source_url: https://biblehub.com/commentaries/mhc/romans/13.htm
+    text: >-
+      Matthew Henry says that whatever rulers are like as people, their rightful authority should be
+      respected. In the normal run of things, government protects honest people and restrains those
+      who do harm. Christians should live quietly and honestly, and not cheat on what they owe.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

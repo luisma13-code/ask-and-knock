@@ -13,7 +13,7 @@ A free website where someone types a hard question about Christianity and finds 
 v1 is being built in phases (see [docs/V1-PLAN.md](docs/V1-PLAN.md)). All five phases are done:
 
 - Content lives in plain YAML files in [`content/`](content/), one file per question, checked against a schema. No database is needed to run or deploy the site.
-- 39 questions in 7 categories, each with a short answer drawn from 2–3 cited sources (Got Questions, Stand to Reason, The Gospel Coalition, Crossway, BioLogos and others) and resource cards from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Where Christians disagree, such as the age of the earth, the answer lays out the main views. Answers show "Not yet reviewed by a minister." until a reviewer's name is in the file.
+- 47 questions in 8 categories, each with a short answer drawn from 2–3 cited sources (Got Questions, Stand to Reason, The Gospel Coalition, Crossway, BioLogos and others) and resource cards from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Where Christians disagree, such as the age of the earth or gun laws, the answer lays out the main views. Answers show "Not yet reviewed by a minister." until a reviewer's name is in the file.
 - Home, question and search pages, rendered as static pages at build time. Search tolerates typos.
 - Each question quotes 2–3 full Bible verses, and each verse links to a "Read in context" page (`/passages/...`) with the surrounding passage and two cited study notes from classic public-domain commentaries (Barnes, Matthew Henry, Jamieson-Fausset-Brown). `content:check` fails if any verse text differs from the BSB.
 - Read the Bible (phase 2): every chapter of the Berean Standard Bible at `/bible`, a lookup box that understands "John 3:16" or "1 Cor 13:4-7", and two cited study notes for each of the 66 books.
@@ -68,7 +68,7 @@ The schema itself is in `src/content/schema.ts`. If you change it, run `npm run 
 
 ## How to add a question
 
-1. **Pick the slug and topic.** The slug is the question in lowercase with hyphens, like `why-did-jesus-have-to-die`. The topic is one of the seven `category` slugs in `src/content/categories.ts`.
+1. **Pick the slug and topic.** The slug is the question in lowercase with hyphens, like `why-did-jesus-have-to-die`. The topic is one of the eight `category` slugs in `src/content/categories.ts`.
 2. **Find 2–3 sources.** Use named ministries or scholars with a clear position (Got Questions, Stand to Reason, The Gospel Coalition, CrossExamined, Crossway, BioLogos and so on). Where Christians disagree, include a source for each main view.
 3. **Copy a similar file.** Copy a question in `content/questions/` to `<your-slug>.yaml`, change `slug`, `question` and `category`, and set `status: draft` while you work.
 4. **Write the answer.** `answer_summary` is about 100–150 words in your own words, drawn only from the sources you list under `sources` (name, title, URL). Name a source in the text when you use its idea. Never paste paragraphs from a source.

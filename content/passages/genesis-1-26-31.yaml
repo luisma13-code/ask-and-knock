@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-1-26-31
+reference: Genesis 1:26–31
+book: genesis
+chapter: 1
+verse_start: 26
+verse_end: 31
+focus_verses:
+  - 27
+translation: BSB
+passage_verses:
+  - number: 26
+    text: >-
+      Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the
+      sea and the birds of the air, over the livestock, and over all the earth itself and every
+      creature that crawls upon it.”
+  - number: 27
+    text: >-
+      So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+  - number: 28
+    text: >-
+      God blessed them and said to them, “Be fruitful and multiply, and fill the earth and subdue
+      it; rule over the fish of the sea and the birds of the air and every creature that crawls upon
+      the earth.”
+  - number: 29
+    text: >-
+      Then God said, “Behold, I have given you every seed-bearing plant on the face of all the
+      earth, and every tree whose fruit contains seed. They will be yours for food.
+  - number: 30
+    text: >-
+      And to every beast of the earth and every bird of the air and every creature that crawls upon
+      the earth—everything that has the breath of life in it—I have given every green plant for
+      food.” And it was so.
+  - number: 31
+    text: >-
+      And God looked upon all that He had made, and indeed, it was very good. And there was evening,
+      and there was morning—the sixth day.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 1
+    source_url: https://biblehub.com/commentaries/barnes/genesis/1.htm
+    text: >-
+      Barnes notices that the wording changes here. Until now God has said "let there be" or "let
+      the land bring forth," but for human beings God speaks of a shared decision: "Let us make
+      man." Barnes takes this as a sign that the creation of people is especially important.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 1
+    source_url: https://biblehub.com/commentaries/mhc/genesis/1.htm
+    text: >-
+      Matthew Henry points out that human bodies come from the same earth as the animals, and were
+      made on the same day, but people are different because they bear God's image. He finds that
+      image above all in the soul: in understanding, will and right desires. Sin has damaged it, and
+      God's grace renews it.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

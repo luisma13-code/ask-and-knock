@@ -173,7 +173,7 @@ async function TopicGrid() {
 function TopicGridSkeleton() {
   return (
     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3" aria-hidden>
-      {Array.from({ length: 7 }, (_, i) => (
+      {Array.from({ length: 8 }, (_, i) => (
         <div key={i} className="bg-card h-44 animate-pulse rounded-2xl border" />
       ))}
     </div>
