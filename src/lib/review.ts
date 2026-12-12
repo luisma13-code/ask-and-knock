@@ -15,6 +15,10 @@ export type Review = {
   organization: string | null;
   /** YYYY-MM-DD */
   date: string | null;
+  /** Page about the reviewer. Their name links there when set. */
+  href?: string;
+  /** Demo only: adds a "Sample, not a real review" label. Content files can't set this. */
+  sample?: boolean;
 };
 
 /** The review fields every content file carries (see `common` in src/content/schema.ts). */

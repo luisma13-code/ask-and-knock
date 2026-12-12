@@ -147,4 +147,4 @@ docs/                      plans, learning log, ideas
 
 ## Next steps
 
-v1 is built. Before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.
+v1 is built. For demos, `/samples/reviewed-answer` and `/samples/ministers` show an invented minister, review and giving link; nothing else on the site links to them. **Before launch, delete `src/app/(public)/samples/` and `tests/e2e/samples.spec.ts`.** Also before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.
