@@ -50,6 +50,7 @@ tests/             unit and e2e
 - Verse text is exact BSB text. Never type or paraphrase a verse from memory; copy it from the Bible data.
 - Answer summaries and study notes are short and in our own words, with a citation. Never copy paragraphs from a source. Link to the original.
 - AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed by a minister.") until a minister reviews them. Never fill in reviewed_by, reviewer_title, reviewer_organization or reviewed_at yourself.
+- Answers and passages quote the BSB only. Other translations load from YouVersion when a visitor asks (src/server/services/translations.ts): never save that text, and always show its copyright notice.
 - Never store copies of third-party content; YouTube uses links or the official embed.
 - Every change includes or updates tests. CI must pass.
 - Keep changes small: one feature per pull request.

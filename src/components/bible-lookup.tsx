@@ -6,6 +6,7 @@ import { useMemo, useRef, useState } from "react";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import verseCounts from "@/content/verse-counts.json";
 import { findBook, parseReference, referenceHref } from "@/lib/bible-reference";
+import { startNavigation } from "@/lib/page-loading";
 import { suggestReference } from "@/lib/suggest";
 import { SuggestionList } from "./suggestion-list";
 import { useCombobox } from "./use-combobox";
@@ -38,7 +39,10 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
     const [path, hash = ""] = href.split("#");
     // Same chapter, new verses: change only the hash so the highlight updates.
     if (path === pathname) window.location.hash = hash;
-    else router.push(href);
+    else {
+      startNavigation(href);
+      router.push(href);
+    }
   };
 
   const cb = useCombobox(matches, (s) => {

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Geist, Geist_Mono } from "next/font/google";
+import { Suspense } from "react";
+import { PageLoading } from "@/components/page-loading";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { SITE } from "@/lib/site";
 import { THEME_SCRIPT } from "@/lib/theme";
@@ -38,6 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <Suspense>
+          <PageLoading />
+        </Suspense>
       </body>
     </html>
   );

@@ -1,12 +1,14 @@
-import { ArrowRight, BookOpenText, ChevronRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpenText, ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ReaderSkeleton } from "@/components/reader-skeleton";
+import { PageLoadingSpace } from "@/components/page-loading";
+import { CompareTranslations } from "@/components/compare-translations";
 import { StudyNotes } from "@/components/study-notes";
 import { verseHash } from "@/lib/bible-reference";
 import { cn } from "@/lib/utils";
+import { BSB_ID, readUrl } from "@/lib/youversion";
 import { getPublishedPassageBySlug, listPublishedPassageSlugs } from "@/server/services/passages";
 
 /** "Read in context": the passage around a quoted verse, with cited study notes. */
@@ -25,7 +27,7 @@ export async function generateMetadata({
 // client navigations stay instant (Cache Components + Partial Prefetching).
 export default function PassagePage({ params }: PageProps<"/passages/[slug]">) {
   return (
-    <Suspense fallback={<ReaderSkeleton />}>
+    <Suspense fallback={<PageLoadingSpace />}>
       <PassageContent params={params} />
     </Suspense>
   );
@@ -82,13 +84,26 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
         })}
       </div>
 
-      <Link
-        href={`/bible/${p.book.slug}/${p.chapter}${verseHash(p.verses[0]?.number ?? null, p.verses.at(-1)?.number)}`}
-        className="text-primary mt-6 inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
-      >
-        <BookOpenText className="size-4" aria-hidden />
-        Read all of {p.book.name} {p.chapter}
-      </Link>
+      <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+        <Link
+          href={`/bible/${p.book.slug}/${p.chapter}${verseHash(p.verses[0]?.number ?? null, p.verses.at(-1)?.number)}`}
+          className="text-primary inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
+        >
+          <BookOpenText className="size-4" aria-hidden />
+          Read all of {p.book.name} {p.chapter}
+        </Link>
+        <a
+          href={readUrl(BSB_ID, p.youVersionId)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
+        >
+          <ArrowUpRight className="size-4" aria-hidden />
+          Read on YouVersion<span className="sr-only"> (opens in a new tab)</span>
+        </a>
+      </div>
+
+      <CompareTranslations slug={p.slug} passage={p.youVersionId} canLoad={p.canCompare} />
 
       <div className="mt-12">
         <StudyNotes heading="Study notes" notes={p.notes} review={p.review} />

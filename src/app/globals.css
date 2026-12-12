@@ -109,6 +109,75 @@
   border-radius: 50% 50% 0.375rem 0.375rem;
 }
 
+/* The loading door (src/components/page-loading.tsx): hinged on the left, opening inward. */
+.door-opening {
+  position: relative;
+  width: 5rem;
+  height: 7rem;
+  border: 0.375rem solid var(--door-frame);
+  border-bottom-width: 0;
+  border-radius: 2.5rem 2.5rem 0 0;
+  box-shadow: 0 0.375rem 0 var(--door-step);
+  perspective: 18rem;
+}
+.door-opening-light,
+.door-opening-leaf {
+  position: absolute;
+  inset: 0;
+  border-radius: 2.125rem 2.125rem 0 0;
+}
+.door-opening-light {
+  background: linear-gradient(var(--door-light-top), var(--door-light));
+  box-shadow: 0 0 2.5rem var(--door-light);
+  animation: door-glow 2s ease-in-out infinite;
+}
+.door-opening-leaf {
+  background: var(--door-leaf);
+  border: 0.25rem solid var(--door-panel);
+  border-bottom-width: 0;
+  transform-origin: left;
+  animation: door-swing 2s ease-in-out infinite;
+}
+.door-opening-knob {
+  position: absolute;
+  top: 55%;
+  right: 0.375rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--door-light-top);
+}
+@keyframes door-swing {
+  0%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  50%,
+  70% {
+    transform: rotateY(62deg);
+  }
+}
+@keyframes door-glow {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50%,
+  70% {
+    opacity: 1;
+  }
+}
+/* For people who ask for less motion, the door simply stands open. */
+@media (prefers-reduced-motion: reduce) {
+  .door-opening-light,
+  .door-opening-leaf {
+    animation: none;
+  }
+  .door-opening-leaf {
+    transform: rotateY(62deg);
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

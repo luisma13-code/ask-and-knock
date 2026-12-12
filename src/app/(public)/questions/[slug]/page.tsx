@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { PageLoadingSpace } from "@/components/page-loading";
 import { QuestionArticle } from "@/components/question-article";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 
@@ -22,7 +23,7 @@ export async function generateMetadata({
 
 export default function QuestionPage({ params }: PageProps<"/questions/[slug]">) {
   return (
-    <Suspense fallback={<QuestionSkeleton />}>
+    <Suspense fallback={<PageLoadingSpace />}>
       <QuestionContent params={params} />
     </Suspense>
   );
@@ -34,14 +35,4 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
   if (!q) notFound();
 
   return <QuestionArticle q={q} />;
-}
-
-function QuestionSkeleton() {
-  return (
-    <div className="mx-auto max-w-3xl space-y-6 px-4 py-14 sm:px-6" aria-hidden>
-      <div className="bg-muted h-12 w-3/4 animate-pulse rounded-lg" />
-      <div className="bg-muted h-32 animate-pulse rounded-2xl" />
-      <div className="bg-muted h-48 animate-pulse rounded-2xl" />
-    </div>
-  );
 }

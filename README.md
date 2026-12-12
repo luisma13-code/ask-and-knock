@@ -112,9 +112,21 @@ The first time you run `npm run e2e`, download the test browser once:
 npx playwright install chromium
 ```
 
+## YouVersion key (optional)
+
+Every passage page links to YouVersion. With a key, it also gets a **Show other translations** button that loads the passage's key verses in the NIV, NASB, Amplified and ASV. The API doesn't offer the ESV, KJV or NLT in English (checked December 2026), so those stay links.
+
+1. Create a free account at [platform.youversion.com](https://platform.youversion.com) and read its [Terms of Use](https://platform.youversion.com/terms).
+2. Register an app for this site.
+3. Accept the Bible licenses: Biblica (NIV), Lockman (NASB and Amplified), and Public Domain (ASV). A translation you haven't accepted is left out.
+4. Copy the App Key into `.env.local` as `YVP_APP_KEY=your-key`, then restart `npm run dev`. Git ignores that file. Never commit the key or paste it in a chat.
+5. When you deploy, add `YVP_APP_KEY` under Vercel's **Settings → Environment Variables** and redeploy.
+
+The key stays on the server (`src/server/services/translations.ts`). Publishers license the text for display only, so it is never saved in the repo or the build, it is reused only as long as YouVersion's `Cache-Control` header allows, and each translation is shown with its copyright notice.
+
 ## Deploy (Vercel)
 
-v1 needs no database, environment variables or `vercel.json`. Every page except search is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its one environment variable, `YVP_APP_KEY`, is optional (see above). Every page except search is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.

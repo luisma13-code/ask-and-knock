@@ -28,3 +28,25 @@ test("a question links to its related questions", async ({ page }) => {
     page.getByRole("heading", { level: 1, name: "Where is God when I'm suffering?" }),
   ).toBeVisible();
 });
+
+test("a passage links to YouVersion, with or without an API key", async ({ page }) => {
+  await page.goto("/passages/matthew-7-7-11");
+  await expect(page.getByRole("link", { name: /Read on YouVersion/ })).toHaveAttribute(
+    "href",
+    "https://www.bible.com/bible/3034/MAT.7.7-11",
+  );
+  await expect(page.getByRole("heading", { name: "Compare translations" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^ESV/ })).toHaveAttribute(
+    "href",
+    "https://www.bible.com/bible/59/MAT.7.7-11",
+  );
+  await expect(page.getByRole("link", { name: /All translations/ })).toHaveAttribute(
+    "href",
+    "https://www.bible.com/bible/compare/MAT.7.7-11",
+  );
+});
+
+test("the translations route gives nothing for unknown passages", async ({ request }) => {
+  const res = await request.get("/api/translations/no-such-passage");
+  expect(res.status()).toBe(404);
+});
