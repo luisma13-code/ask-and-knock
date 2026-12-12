@@ -10,6 +10,7 @@ import { sendContactMessage } from "./actions";
 export const metadata: Metadata = {
   title: "Contact",
   description: `Suggest a question for ${SITE.name}, send feedback, or offer to review answers as a minister.`,
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage({ searchParams }: PageProps<"/contact">) {

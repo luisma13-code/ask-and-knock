@@ -1,4 +1,5 @@
 import { ArrowRight, BookOpenText, HandHeart, Library, MessagesSquare, Users } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
@@ -7,8 +8,10 @@ import { SearchBox } from "@/components/search-box";
 import { ThemeVerse } from "@/components/theme-verse";
 import { groupByCategory } from "@/lib/group-by-category";
 import { REVIEW_NOTICE } from "@/lib/review";
-import { THEME_VERSE } from "@/lib/site";
+import { SITE, THEME_VERSE } from "@/lib/site";
 import { listPublishedQuestions, type QuestionSummary } from "@/server/services/questions";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const PROMISES = [
   {
@@ -72,6 +75,18 @@ export default function HomePage() {
               </span>
             </h1>
             <ThemeVerse className="text-muted-foreground mt-6 max-w-xl text-lg" />
+            <p className="mt-4 max-w-xl leading-relaxed">
+              <strong className="font-semibold">What is {SITE.name}?</strong> A free library of
+              short, cited answers to hard questions about Christianity, with links to trusted
+              ministries.{" "}
+              <Link
+                href="/about"
+                className="text-primary inline-flex items-center gap-1 font-medium whitespace-nowrap underline-offset-4 hover:underline"
+              >
+                Learn more<span className="sr-only"> about {SITE.name}</span>
+                <ArrowRight className="size-4" aria-hidden />
+              </Link>
+            </p>
             <div className="mt-8 w-full max-w-xl">
               <SearchBox />
             </div>

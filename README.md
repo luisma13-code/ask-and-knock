@@ -1,6 +1,6 @@
 # Ask & Knock
 
-The site for askandknock.app (not live yet). The name comes from Matthew 7:7. The code folder is still called `apologetics-hub`, the earlier working name.
+The site for askandknock.com. The name comes from Matthew 7:7. The code folder is still called `apologetics-hub`, the earlier working name.
 
 A free website where someone types a hard question about Christianity and finds a short answer plus a few trusted resources (articles, videos, podcasts, books) from named ministries, with links to the originals.
 
@@ -140,11 +140,11 @@ The key stays on the server (`src/server/services/translations.ts`). Publishers 
 
 4. Send yourself a message from `/contact`. Check the spam folder the first time.
 5. When you deploy, add both under Vercel's **Settings → Environment Variables** and redeploy. Without them, the live page says the form isn't open yet.
-6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.app>`, and receive at any address.
+6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.com>`, and receive at any address.
 
 **Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
 
-The privacy note is in `src/components/contact-form.tsx`. Update it if you change how messages are delivered or kept.
+The privacy note is in `src/components/contact-form.tsx`, and the full policy is the `/privacy` page. Update both, and `POLICIES_UPDATED` in `src/lib/legal.ts`, if you change how messages are delivered or kept, or add analytics.
 
 ## Deploy (Vercel)
 
@@ -153,6 +153,20 @@ v1 needs no database or `vercel.json`, and its environment variables are optiona
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
 3. Before each deploy, run `npm run content:links`. CI runs everything else (lint, types, formatting, strict content check, unit tests, build and end-to-end tests) on every pull request.
+4. **Custom domain:** in the project's **Settings → Domains**, add `askandknock.com` and `www.askandknock.com`, then add the DNS records Vercel shows at your domain registrar. Set `askandknock.com` as the main domain and let `www` redirect to it. `SITE.url` in `src/lib/site.ts` must match, because the canonical links, sitemap and share previews use it.
+
+## Search engines and sharing
+
+- `/sitemap.xml` (`src/app/sitemap.ts`) lists every question, passage and Bible book. `/robots.txt` (`src/app/robots.ts`) points to it and keeps `/samples/`, `/search` and `/api/` out.
+- Every page has a title, a description and a canonical link on `askandknock.com`.
+- Share previews: `src/app/opengraph-image.tsx` for the site, and `src/app/(public)/questions/[slug]/opengraph-image.tsx`, which puts the question on the card. Both use `src/lib/share-image.tsx`.
+- After the domain is live, add it to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) and submit the sitemap.
+
+## Privacy, terms and giving
+
+- `/privacy` and `/terms` are linked in the footer. Their shared wording is in `src/lib/legal.ts`.
+- Answers about suffering show a crisis line (988 in the US). The list of questions is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
+- When you add a giving link (Ko-fi, GitHub Sponsors or Buy Me a Coffee), show `GIVING_NOTICE` next to it. It says gifts go to Luis personally for hosting and are not tax-deductible. Don't call them donations to a ministry or charity.
 
 ## v2 roadmap
 
@@ -198,7 +212,7 @@ When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/s
 ## License
 
 - **Code:** [MIT](LICENSE), © 2026 Luis Alvarado.
-- **Written content** in `content/` (answers, summaries and study notes): [Creative Commons Attribution-ShareAlike 4.0](content/LICENSE) (CC BY-SA 4.0). You may share and adapt it if you credit "Ask & Knock (askandknock.app)", link to the license, say what you changed, and share your version under the same license.
+- **Written content** in `content/` (answers, summaries and study notes): [Creative Commons Attribution-ShareAlike 4.0](content/LICENSE) (CC BY-SA 4.0). You may share and adapt it if you credit "Ask & Knock (askandknock.com)", link to the license, say what you changed, and share your version under the same license.
 - **Not covered by either license:**
   - Scripture quotations and `data/bible/` are from the Berean Standard Bible, which is [in the public domain](https://berean.bible/terms.htm): "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee."
   - Linked articles, videos, podcasts and books, their titles, and any short quotations from them belong to their authors and publishers. A link doesn't mean a ministry endorses this site.

@@ -1,9 +1,11 @@
 import { ArrowRight, ArrowUpRight, BookOpenText, ChevronRight, Sparkles } from "lucide-react";
 import Link from "next/link";
+import { CrisisLine } from "@/components/crisis-line";
 import { CategoryIcon } from "@/components/icons";
 import { LanguageNotes } from "@/components/language-notes";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
 import { ReviewStatus } from "@/components/review-status";
+import { showsCrisisLine } from "@/lib/legal";
 import { ROLE_LABELS } from "@/lib/question-page";
 import type { QuestionPageData } from "@/server/services/questions";
 
@@ -78,6 +80,7 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
               </div>
             )}
           </div>
+          {showsCrisisLine(q.slug) && <CrisisLine />}
         </div>
       </header>
 

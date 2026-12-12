@@ -1,6 +1,15 @@
 # Contributing
 
-Thank you for helping! Luis reviews every change before it goes live.
+Thank you for helping! [Ask & Knock](https://askandknock.com) is a free library of short, cited answers to hard questions about Christianity, and anyone can help make it better. Luis reviews every change before it goes live.
+
+## Ways to help
+
+- Suggest a question people really ask, or a better source for an existing answer.
+- Point out an answer that misstates what a source says. Accuracy matters more than anything else here.
+- Fix a broken link, a typo or an accessibility problem.
+- Ministers: offer to review answers through the site's [contact form](https://askandknock.com/contact?kind=review).
+
+## How
 
 - **Suggest a question or report an error:** [open an issue](../../issues/new/choose), or use the site's contact form if you don't have a GitHub account.
 - **Propose an edit:** fork the repo, make your change on a new branch, and open a pull request that explains why. "How to add a question" in [README.md](README.md) covers the content files.

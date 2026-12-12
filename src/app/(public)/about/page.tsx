@@ -8,6 +8,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description: `What the name ${SITE.name} means, how we choose sources and write answers, and where ministerial review stands.`,
+  alternates: { canonical: "/about" },
 };
 
 /** A short, plain page on what the name means, how answers are sourced, and where review stands. Static text only. */
@@ -98,6 +99,31 @@ export default function AboutPage() {
             , or search from the home page. These pages are a starting point: read the Scriptures
             for yourself, follow the original teachers, and talk it over with people at a local
             church.
+          </p>
+        </section>
+
+        <section aria-labelledby="contribute">
+          <h2 id="contribute">Help build it</h2>
+          <p>
+            {SITE.name} is open source. The code and every answer live in a public repository, so
+            anyone can suggest a fix, a new question or a better source. Luis reviews each change
+            before it goes live.{" "}
+            <a
+              href={SITE.repo}
+              rel="noopener"
+              className="text-primary underline underline-offset-4"
+            >
+              Contribute on GitHub
+            </a>
+            .
+          </p>
+          <p>
+            The code is shared under the MIT license and the written answers under Creative Commons
+            Attribution-ShareAlike 4.0. See the{" "}
+            <Link href="/terms" className="text-primary underline underline-offset-4">
+              terms of use
+            </Link>{" "}
+            for details.
           </p>
         </section>
 

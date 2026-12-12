@@ -24,7 +24,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/bible/[book]/[chapter]">): Promise<Metadata> {
   const ch = await load(params);
-  return ch ? { title: `${ch.book.name} ${ch.chapter}` } : {};
+  if (!ch) return {};
+  return {
+    title: `${ch.book.name} ${ch.chapter}`,
+    description: `Read ${ch.book.name} chapter ${ch.chapter} in the Berean Standard Bible.`,
+    alternates: { canonical: `/bible/${ch.book.slug}/${ch.chapter}` },
+  };
 }
 
 // Params are awaited inside Suspense so the static shell can prerender and

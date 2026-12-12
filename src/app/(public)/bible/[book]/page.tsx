@@ -14,7 +14,13 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/bible/[book]">): Promise<Metadata> {
   const overview = getBookOverview((await params).book);
-  return overview ? { title: overview.book.name } : {};
+  if (!overview) return {};
+  const { name, slug } = overview.book;
+  return {
+    title: name,
+    description: `Read the book of ${name} (Berean Standard Bible), chapter by chapter, with study notes.`,
+    alternates: { canonical: `/bible/${slug}` },
+  };
 }
 
 // Params are awaited inside Suspense so the static shell can prerender and

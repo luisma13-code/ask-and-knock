@@ -2,6 +2,7 @@ import Link from "next/link";
 import { DoorMark } from "@/components/open-door";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { ThemeVerse } from "@/components/theme-verse";
+import { NO_ENDORSEMENT } from "@/lib/legal";
 import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE } from "@/lib/site";
 
@@ -9,7 +10,8 @@ export function Logo() {
   return (
     <Link href="/" className="group flex items-center gap-2.5 rounded-md">
       <DoorMark className="size-9 shrink-0 transition-transform group-hover:scale-105" />
-      <span className="font-heading text-lg font-semibold tracking-tight whitespace-nowrap">
+      {/* On narrow phones the name is read out but not shown, so the menu fits on one line. */}
+      <span className="font-heading text-lg font-semibold tracking-tight whitespace-nowrap max-[430px]:sr-only">
         {SITE.name}
       </span>
     </Link>
@@ -44,12 +46,26 @@ export function SiteHeader() {
             {/* Shorter on phones, where the header is tight */}
             <span className="sr-only sm:not-sr-only">Read the </span>Bible
           </Link>
+          <Link
+            href="/about"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+          >
+            About
+          </Link>
           <ThemeToggle />
         </div>
       </nav>
     </header>
   );
 }
+
+const FOOTER_LINKS = [
+  { href: "/about", label: "How answers are made" },
+  { href: "/contact", label: "Contact us" },
+  { href: SITE.repo, label: "Contribute on GitHub", external: true },
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms of use" },
+];
 
 export function SiteFooter() {
   return (
@@ -68,18 +84,31 @@ export function SiteFooter() {
         <div className="space-y-2 text-sm opacity-80 md:text-right">
           <p>We summarize and link. We never copy.</p>
           <p>Free, with no ads.</p>
-          <p>
-            <Link href="/about" className="underline underline-offset-4 hover:opacity-100">
-              How answers are made
-            </Link>
-          </p>
-          <p>
-            <Link href="/contact" className="underline underline-offset-4 hover:opacity-100">
-              Contact us
-            </Link>
-          </p>
+          <ul aria-label="Site links" className="space-y-2 pt-2">
+            {FOOTER_LINKS.map((l) => (
+              <li key={l.href}>
+                {l.external ? (
+                  <a
+                    href={l.href}
+                    rel="noopener"
+                    className="underline underline-offset-4 hover:opacity-100"
+                  >
+                    {l.label}
+                  </a>
+                ) : (
+                  <Link href={l.href} className="underline underline-offset-4 hover:opacity-100">
+                    {l.label}
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
+      <p className="mx-auto w-full max-w-6xl px-4 pb-8 text-xs leading-relaxed opacity-70 sm:px-6">
+        {NO_ENDORSEMENT} Answers are general information, not pastoral, legal, medical or
+        mental-health advice.
+      </p>
     </footer>
   );
 }
