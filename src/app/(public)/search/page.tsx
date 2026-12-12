@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { ResourceCard } from "@/components/resource-card";
 import { SearchBox } from "@/components/search-box";
+import { contactHref } from "@/lib/contact";
 import { listPublishedQuestions } from "@/server/services/questions";
 import { normalizeQuery, search } from "@/server/services/search";
 
@@ -118,6 +119,12 @@ function EmptyState({ query }: { query: string }) {
           Nothing matched “{query}”. Try fewer or different words, or browse the questions below.
           Our library is small and growing.
         </p>
+        <Link
+          href={contactHref("question", query)}
+          className="bg-primary text-primary-foreground mt-5 inline-flex rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+        >
+          Suggest this question
+        </Link>
       </div>
       <Suggestions heading="Questions people often start with" />
     </div>

@@ -124,9 +124,30 @@ Every passage page links to YouVersion. With a key, it also gets a **Show other 
 
 The key stays on the server (`src/server/services/translations.ts`). Publishers license the text for display only, so it is never saved in the repo or the build, it is reused only as long as YouVersion's `Cache-Control` header allows, and each translation is shown with its copyright notice.
 
+## Contact form
+
+`/contact` takes question suggestions, feedback, and offers from ministers to review or edit. The server checks each message and emails it through [Resend](https://resend.com) (free for 100 emails a day). Nothing is saved on the site. If the visitor left an email address, replying to the message answers them.
+
+1. Create a Resend account **with the address that should receive messages**. Until you verify a domain, Resend only delivers to that address.
+2. Create an API key with **Sending access** only.
+3. Put both in `.env.local`, then restart `npm run dev`. Git ignores that file. Never commit the key or paste it in a chat.
+
+   ```text
+   RESEND_API_KEY=your-key
+   CONTACT_TO_EMAIL=you@example.com
+   ```
+
+4. Send yourself a message from `/contact`. Check the spam folder the first time.
+5. When you deploy, add both under Vercel's **Settings → Environment Variables** and redeploy. Without them, the live page says the form isn't open yet.
+6. Once the site's domain is verified in Resend, you can set `CONTACT_FROM_EMAIL`, such as `Ask & Knock <contact@askandknock.app>`, and receive at any address.
+
+**Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
+
+The privacy note is in `src/components/contact-form.tsx`. Update it if you change how messages are delivered or kept.
+
 ## Deploy (Vercel)
 
-v1 needs no database or `vercel.json`, and its one environment variable, `YVP_APP_KEY`, is optional (see above). Every page except search is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
@@ -137,7 +158,7 @@ v1 needs no database or `vercel.json`, and its one environment variable, `YVP_AP
 - **Login and roles:** Supabase Auth with editor, reviewer and admin roles. Editors submit drafts, reviewers approve, admins manage people. The parked schema, RLS policies and `is_editor()` function in `src/server/db` and `drizzle/` are the starting point.
 - **CMS or admin screen:** the content files map one-to-one to CMS fields (one entity per file, flat typed fields, `status`, `author`, `reviewed_by`), so an import script can load `content/` into the database or a headless CMS without restructuring.
 - **AI-assisted resource discovery:** suggested resources arrive as `status: draft` entries for a person to approve.
-- **Suggest-a-question form, scheduled link checks and analytics.**
+- **Scheduled link checks and analytics.**
 
 ## The parked database (v2)
 

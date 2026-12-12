@@ -15,7 +15,8 @@ summarize; we never copy others' content.
 
 v1: a read-only public site built from files. 55 questions in 9 categories,
 full Bible verses (Berean Standard Bible, public domain) with "Read in
-context" pages, and a Read the Bible page. No logins, roles, admin screen or
+context" pages, a Read the Bible page, and a contact form that emails the owner
+(src/server/services/contact.ts; nothing is stored). No logins, roles, admin screen or
 database at runtime; those are v2. The v1 plan and phase status are in
 docs/V1-PLAN.md. New ideas go in docs/ideas.md, not in code.
 
