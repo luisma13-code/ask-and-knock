@@ -1,4 +1,6 @@
-# Apologetics Hub (working name)
+# Ask & Knock
+
+The site for askandknock.app (not live yet). The name comes from Matthew 7:7. The code folder is still called `apologetics-hub`, the earlier working name.
 
 A free website where someone types a hard question about Christianity and finds a short answer plus a few trusted resources (articles, videos, podcasts, books) from named ministries, with links to the originals.
 
@@ -17,6 +19,8 @@ v1 is being built in phases (see [docs/V1-PLAN.md](docs/V1-PLAN.md)). All five p
 - Home, question and search pages, rendered as static pages at build time. Search tolerates typos.
 - Each question quotes 2–3 full Bible verses, and each verse links to a "Read in context" page (`/passages/...`) with the surrounding passage and two cited study notes from classic public-domain commentaries (Barnes, Matthew Henry, Jamieson-Fausset-Brown). `content:check` fails if any verse text differs from the BSB.
 - Read the Bible (phase 2): every chapter of the Berean Standard Bible at `/bible`, a lookup box that understands "John 3:16" or "1 Cor 13:4-7", and two cited study notes for each of the 66 books.
+- Light and dark mode. The site follows the system setting until a visitor presses the switch in the header (`src/lib/theme.ts`). Colors for both modes are in `src/app/globals.css`.
+- The name, web address and theme verse are in `src/lib/site.ts`. The logo is drawn in `src/app/icon.svg` and `src/components/open-door.tsx`.
 - Unit, content and end-to-end tests, plus a GitHub Actions CI workflow.
 
 The earlier database version (Supabase, Drizzle, row-level security) is parked for v2. It's still in `src/server/db`, `drizzle/` and `supabase/`, and the git tag `v0-db-prototype` marks it.

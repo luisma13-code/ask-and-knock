@@ -162,15 +162,15 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
           </section>
         )}
 
-        <aside className="bg-primary text-primary-foreground rounded-2xl p-8">
-          <p className="font-heading text-2xl font-semibold">Keep exploring</p>
+        <aside className="bg-night text-night-foreground rounded-2xl border p-8">
+          <p className="font-heading text-2xl font-semibold">Keep knocking</p>
           <p className="mt-2 max-w-xl leading-relaxed opacity-85">
-            These resources are a starting point. Read the Scriptures for yourself, follow the
-            original teachers, and talk it over with people at a local church.
+            This answer is a starting point, not the last word. Read the Scriptures for yourself,
+            follow the original teachers, and talk it over with people at a local church.
           </p>
           <Link
             href="/questions"
-            className="bg-primary-foreground text-primary mt-5 inline-flex rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+            className="bg-night-foreground text-night mt-5 inline-flex rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
           >
             Browse more questions
           </Link>

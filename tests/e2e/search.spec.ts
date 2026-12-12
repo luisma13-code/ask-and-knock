@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("searching from the home page shows results", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("combobox", { name: "Search questions" }).fill("Jesus");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("combobox", { name: "Ask your question" }).fill("Jesus");
+  await page.getByRole("button", { name: "Ask", exact: true }).click();
 
   await expect(page).toHaveURL(/\/search\?q=Jesus/);
   await expect(page.getByRole("heading", { name: "Questions" })).toBeVisible();

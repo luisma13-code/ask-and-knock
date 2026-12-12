@@ -1,4 +1,4 @@
-# Apologetics Hub: design and implementation plan
+# Ask & Knock (formerly Apologetics Hub): design and implementation plan
 
 Nov 25, 2026 · Luis (editor and tech lead)
 

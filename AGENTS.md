@@ -2,6 +2,9 @@
 
 ## What this is
 
+Ask & Knock (askandknock.app), named after Matthew 7:7. Formerly "Apologetics
+Hub"; the folder still has that name.
+
 A free, non-commercial website that helps people find trustworthy answers to
 hard questions about Christianity. Each question page has a short answer,
 synthesized from cited sources, full Bible verses, and curated resources (articles,

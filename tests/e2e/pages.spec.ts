@@ -23,9 +23,7 @@ test("a question's breadcrumb goes back to its topic", async ({ page }) => {
 test("the about page explains review and links from the footer", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("link", { name: "How answers are made" }).click();
-  await expect(
-    page.getByRole("heading", { level: 1, name: "About Apologetics Hub" }),
-  ).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "About Ask & Knock" })).toBeVisible();
   await expect(page.getByText("Not yet reviewed by a minister.")).toBeVisible();
 });
 

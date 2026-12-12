@@ -1,4 +1,4 @@
-# Apologetics Hub v1: design and implementation plan
+# Ask & Knock v1: design and implementation plan
 
 Dec 10, 2026 · Luis · Status: **approved Dec 10. All five phases built; waiting on content review and deploy.**
 

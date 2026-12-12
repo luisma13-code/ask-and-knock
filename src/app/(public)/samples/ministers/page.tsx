@@ -1,6 +1,7 @@
 import { ArrowUpRight, UserRound } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE } from "@/lib/site";
 import { SAMPLE_MINISTER as minister } from "../sample-minister";
 
 export const metadata: Metadata = { title: "About the ministers (sample)" };
@@ -10,8 +11,8 @@ export default function SampleMinistersPage() {
     <div className="mx-auto max-w-3xl px-4 pt-14 sm:px-6">
       <h1 className="text-4xl font-semibold sm:text-5xl">About the ministers</h1>
       <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
-        Licensed ministers will check our answers against their sources and Scripture. Each one will
-        be introduced here.
+        Licensed ministers will check the answers on {SITE.name} against their sources and
+        Scripture. Each one will be introduced here.
       </p>
 
       <section
