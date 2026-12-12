@@ -39,3 +39,15 @@ test("the home page follows ask, seek, knock", async ({ page }) => {
   await page.getByRole("main").getByRole("link", { name: "Matthew 7:7", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Matthew 7:7–11" })).toBeVisible();
 });
+
+test("the knock section links to a church directory without endorsing it", async ({ page }) => {
+  await page.goto("/");
+  const card = page.getByRole("listitem").filter({
+    has: page.getByRole("heading", { name: "Talk with someone" }),
+  });
+  const link = card.getByRole("link", { name: /Find a church on Church Finder/ });
+  await expect(link).toHaveAttribute("href", "https://www.churchfinder.com/");
+  await expect(link).toHaveAttribute("target", "_blank");
+  await expect(card).toContainText("doesn’t endorse the churches it lists");
+  await expect(card).toContainText("statement of faith");
+});
