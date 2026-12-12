@@ -61,6 +61,18 @@ export const verseSchema = z.object({
   context_page_slug: slug.describe("Slug of the passage file for the Read in context link."),
 });
 
+export const LANGUAGES = ["hebrew", "aramaic", "greek"] as const;
+
+/** Explains one Hebrew, Aramaic or Greek word whose meaning is easy to miss in English. */
+export const languageNoteSchema = z.object({
+  word: z.string().min(1).describe("The word in its own script, e.g. חֶסֶד"),
+  transliteration: z.string().min(1).describe("The word in English letters, e.g. hesed"),
+  language: z.enum(LANGUAGES),
+  reference: z.string().min(1).describe("A verse that uses the word, e.g. Exodus 34:6"),
+  text: z.string().min(1).max(600).describe("2–4 sentences in our words, drawn from the source."),
+  source: sourceSchema.describe("The lexicon or ministry page the note draws on."),
+});
+
 export const RESOURCE_TYPES = ["article", "video", "podcast", "book"] as const;
 export const AUDIENCES = ["beginner", "intermediate", "advanced"] as const;
 export const RESOURCE_ROLES = ["start_here", "go_deeper", "objection", "other_view"] as const;
@@ -95,6 +107,11 @@ export const questionSchema = z
       .describe("100–150 words in our words, synthesized from the sources below."),
     sources: z.array(sourceSchema).describe("2–3 sources the summary draws on."),
     verses: z.array(verseSchema).describe("2–4 key verses, quoted in full."),
+    language_notes: z
+      .array(languageNoteSchema)
+      .max(3)
+      .optional()
+      .describe("Optional. Only where the Hebrew or Greek changes how a passage reads."),
     resources: z.array(resourceSchema),
     related: z
       .array(z.object({ slug, title: z.string().min(1) }))
@@ -140,6 +157,7 @@ export const bookSchema = z
   .strict();
 
 export type QuestionFile = z.infer<typeof questionSchema>;
+export type LanguageNote = z.infer<typeof languageNoteSchema>;
 export type ResourceEntry = z.infer<typeof resourceSchema>;
 export type PassageFile = z.infer<typeof passageSchema>;
 export type BookFile = z.infer<typeof bookSchema>;

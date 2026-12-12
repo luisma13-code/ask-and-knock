@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: deuteronomy-6-4-9
+reference: Deuteronomy 6:4–9
+book: deuteronomy
+chapter: 6
+verse_start: 4
+verse_end: 9
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 4
+    text: "Hear, O Israel: The LORD our God, the LORD is One."
+  - number: 5
+    text: >-
+      And you shall love the LORD your God with all your heart and with all your soul and with all
+      your strength.
+  - number: 6
+    text: These words I am commanding you today are to be upon your hearts.
+  - number: 7
+    text: >-
+      And you shall teach them diligently to your children and speak of them when you sit at home
+      and when you walk along the road, when you lie down and when you get up.
+  - number: 8
+    text: Tie them as reminders on your hands and bind them on your foreheads.
+  - number: 9
+    text: Write them on the doorposts of your houses and on your gates.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Deuteronomy 6
+    source_url: https://biblehub.com/commentaries/barnes/deuteronomy/6.htm
+    text: >-
+      Barnes explains that these words open the Shema, which is named after its first Hebrew word,
+      "Hear," and is part of Jewish daily prayer. He says they claim more than that there is one
+      God. They say that the LORD, who made himself known to Israel, is that God, and no one else
+      is.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Deuteronomy 6
+    source_url: https://biblehub.com/commentaries/mhc/deuteronomy/6.htm
+    text: >-
+      Matthew Henry calls this a short summary of true religion: there is one living God, and he is
+      to be loved with everything we have. He also sees a hint of the Trinity in the way God is
+      named here, inside a statement that God is one.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

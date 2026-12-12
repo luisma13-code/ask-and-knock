@@ -18,7 +18,7 @@ v1 moves content out of the database into plain files in `/content`, grows the l
 
 | Page                                                              | Route                                                           | New or kept                   |
 | ----------------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------- |
-| Home (search, topics, popular questions)                          | `/`                                                             | Kept, now 8 topics            |
+| Home (search, topics, popular questions)                          | `/`                                                             | Kept, now 9 topics            |
 | All questions by topic                                            | `/questions`                                                    | New                           |
 | Question page: summary with cited sources, full verses, resources | `/questions/[slug]`                                             | Kept, extended                |
 | Verse context page: full passage + 2–3 cited study notes          | `/passages/[slug]`                                              | New                           |

@@ -33,6 +33,30 @@ verses:
       for good— no longer as a slave, but better than a slave, as a beloved brother. He is
       especially beloved to me, but even more so to you, both in person and in the Lord.
     context_page_slug: philemon-1-8-17
+language_notes:
+  - word: עֶבֶד
+    transliteration: ebed
+    language: hebrew
+    reference: Exodus 21:2
+    text: >-
+      One Hebrew word covers both "slave" and "servant." It's used for household slaves, and also
+      for a king's officials and people who serve God. English Bibles have to choose, so check the
+      context. The wide meaning doesn't make the hard passages go away.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: ebed (Strong's Hebrew 5650)
+      url: https://biblehub.com/hebrew/5650.htm
+  - word: δοῦλος
+    transliteration: doulos
+    language: greek
+    reference: Galatians 3:28
+    text: >-
+      The Greek word for a slave, the opposite of a free person. Some Bibles soften it to "servant."
+      It's also used for people who belong to God and serve him.
+    source:
+      name: Thayer's Greek Lexicon
+      title: doulos (Strong's Greek 1401)
+      url: https://biblehub.com/greek/1401.htm
 resources:
   - slug: str-is-the-bible-pro-slavery
     title: Is the Bible Pro-Slavery?

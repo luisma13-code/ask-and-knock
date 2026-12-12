@@ -31,6 +31,19 @@ verses:
       so that all may honor the Son just as they honor the Father. Whoever does not honor the Son
       does not honor the Father who sent Him.
     context_page_slug: john-5-19-24
+language_notes:
+  - word: μονογενής
+    transliteration: monogenes
+    language: greek
+    reference: John 3:16
+    text: >-
+      Older Bibles say "only begotten Son," which can sound as if God had a child in a physical way.
+      The Greek word means the only one of its kind, and is also used of someone's only child.
+      That's why this site's Bible says "one and only Son."
+    source:
+      name: Thayer's Greek Lexicon
+      title: monogenes (Strong's Greek 3439)
+      url: https://biblehub.com/greek/3439.htm
 resources:
   - slug: str-christians-muslims-same-god
     title: Do Christians and Muslims Worship the Same God?

@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-isaiah-7-14-say-virgin-or-young-woman
+question: Does Isaiah 7:14 say "virgin" or "young woman"?
+category: hebrew-and-greek-words
+answer_summary: >-
+  The Hebrew word is almah, which means a young woman old enough to marry. She would normally be a
+  virgin, but the word doesn't say so directly. Hebrew has another word, betulah, that is usually
+  seen as more specific. Long before Jesus, Jewish translators chose the Greek word parthenos here,
+  and Matthew quotes it when he tells of Jesus' birth. So did Matthew misuse Isaiah? Many Jewish
+  readers say the verse is about a child born in King Ahaz's time. Robby Lashua agrees that there
+  was a child then, and says God also had a greater fulfillment in mind. Garrett Kell leans toward a
+  near and a far fulfillment too, while noting that Christians explain it differently. Others apply
+  the verse to Jesus alone. Either way, belief in the virgin birth doesn't rest on this one word.
+  Matthew and Luke both say plainly that Mary was a virgin.
+sources:
+  - name: Got Questions Ministries
+    title: Is "virgin" or "young woman" the correct translation of Isaiah 7:14?
+    url: https://www.gotquestions.org/virgin-or-young-woman.html
+  - name: Stand to Reason (Robby Lashua)
+    title: Did You Miss Something in the Isaiah 7:14 Prophecy?
+    url: https://www.str.org/w/did-you-miss-something-in-the-isaiah-7-14-prophecy-
+  - name: The Gospel Coalition (Garrett Kell)
+    title: Is Jesus Really the Virgin-Born Child in Isaiah 7?
+    url: https://www.thegospelcoalition.org/article/jesus-virgin-child-isaiah/
+verses:
+  - reference: Isaiah 7:14
+    translation: BSB
+    text: >-
+      Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and
+      give birth to a son, and will call Him Immanuel.
+    context_page_slug: isaiah-7-10-16
+  - reference: Matthew 1:23
+    translation: BSB
+    text: >-
+      “Behold, the virgin will be with child and will give birth to a son, and they will call Him
+      Immanuel” (which means, “God with us”).
+    context_page_slug: matthew-1-18-25
+language_notes:
+  - word: עַלְמָה
+    transliteration: almah
+    language: hebrew
+    reference: Isaiah 7:14
+    text: >-
+      The lexicon defines it as a young woman who is old enough to marry, whether still single or
+      newly married. It is also used of Rebekah before her marriage (Genesis 24:43) and of Moses'
+      older sister (Exodus 2:8).
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: almah (Strong's Hebrew 5959)
+      url: https://biblehub.com/hebrew/5959.htm
+resources:
+  - slug: str-isaiah-7-14-prophecy
+    title: Did You Miss Something in the Isaiah 7:14 Prophecy?
+    url: https://www.str.org/w/did-you-miss-something-in-the-isaiah-7-14-prophecy-
+    type: article
+    role: start_here
+    creator: Robby Lashua
+    organization: Stand to Reason
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: Reads the verse in its own setting first, then explains how Matthew uses it.
+  - slug: tgc-virgin-born-child-isaiah-7
+    title: Is Jesus Really the Virgin-Born Child in Isaiah 7?
+    url: https://www.thegospelcoalition.org/article/jesus-virgin-child-isaiah/
+    type: article
+    role: go_deeper
+    creator: Garrett Kell
+    organization: The Gospel Coalition
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Lays out the main views of who the child was, and why Matthew's reading can be trusted.
+  - slug: one-for-israel-pregnant-virgin
+    title: >-
+      A "Pregnant Virgin"?!? Defending a Messianic interpretation of Isaiah 7:14 - The Case for
+      Messiah
+    url: https://www.youtube.com/watch?v=Z5aQkUPoK1U
+    type: video
+    role: objection
+    creator: null
+    organization: ONE FOR ISRAEL Ministry
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: 39
+    summary: Jewish believers in Jesus respond to objections to the Christian reading.
+related:
+  - slug: did-jesus-fulfill-old-testament-prophecy
+    title: Did Jesus fulfill Old Testament prophecy?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("the questions page lists every topic and opens a question", async ({ page }) => {
   await page.goto("/questions");
   await expect(page.getByRole("heading", { level: 1, name: "All questions" })).toBeVisible();
-  await expect(page.getByRole("heading", { level: 2 })).toHaveCount(8);
+  await expect(page.getByRole("heading", { level: 2 })).toHaveCount(9);
 
   await page.getByRole("link", { name: "Why did Jesus have to die?" }).click();
   await expect(

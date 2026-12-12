@@ -27,6 +27,7 @@ definitions:
           - science-and-faith
           - character-of-god
           - society-and-politics
+          - hebrew-and-greek-words
       answer_summary:
         type: string
         minLength: 1
@@ -82,6 +83,64 @@ definitions:
             - text
             - context_page_slug
         description: 2–4 key verses, quoted in full.
+      language_notes:
+        description: Optional. Only where the Hebrew or Greek changes how a passage reads.
+        maxItems: 3
+        type: array
+        items:
+          type: object
+          properties:
+            word:
+              type: string
+              minLength: 1
+              description: The word in its own script, e.g. חֶסֶד
+            transliteration:
+              type: string
+              minLength: 1
+              description: The word in English letters, e.g. hesed
+            language:
+              type: string
+              enum:
+                - hebrew
+                - aramaic
+                - greek
+            reference:
+              type: string
+              minLength: 1
+              description: A verse that uses the word, e.g. Exodus 34:6
+            text:
+              type: string
+              minLength: 1
+              maxLength: 600
+              description: 2–4 sentences in our words, drawn from the source.
+            source:
+              type: object
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                  description: Ministry or site name, e.g. Stand to Reason.
+                title:
+                  type: string
+                  minLength: 1
+                  description: Title of the page or video.
+                url:
+                  type: string
+                  maxLength: 2048
+                  format: uri
+                  description: https link to the original.
+              required:
+                - name
+                - title
+                - url
+              description: The lexicon or ministry page the note draws on.
+          required:
+            - word
+            - transliteration
+            - language
+            - reference
+            - text
+            - source
       resources:
         type: array
         items:

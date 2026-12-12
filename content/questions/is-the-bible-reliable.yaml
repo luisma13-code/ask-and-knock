@@ -33,6 +33,19 @@ verses:
       For we did not follow cleverly devised fables when we made known to you the power and coming
       of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
     context_page_slug: 2-peter-1-16-21
+language_notes:
+  - word: θεόπνευστος
+    transliteration: theopneustos
+    language: greek
+    reference: 2 Timothy 3:16
+    text: >-
+      Built from the Greek words for "God" and "breathe." Many Bibles say "inspired," which in
+      everyday English can just mean creative. The Greek points to where Scripture comes from: God
+      himself.
+    source:
+      name: Thayer's Greek Lexicon
+      title: theopneustos (Strong's Greek 2315)
+      url: https://biblehub.com/greek/2315.htm
 resources:
   - slug: got-questions-is-the-bible-reliable
     title: Is the Bible reliable?
@@ -109,6 +122,8 @@ related:
     title: Does archaeology support the Bible?
   - slug: can-we-trust-the-gospels
     title: Can we trust the Gospels?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""

@@ -39,6 +39,19 @@ verses:
       are storing up wrath against yourself for the day of wrath, when God’s righteous judgment will
       be revealed.
     context_page_slug: romans-2-1-11
+language_notes:
+  - word: חֶסֶד
+    transliteration: hesed
+    language: hebrew
+    reference: Exodus 34:6
+    text: >-
+      "Loving devotion" translates hesed, a word for goodness and kindness that the Old Testament
+      uses again and again for God. Other Bibles say "steadfast love" or "mercy." It is part of how
+      God describes himself here.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: hesed (Strong's Hebrew 2617)
+      url: https://biblehub.com/hebrew/2617.htm
 resources:
   - slug: got-questions-god-different
     title: Why is God so different in the Old Testament than He is in the New Testament?
@@ -106,6 +119,8 @@ related:
     title: Why did God command the destruction of the Canaanites?
   - slug: does-the-bible-support-slavery
     title: Does the Bible support slavery?
+  - slug: what-does-hesed-mean
+    title: What does the Hebrew word "hesed" mean?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""

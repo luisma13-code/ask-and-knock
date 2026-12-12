@@ -34,6 +34,19 @@ verses:
       The Lord is not slow in keeping His promise as some understand slowness, but is patient with
       you, not wanting anyone to perish but everyone to come to repentance.
     context_page_slug: 2-peter-3-8-10
+language_notes:
+  - word: γέεννα
+    transliteration: geenna
+    language: greek
+    reference: Matthew 5:22
+    text: >-
+      Often translated "hell." The word comes from the Valley of Hinnom, just outside Jerusalem,
+      where some people had once sacrificed children to the god Molech. By Jesus' time the name of
+      that terrible place was used for God's final judgment.
+    source:
+      name: Thayer's Greek Lexicon
+      title: geenna (Strong's Greek 1067)
+      url: https://biblehub.com/greek/1067.htm
 resources:
   - slug: got-questions-loving-god-hell
     title: How can a loving God send someone to hell?

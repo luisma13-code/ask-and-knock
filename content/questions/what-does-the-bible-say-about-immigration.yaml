@@ -37,6 +37,19 @@ verses:
       Everyone must submit himself to the governing authorities, for there is no authority except
       that which is from God. The authorities that exist have been appointed by God.
     context_page_slug: romans-13-1-7
+language_notes:
+  - word: גֵּר
+    transliteration: ger
+    language: hebrew
+    reference: Leviticus 19:34
+    text: >-
+      Translated "foreigner" here, and "stranger" or "sojourner" in other Bibles. A ger was a
+      newcomer living among the Israelites, without inherited land rights but under many of the same
+      laws. It isn't an exact match for any modern legal category.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: ger (Strong's Hebrew 1616)
+      url: https://biblehub.com/hebrew/1616.htm
 resources:
   - slug: got-questions-deportation
     title: What does the Bible say about the deportation of illegal immigrants?

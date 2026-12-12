@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-1-18-25
+reference: Matthew 1:18–25
+book: matthew
+chapter: 1
+verse_start: 18
+verse_end: 25
+focus_verses:
+  - 21
+  - 23
+translation: BSB
+passage_verses:
+  - number: 18
+    text: >-
+      This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to
+      Joseph, but before they came together, she was found to be with child through the Holy Spirit.
+  - number: 19
+    text: >-
+      Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he
+      resolved to divorce her quietly.
+  - number: 20
+    text: >-
+      But after he had pondered these things, an angel of the Lord appeared to him in a dream and
+      said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One
+      conceived in her is from the Holy Spirit.
+  - number: 21
+    text: >-
+      She will give birth to a Son, and you are to give Him the name Jesus, because He will save His
+      people from their sins.”
+  - number: 22
+    text: "All this took place to fulfill what the Lord had said through the prophet:"
+  - number: 23
+    text: >-
+      “Behold, the virgin will be with child and will give birth to a son, and they will call Him
+      Immanuel” (which means, “God with us”).
+  - number: 24
+    text: >-
+      When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as
+      his wife.
+  - number: 25
+    text: >-
+      But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 1
+    source_url: https://biblehub.com/commentaries/barnes/matthew/1.htm
+    text: >-
+      Barnes says the name Jesus is the same as the Hebrew name Joshua and comes from the word for
+      saving. It was a common name among Jewish people. Here it was given on purpose, because it
+      describes what he came to do.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 1
+    source_url: https://biblehub.com/commentaries/jfb/matthew/1.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary hears the name's Hebrew meaning, that the LORD saves,
+      behind the angel's words. It also notices the stress on "he": Jesus will do the saving
+      himself, by his own actions.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

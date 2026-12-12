@@ -25,6 +25,14 @@ describe("search (content files)", () => {
     expect(r.questions[0]?.slug).toBe("is-the-bible-reliable");
   });
 
+  it("finds pages by a transliterated Hebrew word", async () => {
+    expect((await search("Yeshua")).questions[0]?.slug).toBe(
+      "if-his-name-was-yeshua-why-do-we-say-jesus",
+    );
+    // "nephesh" appears only in a language note, not in the answer or title.
+    expect((await search("nephesh")).questions[0]?.slug).toBe("am-i-more-than-my-brain");
+  });
+
   it("tolerates a misspelling", async () => {
     const r = await search("ressurection");
     expect(r.questions.map((q) => q.slug)).toContain("is-the-resurrection-historical");

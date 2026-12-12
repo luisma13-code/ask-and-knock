@@ -36,6 +36,19 @@ verses:
       After His suffering, He presented Himself to them with many convincing proofs that He was
       alive. He appeared to them over a span of forty days and spoke about the kingdom of God.
     context_page_slug: acts-1-1-5
+language_notes:
+  - word: πίστις
+    transliteration: pistis
+    language: greek
+    reference: Hebrews 11:1
+    text: >-
+      The New Testament's usual word for "faith." The lexicon describes it as being convinced that
+      something is true, often with the idea of trust. It can also mean faithfulness. Nothing in the
+      word suggests believing without reasons.
+    source:
+      name: Thayer's Greek Lexicon
+      title: pistis (Strong's Greek 4102)
+      url: https://biblehub.com/greek/4102.htm
 resources:
   - slug: str-faith-is-not-wishing
     title: Faith Is Not Wishing

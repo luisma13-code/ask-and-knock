@@ -33,6 +33,19 @@ verses:
       Therefore we do not lose heart. Though our outer self is wasting away, yet our inner self is
       being renewed day by day.
     context_page_slug: 2-corinthians-4-16-18
+language_notes:
+  - word: נֶפֶשׁ
+    transliteration: nephesh
+    language: hebrew
+    reference: Genesis 2:7
+    text: >-
+      Older Bibles say man became "a living soul"; this site's Bible says "a living being." Both
+      translate nephesh, which can mean soul, life, self or a whole living person. Genesis 1 uses it
+      for animals too, so this verse alone doesn't prove that people have a separate soul.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: nephesh (Strong's Hebrew 5315)
+      url: https://biblehub.com/hebrew/5315.htm
 resources:
   - slug: moreland-neuroscience-and-the-soul
     title: Neuroscience and the Soul
@@ -91,6 +104,17 @@ resources:
     tradition: Evangelical
     duration_minutes: null
     summary: Sets out what the Bible says about the mind, and what it leaves open.
+  - slug: bibleproject-soul-nephesh
+    title: When the Bible Says "Soul," What Is It Talking About?
+    url: https://www.youtube.com/watch?v=g_igCcWAMAM
+    type: video
+    role: go_deeper
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 4
+    summary: An animated word study of nephesh, the Hebrew word often translated "soul."
 related:
   - slug: can-science-explain-everything
     title: Can science explain everything?
