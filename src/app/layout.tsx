@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Fraunces, Geist, Geist_Mono } from "next/font/google";
 import { Suspense } from "react";
@@ -20,7 +21,8 @@ export const metadata: Metadata = {
     template: `%s · ${SITE.name}`,
   },
   description: SITE.description,
-  openGraph: { type: "website", siteName: SITE.name, locale: "en_US" },
+  openGraph: { type: "website", siteName: SITE.name, locale: "en_US", url: "/" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -43,6 +45,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense>
           <PageLoading />
         </Suspense>
+        {/* Cookie-free page view counts. Collects nothing until Web Analytics is turned on in Vercel. */}
+        <Analytics />
       </body>
     </html>
   );

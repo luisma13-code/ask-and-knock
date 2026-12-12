@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { opensAnotherPage } from "@/lib/page-loading";
 
 describe("opensAnotherPage", () => {
-  const here = "https://askandknock.app/bible/john/3?x=1#v16";
+  const here = "https://askandknock.com/bible/john/3?x=1#v16";
   it("is true for another page or another search", () => {
     expect(opensAnotherPage("/questions", here)).toBe(true);
     expect(opensAnotherPage("?x=2", here)).toBe(true);

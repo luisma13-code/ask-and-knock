@@ -63,6 +63,13 @@ export const readUrl = (versionId: number, passage: string) =>
 
 export const compareUrl = (passage: string) => `https://www.bible.com/bible/compare/${passage}`;
 
+/**
+ * YouVersion's compare page for a whole chapter. It needs a verse range
+ * ("JHN.3.1-36"); a bare chapter ("JHN.3") gives an error page.
+ */
+export const chapterCompareUrl = (bookSlug: string, chapter: number, lastVerse: number) =>
+  compareUrl(passageId(bookSlug, chapter, 1, lastVerse));
+
 /** What /api/translations/[slug] returns. */
 export type Translation = {
   id: number;

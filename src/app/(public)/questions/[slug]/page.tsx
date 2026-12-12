@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { QuestionArticle } from "@/components/question-article";
+import { shareDescription, SITE } from "@/lib/site";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 
 /**
@@ -18,7 +19,15 @@ export async function generateMetadata({
   params,
 }: PageProps<"/questions/[slug]">): Promise<Metadata> {
   const q = await getPublishedQuestionBySlug((await params).slug);
-  return q ? { title: q.title, description: q.shortAnswer.slice(0, 160) } : {};
+  if (!q) return {};
+  const description = shareDescription(q.shortAnswer);
+  const path = `/questions/${q.slug}`;
+  return {
+    title: q.title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { type: "article", title: q.title, description, url: path, siteName: SITE.name },
+  };
 }
 
 export default function QuestionPage({ params }: PageProps<"/questions/[slug]">) {

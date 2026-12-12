@@ -9,6 +9,7 @@ import { listPublishedQuestions } from "@/server/services/questions";
 export const metadata: Metadata = {
   title: "All questions",
   description: `Every question on ${SITE.name}, grouped by topic.`,
+  alternates: { canonical: "/questions" },
 };
 
 /**

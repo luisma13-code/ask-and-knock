@@ -1,6 +1,13 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BIBLE_BOOKS } from "@/content/bible-books";
-import { compareUrl, passageId, readUrl, usfmCode, verseRuns } from "@/lib/youversion";
+import {
+  chapterCompareUrl,
+  compareUrl,
+  passageId,
+  readUrl,
+  usfmCode,
+  verseRuns,
+} from "@/lib/youversion";
 import { getTranslations, sharedMaxAge } from "@/server/services/translations";
 
 describe("YouVersion references", () => {
@@ -30,6 +37,12 @@ describe("YouVersion references", () => {
       [1, 1],
       [14, 15],
     ]);
+  });
+});
+
+describe("chapterCompareUrl", () => {
+  it("compares the whole chapter as a verse range, which YouVersion needs", () => {
+    expect(chapterCompareUrl("john", 3, 36)).toBe("https://www.bible.com/bible/compare/JHN.3.1-36");
   });
 });
 

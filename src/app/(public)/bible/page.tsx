@@ -6,6 +6,7 @@ import { listBibleBooks } from "@/server/services/bible";
 export const metadata: Metadata = {
   title: "Read the Bible",
   description: "Read any book and chapter of the Bible (Berean Standard Bible), with study notes.",
+  alternates: { canonical: "/bible" },
 };
 
 export default function BiblePage() {

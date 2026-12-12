@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { THEME_VERSE } from "@/lib/site";
+import { shareDescription, SITE, THEME_VERSE } from "@/lib/site";
 import { switchTheme } from "@/lib/theme";
 import { getVerseText } from "@/server/content/bible";
 
@@ -22,5 +22,24 @@ describe("switchTheme", () => {
 
   it("handles the system changing after a choice was saved", () => {
     expect(switchTheme("dark", "dark")).toEqual({ saved: "light" });
+  });
+});
+
+describe("site address", () => {
+  it("uses the .com domain", () => {
+    expect(SITE.url).toBe("https://askandknock.com");
+  });
+});
+
+describe("shareDescription", () => {
+  it("keeps short text as it is", () => {
+    expect(shareDescription("  A short   answer. ")).toBe("A short answer.");
+  });
+
+  it("cuts long text at a word and adds an ellipsis", () => {
+    const text = "word ".repeat(60);
+    const out = shareDescription(text);
+    expect(out.length).toBeLessThanOrEqual(160);
+    expect(out.endsWith("word…")).toBe(true);
   });
 });
