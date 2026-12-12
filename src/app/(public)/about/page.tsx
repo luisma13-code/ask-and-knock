@@ -108,8 +108,8 @@ export default function AboutPage() {
           <h2 id="contribute">Help build it</h2>
           <p>
             {SITE.name} is open source. The code and every answer live in a public repository, so
-            anyone can suggest a fix, a new question or a better source. Luis reviews each change
-            before it goes live.{" "}
+            anyone can suggest a fix, a new question or a better source. The team reviews each
+            change before it goes live.{" "}
             <a
               href={SITE.repo}
               rel="noopener"

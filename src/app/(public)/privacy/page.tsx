@@ -31,8 +31,8 @@ export default function PrivacyPage() {
         <section aria-labelledby="who">
           <h2 id="who">Who runs this site</h2>
           <p>
-            {SITE.name} is run by Luis Alvarado, a private individual in the United States. It is
-            not a company, church or charity. To reach him, use the{" "}
+            {SITE.name} is run by the {SITE.name} team in the United States. It is not a company,
+            church or charity. To reach us about your privacy or anything else, use the{" "}
             <Link href="/contact" className="text-primary underline underline-offset-4">
               contact form
             </Link>
