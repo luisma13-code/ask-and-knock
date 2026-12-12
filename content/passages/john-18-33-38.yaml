@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-18-33-38
+reference: John 18:33–38
+book: john
+chapter: 18
+verse_start: 33
+verse_end: 38
+focus_verses:
+  - 37
+  - 38
+translation: BSB
+passage_verses:
+  - number: 33
+    text: >-
+      Pilate went back into the Praetorium, summoned Jesus, and asked Him, “Are You the King of the
+      Jews?”
+  - number: 34
+    text: >-
+      “Are you saying this on your own,” Jesus asked, “or did others tell you about Me?”
+  - number: 35
+    text: >-
+      “Am I a Jew?” Pilate replied. “Your own people and chief priests handed You over to me. What
+      have You done?”
+  - number: 36
+    text: >-
+      Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to
+      prevent My arrest by the Jews. But now My kingdom is not of this realm.”
+  - number: 37
+    text: >-
+      “Then You are a king!” Pilate said. “You say that I am a king,” Jesus answered. “For this
+      reason I was born and have come into the world, to testify to the truth. Everyone who belongs
+      to the truth listens to My voice.”
+  - number: 38
+    text: >-
+      “What is truth?” Pilate asked. And having said this, he went out again to the Jews and told
+      them, “I find no basis for a charge against Him.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 18
+    source_url: https://biblehub.com/commentaries/barnes/john/18.htm
+    text: >-
+      Barnes thinks Pilate asked his famous question with contempt, which is why Jesus gave no
+      answer. If Pilate had sincerely wanted to know, as Nicodemus did, Jesus would gladly have
+      explained. Instead Pilate walked out without waiting, convinced only that Jesus was harmless.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on John 18
+    source_url: https://biblehub.com/commentaries/jfb/john/18.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary hears in Pilate's words the weariness of an age that had
+      given up on certainty: thoughtful people had always asked about truth, and no one had settled
+      it. By going out at once, Pilate missed his chance to hear an answer.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-10-26-31
+reference: Matthew 10:26–31
+book: matthew
+chapter: 10
+verse_start: 26
+verse_end: 31
+focus_verses:
+  - 28
+translation: BSB
+passage_verses:
+  - number: 26
+    text: >-
+      So do not be afraid of them. For there is nothing concealed that will not be disclosed, and
+      nothing hidden that will not be made known.
+  - number: 27
+    text: >-
+      What I tell you in the dark, speak in the daylight; what is whispered in your ear, proclaim
+      from the housetops.
+  - number: 28
+    text: >-
+      Do not be afraid of those who kill the body but cannot kill the soul. Instead, fear the One
+      who can destroy both soul and body in hell.
+  - number: 29
+    text: >-
+      Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from
+      the will of your Father.
+  - number: 30
+    text: And even the very hairs of your head are all numbered.
+  - number: 31
+    text: So do not be afraid; you are worth more than many sparrows.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 10
+    source_url: https://biblehub.com/commentaries/barnes/matthew/10.htm
+    text: >-
+      Barnes explains that those who kill the body have no power over the soul, which he calls the
+      immortal part. Losing this life is a small thing next to losing eternal life, so Jesus'
+      followers shouldn't be ruled by fear of death. They should honor God, who has authority over
+      both body and soul.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 10
+    source_url: https://biblehub.com/commentaries/jfb/matthew/10.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary compares this with Luke 12, where Jesus says that after
+      killing the body people can do nothing more. It also notes that Jesus speaks of body and soul
+      together in the world to come, so both matter in God's final judgment.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

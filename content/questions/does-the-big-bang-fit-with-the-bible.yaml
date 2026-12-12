@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-the-big-bang-fit-with-the-bible
+question: Does the Big Bang fit with the Bible?
+category: science-and-faith
+answer_summary: >-
+  Christians disagree about the Big Bang, but all agree on Genesis 1:1: the universe had a
+  beginning, and God made it. The theory says space, time, matter and energy began together and have
+  been expanding ever since. Got Questions notes that many scientists once assumed an eternal
+  universe, so evidence for a beginning was a surprising match with the Bible. Astronomer Hugh Ross
+  goes further and sees the expansion itself in verses about God "stretching out" the heavens.
+  Others object. Answers in Genesis argues that the theory doesn't fit, because it needs billions of
+  years and puts the stars before the earth, while Genesis describes six days with the earth first.
+  Either way, the theory describes how the universe developed, not why there is one at all.
+  Christians say the best answer to that is a Creator.
+sources:
+  - name: Got Questions Ministries
+    title: Did God use the "Big Bang" to create the universe?
+    url: https://www.gotquestions.org/big-bang-theory.html
+  - name: Reasons to Believe (Hugh Ross)
+    title: What Does the Bible Say about the Big Bang?
+    url: >-
+      https://reasons.org/explore/blogs/todays-new-reason-to-believe/what-does-the-bible-say-about-the-big-bang
+  - name: Answers in Genesis (Jason Lisle)
+    title: Does the Big Bang Fit with the Bible?
+    url: https://answersingenesis.org/big-bang/does-the-big-bang-fit-with-the-bible/
+verses:
+  - reference: Genesis 1:1
+    translation: BSB
+    text: In the beginning God created the heavens and the earth.
+    context_page_slug: genesis-1-1-5
+  - reference: Hebrews 11:3
+    translation: BSB
+    text: >-
+      By faith we understand that the universe was formed at God’s command, so that what is seen was
+      not made out of what was visible.
+    context_page_slug: hebrews-11-1-6
+resources:
+  - slug: got-questions-big-bang
+    title: Did God use the "Big Bang" to create the universe?
+    url: https://www.gotquestions.org/big-bang-theory.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Tells the story of the theory, and why some Christians welcome it while others are wary.
+  - slug: turek-eternal-universe-problems
+    title: 6 Big Problems an Eternal Universe Can't Solve
+    url: https://www.youtube.com/watch?v=tNQkNr_kLcs
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 6
+    summary: >-
+      Turek walks through scientific evidence, and one philosophical argument, that the universe had
+      a beginning.
+  - slug: craig-big-bang-genesis
+    title: Is the Big Bang compatible with the book of Genesis?
+    url: https://www.youtube.com/watch?v=bTzgOw5VRks
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 2
+    summary: Craig gives a short case that the Big Bang and Christianity are not in conflict.
+  - slug: rtb-bible-and-big-bang
+    title: What Does the Bible Say about the Big Bang?
+    url: >-
+      https://reasons.org/explore/blogs/todays-new-reason-to-believe/what-does-the-bible-say-about-the-big-bang
+    type: article
+    role: go_deeper
+    creator: Hugh Ross
+    organization: Reasons to Believe
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An astronomer argues that the Bible described key features of the Big Bang long before science
+      did.
+  - slug: turek-geisler-not-enough-faith-book
+    title: I Don't Have Enough Faith to Be an Atheist
+    url: https://www.crossway.org/books/i-dont-have-enough-faith-to-be-an-atheist-tpb-3/
+    type: book
+    role: go_deeper
+    creator: Norman L. Geisler and Frank Turek
+    organization: Crossway
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A book-length case for Christianity that starts with whether truth exists and moves on to the
+      beginning of the universe, design and the life of Jesus.
+  - slug: aig-big-bang-and-bible
+    title: Does the Big Bang Fit with the Bible?
+    url: https://answersingenesis.org/big-bang/does-the-big-bang-fit-with-the-bible/
+    type: article
+    role: other_view
+    creator: Jason Lisle
+    organization: Answers in Genesis
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A young-earth astrophysicist argues that Christians should reject the Big Bang, for biblical
+      and scientific reasons.
+related:
+  - slug: how-old-does-the-bible-say-the-earth-is
+    title: How old does the Bible say the earth is?
+  - slug: who-created-god
+    title: If everything needs a cause, who created God?
+  - slug: is-the-universe-fine-tuned-for-life
+    title: Is the universe fine-tuned for life?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
