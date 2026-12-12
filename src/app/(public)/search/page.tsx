@@ -2,6 +2,7 @@ import { ArrowRight, SearchX } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { PageLoadingSpace } from "@/components/page-loading";
 import { ResourceCard } from "@/components/resource-card";
 import { SearchBox } from "@/components/search-box";
 import { listPublishedQuestions } from "@/server/services/questions";
@@ -14,10 +15,10 @@ export const metadata: Metadata = {
 
 export default function SearchPage({ searchParams }: PageProps<"/search">) {
   return (
-    // Results stream in after the skeleton. The min height keeps the footer below
+    // Results stream in after the loading door. The min height keeps the footer below
     // the fold meanwhile, so it doesn't jump down when results arrive (layout shift).
     <div className="mx-auto min-h-[100dvh] max-w-3xl px-4 pt-10 pb-4 sm:px-6 sm:pt-14">
-      <Suspense fallback={<SearchSkeleton />}>
+      <Suspense fallback={<PageLoadingSpace />}>
         <SearchContent searchParams={searchParams} />
       </Suspense>
     </div>
@@ -42,7 +43,7 @@ async function SearchContent({ searchParams }: Pick<PageProps<"/search">, "searc
 
   return (
     <>
-      <SearchBox defaultValue={query} />
+      <SearchBox key={query} defaultValue={query} />
       <p className="text-muted-foreground mt-6 text-sm" role="status">
         {total === 0
           ? `No results for “${query}”`
@@ -144,15 +145,5 @@ async function Suggestions({ heading }: { heading: string }) {
         ))}
       </ul>
     </section>
-  );
-}
-
-function SearchSkeleton() {
-  return (
-    <div className="space-y-4" aria-hidden>
-      <div className="bg-muted h-14 animate-pulse rounded-full" />
-      <div className="bg-muted h-28 animate-pulse rounded-2xl" />
-      <div className="bg-muted h-28 animate-pulse rounded-2xl" />
-    </div>
   );
 }

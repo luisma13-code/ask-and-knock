@@ -3,6 +3,7 @@
 import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { startNavigation } from "@/lib/page-loading";
 import { type Suggestion, suggestQuestions } from "@/lib/suggest";
 import { SuggestionList } from "./suggestion-list";
 import { useCombobox } from "./use-combobox";
@@ -21,21 +22,33 @@ export function QuestionSearch({
   const router = useRouter();
   const [value, setValue] = useState(defaultValue);
   const matches = useMemo(() => suggestQuestions(value, questions), [value, questions]);
-  const cb = useCombobox(matches, (s) => router.push(`/questions/${s.slug}`));
+  const open = (href: string) => {
+    startNavigation(href);
+    router.push(href);
+  };
+  const cb = useCombobox(matches, (s) => open(`/questions/${s.slug}`));
 
   return (
-    <form action="/search" role="search" className="relative z-30 w-full">
+    <form
+      action="/search" // still works before JavaScript loads
+      role="search"
+      onSubmit={(e) => {
+        e.preventDefault();
+        open(`/search?${new URLSearchParams({ q: value })}`);
+      }}
+      className="relative z-30 w-full"
+    >
       <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
         <Search className="text-muted-foreground size-5 shrink-0" aria-hidden />
         <label htmlFor="q" className="sr-only">
-          Search questions
+          Ask your question
         </label>
         <input
           id="q"
           name="q"
           type="search"
           value={value}
-          placeholder="Ask a question, e.g. Is the Bible reliable?"
+          placeholder="Ask your question"
           className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
           {...cb.inputProps}
           onChange={(e) => {
@@ -47,7 +60,7 @@ export function QuestionSearch({
           type="submit"
           className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
         >
-          Search
+          Ask
         </button>
       </div>
       <SuggestionList

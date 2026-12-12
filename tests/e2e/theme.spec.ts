@@ -1,0 +1,41 @@
+import { expect, type Page, test } from "@playwright/test";
+
+const background = (page: Page) =>
+  page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+const toggle = (page: Page) =>
+  page.getByRole("button", { name: "Switch between light and dark mode" });
+
+test("follows the system setting until the visitor switches, then remembers", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+  const light = await background(page);
+
+  await page.emulateMedia({ colorScheme: "dark" });
+  const dark = await background(page);
+  expect(dark).not.toBe(light);
+
+  // Choose light while the system is dark. The choice survives a reload and a new page.
+  await toggle(page).click();
+  expect(await background(page)).toBe(light);
+  await page.reload();
+  expect(await background(page)).toBe(light);
+  await page.goto("/about");
+  expect(await background(page)).toBe(light);
+
+  // Switching back follows the system again.
+  await toggle(page).click();
+  expect(await background(page)).toBe(dark);
+  await page.emulateMedia({ colorScheme: "light" });
+  expect(await background(page)).toBe(light);
+});
+
+test("the home page follows ask, seek, knock", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveTitle(/Ask & Knock/);
+  await expect(page.getByRole("combobox", { name: "Ask your question" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Explore by topic" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Take the next step" })).toBeVisible();
+
+  await page.getByRole("main").getByRole("link", { name: "Matthew 7:7", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Matthew 7:7–11" })).toBeVisible();
+});

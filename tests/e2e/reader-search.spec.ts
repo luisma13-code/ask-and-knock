@@ -22,7 +22,7 @@ test("Read all of the chapter keeps the passage highlighted", async ({ page }) =
 
 test("the search box suggests questions and opens one with the keyboard", async ({ page }) => {
   await page.goto("/");
-  const box = page.getByRole("combobox", { name: "Search questions" });
+  const box = page.getByRole("combobox", { name: "Ask your question" });
   await box.fill("resur");
   await expect(
     page.getByRole("option", { name: /Is the resurrection historical\?/ }),

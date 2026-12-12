@@ -3,11 +3,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CategoryIcon } from "@/components/icons";
 import { groupByCategory } from "@/lib/group-by-category";
+import { SITE } from "@/lib/site";
 import { listPublishedQuestions } from "@/server/services/questions";
 
 export const metadata: Metadata = {
   title: "All questions",
-  description: "Every question on Apologetics Hub, grouped by topic.",
+  description: `Every question on ${SITE.name}, grouped by topic.`,
 };
 
 /**
@@ -26,6 +27,9 @@ export default async function QuestionsPage() {
           className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(50rem_25rem_at_50%_-20%,var(--highlight-soft),transparent_70%)]"
         />
         <div className="mx-auto max-w-3xl px-4 pt-14 pb-10 text-center sm:px-6">
+          <p className="text-highlight-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
+            Seek
+          </p>
           <h1 className="text-4xl font-semibold sm:text-5xl">All questions</h1>
           <p className="text-muted-foreground mt-4 text-lg">
             {total} questions in {groups.length} topics. Each has a short answer, Bible verses and a
@@ -61,7 +65,7 @@ export default async function QuestionsPage() {
               id={`${g.slug}-heading`}
               className="mb-4 flex items-center gap-3 text-2xl font-semibold"
             >
-              <span className="bg-primary/10 text-primary grid size-10 place-items-center rounded-xl">
+              <span className="bg-primary/10 text-primary arch grid size-10 place-items-center">
                 <CategoryIcon slug={g.slug} className="size-5" />
               </span>
               {g.name}

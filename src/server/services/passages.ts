@@ -1,7 +1,9 @@
 import "server-only";
 import { getBook } from "@/content/bible-books";
 import { toReview } from "@/lib/review";
+import { passageId } from "@/lib/youversion";
 import { content } from "@/server/content/source";
+import { canCompareTranslations } from "./translations";
 
 /** Reads for the "Read in context" pages. */
 
@@ -25,6 +27,13 @@ export async function getPublishedPassageBySlug(slug: string) {
     chapter: p.chapter,
     focusVerses: p.focus_verses,
     verses: p.passage_verses,
+    youVersionId: passageId(
+      p.book,
+      p.chapter,
+      p.passage_verses[0].number,
+      p.passage_verses.at(-1)!.number,
+    ),
+    canCompare: canCompareTranslations(),
     notes: p.study_notes.map((n) => ({
       sourceName: n.source_name,
       sourceTitle: n.source_title,

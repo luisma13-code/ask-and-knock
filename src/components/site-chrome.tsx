@@ -1,14 +1,17 @@
-import { BookOpen } from "lucide-react";
 import Link from "next/link";
+import { DoorMark } from "@/components/open-door";
+import { ThemeToggle } from "@/components/theme-toggle";
+import { ThemeVerse } from "@/components/theme-verse";
 import { REVIEW_NOTICE } from "@/lib/review";
+import { SITE } from "@/lib/site";
 
 export function Logo() {
   return (
     <Link href="/" className="group flex items-center gap-2.5 rounded-md">
-      <span className="bg-primary text-primary-foreground grid size-9 place-items-center rounded-xl shadow-sm transition-transform group-hover:-rotate-6">
-        <BookOpen className="size-5" aria-hidden />
+      <DoorMark className="size-9 shrink-0 transition-transform group-hover:scale-105" />
+      <span className="font-heading text-lg font-semibold tracking-tight whitespace-nowrap">
+        {SITE.name}
       </span>
-      <span className="font-heading text-lg font-semibold tracking-tight">Apologetics Hub</span>
     </Link>
   );
 }
@@ -27,19 +30,21 @@ export function SiteHeader() {
         className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
       >
         <Logo />
-        <div className="flex items-center gap-1">
+        <div className="flex items-center sm:gap-1">
           <Link
             href="/questions"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
           >
             Questions
           </Link>
           <Link
             href="/bible"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
           >
-            Read the Bible
+            {/* Shorter on phones, where the header is tight */}
+            <span className="sr-only sm:not-sr-only">Read the </span>Bible
           </Link>
+          <ThemeToggle />
         </div>
       </nav>
     </header>
@@ -48,10 +53,14 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="bg-primary text-primary-foreground mt-24">
+    <footer className="bg-night text-night-foreground mt-24 border-t">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-[2fr_1fr]">
         <div className="space-y-3">
-          <p className="font-heading text-xl font-semibold">Apologetics Hub</p>
+          <p className="font-heading flex items-center gap-2.5 text-xl font-semibold">
+            <DoorMark className="size-8" />
+            {SITE.name}
+          </p>
+          <ThemeVerse className="max-w-md" />
           <p className="max-w-md text-sm leading-relaxed opacity-80">
             A free library of short answers to hard questions about Christianity. {REVIEW_NOTICE}
           </p>

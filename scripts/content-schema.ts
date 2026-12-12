@@ -24,7 +24,7 @@ function definition(schema: z.ZodType) {
 
 const doc = {
   $schema: "http://json-schema.org/draft-07/schema#",
-  title: "Apologetics Hub content files",
+  title: "Ask & Knock content files",
   description:
     "Generated from src/content/schema.ts by `npm run content:schema`. Do not edit by hand.",
   definitions: {

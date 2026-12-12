@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ReaderSkeleton } from "@/components/reader-skeleton";
+import { PageLoadingSpace } from "@/components/page-loading";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import { StudyNotes } from "@/components/study-notes";
 import { getBookOverview } from "@/server/services/bible";
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/bible/[book]">): 
 // client navigations stay instant (Cache Components + Partial Prefetching).
 export default function BookPage({ params }: PageProps<"/bible/[book]">) {
   return (
-    <Suspense fallback={<ReaderSkeleton />}>
+    <Suspense fallback={<PageLoadingSpace />}>
       <BookContent params={params} />
     </Suspense>
   );

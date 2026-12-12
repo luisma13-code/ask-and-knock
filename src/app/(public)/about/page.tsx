@@ -1,24 +1,43 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ThemeVerse } from "@/components/theme-verse";
 import { NOT_REVIEWED } from "@/lib/review";
+import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description:
-    "How Apologetics Hub chooses sources and writes answers, and where ministerial review stands.",
+  description: `What the name ${SITE.name} means, how we choose sources and write answers, and where ministerial review stands.`,
 };
 
-/** A short, plain page on how answers are sourced, and where review stands. Static text only. */
+/** A short, plain page on what the name means, how answers are sourced, and where review stands. Static text only. */
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
-      <h1 className="text-4xl font-semibold sm:text-5xl">About Apologetics Hub</h1>
+      <h1 className="text-4xl font-semibold sm:text-5xl">About {SITE.name}</h1>
       <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
         A free, non-commercial library for people with hard questions about Christianity, whether
         you are a seeker, a skeptic or a believer. There are no ads and no accounts.
       </p>
 
       <div className="mt-10 space-y-10 leading-relaxed [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-semibold [&_p+p]:mt-3">
+        <section aria-labelledby="name">
+          <h2 id="name">Why “{SITE.name}”</h2>
+          <ThemeVerse className="border-highlight bg-card my-5 rounded-2xl border-l-4 p-6 text-lg shadow-sm" />
+          <p>
+            Jesus said this while teaching people how to pray, so the promise is God&rsquo;s, not
+            ours. He was inviting them to bring God what they need and to keep coming. He compares
+            God to a good father, who wouldn&rsquo;t hand his child a stone when the child asks for
+            bread.
+          </p>
+          <p>
+            We think that invitation has room for honest questions too. Doubts don&rsquo;t have to
+            be hidden, and asking isn&rsquo;t a lack of faith. The site follows the three words:{" "}
+            <strong>ask</strong> your question in the search box, <strong>seek</strong> by exploring
+            topics and their sources, and <strong>knock</strong> by taking a next step, such as
+            reading a Gospel, praying, or talking with a local church.
+          </p>
+        </section>
+
         <section aria-labelledby="answers">
           <h2 id="answers">How answers are written</h2>
           <p>
