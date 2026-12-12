@@ -7,6 +7,7 @@ A free website where someone types a hard question about Christianity and finds 
 **Question first, curated, credited, linked out.**
 
 - Design and milestones: [docs/PLAN.md](docs/PLAN.md)
+- How to help: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Brief for AI assistants: [AGENTS.md](AGENTS.md)
 - Your notes: [docs/learning-log.md](docs/learning-log.md), [docs/ideas.md](docs/ideas.md)
 

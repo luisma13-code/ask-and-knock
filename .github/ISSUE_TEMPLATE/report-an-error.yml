@@ -1,0 +1,22 @@
+name: Report an error
+description: Something on the site is wrong, unclear or broken
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page link
+      placeholder: https://askandknock.app/questions/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for the correction (optional)
+      description: A link or Bible reference that shows the right information.
