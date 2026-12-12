@@ -109,7 +109,7 @@
   border-radius: 50% 50% 0.375rem 0.375rem;
 }
 
-/* The loading door (src/components/page-loading.tsx): hinged on the left, opening inward. */
+/* The loading door (src/components/page-loading.tsx): hinged on the left, swinging inward. */
 .door-opening {
   position: relative;
   width: 5rem;

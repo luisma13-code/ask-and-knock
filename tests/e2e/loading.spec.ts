@@ -36,6 +36,10 @@ test("the door opens while a slow page loads, then goes away", async ({ page }) 
   await openHome(page);
   await page.getByRole("link", { name: "How answers are made" }).click();
   await expect(door(page)).toBeVisible();
+  // The door itself, not only the word: it has a size and it swings.
+  const leaf = page.locator(".door-opening-leaf");
+  await expect(leaf).toBeVisible();
+  expect(await leaf.evaluate((el) => getComputedStyle(el).animationName)).toBe("door-swing");
   release();
   await expect(page).toHaveURL(/\/about$/);
   await expect(door(page)).toBeHidden();
@@ -56,7 +60,7 @@ test("the door stands still for people who ask for less motion", async ({ page }
   await holdBack(page, "/about");
   await openHome(page);
   await page.getByRole("link", { name: "How answers are made" }).click();
-  await expect(door(page)).toBeVisible();
+  await expect(page.locator(".door-opening-leaf")).toBeVisible();
   const animation = await page
     .locator(".door-opening-leaf")
     .evaluate((el) => getComputedStyle(el).animationName);
