@@ -2,7 +2,7 @@ import Link from "next/link";
 import { DoorMark } from "@/components/open-door";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { ThemeVerse } from "@/components/theme-verse";
-import { NO_ENDORSEMENT } from "@/lib/legal";
+import { GIVING_NOTICE, NO_ENDORSEMENT } from "@/lib/legal";
 import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE } from "@/lib/site";
 
@@ -63,6 +63,7 @@ const FOOTER_LINKS = [
   { href: "/about", label: "How answers are made" },
   { href: "/contact", label: "Contact us" },
   { href: SITE.repo, label: "Contribute on GitHub", external: true },
+  { href: SITE.giving, label: "Support on Ko-fi", external: true },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms of use" },
 ];
@@ -107,7 +108,7 @@ export function SiteFooter() {
       </div>
       <p className="mx-auto w-full max-w-6xl px-4 pb-8 text-xs leading-relaxed opacity-70 sm:px-6">
         {NO_ENDORSEMENT} Answers are general information, not pastoral, legal, medical or
-        mental-health advice.
+        mental-health advice. {GIVING_NOTICE}
       </p>
     </footer>
   );

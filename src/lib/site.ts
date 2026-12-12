@@ -4,6 +4,8 @@ export const SITE = {
   url: "https://askandknock.com",
   /** The open-source code and content. */
   repo: "https://github.com/luisma13-code/ask-and-knock",
+  /** Where visitors can give toward hosting. Always show GIVING_NOTICE (src/lib/legal.ts) beside it. */
+  giving: "https://ko-fi.com/askandknock",
   description:
     "Ask your hard questions about Christianity. Short, cited answers with trusted resources from named ministries.",
 } as const;

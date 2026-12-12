@@ -102,6 +102,17 @@ export default function PrivacyPage() {
               </a>{" "}
               delivers contact form messages to our inbox.
             </li>
+            <li>
+              <a
+                href="https://more.ko-fi.com/privacy"
+                rel="noopener"
+                className="text-primary underline underline-offset-4"
+              >
+                Ko-fi
+              </a>{" "}
+              handles gifts, if you choose to give. We see the name and message you give Ko-fi, but
+              never your card details.
+            </li>
           </ul>
           <p>
             Links to other websites, such as ministries, YouTube or YouVersion, take you to sites

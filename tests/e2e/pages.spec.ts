@@ -56,12 +56,16 @@ test("the footer links to privacy, terms and GitHub", async ({ page }) => {
     "https://github.com/luisma13-code/ask-and-knock",
   );
   await expect(footer.getByText(/doesn’t mean they endorse this site/)).toBeVisible();
+  await expect(footer.getByRole("link", { name: "Support on Ko-fi" })).toHaveAttribute(
+    "href",
+    "https://ko-fi.com/askandknock",
+  );
 
   await footer.getByRole("link", { name: "Privacy" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Privacy" })).toBeVisible();
   await page.getByRole("contentinfo").getByRole("link", { name: "Terms of use" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Terms of use" })).toBeVisible();
-  await expect(page.getByText(/not tax-deductible/)).toBeVisible();
+  await expect(page.getByRole("main").getByText(/not tax-deductible/)).toBeVisible();
 });
 
 test("the suffering answer shows the crisis line", async ({ page }) => {
@@ -93,4 +97,11 @@ test("a question has its own share preview", async ({ page, request }) => {
   expect(image).toContain("/questions/does-god-exist/opengraph-image");
   const res = await request.get(new URL(image!).pathname);
   expect(res.headers()["content-type"]).toBe("image/png");
+});
+
+test("the home page headline fits on a small phone", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto("/");
+  const width = await page.evaluate(() => document.documentElement.scrollWidth);
+  expect(width).toBeLessThanOrEqual(320);
 });

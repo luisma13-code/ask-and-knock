@@ -123,7 +123,13 @@ export default function TermsPage() {
 
         <section aria-labelledby="gifts">
           <h2 id="gifts">Gifts</h2>
-          <p>{GIVING_NOTICE}</p>
+          <p>
+            If you would like to help cover hosting, you can{" "}
+            <a href={SITE.giving} rel="noopener" className={link}>
+              support {SITE.name} on Ko-fi
+            </a>
+            . Ko-fi handles the payment under its own terms and privacy policy. {GIVING_NOTICE}
+          </p>
         </section>
 
         <section aria-labelledby="changes">

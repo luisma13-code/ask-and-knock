@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
 import { contactHref } from "@/lib/contact";
+import { GIVING_NOTICE } from "@/lib/legal";
 import { NOT_REVIEWED } from "@/lib/review";
 import { SITE } from "@/lib/site";
 
@@ -124,6 +125,22 @@ export default function AboutPage() {
               terms of use
             </Link>{" "}
             for details.
+          </p>
+        </section>
+
+        <section aria-labelledby="support">
+          <h2 id="support">Support the site</h2>
+          <p>
+            {SITE.name} is free and has no ads. If it has helped you and you would like to cover
+            some of the hosting,{" "}
+            <a
+              href={SITE.giving}
+              rel="noopener"
+              className="text-primary underline underline-offset-4"
+            >
+              you can give on Ko-fi
+            </a>
+            . {GIVING_NOTICE}
           </p>
         </section>
 

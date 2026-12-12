@@ -29,3 +29,10 @@ describe("crisis line", () => {
     expect(slugs.has("why-does-god-allow-suffering-and-evil")).toBe(true);
   });
 });
+
+describe("giving link", () => {
+  it("goes to the site's Ko-fi page", async () => {
+    const { SITE } = await import("@/lib/site");
+    expect(SITE.giving).toBe("https://ko-fi.com/askandknock");
+  });
+});
