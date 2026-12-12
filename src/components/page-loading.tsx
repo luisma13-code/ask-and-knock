@@ -56,9 +56,9 @@ function DelayedDoor() {
       role="status"
       className="animate-in fade-in bg-background/75 pointer-events-none fixed inset-0 z-50 grid place-items-center backdrop-blur-[2px] duration-200"
     >
-      <div className="flex flex-col items-center gap-4">
+      <div>
         <DoorOpening />
-        <p className="font-heading text-lg font-medium">Loading…</p>
+        <span className="sr-only">Loading…</span>
       </div>
     </div>
   );

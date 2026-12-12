@@ -183,6 +183,14 @@ tests/unit, tests/e2e      Vitest and Playwright tests
 docs/                      plans, learning log, ideas
 ```
 
+## License
+
+- **Code:** [MIT](LICENSE), © 2026 Luis Alvarado.
+- **Written content** in `content/` (answers, summaries and study notes): [Creative Commons Attribution-ShareAlike 4.0](content/LICENSE) (CC BY-SA 4.0). You may share and adapt it if you credit "Ask & Knock (askandknock.app)", link to the license, say what you changed, and share your version under the same license.
+- **Not covered by either license:**
+  - Scripture quotations and `data/bible/` are from the Berean Standard Bible, which is [in the public domain](https://berean.bible/terms.htm): "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee."
+  - Linked articles, videos, podcasts and books, their titles, and any short quotations from them belong to their authors and publishers. A link doesn't mean a ministry endorses this site.
+
 ## Next steps
 
 v1 is built. For demos, `/samples/reviewed-answer` and `/samples/ministers` show an invented minister, review and giving link; nothing else on the site links to them. **Before launch, delete `src/app/(public)/samples/` and `tests/e2e/samples.spec.ts`.** Also before launch, a person needs to review each answer against its sources and fill in `reviewed_by`, then deploy as above. See [docs/V1-PLAN.md](docs/V1-PLAN.md) for the plan.

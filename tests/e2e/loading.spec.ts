@@ -36,7 +36,8 @@ test("the door opens while a slow page loads, then goes away", async ({ page }) 
   await openHome(page);
   await page.getByRole("link", { name: "How answers are made" }).click();
   await expect(door(page)).toBeVisible();
-  // The door itself, not only the word: it has a size and it swings.
+  // Only the door shows. "Loading…" is there for screen readers, in a 1px box.
+  expect((await page.getByText("Loading…").boundingBox())!.width).toBeLessThanOrEqual(1);
   const leaf = page.locator(".door-opening-leaf");
   await expect(leaf).toBeVisible();
   expect(await leaf.evaluate((el) => getComputedStyle(el).animationName)).toBe("door-swing");
