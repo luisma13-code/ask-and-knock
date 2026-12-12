@@ -9,7 +9,7 @@ import type { ContentSet } from "./check";
 export type LinkUse = { url: string; usedIn: string[] };
 
 /**
- * Collects every external URL (sources, resources, study notes) and where it is
+ * Collects every external URL (sources, resources, notes) and where it is
  * used, so each URL is fetched only once even when many files cite it.
  */
 export function collectLinks(set: ContentSet): LinkUse[] {
@@ -23,6 +23,7 @@ export function collectLinks(set: ContentSet): LinkUse[] {
   for (const q of set.questions) {
     const where = `questions/${q.slug}`;
     for (const s of q.sources) add(s.url, where);
+    for (const n of q.language_notes ?? []) add(n.source.url, where);
     for (const r of q.resources) add(r.url, where);
   }
   for (const p of set.passages) {

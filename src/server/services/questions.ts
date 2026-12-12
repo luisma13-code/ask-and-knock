@@ -73,6 +73,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
       text: v.text,
       contextPageSlug: v.context_page_slug,
     })),
+    languageNotes: q.language_notes ?? [],
     related: q.related,
     resources: groupByRole(links),
   };

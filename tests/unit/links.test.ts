@@ -13,6 +13,11 @@ describe("collectLinks", () => {
     expect(shared).toBeDefined();
   });
 
+  it("includes language note sources", () => {
+    const q = set.questions.find((x) => x.language_notes?.length)!;
+    expect(links.some((l) => l.url === q.language_notes![0].source.url)).toBe(true);
+  });
+
   it("includes question sources, resources and passage study notes", () => {
     const q = set.questions.find((x) => x.slug === "is-the-bible-reliable")!;
     const p = set.passages[0];

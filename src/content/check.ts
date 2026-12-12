@@ -86,6 +86,19 @@ export function checkContent(
       }
     }
 
+    for (const n of q.language_notes ?? []) {
+      const ref = parseReference(n.reference);
+      if (!ref || ref.verse === null) {
+        errors.push(`${at}: can't read the language note reference "${n.reference}".`);
+      } else if (bible && bible(ref.book.slug, ref.chapter, ref.verse) === null) {
+        errors.push(`${at}: language note reference ${n.reference} doesn't exist in the BSB.`);
+      }
+      // The Old Testament is Hebrew with some Aramaic; the New Testament is Greek.
+      if (ref && (ref.book.testament === "new") !== (n.language === "greek")) {
+        errors.push(`${at}: "${n.transliteration}" is ${n.language} but cites ${n.reference}.`);
+      }
+    }
+
     if (q.sources.length < 2) warnings.push(`${at}: has ${q.sources.length} sources (needs 2–3).`);
     if (q.verses.length < 2) warnings.push(`${at}: has ${q.verses.length} verses (needs 2–4).`);
     const words = wordCount(q.answer_summary);

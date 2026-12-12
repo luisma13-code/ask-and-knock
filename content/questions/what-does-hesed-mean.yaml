@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-hesed-mean
+question: What does the Hebrew word "hesed" mean?
+category: hebrew-and-greek-words
+answer_summary: >-
+  Hesed is one of the Old Testament's most important words for what God is like, and English has no
+  exact match for it. It brings together love, loyalty and generosity: a kindness that keeps its
+  promises. That's why translations differ. You'll see "steadfast love," "mercy," "lovingkindness"
+  or, in the Bible used on this site, "loving devotion." The word appears about 250 times. When God
+  describes himself to Moses, he says he is overflowing with hesed, and Psalm 136 repeats in every
+  verse that his hesed lasts forever. Got Questions stresses that it isn't only a feeling. It shows
+  itself in action. People can show it too. Ruth does, and in Micah 6:8, where many Bibles say "love
+  mercy," the Hebrew word is hesed. So God is asking people to love the same loyal kindness that he
+  shows them.
+sources:
+  - name: Got Questions Ministries
+    title: What is the meaning of the Hebrew word hesed?
+    url: https://www.gotquestions.org/meaning-of-hesed.html
+  - name: Ligonier Ministries (Iain Duguid)
+    title: Loyal-Love (Hesed)
+    url: https://learn.ligonier.org/articles/loyal-love-hesed
+  - name: BibleProject
+    title: Khesed / Loyal Love
+    url: https://bibleproject.com/videos/loyal-love/
+verses:
+  - reference: Exodus 34:6
+    translation: BSB
+    text: >-
+      Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is
+      compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,
+    context_page_slug: exodus-34-5-9
+  - reference: Micah 6:8
+    translation: BSB
+    text: >-
+      He has shown you, O man, what is good. And what does the LORD require of you but to act
+      justly, to love mercy, and to walk humbly with your God?
+    context_page_slug: micah-6-6-8
+language_notes:
+  - word: חֶסֶד
+    transliteration: hesed
+    language: hebrew
+    reference: Micah 6:8
+    text: >-
+      The lexicon gives "goodness" and "kindness," and uses the word both for how people treat each
+      other and for how God treats people. It's often spelled chesed or khesed in English, because
+      it starts with a throaty "h."
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: hesed (Strong's Hebrew 2617)
+      url: https://biblehub.com/hebrew/2617.htm
+resources:
+  - slug: bibleproject-loyal-love
+    title: God Loves You, But What Does That Mean? (According to the Bible)
+    url: https://www.youtube.com/watch?v=UfbyFLgs_NM
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 5
+    summary: An animated word study of hesed, or "loyal love."
+  - slug: ligonier-loyal-love-hesed
+    title: Loyal-Love (Hesed)
+    url: https://learn.ligonier.org/articles/loyal-love-hesed
+    type: article
+    role: go_deeper
+    creator: Iain Duguid
+    organization: Ligonier Ministries
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: An Old Testament professor explains the word and why it's hard to translate.
+  - slug: gotquestions-meaning-of-hesed
+    title: What is the meaning of the Hebrew word hesed?
+    url: https://www.gotquestions.org/meaning-of-hesed.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: A short overview with examples from Exodus, Ruth and the Psalms.
+related:
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: what-does-shalom-mean
+    title: What does "shalom" mean in the Bible?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -36,6 +36,19 @@ verses:
       For he is God’s servant for your good. But if you do wrong, be afraid, for he does not carry
       the sword in vain. He is God’s servant, an agent of retribution to the wrongdoer.
     context_page_slug: romans-13-1-7
+language_notes:
+  - word: רָצַח
+    transliteration: ratsach
+    language: hebrew
+    reference: Exodus 20:13
+    text: >-
+      Older Bibles say "You shall not kill," but the word here means murder. It isn't a perfect
+      match: the same verb is used for killing someone by accident (Deuteronomy 4:42) and once for
+      putting a murderer to death (Numbers 35:30). Context matters.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: ratsach (Strong's Hebrew 7523)
+      url: https://biblehub.com/hebrew/7523.htm
 resources:
   - slug: turek-death-penalty
     title: What does the Bible say about the Death Penalty?

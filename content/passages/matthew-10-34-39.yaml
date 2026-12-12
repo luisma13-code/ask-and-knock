@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-10-34-39
+reference: Matthew 10:34–39
+book: matthew
+chapter: 10
+verse_start: 34
+verse_end: 39
+focus_verses:
+  - 37
+translation: BSB
+passage_verses:
+  - number: 34
+    text: >-
+      Do not assume that I have come to bring peace to the earth; I have not come to bring peace,
+      but a sword.
+  - number: 35
+    text: >-
+      For I have come to turn ‘a man against his father, a daughter against her mother, a
+      daughter-in-law against her mother-in-law.
+  - number: 36
+    text: A man’s enemies will be the members of his own household.’
+  - number: 37
+    text: >-
+      Anyone who loves his father or mother more than Me is not worthy of Me; anyone who loves his
+      son or daughter more than Me is not worthy of Me;
+  - number: 38
+    text: and anyone who does not take up his cross and follow Me is not worthy of Me.
+  - number: 39
+    text: >-
+      Whoever finds his life will lose it, and whoever loses his life for My sake will find it.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 10
+    source_url: https://biblehub.com/commentaries/barnes/matthew/10.htm
+    text: >-
+      Barnes says the meaning is clear: Christ must come first in our love. If someone won't put him
+      ahead of possessions and friends when they have to choose, their attachment to him isn't real.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 10
+    source_url: https://biblehub.com/commentaries/jfb/matthew/10.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary has in mind a situation where a person is forced to
+      choose between family and Jesus. It points out how striking the claim is: Jesus says that he
+      himself deserves our highest love.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -33,6 +33,19 @@ verses:
       But He was pierced for our transgressions, He was crushed for our iniquities; the punishment
       that brought us peace was upon Him, and by His stripes we are healed.
     context_page_slug: isaiah-53-1-6
+language_notes:
+  - word: ἱλαστήριον
+    transliteration: hilasterion
+    language: greek
+    reference: Romans 3:25
+    text: >-
+      Translated "atoning sacrifice" here, and "propitiation" in some Bibles. It's also the word for
+      the cover of the ark of the covenant, where blood was sprinkled on the Day of Atonement
+      (Hebrews 9:5). Some scholars think Paul had that picture in mind.
+    source:
+      name: Thayer's Greek Lexicon
+      title: hilasterion (Strong's Greek 2435)
+      url: https://biblehub.com/greek/2435.htm
 resources:
   - slug: tgc-2-reasons-jesus-died
     title: 2 Reasons Jesus Died on the Cross

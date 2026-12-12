@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-does-the-bible-say-lord-in-capital-letters
+question: Why does the Bible say "LORD" in capital letters?
+category: hebrew-and-greek-words
+answer_summary: >-
+  When an English Old Testament prints LORD in capitals, the Hebrew has God's personal name, written
+  with four letters: YHWH. "Lord" in ordinary letters usually stands for a different word, Adonai, a
+  title meaning master. The difference is easy to miss in English. "The LORD is our God" doesn't
+  just say that God is in charge. It gives his name. Out of reverence, Jewish readers stopped saying
+  the name aloud and said Adonai instead. The old Greek translation did something similar with
+  Kurios, "Lord," and most English Bibles follow that custom. Hebrew was first written without
+  vowels, so nobody is certain how the name was said. Many scholars think it was Yahweh. "Jehovah"
+  is a later form that mixes the four letters with the vowels of Adonai. In Exodus 3, God links the
+  name to the words "I AM."
+sources:
+  - name: Got Questions Ministries
+    title: What do LORD, GOD, Lord, God, etc., stand for in the Bible?
+    url: https://www.gotquestions.org/LORD-GOD-Lord-God.html
+  - name: Got Questions Ministries
+    title: What is YHWH? What is the tetragrammaton?
+    url: https://www.gotquestions.org/YHWH-tetragrammaton.html
+  - name: The Gospel Coalition (Jonathan Atkinson)
+    title: What Does yhwh Mean?
+    url: https://www.thegospelcoalition.org/article/what-yhwy-mean/
+verses:
+  - reference: Exodus 3:14–15
+    translation: BSB
+    text: >-
+      God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has
+      sent me to you.’” God also told Moses, “Say to the Israelites, ‘The LORD, the God of your
+      fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This
+      is My name forever, and this is how I am to be remembered in every generation.
+    context_page_slug: exodus-3-13-15
+  - reference: Deuteronomy 6:4
+    translation: BSB
+    text: "Hear, O Israel: The LORD our God, the LORD is One."
+    context_page_slug: deuteronomy-6-4-9
+language_notes:
+  - word: יהוה
+    transliteration: YHWH
+    language: hebrew
+    reference: Exodus 3:15
+    text: >-
+      The personal name of the God of Israel, used more than 6,800 times in the Old Testament. The
+      lexicon gives "Yahweh" as the likely form. It says "Jehovah" only came into use in the 1500s
+      and was challenged by scholars from early on.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: YHWH (Strong's Hebrew 3068)
+      url: https://biblehub.com/hebrew/3068.htm
+resources:
+  - slug: bibleproject-gods-name-has-changed
+    title: God's Name Has Changed?! (Learn Its Interesting Biblical History)
+    url: https://www.youtube.com/watch?v=eLrGM26pmM0
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 4
+    summary: An animated look at how YHWH came to be written as LORD.
+  - slug: wes-huff-what-is-gods-name
+    title: What is God's name?
+    url: https://www.youtube.com/watch?v=tnSyS9RbY5g
+    type: video
+    role: go_deeper
+    creator: Wes Huff
+    organization: Wes Huff
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 7
+    summary: Huff, who studies ancient manuscripts, looks at the name of God.
+  - slug: wes-huff-where-did-jehovah-come-from
+    title: What is the name of God? Where did "Jehovah" come from?
+    url: https://www.youtube.com/watch?v=Ee8q8_Dyrdc
+    type: video
+    role: objection
+    creator: Wes Huff
+    organization: Wes Huff
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 3
+    summary: A short explanation of where the form "Jehovah" came from.
+  - slug: tgc-what-does-yhwh-mean
+    title: What Does yhwh Mean?
+    url: https://www.thegospelcoalition.org/article/what-yhwy-mean/
+    type: article
+    role: go_deeper
+    creator: Jonathan Atkinson
+    organization: The Gospel Coalition
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: Explores the link between God's name and "I AM" in Exodus 3.
+related:
+  - slug: does-elohim-mean-more-than-one-god
+    title: Does "Elohim" mean the Bible teaches more than one God?
+  - slug: if-his-name-was-yeshua-why-do-we-say-jesus
+    title: If his name was Yeshua, why do we say Jesus?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

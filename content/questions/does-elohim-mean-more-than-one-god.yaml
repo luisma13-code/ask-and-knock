@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-elohim-mean-more-than-one-god
+question: Does "Elohim" mean the Bible teaches more than one God?
+category: hebrew-and-greek-words
+answer_summary: >-
+  Elohim, the Hebrew word behind "God" in Genesis 1, has a plural ending, so people sometimes ask if
+  the Bible began with many gods. The grammar points the other way. When Elohim means the God of
+  Israel, it normally goes with singular verbs: in Genesis 1:1 the word for "created" is singular.
+  The same word can also mean the gods of other nations or human judges, so the context decides. Got
+  Questions says the plural is best seen as a way of expressing majesty. Is it proof of the Trinity?
+  Not by itself. Christians also explain "Let Us make man" in different ways: as a hint of the
+  Trinity, as a plural of majesty, or as God speaking to the angels. Scott Swain says the New
+  Testament makes clear what the Old only hints at. Israel's creed leaves no doubt that God is one.
+sources:
+  - name: Got Questions Ministries
+    title: What is the meaning of the word Elohim?
+    url: https://www.gotquestions.org/meaning-of-Elohim.html
+  - name: Got Questions Ministries
+    title: What does it mean when God said, "Let Us make man in Our image" (Genesis 1:26)?
+    url: https://www.gotquestions.org/let-Us-make-man-in-Our-image.html
+  - name: The Gospel Coalition (Scott R. Swain)
+    title: Is the Trinity in Genesis 1?
+    url: https://www.thegospelcoalition.org/article/trinity-genesis-1/
+verses:
+  - reference: Genesis 1:26–27
+    translation: BSB
+    text: >-
+      Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the
+      sea and the birds of the air, over the livestock, and over all the earth itself and every
+      creature that crawls upon it.” So God created man in His own image; in the image of God He
+      created him; male and female He created them.
+    context_page_slug: genesis-1-26-31
+  - reference: Deuteronomy 6:4
+    translation: BSB
+    text: "Hear, O Israel: The LORD our God, the LORD is One."
+    context_page_slug: deuteronomy-6-4-9
+language_notes:
+  - word: אֱלֹהִים
+    transliteration: elohim
+    language: hebrew
+    reference: Genesis 1:26
+    text: >-
+      A word with a plural form and several uses. The lexicon lists rulers or judges, heavenly
+      beings, the gods of other nations, and the one God of Israel. It works more like the word
+      "God" than like a personal name.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: elohim (Strong's Hebrew 430)
+      url: https://biblehub.com/hebrew/430.htm
+resources:
+  - slug: bibleproject-elohim-is-something-else
+    title: Yahweh Is a Name. "Elohim" Is Something Else.
+    url: https://www.youtube.com/watch?v=U5iyUik97Lg
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 3
+    summary: Explains the difference between God's name and the more general word elohim.
+  - slug: gotquestions-video-let-us-make-man
+    title: What does it mean when God said, "Let Us make man in Our image" in Genesis 1:26?
+    url: https://www.youtube.com/watch?v=fw7a3sQmr_o
+    type: video
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 5
+    summary: Covers the main explanations of "Us" and "Our" in the creation story.
+  - slug: tgc-trinity-in-genesis-1
+    title: Is the Trinity in Genesis 1?
+    url: https://www.thegospelcoalition.org/article/trinity-genesis-1/
+    type: article
+    role: go_deeper
+    creator: Scott R. Swain
+    organization: The Gospel Coalition
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Asks how much Genesis 1 says about the Trinity when it is read with the rest of the Bible.
+  - slug: godlogic-hebrew-israelites-trinity
+    title: Hebrew Israelites Join to Refute the Trinity… and Leave Believing It
+    url: https://www.youtube.com/watch?v=1QHJ1mHdGQM
+    type: video
+    role: objection
+    creator: Avery Austin (GodLogic)
+    organization: GodLogic Apologetics
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 26
+    summary: A live conversation with people who don't believe in the Trinity.
+related:
+  - slug: why-does-the-bible-say-lord-in-capital-letters
+    title: Why does the Bible say "LORD" in capital letters?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: do-christians-and-muslims-worship-the-same-god
+    title: Do Christians and Muslims worship the same God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

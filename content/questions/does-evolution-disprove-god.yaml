@@ -102,6 +102,18 @@ resources:
     summary: >-
       Describes the range of theistic evolution views and the theological questions critics raise
       about them.
+  - slug: turek-four-arguments-against-evolution
+    title: Frank Turek Unpacks the 4 BEST Arguments Against Evolution
+    url: https://www.youtube.com/watch?v=jBvn5pRXAjk
+    type: video
+    role: other_view
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 7
+    summary: >-
+      Turek explains why he doesn't accept large-scale evolution, in four main arguments.
 related:
   - slug: do-science-and-faith-conflict
     title: Do science and faith conflict?

@@ -7,7 +7,8 @@ import { content } from "@/server/content/source";
 /**
  * Site search over the content files, using MiniSearch (an in-memory index).
  *
- * - Questions match on their title (weighted most), category, answer and verses.
+ * - Questions match on their title (weighted most), category, answer, verses and
+ *   original-language notes, so "hesed" or "Yeshua" finds the right page.
  * - Resources match on title, summary, creator and ministry.
  * - Prefix matching finds "resurr" and fuzzy matching tolerates typos, so
  *   "ressurection" still finds "Is the resurrection historical?".
@@ -93,11 +94,11 @@ const RESOURCE_FIELDS = [
 function buildIndexes(questions: QuestionFile[]) {
   const questionIndex = new MiniSearch({
     ...baseOptions,
-    fields: ["title", "categoryName", "shortAnswer", "verses"],
+    fields: ["title", "categoryName", "shortAnswer", "verses", "languageNotes"],
     storeFields: [...QUESTION_FIELDS],
     searchOptions: {
       ...baseOptions.searchOptions,
-      boost: { title: 4, categoryName: 2, verses: 0.5 },
+      boost: { title: 4, categoryName: 2, verses: 0.5, languageNotes: 0.5 },
     },
   });
   questionIndex.addAll(
@@ -108,6 +109,9 @@ function buildIndexes(questions: QuestionFile[]) {
       shortAnswer: q.answer_summary,
       categoryName: categoryName(q.category),
       verses: q.verses.map((v) => `${v.reference} ${v.text}`).join(" "),
+      languageNotes: (q.language_notes ?? [])
+        .map((n) => `${n.transliteration} ${n.text}`)
+        .join(" "),
     })),
   );
 

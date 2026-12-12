@@ -38,6 +38,20 @@ verses:
       The Lord is not slow in keeping His promise as some understand slowness, but is patient with
       you, not wanting anyone to perish but everyone to come to repentance.
     context_page_slug: 2-peter-3-8-10
+language_notes:
+  - word: חֵרֶם
+    transliteration: herem
+    language: hebrew
+    reference: Joshua 6:17
+    text: >-
+      Something given over completely to God and taken out of ordinary use. "Devoted to destruction"
+      translates this idea. Some things under herem were destroyed, while silver and gold went to
+      sacred use (Joshua 6:19). It was a religious term, and Israel's soldiers weren't free to keep
+      what was taken.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: herem (Strong's Hebrew 2764)
+      url: https://biblehub.com/hebrew/2764.htm
 resources:
   - slug: str-canaanites-genocide-or-judgment
     title: "The Canaanites: Genocide or Judgment?"

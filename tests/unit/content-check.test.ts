@@ -51,6 +51,38 @@ const base: QuestionFile = {
 };
 
 describe("checkContent rules", () => {
+  it("checks that a language note cites a real verse in the right testament", () => {
+    const check = (language: "hebrew" | "greek", reference: string) =>
+      checkContent(
+        {
+          questions: [
+            {
+              ...base,
+              language_notes: [
+                {
+                  word: "x",
+                  transliteration: "x",
+                  language,
+                  reference,
+                  text: "t",
+                  source: { name: "n", title: "t", url: "https://example.org" },
+                },
+              ],
+            },
+          ],
+          passages: [],
+          books: [],
+        },
+        getVerseText,
+      ).errors;
+
+    expect(check("hebrew", "Exodus 34:6")).toEqual([]);
+    expect(check("greek", "Luke 14:26")).toEqual([]);
+    expect(check("greek", "Exodus 34:6")).toHaveLength(1);
+    expect(check("hebrew", "Exodus 34:99")).toHaveLength(1);
+    expect(check("hebrew", "not a verse")).toHaveLength(1);
+  });
+
   it("needs a church or ministry and a date with a reviewer's name, and a name with those", () => {
     const check = (q: Partial<QuestionFile>) =>
       checkContent({ questions: [{ ...base, ...q }], passages: [], books: [] }).errors;

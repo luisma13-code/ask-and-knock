@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-7-10-16
+reference: Isaiah 7:10–16
+book: isaiah
+chapter: 7
+verse_start: 10
+verse_end: 16
+focus_verses:
+  - 14
+translation: BSB
+passage_verses:
+  - number: 10
+    text: Again the LORD spoke to Ahaz, saying,
+  - number: 11
+    text: >-
+      “Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of
+      heaven.”
+  - number: 12
+    text: But Ahaz replied, “I will not ask; I will not test the LORD.”
+  - number: 13
+    text: >-
+      Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men?
+      Will you try the patience of my God as well?
+  - number: 14
+    text: >-
+      Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and
+      give birth to a son, and will call Him Immanuel.
+  - number: 15
+    text: >-
+      By the time He knows enough to reject evil and choose good, He will be eating curds and honey.
+  - number: 16
+    text: >-
+      For before the boy knows enough to reject evil and choose good, the land of the two kings you
+      dread will be laid waste.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Isaiah 7
+    source_url: https://biblehub.com/commentaries/jfb/isaiah/7.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary sees two stages. First, a young woman of Isaiah's day, a
+      virgin at the time he spoke, would marry and have a son, and Judah would be rescued while he
+      was still small. But the wording reaches further, and it fits the birth of the Messiah best of
+      all.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Isaiah 7
+    source_url: https://biblehub.com/commentaries/mhc/isaiah/7.htm
+    text: >-
+      Matthew Henry reads the promise as being about the Messiah. King Ahaz wouldn't trust God, but
+      God gave a sign anyway: the Messiah was still to be born from this family, so it couldn't be
+      wiped out.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

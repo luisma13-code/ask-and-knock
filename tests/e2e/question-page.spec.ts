@@ -24,3 +24,11 @@ test("unknown question shows the not-found page", async ({ page }) => {
   await expect(page.getByText("This page could not be found.")).toBeVisible();
   await expect(page.locator('meta[name="robots"][content*="noindex"]').first()).toBeAttached();
 });
+
+test("a question explains a Hebrew word and links to the lexicon", async ({ page }) => {
+  await page.goto("/questions/is-the-old-testament-god-different-from-the-new");
+  const section = page.getByRole("region", { name: "In the original language" });
+  await expect(section.getByText("hesed", { exact: true })).toBeVisible();
+  await expect(section.locator('bdi[lang="he"]')).toBeVisible();
+  await expect(section.getByRole("link").first()).toHaveAttribute("href", /^https:/);
+});

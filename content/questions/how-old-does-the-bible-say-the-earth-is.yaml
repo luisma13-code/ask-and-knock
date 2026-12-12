@@ -40,6 +40,19 @@ verses:
       Beloved, do not let this one thing escape your notice: With the Lord a day is like a thousand
       years, and a thousand years are like a day.
     context_page_slug: 2-peter-3-8-10
+language_notes:
+  - word: יוֹם
+    transliteration: yom
+    language: hebrew
+    reference: Genesis 1:5
+    text: >-
+      The Hebrew word for "day." Like the English word, it can mean the daylight hours, a full day,
+      or a period of time, as in "the day of the LORD." The word alone doesn't settle the debate.
+      Each side argues from how Genesis 1 uses it.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: yom (Strong's Hebrew 3117)
+      url: https://biblehub.com/hebrew/3117.htm
 resources:
   - slug: got-questions-earth-age
     title: What is the age of the earth? How old is the earth?
