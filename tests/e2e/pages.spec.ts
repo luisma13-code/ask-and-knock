@@ -105,3 +105,10 @@ test("the home page headline fits on a small phone", async ({ page }) => {
   const width = await page.evaluate(() => document.documentElement.scrollWidth);
   expect(width).toBeLessThanOrEqual(320);
 });
+
+test("a Bible chapter links to YouVersion to compare translations", async ({ page }) => {
+  await page.goto("/bible/john/3");
+  await expect(
+    page.getByRole("link", { name: /Compare translations on YouVersion/ }),
+  ).toHaveAttribute("href", "https://www.bible.com/bible/compare/JHN.3.1-36");
+});

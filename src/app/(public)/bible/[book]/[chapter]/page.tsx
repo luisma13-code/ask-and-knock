@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +7,7 @@ import { PageLoadingSpace } from "@/components/page-loading";
 import { BibleLookup } from "@/components/bible-lookup";
 import { StudyNotes } from "@/components/study-notes";
 import { VerseHighlight } from "@/components/verse-highlight";
+import { chapterCompareUrl } from "@/lib/youversion";
 import { getBibleChapter, listBibleChapterParams } from "@/server/services/bible";
 
 /** Every chapter of the Bible (1,189 pages) is rendered at build time. */
@@ -75,7 +76,19 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
         <h1 id="chapter-title" className="text-4xl font-semibold sm:text-5xl">
           {title}
         </h1>
-        <p className="text-muted-foreground mt-2 text-sm">Berean Standard Bible</p>
+        <p className="text-muted-foreground mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+          <span>Berean Standard Bible</span>
+          <a
+            href={chapterCompareUrl(ch.book.slug, ch.chapter, ch.verses.at(-1)?.number ?? 1)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary inline-flex items-center gap-1 font-medium underline-offset-4 hover:underline"
+          >
+            Compare translations on YouVersion
+            <ArrowUpRight className="size-3.5" aria-hidden />
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
+        </p>
 
         <VerseHighlight className="mt-8 space-y-1 text-lg leading-relaxed">
           {ch.verses.map((v) => (

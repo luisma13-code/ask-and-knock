@@ -162,6 +162,10 @@ v1 needs no database or `vercel.json`, and its environment variables are optiona
 - Share previews: `src/app/opengraph-image.tsx` for the site, and `src/app/(public)/questions/[slug]/opengraph-image.tsx`, which puts the question on the card. Both use `src/lib/share-image.tsx`.
 - After the domain is live, add it to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) and submit the sitemap.
 
+## Visit counts (Vercel Web Analytics)
+
+`<Analytics />` from `@vercel/analytics` (in `src/app/layout.tsx`) counts page views without cookies. It sends nothing until Web Analytics is turned on in the Vercel project: **Project → Analytics → Enable**, then redeploy. The dashboard shows top pages (each question is its own page), referrers, countries and devices. It's free on the Hobby plan within its monthly event limit. The `/privacy` page describes what it collects; update it if you add custom events.
+
 ## Privacy, terms and giving
 
 - `/privacy` and `/terms` are linked in the footer. Their shared wording is in `src/lib/legal.ts`.

@@ -20,8 +20,8 @@ export default function PrivacyPage() {
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
       <h1 className="text-4xl font-semibold sm:text-5xl">Privacy</h1>
       <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
-        {SITE.name} collects as little as it can. There are no accounts, no ads, no analytics and no
-        tracking cookies.
+        {SITE.name} collects as little as it can. There are no accounts, no ads and no cookies. We
+        count page visits without identifying you.
       </p>
       <p className="text-muted-foreground mt-2 text-sm">
         Last updated <time dateTime={POLICIES_UPDATED}>{formatReviewDate(POLICIES_UPDATED)}</time>.
@@ -54,6 +54,15 @@ export default function PrivacyPage() {
               your IP address in memory for up to an hour to limit spam. It is not stored.
             </li>
             <li>
+              <strong>Page visit counts.</strong> We use Vercel Web Analytics to see which pages and
+              questions people read most, so we know what to improve. It uses no cookies and
+              doesn&rsquo;t follow you across other websites. For each visit it records the page
+              address, the site that sent you, your approximate location (such as country and city),
+              and your browser, operating system and type of device. Visitors are counted with a
+              code made from the request, which is thrown away after 24 hours. We only see totals,
+              never individual people.
+            </li>
+            <li>
               <strong>Server logs.</strong> Our host, Vercel, records basic technical details of
               each visit, such as your IP address, browser and the page you asked for, to run and
               protect the service. Vercel keeps these for a short time under its own privacy policy.
@@ -63,9 +72,10 @@ export default function PrivacyPage() {
               saved in your own browser (local storage). It never leaves your device.
             </li>
             <li>
-              <strong>Searches.</strong> What you type in the search box is used to show results. We
-              don&rsquo;t save it, though it is part of the page address, so it can appear in
-              Vercel&rsquo;s server logs.
+              <strong>Searches.</strong> What you type in the search box is used to show results. It
+              is part of the page address, so it can appear in Vercel&rsquo;s server logs and in our
+              visit counts, which helps us see what people are looking for. It is never linked to
+              you.
             </li>
           </ul>
         </section>
@@ -90,7 +100,7 @@ export default function PrivacyPage() {
               >
                 Vercel
               </a>{" "}
-              hosts the site.
+              hosts the site and counts page visits.
             </li>
             <li>
               <a
@@ -148,8 +158,8 @@ export default function PrivacyPage() {
         <section aria-labelledby="changes">
           <h2 id="changes">Changes</h2>
           <p>
-            If we start collecting something new, such as visit statistics, we will update this page
-            and the date at the top first.
+            If we start collecting something new, we will update this page and the date at the top
+            first.
           </p>
         </section>
       </div>
