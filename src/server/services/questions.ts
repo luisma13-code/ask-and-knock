@@ -2,6 +2,7 @@ import "server-only";
 import { categoryName, categoryOrder } from "@/content/categories";
 import type { QuestionFile } from "@/content/schema";
 import { groupByRole } from "@/lib/question-page";
+import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
 
 /**
@@ -63,8 +64,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
   return {
     ...toSummary(q),
     shortAnswer: q.answer_summary,
-    reviewedBy: q.reviewed_by || null,
-    reviewedAt: q.reviewed_at,
+    review: toReview(q),
     updatedAt: q.updated_at,
     sources: q.sources,
     verses: q.verses.map((v) => ({

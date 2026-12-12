@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s · Apologetics Hub",
   },
   description:
-    "Short answers to hard questions about Christianity, with trusted, human-reviewed resources from named ministries.",
+    "Short answers to hard questions about Christianity, with trusted resources from named ministries.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

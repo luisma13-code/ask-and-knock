@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: jeremiah-29-4-7
+reference: Jeremiah 29:4–7
+book: jeremiah
+chapter: 29
+verse_start: 4
+verse_end: 7
+focus_verses:
+  - 7
+translation: BSB
+passage_verses:
+  - number: 4
+    text: >-
+      This is what the LORD of Hosts, the God of Israel, says to all the exiles who were carried
+      away from Jerusalem to Babylon:
+  - number: 5
+    text: “Build houses and settle down. Plant gardens and eat their produce.
+  - number: 6
+    text: >-
+      Take wives and have sons and daughters. Take wives for your sons and give your daughters in
+      marriage, so that they too may have sons and daughters. Multiply there; do not decrease.
+  - number: 7
+    text: >-
+      Seek the prosperity of the city to which I have sent you as exiles. Pray to the LORD on its
+      behalf, for if it prospers, you too will prosper.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Jeremiah 29
+    source_url: https://biblehub.com/commentaries/barnes/jeremiah/29.htm
+    text: >-
+      Barnes gives two reasons for this surprising command. The exiles' own welfare was tied to
+      Babylon's for seventy years. And living as secret plotters against the place that was their
+      home would have harmed their character.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Jeremiah 29
+    source_url: https://biblehub.com/commentaries/mhc/jeremiah/29.htm
+    text: >-
+      Matthew Henry says the exiles were to seek the good of the country where they lived and to be
+      peaceful and honest there, while patiently trusting God to bring them home in his time.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

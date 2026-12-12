@@ -38,6 +38,7 @@ export function checkContent(
 
   for (const q of questions) {
     const at = `questions/${q.slug}`;
+    checkReview(at, q, errors);
 
     const starts = q.resources.filter((r) => r.role === "start_here").length;
     if (starts !== 1) errors.push(`${at}: needs exactly one start_here resource (has ${starts}).`);
@@ -93,6 +94,7 @@ export function checkContent(
 
   for (const p of passages) {
     const at = `passages/${p.slug}`;
+    checkReview(at, p, errors);
     if (p.verse_end < p.verse_start) errors.push(`${at}: verse_end is before verse_start.`);
     const numbers = p.passage_verses.map((v) => v.number);
     const expected = Array.from(
@@ -121,6 +123,7 @@ export function checkContent(
 
   for (const b of books) {
     const at = `books/${b.slug}`;
+    checkReview(at, b, errors);
     const known = getBook(b.slug);
     if (!known) errors.push(`${at}: isn't one of the 66 Bible books.`);
     else if (known.name !== b.name || known.testament !== b.testament) {
@@ -146,5 +149,23 @@ function checkNotes(at: string, notes: { source_name: string }[], errors: string
   const names = notes.map((n) => n.source_name);
   if (new Set(names).size !== names.length) {
     errors.push(`${at}: study notes must come from different sources.`);
+  }
+}
+
+/** A review is all or nothing: a name needs a church or ministry and a date, and vice versa. */
+function checkReview(
+  at: string,
+  file: Pick<
+    QuestionFile,
+    "reviewed_by" | "reviewer_title" | "reviewer_organization" | "reviewed_at"
+  >,
+  errors: string[],
+) {
+  const organization = file.reviewer_organization?.trim();
+  if (file.reviewed_by.trim()) {
+    if (!organization) errors.push(`${at}: reviewed_by is set, so add reviewer_organization.`);
+    if (!file.reviewed_at) errors.push(`${at}: reviewed_by is set, so add reviewed_at.`);
+  } else if (organization || file.reviewer_title?.trim() || file.reviewed_at) {
+    errors.push(`${at}: has review details but reviewed_by is empty.`);
   }
 }

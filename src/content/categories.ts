@@ -1,5 +1,5 @@
 /**
- * The seven fixed v1 categories, in the order they appear on the site.
+ * The eight fixed v1 categories, in the order they appear on the site.
  * Adding one means adding it here (and an icon in components/icons.tsx).
  */
 export const CATEGORIES = [
@@ -10,6 +10,7 @@ export const CATEGORIES = [
   { slug: "other-religions", name: "Other religions" },
   { slug: "science-and-faith", name: "Science and faith" },
   { slug: "character-of-god", name: "The character of God" },
+  { slug: "society-and-politics", name: "Society and politics" },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]["slug"];

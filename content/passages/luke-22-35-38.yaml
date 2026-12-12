@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-22-35-38
+reference: Luke 22:35–38
+book: luke
+chapter: 22
+verse_start: 35
+verse_end: 38
+focus_verses:
+  - 36
+translation: BSB
+passage_verses:
+  - number: 35
+    text: >-
+      Then Jesus asked them, “When I sent you out without purse or bag or sandals, did you lack
+      anything?” “Nothing,” they answered.
+  - number: 36
+    text: >-
+      “Now, however,” He told them, “the one with a purse should take it, and likewise a bag; and
+      the one without a sword should sell his cloak and buy one.
+  - number: 37
+    text: >-
+      For I tell you that this Scripture must be fulfilled in Me: ‘And He was numbered with the
+      transgressors.’ For what is written about Me is reaching its fulfillment.”
+  - number: 38
+    text: So they said, “Look, Lord, here are two swords.” “That is enough,” He answered.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 22
+    source_url: https://biblehub.com/commentaries/barnes/luke/22.htm
+    text: >-
+      Barnes doesn't read this as a strict command to buy a sword, or as a plan to resist arrest.
+      Jesus is telling his disciples that their life is about to become dangerous. Travelers at the
+      time went armed because of robbers and wild animals, so money, a bag and a sword stand for
+      being prepared.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 22
+    source_url: https://biblehub.com/commentaries/mhc/luke/22.htm
+    text: >-
+      Matthew Henry thinks the disciples misunderstood. They took Jesus to mean real weapons, but he
+      was speaking of a spiritual struggle. The sword they would need is the sword of the Spirit.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

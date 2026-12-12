@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-did-life-begin
+question: How did life begin?
+category: science-and-faith
+answer_summary: >-
+  No one has shown how the first living cell came from non-living chemicals. Researchers have made
+  some of life's building blocks in the lab, but Reasons to Believe points out that this takes
+  purified ingredients and careful control, which the early earth didn't have. Philosopher of
+  science Stephen Meyer focuses on DNA: it stores information like a written code, and in our
+  experience such information comes from a mind. So many Christians see the first life as strong
+  evidence for a Creator. Others urge caution. Biologist Dennis Venema of BioLogos, who is a
+  Christian, warns against resting faith on a gap in our knowledge, because science may one day fill
+  it. He would rather see God in what we do understand. Christians can agree on the main point:
+  whether God acted directly or through processes he designed, life comes from him.
+sources:
+  - name: Reasons to Believe
+    title: How Did Life Begin on Earth?
+    url: https://reasons.org/creation/life/how-did-life-begin
+  - name: Stephen Meyer
+    title: "DNA and the Origin of Life: Why Information Points to a Mind"
+    url: https://www.youtube.com/watch?v=9gicsbK04Vk
+  - name: BioLogos (Dennis Venema)
+    title: "At the Frontiers of Evolution: Abiogenesis and Christian Apologetics"
+    url: >-
+      https://biologos.org/series/evolution-basics/articles/at-the-frontiers-of-evolution-abiogenesis-and-christian-apologetics
+verses:
+  - reference: Genesis 2:7
+    translation: BSB
+    text: >-
+      Then the LORD God formed man from the dust of the ground and breathed the breath of life into
+      his nostrils, and the man became a living being.
+    context_page_slug: genesis-2-4-9
+  - reference: Acts 17:25
+    translation: BSB
+    text: >-
+      Nor is He served by human hands, as if He needed anything, because He Himself gives everyone
+      life and breath and everything else.
+    context_page_slug: acts-17-22-31
+resources:
+  - slug: meyer-dna-origin-of-life
+    title: "DNA and the Origin of Life: Why Information Points to a Mind"
+    url: https://www.youtube.com/watch?v=9gicsbK04Vk
+    type: video
+    role: start_here
+    creator: Stephen Meyer
+    organization: Stephen Meyer
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 9
+    summary: >-
+      Meyer tells the history of origin-of-life research and argues that the information in DNA
+      points to a mind.
+  - slug: rtb-how-did-life-begin
+    title: How Did Life Begin on Earth?
+    url: https://reasons.org/creation/life/how-did-life-begin
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Reasons to Believe
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Surveys the main scientific theories and their problems from an old-earth creation view.
+  - slug: turek-where-did-we-come-from
+    title: Where Did We Come From? 5 Lines of Scientific Evidence
+    url: https://www.youtube.com/watch?v=XLnSM0PtVTM
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 50
+    summary: >-
+      Turek revisits the scientific case from his book about where the universe and life came from.
+  - slug: meyer-tour-origin-of-life-brick-wall
+    title: Why Origin of Life Research Has Hit a Brick Wall
+    url: https://www.youtube.com/watch?v=kRoCOa7A748
+    type: video
+    role: go_deeper
+    creator: Stephen Meyer and James Tour
+    organization: Stephen Meyer
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: 11
+    summary: >-
+      A chemist and a philosopher of science discuss the gap between simple chemistry and a living
+      cell.
+  - slug: biologos-abiogenesis-apologetics
+    title: "At the Frontiers of Evolution: Abiogenesis and Christian Apologetics"
+    url: >-
+      https://biologos.org/series/evolution-basics/articles/at-the-frontiers-of-evolution-abiogenesis-and-christian-apologetics
+    type: article
+    role: other_view
+    creator: Dennis Venema
+    organization: BioLogos
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      A Christian biologist explains why he thinks the unsolved origin of life is a poor argument
+      for God.
+related:
+  - slug: does-evolution-disprove-god
+    title: Does evolution disprove God?
+  - slug: is-the-universe-fine-tuned-for-life
+    title: Is the universe fine-tuned for life?
+  - slug: does-god-exist
+    title: Does God exist?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

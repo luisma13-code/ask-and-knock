@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-immigration
+question: What does the Bible say about immigration?
+category: society-and-politics
+answer_summary: >-
+  The Bible tells God's people to love the foreigner living among them, and reminds Israel that they
+  were once foreigners in Egypt. It also tells Christians to respect governing authorities and the
+  law. Got Questions says believers are called to do both, and that the Bible doesn't address
+  illegal immigration as a legal category. Christians disagree about how to apply this. Old
+  Testament scholar James Hoffmeier argues that the Hebrew word for a protected foreigner meant
+  someone living there with permission, so he applies those laws to legal immigrants today. Matthew
+  Soerens of World Relief starts from the image of God in every immigrant. He says a country need
+  not admit everyone, but it should treat everyone humanely and protect people fleeing danger.
+  Faithful Christians can differ about borders and laws. But the command to love our neighbor covers
+  every immigrant we meet, whatever their legal status.
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about the deportation of illegal immigrants?
+    url: https://www.gotquestions.org/deportation-of-illegal-immigrants.html
+  - name: Crossway (James Hoffmeier)
+    title: "Immigrants: Legal, Illegal and the Old Testament Law"
+    url: >-
+      https://www.crossway.org/articles/immigrants-legal-illegal-and-the-old-testament-law-2/
+  - name: The Gospel Coalition (Matthew Soerens and Darren Guerra)
+    title: Should Christians Support Tougher Immigration Laws?
+    url: https://www.thegospelcoalition.org/video/good-faith-debates-immigration-laws/
+verses:
+  - reference: Leviticus 19:34
+    translation: BSB
+    text: >-
+      You must treat the foreigner living among you as native-born and love him as yourself, for you
+      were foreigners in the land of Egypt. I am the LORD your God.
+    context_page_slug: leviticus-19-32-37
+  - reference: Romans 13:1
+    translation: BSB
+    text: >-
+      Everyone must submit himself to the governing authorities, for there is no authority except
+      that which is from God. The authorities that exist have been appointed by God.
+    context_page_slug: romans-13-1-7
+resources:
+  - slug: got-questions-deportation
+    title: What does the Bible say about the deportation of illegal immigrants?
+    url: https://www.gotquestions.org/deportation-of-illegal-immigrants.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      Weighs respect for the law together with compassion, and explains why Christians may disagree.
+  - slug: tgc-debate-immigration
+    title: How Should Christians Support Immigration Laws? — Good Faith Debates
+    url: https://www.youtube.com/watch?v=R2Td9Jnmc2U
+    type: video
+    role: go_deeper
+    creator: Matthew Soerens and Darren Guerra
+    organization: The Gospel Coalition
+    audience: intermediate
+    tradition: Evangelical
+    duration_minutes: 63
+    summary: >-
+      A World Relief director and a political science professor debate whether laws should be
+      tougher.
+  - slug: tgc-thinking-christianly-immigration
+    title: Thinking Christianly about Immigration
+    url: https://www.youtube.com/watch?v=35xrAnkfvj0
+    type: video
+    role: go_deeper
+    creator: Russell Moore, Edgar Aponte and Rúben Cabrera
+    organization: The Gospel Coalition
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 11
+    summary: Three Christian leaders discuss how the church can think about immigration.
+  - slug: hoffmeier-immigrants-old-testament
+    title: "Immigrants: Legal, Illegal and the Old Testament Law"
+    url: >-
+      https://www.crossway.org/articles/immigrants-legal-illegal-and-the-old-testament-law-2/
+    type: article
+    role: go_deeper
+    creator: James Hoffmeier
+    organization: Crossway
+    audience: advanced
+    tradition: Evangelical
+    duration_minutes: null
+    summary: >-
+      An Old Testament scholar looks at the Hebrew words for foreigners and what they meant in law.
+  - slug: got-questions-illegal-immigration-video
+    title: What does the Bible say about illegal immigration?
+    url: https://www.youtube.com/watch?v=wqADnr_R9IQ
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    tradition: Evangelical
+    duration_minutes: 5
+    summary: >-
+      Argues that breaking immigration law is wrong, while calling for a compassionate policy.
+related:
+  - slug: should-christians-be-involved-in-politics
+    title: Should Christians be involved in politics?
+  - slug: does-the-bible-support-slavery
+    title: Does the Bible support slavery?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

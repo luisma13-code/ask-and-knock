@@ -8,6 +8,7 @@ import {
   FileText,
   Globe,
   HeartCrack,
+  Landmark,
   Mic,
   Scale,
   Sparkles,
@@ -24,6 +25,7 @@ const CATEGORY_ICONS: Record<CategorySlug, LucideIcon> = {
   "other-religions": Globe,
   "science-and-faith": Telescope,
   "character-of-god": Scale,
+  "society-and-politics": Landmark,
 };
 
 export function categoryIcon(slug: string | null): LucideIcon {
