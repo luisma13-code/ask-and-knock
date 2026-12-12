@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ContactForm } from "@/components/contact-form";
+import { EmailLink } from "@/components/email-link";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { LIMITS, parseKind } from "@/lib/contact";
 import { SITE } from "@/lib/site";
@@ -21,6 +22,9 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
       <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
         Suggest a question, tell us what we could do better, or offer to help review answers. A
         person reads every message.
+      </p>
+      <p className="mt-3 leading-relaxed">
+        Prefer email? Write to us at <EmailLink />.
       </p>
       {open ? (
         <Suspense fallback={<PageLoadingSpace />}>

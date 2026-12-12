@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmailLink } from "@/components/email-link";
 import { contactHref } from "@/lib/contact";
 import { POLICIES_UPDATED } from "@/lib/legal";
 import { formatReviewDate } from "@/lib/review";
@@ -35,8 +36,8 @@ export default function PrivacyPage() {
             church or charity. To reach us about your privacy or anything else, use the{" "}
             <Link href="/contact" className="text-primary underline underline-offset-4">
               contact form
-            </Link>
-            .
+            </Link>{" "}
+            or write to <EmailLink />.
           </p>
         </section>
 
@@ -48,6 +49,11 @@ export default function PrivacyPage() {
               optionally, your name, email address and church or ministry. It is emailed to us
               through Resend, an email service. This site doesn&rsquo;t save it in a database. The
               email stays in our inbox until we delete it.
+            </li>
+            <li>
+              <strong>Emails you send.</strong> If you write to <EmailLink />, an email forwarding
+              service passes your message to the same inbox. We see your email address and whatever
+              you write.
             </li>
             <li>
               <strong>Your IP address, briefly.</strong> When you send a message, the site keeps
@@ -142,7 +148,7 @@ export default function PrivacyPage() {
             >
               tell us
             </Link>{" "}
-            and we will take care of it.
+            or write to <EmailLink />, and we will take care of it.
           </p>
         </section>
 
