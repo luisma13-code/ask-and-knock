@@ -2,11 +2,12 @@ import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
+import { Fragment, Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { BibleLookup } from "@/components/bible-lookup";
 import { StudyNotes } from "@/components/study-notes";
 import { VerseHighlight } from "@/components/verse-highlight";
+import { getTextNote } from "@/content/text-notes";
 import { chapterCompareUrl } from "@/lib/youversion";
 import { getBibleChapter, listBibleChapterParams } from "@/server/services/bible";
 
@@ -92,21 +93,23 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
 
         <VerseHighlight className="mt-8 space-y-1 text-lg leading-relaxed">
           {ch.verses.map((v) => (
-            <p
-              key={v.number}
-              id={`v${v.number}`}
-              className="target:bg-highlight-soft target:ring-highlight/50 data-highlighted:bg-highlight-soft data-highlighted:ring-highlight/50 scroll-mt-24 rounded-lg px-2 py-1 target:ring-1 data-highlighted:ring-1"
-            >
-              <sup className="text-highlight-foreground mr-1.5 text-xs font-semibold">
-                {v.number}
-              </sup>
-              {v.text || (
-                <span className="text-muted-foreground text-base italic">
-                  This verse is found only in later manuscripts, so the BSB leaves it out of the
-                  main text.
-                </span>
-              )}
-            </p>
+            <Fragment key={v.number}>
+              <TextNote text={getTextNote(ch.book.slug, ch.chapter, v.number)} />
+              <p
+                id={`v${v.number}`}
+                className="target:bg-highlight-soft target:ring-highlight/50 data-highlighted:bg-highlight-soft data-highlighted:ring-highlight/50 scroll-mt-24 rounded-lg px-2 py-1 target:ring-1 data-highlighted:ring-1"
+              >
+                <sup className="text-highlight-foreground mr-1.5 text-xs font-semibold">
+                  {v.number}
+                </sup>
+                {v.text || (
+                  <span className="text-muted-foreground text-base italic">
+                    This verse is found only in later manuscripts, so the BSB leaves it out of the
+                    main text.
+                  </span>
+                )}
+              </p>
+            </Fragment>
           ))}
         </VerseHighlight>
       </article>
@@ -164,5 +167,24 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
         </div>
       )}
     </div>
+  );
+}
+
+/** Says when a passage isn't in the earliest manuscripts. Shown just above its first verse. */
+function TextNote({ text }: { text: string | null }) {
+  if (!text) return null;
+  return (
+    <aside
+      aria-label="About this passage"
+      className="border-highlight bg-card my-4 rounded-lg border-l-4 px-4 py-3 text-base"
+    >
+      {text}{" "}
+      <Link
+        href="/questions/why-are-some-verses-missing-from-newer-bibles"
+        className="text-primary underline underline-offset-4"
+      >
+        Why are some verses missing from newer Bibles?
+      </Link>
+    </aside>
   );
 }

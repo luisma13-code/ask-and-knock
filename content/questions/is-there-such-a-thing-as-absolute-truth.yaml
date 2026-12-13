@@ -4,14 +4,15 @@ question: Is there such a thing as absolute truth?
 category: science-and-faith
 answer_summary: >-
   Absolute truth means something is true whether or not anyone believes it, like two plus two equals
-  four. Many people today say truth depends on the person or culture. But that claim has a problem.
-  If someone says "there is no absolute truth," you can ask, "Is that absolutely true?" If yes,
-  there is at least one absolute truth. If no, we needn't accept it. Greg Koukl calls statements
-  like this self-refuting, like saying in English that you can't speak a word of English. People
-  also can't live as if truth were relative: we all count on gravity, arithmetic and the meaning of
-  a red light. Opinions, tastes and limited knowledge are real, and no one knows everything. But
-  being unsure what is true is different from there being no truth. Christianity makes claims that
-  are either true or false, and Jesus said he came to testify to the truth.
+  four. It is common today to say truth depends on the person or culture. But that claim has a
+  problem. If someone says "there is no absolute truth," you can ask, "Is that absolutely true?" If
+  yes, there is at least one absolute truth. If no, we needn't accept it. Greg Koukl calls
+  statements like this self-refuting, like saying in English that you can't speak a word of English.
+  People also can't live as if truth were relative: we all count on gravity, arithmetic and the
+  meaning of a red light. Opinions, tastes and limited knowledge are real, and no one knows
+  everything. But being unsure what is true is different from there being no truth. Christianity
+  makes claims that are either true or false, and Jesus said he came to testify to the truth. He
+  also told his Father, "Your word is truth."
 sources:
   - name: Got Questions Ministries
     title: Is there such a thing as absolute truth / universal truth?
@@ -34,6 +35,10 @@ verses:
       Jesus answered, “I am the way and the truth and the life. No one comes to the Father except
       through Me.
     context_page_slug: john-14-1-11
+  - reference: John 17:17
+    translation: BSB
+    text: Sanctify them by the truth; Your word is truth.
+    context_page_slug: john-17-14-19
 resources:
   - slug: turek-is-truth-knowable
     title: Is Truth Knowable?
@@ -103,6 +108,8 @@ resources:
       A book-length case for Christianity that starts with whether truth exists and moves on to the
       beginning of the universe, design and the life of Jesus.
 related:
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
   - slug: where-does-morality-come-from
     title: Where does morality come from?
   - slug: isnt-faith-just-believing-without-evidence
@@ -114,5 +121,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en
