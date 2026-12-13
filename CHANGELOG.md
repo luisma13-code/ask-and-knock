@@ -1,0 +1,21 @@
+# Changelog
+
+Notable changes to [Ask & Knock](https://askandknock.com). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## Unreleased
+
+## 0.1.0 - 2026-12-13
+
+The first public version.
+
+### Added
+
+- 69 questions with short, cited answers, all marked as not yet reviewed by a minister.
+- A Bible reader with the Berean Standard Bible and study notes for all 66 books.
+- Passage pages that show each verse in its context, with links to other translations on YouVersion.
+- Hebrew and Greek word notes where the English hides a meaning.
+- Search with suggestions that forgives typos.
+- A written standard for sources, a "What we believe" statement, and a check that every source is on the approved list.
+- A Christmas section that appears on the home page in season.
+- A contact form, a link to Church Finder and a way to give toward hosting.
+- Light and dark modes.
