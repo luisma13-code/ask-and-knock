@@ -9,6 +9,8 @@ export type Season = {
   name: string;
   /** Headline of the panel and of the season's own page. */
   heading: string;
+  /** Question slugs the panel shows first, in this order. Other tagged questions follow. */
+  featured: string[];
   /** Quoted in full. tests/unit/seasons.test.ts checks it against the BSB text. */
   verse: { reference: string; text: string; href: string };
   /**
@@ -26,10 +28,18 @@ export const SEASONS: ReadonlyArray<Season & { slug: SeasonSlug }> = [
     slug: "christmas",
     name: "Christmas",
     heading: "What happened in Bethlehem, and does it matter?",
+    featured: [
+      "is-christmas-a-pagan-holiday",
+      "was-jesus-really-born-of-a-virgin",
+      "did-luke-get-the-census-wrong",
+      "who-were-the-wise-men",
+      "what-was-the-star-of-bethlehem",
+      "why-did-god-become-a-man",
+    ],
     verse: {
       reference: "Luke 2:11",
       text: "Today in the city of David a Savior has been born to you. He is Christ the Lord!",
-      href: "/bible/luke/2#v11",
+      href: "/passages/luke-2-1-14",
     },
     window: (year) => ({ start: `${year}-12-01`, end: `${year + 1}-01-06` }),
   },

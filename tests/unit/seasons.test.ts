@@ -65,6 +65,13 @@ describe("season questions", () => {
     expect(await getSeasonBySlug("no-such-season")).toBeNull();
   });
 
+  it("puts the featured questions first, in order", async () => {
+    for (const { slug, featured } of SEASONS) {
+      const slugs = (await getSeasonBySlug(slug))!.questions.map((q) => q.slug);
+      expect(slugs.slice(0, featured.length)).toEqual(featured);
+    }
+  });
+
   it("hides a season with too few questions, even when the setting names it", async () => {
     const tagged = (await fileContentSource.listQuestions()).filter((q) => q.seasons);
     vi.spyOn(fileContentSource, "listQuestions").mockResolvedValue(
@@ -76,10 +83,11 @@ describe("season questions", () => {
   });
 });
 
-it("quotes each season's verse exactly from the BSB", () => {
+it("quotes each season's verse exactly from the BSB", async () => {
   for (const { verse } of SEASONS) {
     const ref = parseReference(verse.reference)!;
     expect(verse.text).toBe(getVerseText(ref.book.slug, ref.chapter, ref.verse!));
-    expect(verse.href).toBe(`/bible/${ref.book.slug}/${ref.chapter}#v${ref.verse}`);
+    const passage = await fileContentSource.getPassage(verse.href.replace("/passages/", ""));
+    expect(passage?.focus_verses).toContain(ref.verse);
   }
 });

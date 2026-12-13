@@ -16,7 +16,7 @@ A free website where someone types a hard question about Christianity and finds 
 v1 is being built in phases (see [docs/V1-PLAN.md](docs/V1-PLAN.md)). All five phases are done:
 
 - Content lives in plain YAML files in [`content/`](content/), one file per question, checked against a schema. No database is needed to run or deploy the site.
-- 55 questions in 9 categories, each with a short answer drawn from 2–3 cited sources (Got Questions, Stand to Reason, The Gospel Coalition, Crossway, BioLogos and others) and resource cards from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Where Christians disagree, such as the age of the earth or gun laws, the answer lays out the main views. Answers show "Not yet reviewed by a minister." until a reviewer's name is in the file.
+- 61 questions in 9 categories, each with a short answer drawn from 2–3 cited sources (Got Questions, Stand to Reason, The Gospel Coalition, Crossway, BioLogos and others) and resource cards from named ministries and YouTube apologists (CrossExamined, Give Me An Answer, GodLogic and others). Where Christians disagree, such as the age of the earth or gun laws, the answer lays out the main views. Answers show "Not yet reviewed by a minister." until a reviewer's name is in the file.
 - Home, question and search pages, rendered as static pages at build time. Search tolerates typos.
 - Each question quotes 2–3 full Bible verses, and each verse links to a "Read in context" page (`/passages/...`) with the surrounding passage and two cited study notes from classic public-domain commentaries (Barnes, Matthew Henry, Jamieson-Fausset-Brown). `content:check` fails if any verse text differs from the BSB.
 - Read the Bible (phase 2): every chapter of the Berean Standard Bible at `/bible`, a lookup box that understands "John 3:16" or "1 Cor 13:4-7", and two cited study notes for each of the 66 books.
@@ -230,7 +230,7 @@ The home page can show one seasonal panel between the search box and "Explore by
   | `christmas`     | That season, whatever the date      |
   | `off`           | No season                           |
 
-- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, and `/seasons/christmas` lists them all, in or out of season.
+- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
 - **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
 - **Dates, heading and verse** are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
 

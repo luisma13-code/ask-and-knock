@@ -12,7 +12,11 @@ import { listPublishedQuestions } from "./questions";
 export async function getSeasonBySlug(slug: string) {
   const season = getSeason(slug);
   if (!season) return null;
-  const questions = await listPublishedQuestions({ season: season.slug });
+  // Featured questions first, in their own order; the rest keep the usual order.
+  const rank = (slug: string) => season.featured.indexOf(slug) + 1 || Infinity;
+  const questions = (await listPublishedQuestions({ season: season.slug })).toSorted((a, b) =>
+    rank(a.slug) === rank(b.slug) ? 0 : rank(a.slug) - rank(b.slug),
+  );
   return questions.length < MIN_SEASON_QUESTIONS ? null : { season, questions };
 }
 
