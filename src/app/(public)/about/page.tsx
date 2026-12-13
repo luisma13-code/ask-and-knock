@@ -1,4 +1,4 @@
-import { Heart } from "lucide-react";
+import { ArrowRight, Heart } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
@@ -9,11 +9,11 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `What the name ${SITE.name} means, how we choose sources and write answers, and where ministerial review stands.`,
+  description: `What the name ${SITE.name} means, what we believe, how we choose sources and write answers, and where ministerial review stands.`,
   alternates: { canonical: "/about" },
 };
 
-/** A short, plain page on what the name means, how answers are sourced, and where review stands. Static text only. */
+/** A short, plain page on what we believe, what the name means, how answers are sourced, and where review stands. Static text only. */
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
@@ -24,6 +24,23 @@ export default function AboutPage() {
       </p>
 
       <div className="mt-10 space-y-10 leading-relaxed [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-semibold [&_p+p]:mt-3">
+        <section aria-labelledby="believe" className="bg-card rounded-2xl border p-6 shadow-sm">
+          <h2 id="believe">What we believe</h2>
+          <p>
+            We hold to the historic Christian faith: one God in three persons, Jesus Christ fully
+            God and fully man, and salvation by grace through faith in him. The Bible is God&rsquo;s
+            word and our final authority. Every ministry we use to support an answer is checked
+            against this standard.
+          </p>
+          <Link
+            href="/standard"
+            className="bg-primary text-primary-foreground mt-4 inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          >
+            Read what we believe
+            <ArrowRight className="size-4" aria-hidden />
+          </Link>
+        </section>
+
         <section aria-labelledby="name">
           <h2 id="name">Why “{SITE.name}”</h2>
           <ThemeVerse className="border-highlight bg-card my-5 rounded-2xl border-l-4 p-6 text-lg shadow-sm" />
