@@ -6,17 +6,19 @@ answer_summary: >-
   The Bible was written long before guns. Got Questions says it neither forbids owning weapons nor
   commands it. Jesus' disciples carried swords, and travelers used weapons against robbers. But
   Scripture does speak to the heart of the person holding the weapon. It says to live at peace with
-  everyone as far as we can and never to take revenge. So Got Questions asks Christians to be
-  peacemakers, to examine their motives and to obey the law. Christians who trust the Bible differ
-  on what gun laws should say. In a debate hosted by The Gospel Coalition, Bob Thune argued that
+  everyone as far as we can and never to take revenge. John Piper admits that self-defense raises
+  difficult cases, but he worries about an attitude that is ready to kill. Christians who trust the
+  Bible also differ on gun laws. In a debate hosted by The Gospel Coalition, Bob Thune argued that
   loving our neighbors includes protecting their right to defend themselves, with guns if needed.
-  Andrew Wilson answered that tighter limits would save lives, especially among the most vulnerable.
-  Both agree that life is precious and that we must love our neighbors. They differ on how best to
-  protect them.
+  Andrew Wilson answered that tighter limits would save lives. All of them agree that life is
+  precious and that we must love our neighbors. They differ on how best to protect them.
 sources:
   - name: Got Questions Ministries
     title: Should a Christian own weapons?
     url: https://www.gotquestions.org/Christian-weapons.html
+  - name: Desiring God (John Piper)
+    title: Should Christians Be Encouraged to Arm Themselves?
+    url: https://www.desiringgod.org/articles/should-christians-be-encouraged-to-arm-themselves
   - name: The Gospel Coalition (Bob Thune and Andrew Wilson)
     title: How Should Christians Think About Gun Control?
     url: https://www.thegospelcoalition.org/video/good-faith-debate-gun-control/
@@ -70,6 +72,28 @@ resources:
     summary: >-
       Says the Bible neither forbids nor commands owning weapons, and asks Christians to respect the
       law.
+  - slug: piper-christians-arm-themselves
+    title: Should Christians Be Encouraged to Arm Themselves?
+    url: https://www.desiringgod.org/articles/should-christians-be-encouraged-to-arm-themselves
+    type: article
+    role: other_view
+    creator: John Piper
+    organization: Desiring God
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Piper gives nine reasons why he wouldn't encourage Christians to arm themselves.
+  - slug: piper-more-on-guns
+    title: More on Guns and Self-Defense
+    url: https://www.youtube.com/watch?v=gGIMcvzgyFc
+    type: video
+    role: other_view
+    creator: John Piper
+    organization: Desiring God
+    audience: intermediate
+    duration_minutes: 9
+    summary: >-
+      Piper answers a follow-up question about guns and self-defense.
 related:
   - slug: does-the-bible-support-the-death-penalty
     title: Does the Bible support the death penalty?

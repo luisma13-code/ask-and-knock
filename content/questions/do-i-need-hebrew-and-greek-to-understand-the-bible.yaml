@@ -56,6 +56,17 @@ resources:
     audience: intermediate
     duration_minutes: 36
     summary: Cliffe Knechtle talks with a student who trusts only the original Greek.
+  - slug: mcdowell-ward-why-so-many-translations
+    title: Why So Many Bible Translations/Which One is Best? (ft. Mark Ward)
+    url: https://www.youtube.com/watch?v=13gzStbU9qs
+    type: video
+    role: go_deeper
+    creator: Sean McDowell
+    organization: Sean McDowell
+    audience: intermediate
+    duration_minutes: 46
+    summary: >-
+      An interview with Mark Ward about why translations differ and how to choose one.
   - slug: tgc-three-ways-not-to-use-greek
     title: 3 Ways Not to Use Greek in Bible Study
     url: >-

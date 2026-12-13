@@ -157,6 +157,43 @@ publishers:
     statement_from: The Gospel Coalition
     note: A general publisher, approved only for books by the authors listed.
     checked_at: 2026-12-13
+  - name: Desiring God
+    kind: approved
+    sites: [desiringgod.org]
+    channels: ["@desiringGod"]
+    statement: https://www.desiringgod.org/about/affirmation-of-faith
+    checked_at: 2026-12-13
+  - name: Lee Strobel
+    kind: approved
+    sites: [leestrobel.com]
+    statement: https://www.ccu.edu/about/statement-of-faith/
+    statement_from: Colorado Christian University
+    note: The university is home to the Lee Strobel Center. Approved by the site owner.
+    checked_at: 2026-12-13
+  - name: Sean McDowell
+    kind: approved
+    sites: [seanmcdowell.org]
+    channels: ["@SeanMcDowell"]
+    statement: https://www.biola.edu/about/theological-positions
+    statement_from: Biola University
+    note: He teaches apologetics at Biola. Approved by the site owner.
+    checked_at: 2026-12-13
+  - name: Gary Habermas
+    kind: approved
+    sites: [garyhabermas.com]
+    channels: ["@garyhabermas1473"]
+    statement: https://www.liberty.edu/about/doctrinal-statement/
+    statement_from: Liberty University
+    note: He teaches at Liberty. Approved by the site owner.
+    checked_at: 2026-12-13
+  - name: Mike Winger
+    kind: approved
+    sites: [biblethinker.org]
+    channels: ["@MikeWinger"]
+    statement: https://graceevfree.org/what-we-believe/
+    statement_from: Grace Evangelical Free Church
+    note: His home church. His own site says he affirms and has signed this statement.
+    checked_at: 2026-12-13
 
   - name: Bible Hub
     kind: reference

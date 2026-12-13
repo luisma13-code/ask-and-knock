@@ -58,6 +58,17 @@ resources:
     audience: beginner
     duration_minutes: null
     summary: Defines love and justice from the Bible and shows how both meet at the cross.
+  - slug: mcdowell-loving-god-hell
+    title: How Can a Loving God Send Someone to Hell?
+    url: https://www.youtube.com/watch?v=DCIagUoqMvE
+    type: video
+    role: go_deeper
+    creator: Sean McDowell
+    organization: Sean McDowell
+    audience: beginner
+    duration_minutes: 8
+    summary: >-
+      A short teaching video on hell, justice and human choice.
   - slug: str-why-do-people-go-to-hell
     title: Why Do People Go to Hell?
     url: https://www.str.org/w/why-do-people-go-to-hell-

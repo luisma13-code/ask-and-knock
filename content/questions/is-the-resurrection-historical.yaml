@@ -80,6 +80,18 @@ resources:
     summary: >-
       Walks through each group of witnesses Paul lists in 1 Corinthians 15 and asks how well each
       fits with a real resurrection.
+  - slug: the-case-for-christ
+    title: The Case for Christ
+    url: https://leestrobel.com/books
+    type: book
+    role: go_deeper
+    creator: Lee Strobel
+    organization: Lee Strobel
+    audience: beginner
+    duration_minutes: null
+    summary: >-
+      A former legal journalist and atheist interviews scholars about the evidence for Jesus,
+      written like an investigation. A popular first book for skeptics.
   - slug: turek-prove-resurrection-2-minutes
     title: How to Prove the Resurrection in Less Than 2 Minutes
     url: https://www.youtube.com/watch?v=tqeQpQdfnfc
@@ -116,6 +128,18 @@ resources:
     summary: >-
       Responds to the claim that the resurrection story was borrowed from ancient dying-and-rising
       god myths.
+  - slug: habermas-minimal-facts-summary
+    title: Gary Habermas's Summary of the Minimal Facts
+    url: https://www.youtube.com/watch?v=XO-hq4r_jR0
+    type: video
+    role: go_deeper
+    creator: Gary Habermas
+    organization: Gary Habermas
+    audience: beginner
+    duration_minutes: 4
+    summary: >-
+      Habermas summarizes the historical facts he uses to argue for the resurrection, ones that most
+      scholars accept.
   - slug: knechtle-could-eyewitnesses-see-jesus-risen
     title: Could Eyewitnesses See Jesus Risen From the Dead?
     url: https://www.youtube.com/watch?v=uBKdck_0lGU
