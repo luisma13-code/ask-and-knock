@@ -13,6 +13,7 @@ import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import * as schema from "./schema";
 import { CATEGORIES } from "../../content/categories";
+import { plainAnswer } from "../../lib/answer-text";
 import { slugify } from "../../lib/schemas";
 import { readQuestions } from "../content/files";
 
@@ -59,7 +60,7 @@ async function main() {
           title: q.question,
           slug: q.slug,
           categoryId: categoryId(q.category),
-          shortAnswer: q.answer_summary,
+          shortAnswer: plainAnswer(q.answer_summary),
           answerReviewedAt: q.reviewed_at ? new Date(q.reviewed_at) : null,
           status: q.status,
           publishedAt: q.status === "published" ? now : null,

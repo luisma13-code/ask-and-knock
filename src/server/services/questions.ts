@@ -2,6 +2,7 @@ import "server-only";
 import { categoryName, categoryOrder } from "@/content/categories";
 import type { QuestionFile } from "@/content/schema";
 import type { SeasonSlug } from "@/content/seasons";
+import { parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
@@ -67,7 +68,8 @@ export async function getPublishedQuestionBySlug(slug: string) {
 
   return {
     ...toSummary(q),
-    shortAnswer: q.answer_summary,
+    shortAnswer: plainAnswer(q.answer_summary),
+    answerParts: parseAnswer(q.answer_summary),
     review: toReview(q),
     updatedAt: q.updated_at,
     sources: q.sources,

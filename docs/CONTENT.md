@@ -50,6 +50,13 @@ Claim only what the evidence shows. "Points to" and "fits" suit an argument; kee
 
 Being clear isn't being harsh. Keep compassion in answers about pain, and be honest about hard passages.
 
+## Bold text and links
+
+An answer can use two kinds of styling. The check fails on anything else, on broken links and on more than two bold phrases.
+
+- `**key idea**` for one or two phrases that sum up the answer.
+- `[words](/passages/john-14-1-11)` or `[words](/questions/who-created-god)` where the answer mentions a passage or a topic that has its own page. Link the words already in the sentence, and only the first time.
+
 ## How to add a question
 
 1. **Pick the slug and topic.** The slug is the question in lowercase with hyphens, like `why-did-jesus-have-to-die`. The topic is one of the nine `category` slugs in `src/content/categories.ts`.

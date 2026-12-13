@@ -68,6 +68,21 @@ describe("checkContent rules", () => {
     expect(check("Christians who trust the Bible differ on this.")).toEqual([]);
   });
 
+  it("checks the bold text and links in an answer", () => {
+    const check = (text: string) =>
+      checkContent({
+        questions: [{ ...base, answer_summary: `${text} ${"word ".repeat(120)}` }],
+        passages: [],
+        books: [],
+      }).errors.filter((e) => e.includes("the answer"));
+    expect(check("**One** and **two**.")).toEqual([]);
+    expect(check("**One**, **two** and **three**.")).toHaveLength(1);
+    expect(check("An **unclosed mark.")).toHaveLength(1);
+    expect(check("See [another site](https://example.org).")).toHaveLength(1);
+    expect(check("See [a page](/passages/missing).")).toHaveLength(1);
+    expect(check(`See [this page](/questions/${base.slug}).`)).toHaveLength(1);
+  });
+
   it("checks that a language note cites a real verse in the right testament", () => {
     const check = (language: "hebrew" | "greek", reference: string) =>
       checkContent(

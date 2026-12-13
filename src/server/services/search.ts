@@ -1,6 +1,7 @@
 import "server-only";
 import MiniSearch from "minisearch";
 import { categoryName } from "@/content/categories";
+import { plainAnswer } from "@/lib/answer-text";
 import type { QuestionFile } from "@/content/schema";
 import { content } from "@/server/content/source";
 
@@ -106,7 +107,7 @@ function buildIndexes(questions: QuestionFile[]) {
       id: q.slug,
       title: q.question,
       slug: q.slug,
-      shortAnswer: q.answer_summary,
+      shortAnswer: plainAnswer(q.answer_summary),
       categoryName: categoryName(q.category),
       verses: q.verses.map((v) => `${v.reference} ${v.text}`).join(" "),
       languageNotes: (q.language_notes ?? [])

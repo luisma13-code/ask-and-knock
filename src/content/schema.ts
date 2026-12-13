@@ -114,7 +114,9 @@ export const questionSchema = z
     answer_summary: z
       .string()
       .min(1)
-      .describe("100–150 words in our words, synthesized from the sources below."),
+      .describe(
+        "100–150 words in our words, synthesized from the sources below. May use **bold** for one or two key ideas and [words](/passages/slug) or [words](/questions/slug) links.",
+      ),
     sources: z.array(sourceSchema).describe("2–3 sources the summary draws on."),
     verses: z.array(verseSchema).describe("2–4 key verses, quoted in full."),
     language_notes: z
