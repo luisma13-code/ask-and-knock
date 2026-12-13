@@ -51,6 +51,20 @@ const base: QuestionFile = {
 };
 
 describe("checkContent rules", () => {
+  it("rejects answers that lean on how many people agree", () => {
+    const check = (text: string) =>
+      checkContent({
+        questions: [{ ...base, answer_summary: `${text} ${"word ".repeat(120)}` }],
+        passages: [],
+        books: [],
+      }).errors.filter((e) => e.includes("rests on numbers"));
+    expect(check("Most Christians agree.")).toHaveLength(1);
+    expect(check("Christians believe God is one.")).toHaveLength(1);
+    expect(check("Many scholars date it early.")).toHaveLength(1);
+    expect(check("The Bible teaches that God is one.")).toEqual([]);
+    expect(check("Christians who trust the Bible differ on this.")).toEqual([]);
+  });
+
   it("checks that a language note cites a real verse in the right testament", () => {
     const check = (language: "hebrew" | "greek", reference: string) =>
       checkContent(

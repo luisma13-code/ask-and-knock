@@ -22,6 +22,10 @@ export type CheckResult = { errors: string[]; warnings: string[] };
 /** Returns the exact BSB text of verses from–to in one chapter, or null if out of range. */
 export type BibleText = (book: string, chapter: number, from: number, to?: number) => string | null;
 
+/** Phrases that lean on how many people agree instead of on Scripture or a named person. */
+const VAGUE_AUTHORITY =
+  /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b/i;
+
 const wordCount = (text: string) => text.trim().split(/\s+/).length;
 
 /**
@@ -100,6 +104,13 @@ export function checkContent(
       if (ref && (ref.book.testament === "new") !== (n.language === "greek")) {
         errors.push(`${at}: "${n.transliteration}" is ${n.language} but cites ${n.reference}.`);
       }
+    }
+
+    const vague = q.answer_summary.match(VAGUE_AUTHORITY);
+    if (vague) {
+      errors.push(
+        `${at}: "${vague[0]}" rests on numbers. Say what the Bible teaches, or name who holds the view.`,
+      );
     }
 
     if (publishers) {
