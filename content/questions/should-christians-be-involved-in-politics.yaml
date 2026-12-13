@@ -3,24 +3,19 @@ slug: should-christians-be-involved-in-politics
 question: Should Christians be involved in politics?
 category: society-and-politics
 answer_summary: >-
-  Many Christians say yes, as one way to love their neighbors, but not as their greatest hope. Got
-  Questions says faith should shape our political views and encourages Christians to vote. It also
-  says that government can't save anyone; only Christ changes hearts. The Bible tells believers to
-  respect those in authority and pray for them, and Jeremiah told exiles to seek the good of the
-  city where they lived. An Australian pastor writing for 9Marks argues that some Christians should
-  be active in politics, but warns against mixing up the church with a nation or a political brand.
-  Do Christians have to choose a particular party? A writer at The Gospel Coalition argues that
-  faithfulness to the Bible will never match any party completely, so our faith should judge our
-  politics and not the other way around. Christians who share the same faith will sometimes vote
-  differently.
+  Yes, as one way to love our neighbors, but not as our greatest hope. Got Questions says faith
+  should shape our political views and encourages Christians to vote. It also says that government
+  can't save anyone; only Christ changes hearts. The Bible tells believers to respect those in
+  authority and pray for them. Jesus said to give Caesar what is Caesar's and God what is God's, and
+  Jeremiah told exiles to seek the good of the city where they lived. Do Christians have to choose a
+  particular party? A writer at The Gospel Coalition argues that faithfulness to the Bible will
+  never match any party completely, so our faith should judge our politics and not the other way
+  around. Christians who share the same faith will sometimes vote differently. Their first loyalty
+  is to Christ, and their main work is to share the gospel.
 sources:
   - name: Got Questions Ministries
     title: How should a Christian view politics?
     url: https://www.gotquestions.org/Christian-politics.html
-  - name: 9Marks
-    title: Four Theological Principles for Christian Political Activism
-    url: >-
-      https://www.9marks.org/article/4-theological-principles-for-christian-political-activism/
   - name: The Gospel Coalition
     title: We Need Prophets, Not Partisans
     url: https://www.thegospelcoalition.org/article/prophets-not-partisans/
@@ -46,7 +41,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: Turek responds to Christians who say the church should stay out of politics.
   - slug: got-questions-politics
@@ -57,7 +51,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Explains what government is for, and why it can't replace the gospel.
   - slug: turek-legislate-morality
@@ -68,7 +61,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
       How much should the law tell us what to do? Turek discusses the role of government.
@@ -80,7 +72,6 @@ resources:
     creator: Got Questions Ministries
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 6
     summary: Looks at party loyalty in the light of Romans 13.
   - slug: keller-arguing-about-politics
@@ -91,7 +82,6 @@ resources:
     creator: Timothy Keller
     organization: Gospel in Life
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 46
     summary: >-
       A sermon on the question about paying taxes to Caesar, and what Jesus' answer means for
@@ -104,7 +94,6 @@ resources:
     creator: null
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: Warns Christians against letting a political tribe shape their faith.
 related:
@@ -119,5 +108,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

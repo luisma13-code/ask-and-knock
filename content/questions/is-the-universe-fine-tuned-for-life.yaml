@@ -42,7 +42,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated video on why the physical constants seem finely balanced for life, and what
@@ -55,24 +54,10 @@ resources:
     creator: William Lane Craig
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 6
     summary: >-
       Craig explains the multiverse hypothesis and why he thinks it fails to explain away a cosmic
       designer.
-  - slug: lennox-cosmic-chemistry-fine-tuning
-    title: "Cosmic Chemistry: The Fine Tuning of the Universe"
-    url: https://www.youtube.com/watch?v=wmbVODAogqo
-    type: video
-    role: go_deeper
-    creator: John Lennox
-    organization: Lion Hudson
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 8
-    summary: >-
-      Oxford mathematician John Lennox talks with Justin Brierley about fine-tuning and why he
-      thinks God and science do mix.
   - slug: got-questions-teleological-argument
     title: What is the teleological argument for the existence of God?
     url: https://www.gotquestions.org/teleological-argument.html
@@ -81,7 +66,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains arguments from design, including fine-tuning, along with their strengths and the
@@ -94,7 +78,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       A student argues that we only notice fine-tuning because we're here to observe it. Turek
@@ -111,5 +94,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

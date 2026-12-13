@@ -15,15 +15,35 @@ import type { z } from "zod";
 import {
   bookSchema,
   passageSchema,
+  publisherListSchema,
   questionSchema,
   type BookFile,
   type PassageFile,
+  type Publisher,
   type QuestionFile,
 } from "@/content/schema";
 
 export const CONTENT_DIR = join(process.cwd(), "content");
 
 export class ContentError extends Error {}
+
+/** Parses one YAML file and validates it with `schema`. */
+function readFile<S extends z.ZodType>(path: string, schema: S): z.infer<S> {
+  let data: unknown;
+  try {
+    data = parse(readFileSync(join(process.cwd(), path), "utf8"));
+  } catch (err) {
+    throw new ContentError(`${path}: not valid YAML. ${(err as Error).message}`);
+  }
+  const result = schema.safeParse(data);
+  if (!result.success) {
+    const issues = result.error.issues
+      .map((i) => `  - ${i.path.join(".") || "(file)"}: ${i.message}`)
+      .join("\n");
+    throw new ContentError(`${path} has problems:\n${issues}`);
+  }
+  return result.data;
+}
 
 /** Parses every .yaml file in a content folder and validates it with `schema`. */
 export function readFolder<S extends z.ZodType>(folder: string, schema: S): z.infer<S>[] {
@@ -39,20 +59,7 @@ export function readFolder<S extends z.ZodType>(folder: string, schema: S): z.in
 
   return names.map((name) => {
     const path = `content/${folder}/${name}`;
-    let data: unknown;
-    try {
-      data = parse(readFileSync(join(dir, name), "utf8"));
-    } catch (err) {
-      throw new ContentError(`${path}: not valid YAML. ${(err as Error).message}`);
-    }
-    const result = schema.safeParse(data);
-    if (!result.success) {
-      const issues = result.error.issues
-        .map((i) => `  - ${i.path.join(".") || "(file)"}: ${i.message}`)
-        .join("\n");
-      throw new ContentError(`${path} has problems:\n${issues}`);
-    }
-    const entity = result.data as z.infer<S> & { slug?: string };
+    const entity = readFile(path, schema) as z.infer<S> & { slug?: string };
     if (entity.slug !== undefined && `${entity.slug}.yaml` !== name) {
       throw new ContentError(`${path}: slug "${entity.slug}" must match the file name.`);
     }
@@ -79,4 +86,12 @@ export function readPassages(): PassageFile[] {
 
 export function readBooks(): BookFile[] {
   return cached("books", () => readFolder("books", bookSchema));
+}
+
+/** The publishers the site may link to (content/sources.yaml). */
+export function readPublishers(): Publisher[] {
+  return cached(
+    "publishers",
+    () => readFile("content/sources.yaml", publisherListSchema).publishers,
+  );
 }

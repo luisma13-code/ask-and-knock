@@ -4,23 +4,19 @@ question: How should Christians think about gender identity?
 category: society-and-politics
 answer_summary: >-
   Some people feel a painful conflict between their body and their inner sense of being a man or a
-  woman. When the distress is serious, doctors may call it gender dysphoria. Christian writers
-  stress that this pain is real and should be met with compassion, never mockery. The Bible doesn't
-  mention transgender experience directly. It does say God made people male and female, and many
-  Christians conclude that our bodies, not our feelings, tell us whether we are men or women. Andrew
-  Bunt of Living Out describes the experience as a form of suffering, not a new identity. So these
-  writers don't believe that transitioning changes who someone is, though they admit that living
-  this out can be slow and hard. Bunt's advice is to love well, listen well and treat each person as
-  an individual. The Bible's hope is that God will one day make our broken bodies new.
+  woman. When the distress is serious, doctors may call it gender dysphoria. This pain is real, and
+  it should be met with compassion, never mockery. The Bible doesn't mention transgender experience
+  directly. It does teach that God made people male and female, in his own image. So our bodies are
+  part of God's good design, and our feelings don't change whether we are men or women. Andrew T.
+  Walker says Christians should respond with both grace and truth: take a person's distress
+  seriously, without agreeing that a man can become a woman or a woman a man. Got Questions adds
+  that even if there were a biological cause, acting on the feeling wouldn't follow, and that there
+  is hope and forgiveness for everyone in Christ. Every person facing this bears God's image and has
+  great worth. God promises that he will one day make everything new.
 sources:
-  - name: Living Out (Andrew Bunt)
-    title: Gender Identity and Trans Identification – for Pastors
-    url: >-
-      https://www.livingout.org/resources/articles/106/gender-identity-and-trans-identification-for-pastors
-  - name: The Gospel Coalition
+  - name: The Gospel Coalition (Andrew T. Walker)
     title: The Christian Response to Gender Dysphoria
-    url: >-
-      https://www.thegospelcoalition.org/article/the-christian-response-to-gender-dysphoria/
+    url: https://www.thegospelcoalition.org/article/the-christian-response-to-gender-dysphoria/
   - name: Got Questions Ministries
     title: What does the Bible say about transsexualism / transgenderism?
     url: https://www.gotquestions.org/transsexualism-gender-identity-disorder.html
@@ -44,29 +40,15 @@ verses:
       wait eagerly for our adoption as sons, the redemption of our bodies.
     context_page_slug: romans-8-18-25
 resources:
-  - slug: living-out-gender-identity
-    title: Gender Identity and Trans Identification – for Pastors
-    url: >-
-      https://www.livingout.org/resources/articles/106/gender-identity-and-trans-identification-for-pastors
-    type: article
-    role: start_here
-    creator: Andrew Bunt
-    organization: Living Out
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Explains the key words simply and gives practical tips for loving and listening well.
   - slug: tgc-gender-dysphoria-response
     title: The Christian Response to Gender Dysphoria
     url: >-
       https://www.thegospelcoalition.org/article/the-christian-response-to-gender-dysphoria/
     type: article
-    role: go_deeper
-    creator: null
+    role: start_here
+    creator: Andrew T. Walker
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: Argues for both compassion and honesty, starting from a story in Time magazine.
   - slug: turek-bennett-transgenderism-logic
@@ -77,7 +59,6 @@ resources:
     creator: Frank Turek and Chip Bennett
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 4
     summary: Turek gives reasons why he finds modern claims about gender inconsistent.
   - slug: turek-biologist-gender
@@ -88,23 +69,10 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 6
     summary: >-
       A biologist at Louisiana State University challenges Turek on what makes someone a man or a
       woman.
-  - slug: bunt-transgender-parents-youth-leaders
-    title: "Transgender: an introduction for parents and youth leaders"
-    url: https://www.youtube.com/watch?v=Ftr40v2cIm4
-    type: video
-    role: go_deeper
-    creator: Andrew Bunt
-    organization: Living Out
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 90
-    summary: >-
-      A longer introduction for adults who care for young people asking these questions.
   - slug: walker-god-and-transgender-debate
     title: God and the Transgender Debate
     url: https://www.thegoodbook.com/god-and-the-transgender-debate-second-edition
@@ -113,7 +81,6 @@ resources:
     creator: Andrew T. Walker
     organization: The Good Book Company
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A book on what the Bible says about gender identity and how Christians can respond with love.
@@ -129,5 +96,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

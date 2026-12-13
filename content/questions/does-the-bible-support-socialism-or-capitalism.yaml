@@ -3,17 +3,15 @@ slug: does-the-bible-support-socialism-or-capitalism
 question: Does the Bible support socialism or capitalism?
 category: society-and-politics
 answer_summary: >-
-  The Bible doesn't name or command either system, and Christians disagree about which fits it
-  better. People often point to Acts, where the first believers "had everything in common." Kevin
-  DeYoung answers that this sharing was voluntary: people still owned their property, and no
-  government was involved. But he also says the Bible doesn't directly require free markets. Got
-  Questions favors capitalism because it protects freedom and private property, yet warns against
-  greed and says Christians shouldn't approve of everything about it. Others see more in Acts.
-  Members of the Bruderhof, a Christian community, choose to own nothing personally and share
-  everything. Some Christians go further and call themselves socialists. Wherever they land,
-  Christians find the same themes in Scripture: God cares about the poor, stealing and greed are
-  wrong, and giving should be generous and willing. How a whole country should put that into
-  practice takes wisdom, and believers can differ.
+  The Bible doesn't name or command either system. People often point to Acts, where the first
+  believers "had everything in common." Kevin DeYoung answers that this sharing was voluntary:
+  people still owned their property, and no government was involved. But he also says the Bible
+  doesn't directly require free markets. Got Questions favors capitalism because it protects freedom
+  and private property, yet warns against greed and says Christians shouldn't approve of everything
+  about it. What Scripture does teach is clear. God cares about the poor, stealing and greed are
+  wrong, and giving should be generous and willing. "God loves a cheerful giver," Paul wrote, not
+  one who gives under pressure. How a whole country should put that into practice takes wisdom, and
+  believers can differ. No system can take the place of a generous heart.
 sources:
   - name: The Gospel Coalition (Kevin DeYoung)
     title: Were the First Christians Socialists?
@@ -22,9 +20,6 @@ sources:
   - name: Got Questions Ministries
     title: What does the Bible say about capitalism?
     url: https://www.gotquestions.org/capitalism-Bible.html
-  - name: Bruderhof
-    title: Life in Christian Community
-    url: https://www.bruderhof.com/en/life-in-community/sharing-possessions
 verses:
   - reference: Acts 4:32
     translation: BSB
@@ -47,7 +42,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: >-
       Turek explains why he thinks generous sharing in the Bible is different from socialism.
@@ -60,7 +54,6 @@ resources:
     creator: Kevin DeYoung
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A careful look at Acts 2 and 4 that warns against making the Bible say more than it does.
@@ -72,37 +65,8 @@ resources:
     creator: Jay Richards and Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 51
     summary: The author of Money, Greed, and God makes a Christian case for free markets.
-  - slug: acton-capitalism-vs-socialism-debate
-    title: >-
-      Capitalism vs Socialism: How does each system serve a Christian conception of a healthy
-      society?
-    url: https://www.youtube.com/watch?v=841wRDm6TDs
-    type: video
-    role: go_deeper
-    creator: Robert Sirico and Joshua Davis
-    organization: Acton Institute
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: 87
-    summary: >-
-      A debate between a priest who defends free markets and the director of the Institute for
-      Christian Socialism.
-  - slug: bruderhof-christian-socialism
-    title: Christian Socialism? What it is and What the Gospel Says About it.
-    url: https://www.youtube.com/watch?v=BqM4FOWtTTc
-    type: video
-    role: other_view
-    creator: Bruderhof
-    organization: Bruderhof
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: 12
-    summary: >-
-      Two members of a community that shares its possessions compare Jesus' teaching with socialist
-      ideals.
 related:
   - slug: should-christians-be-involved-in-politics
     title: Should Christians be involved in politics?
@@ -113,5 +77,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

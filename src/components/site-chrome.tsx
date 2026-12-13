@@ -62,6 +62,7 @@ export function SiteHeader() {
 
 const FOOTER_LINKS = [
   { href: "/about", label: "How answers are made" },
+  { href: "/standard", label: "What we believe" },
   { href: "/contact", label: "Contact us" },
   { href: SITE.repo, label: "Contribute on GitHub", external: true },
   { href: "/privacy", label: "Privacy" },

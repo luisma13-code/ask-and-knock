@@ -49,24 +49,10 @@ resources:
     creator: Justin Taylor
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Reformed
     duration_minutes: null
     summary: >-
       Explains why nearly all historians, including skeptical ones, agree that Jesus of Nazareth was
       a real person, and points to the sources they rely on.
-  - slug: the-case-for-christ
-    title: The Case for Christ
-    url: https://leestrobel.com/books
-    type: book
-    role: go_deeper
-    creator: Lee Strobel
-    organization: Lee Strobel
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      A former legal journalist and atheist interviews scholars about the evidence for Jesus,
-      written like an investigation. A popular first book for skeptics.
   - slug: knechtle-resurrection-and-historical-jesus
     title: Is Faith Just Blind Foolishness? (University of Texas)
     url: https://www.youtube.com/watch?v=MG4BgCDFKlc
@@ -75,7 +61,6 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 39
     summary: >-
       Students ask about the resurrection and the historical evidence for Jesus, and whether
@@ -88,7 +73,6 @@ resources:
     creator: Bart D. Ehrman
     organization: The Bart Ehrman Blog
     audience: intermediate
-    tradition: Agnostic scholar
     duration_minutes: null
     summary: >-
       A well-known agnostic New Testament scholar explains why he wrote a book defending the
@@ -101,7 +85,6 @@ resources:
     creator: Got Questions Ministries
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       A short video on the historical evidence for Jesus, inside and outside the Bible.
@@ -117,5 +100,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

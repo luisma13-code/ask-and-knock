@@ -58,7 +58,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: A short answer that also takes up the problem of wrongful convictions.
   - slug: colson-support-capital-punishment
@@ -69,7 +68,6 @@ resources:
     creator: Charles W. Colson
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: The founder of Prison Fellowship explains why he changed his mind.
   - slug: koukl-bible-capital-punishment
@@ -80,7 +78,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: An outline of the main Bible passages, with replies to common objections.
   - slug: got-questions-death-penalty-video
@@ -91,7 +88,6 @@ resources:
     creator: Got Questions Ministries
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
       Covers the Old Testament law, the mercy God showed, and the woman brought to Jesus.
@@ -103,7 +99,6 @@ resources:
     creator: Matthew Arbo
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A Christian ethicist gives philosophical and biblical reasons against the death penalty.

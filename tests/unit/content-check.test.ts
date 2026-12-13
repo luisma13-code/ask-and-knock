@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { checkContent } from "@/content/check";
 import type { QuestionFile } from "@/content/schema";
 import { getVerseText } from "@/server/content/bible";
-import { readBooks, readPassages, readQuestions } from "@/server/content/files";
+import { readBooks, readPassages, readPublishers, readQuestions } from "@/server/content/files";
 
 describe("content files", () => {
   it("are all valid with no cross-file errors", () => {
@@ -13,6 +13,7 @@ describe("content files", () => {
         books: readBooks(),
       },
       getVerseText,
+      readPublishers(),
     );
     expect(errors).toEqual([]);
   });
@@ -35,7 +36,6 @@ const base: QuestionFile = {
       creator: null,
       organization: "Org",
       audience: "beginner",
-      tradition: "Evangelical",
       duration_minutes: null,
       summary: "s",
     },

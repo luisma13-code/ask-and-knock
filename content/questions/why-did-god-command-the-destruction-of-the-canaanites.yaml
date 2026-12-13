@@ -61,7 +61,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Lays out both the hyperbole view and the judgment view, and why the conquest was not about
@@ -74,7 +73,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 14
     summary: Cliffe takes on the hardest form of the question with college students.
   - slug: turek-did-god-command-all-canaanites-killed
@@ -85,7 +83,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: Turek looks again at what the commands meant and how they were carried out.
   - slug: got-questions-canaanites
@@ -96,7 +93,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Gives the limits on Israel's wars and the reasons Scripture gives for the command.
@@ -108,7 +104,6 @@ resources:
     creator: Alex O'Connor
     organization: Alex O'Connor
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 20
     summary: >-
       A skeptic presses the Knechtles on the conquest; useful for hearing the objection at full

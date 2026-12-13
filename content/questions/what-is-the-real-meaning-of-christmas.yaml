@@ -4,15 +4,15 @@ question: "What is the real meaning of Christmas?"
 category: jesus-and-the-resurrection
 seasons: [christmas]
 answer_summary: >-
-  For Christians, the meaning of Christmas is Jesus himself. That is what people mean when
-  they say "Jesus is the reason for the season." Christmas celebrates his birth in
-  Bethlehem, when God came to us as a human being. Why did he come? Got Questions answers
-  with one word: love. We needed a Savior, and God loved us enough to give his Son. The
-  angel called it good news of great joy for all the people. So what about family, gifts and
-  goodwill? Greg Koukl of Stand to Reason says the meaning of Christmas and the spirit of
-  Christmas are two different things. The spirit is a feeling, shaped by our memories. The
-  meaning is Jesus. Traditions can still point to him: we give gifts because God gave us one.
-  Without the tree and the presents, the reason to celebrate would still be there.
+  For Christians, the meaning of Christmas is Jesus himself. That is what people mean when they say
+  "Jesus is the reason for the season." Christmas celebrates his birth in Bethlehem, when God came
+  to us as a human being. Why did he come? Got Questions answers with one word: love. We needed a
+  Savior, and God loved us enough to give his Son. The angel called it good news of great joy for
+  all the people. So what about family, gifts and goodwill? Greg Koukl of Stand to Reason says the
+  meaning of Christmas and the spirit of Christmas are two different things. The spirit is a
+  feeling, shaped by our memories. The meaning is Jesus. Traditions can still point to him: we give
+  gifts because God gave us one. Without the tree and the presents, the reason to celebrate would
+  still be there.
 sources:
   - name: "Got Questions Ministries"
     title: "What is the true meaning of Christmas?"
@@ -27,22 +27,22 @@ verses:
   - reference: Luke 2:10–11
     translation: BSB
     text: >-
-      But the angel said to them, “Do not be afraid! For behold, I bring you good news of
-      great joy that will be for all the people: Today in the city of David a Savior has
-      been born to you. He is Christ the Lord!
+      But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy
+      that will be for all the people: Today in the city of David a Savior has been born to you. He
+      is Christ the Lord!
     context_page_slug: luke-2-1-14
   - reference: John 3:16–17
     translation: BSB
     text: >-
-      For God so loved the world that He gave His one and only Son, that everyone who
-      believes in Him shall not perish but have eternal life. For God did not send His Son
-      into the world to condemn the world, but to save the world through Him.
+      For God so loved the world that He gave His one and only Son, that everyone who believes in
+      Him shall not perish but have eternal life. For God did not send His Son into the world to
+      condemn the world, but to save the world through Him.
     context_page_slug: john-3-16-21
   - reference: Matthew 1:21
     translation: BSB
     text: >-
-      She will give birth to a Son, and you are to give Him the name Jesus, because He will
-      save His people from their sins.”
+      She will give birth to a Son, and you are to give Him the name Jesus, because He will save His
+      people from their sins.”
     context_page_slug: matthew-1-18-25
 resources:
   - slug: got-questions-true-meaning-of-christmas
@@ -53,7 +53,6 @@ resources:
     creator: null
     organization: "Got Questions Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A one-minute read on why Christmas is about God's love in sending his Son.
@@ -65,24 +64,10 @@ resources:
     creator: null
     organization: "Got Questions Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Walks through the angel's words to the shepherds and what carols, lights and gifts can
-      remind us of.
-  - slug: lennox-what-are-we-missing-at-christmas
-    title: "John Lennox: What Are We Missing at Christmas?"
-    url: https://www.youtube.com/watch?v=zrre7SDh4n8
-    type: video
-    role: go_deeper
-    creator: "John Lennox"
-    organization: "Keith & Kristyn Getty"
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: 9
-    summary: >-
-      At the Royal Albert Hall, Lennox asks whether we enjoy God's gifts at Christmas but
-      ignore the giver.
+      Walks through the angel's words to the shepherds and what carols, lights and gifts can remind
+      us of.
   - slug: keller-the-meaning-of-christmas
     title: "The Meaning of Christmas"
     url: https://www.youtube.com/watch?v=HCFvT0C5zxo
@@ -91,11 +76,10 @@ resources:
     creator: "Timothy Keller"
     organization: "Gospel in Life"
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 28
     summary: >-
-      A sermon on what makes Christmas unique: God came himself to save us, instead of only
-      sending a teacher.
+      A sermon on what makes Christmas unique: God came himself to save us, instead of only sending
+      a teacher.
 related:
   - slug: why-did-god-become-a-man
     title: "Why did God become a man?"

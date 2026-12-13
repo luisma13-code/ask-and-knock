@@ -3,22 +3,25 @@ slug: are-miracles-possible
 question: Are miracles possible?
 category: science-and-faith
 answer_summary: >-
-  If God exists, miracles are possible. Science studies the regular patterns of nature, which
-  Christians see as God's ordinary way of sustaining the world. A miracle is God acting in a special
-  way, not a breakdown of the system: the laws describe what nature does on its own, not what God
-  may do. The philosopher David Hume argued that miracles are violations of natural law, so they can
-  never be believed. But that assumes the answer, since if a God who made nature exists, he can act
-  in it. Biblical miracles aren't random magic tricks. They come at key moments to show who God is,
-  like the miracles Peter said Jesus' audience had seen for themselves. Whether a particular miracle
-  happened is a question of evidence.
+  If God exists, miracles are possible. Science studies the regular patterns of nature, and the
+  Bible says those patterns hold because God holds all things together. A miracle is God acting in
+  an extraordinary way, not a breakdown of the system. William Lane Craig explains that the laws of
+  nature describe what happens when nothing from outside steps in, so they aren't broken when God
+  does. The philosopher David Hume argued that a miracle could never be verified, so it never makes
+  sense to believe one happened. But the New Testament points to events that people saw for
+  themselves. Biblical miracles aren't random magic tricks. They show who God is and confirm his
+  message, like the miracles Peter said Jesus' audience already knew about. Whether a particular
+  miracle happened is a question of evidence.
 sources:
-  - name: BioLogos
-    title: Does modern science make miracles impossible?
-    url: >-
-      https://biologos.org/common-questions/does-modern-science-make-miracles-impossible
-  - name: Stanford Encyclopedia of Philosophy
-    title: Miracles
-    url: https://plato.stanford.edu/entries/miracles/
+  - name: Got Questions Ministries
+    title: What is the definition of a miracle?
+    url: https://www.gotquestions.org/definition-miracle.html
+  - name: Reasonable Faith (William Lane Craig)
+    title: 'Doctrine of Creation (Part 15): The Definition of "Miracle"'
+    url: https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/doctrine-of-god-part-1/doctrine-of-creation-part-15/
+  - name: Got Questions Ministries
+    title: What impact did David Hume have on the Christian faith?
+    url: https://www.gotquestions.org/David-Hume.html
 verses:
   - reference: Jeremiah 32:17
     translation: BSB
@@ -48,23 +51,8 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: Why defining a miracle as a violation of natural law gets it wrong.
-  - slug: biologos-miracles-modern-science
-    title: Does modern science make miracles impossible?
-    url: >-
-      https://biologos.org/common-questions/does-modern-science-make-miracles-impossible
-    type: article
-    role: go_deeper
-    creator: null
-    organization: BioLogos
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Explains how Christians see God at work in both the regular patterns of nature and in
-      miracles, and responds to Hume.
   - slug: turek-are-miracles-really-possible
     title: Are Miracles Really Possible? Really?
     url: https://www.youtube.com/watch?v=cNn0FLkjyc4
@@ -73,7 +61,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: A two-minute answer to the claim that miracles are impossible.
   - slug: knechtle-science-vs-faith
@@ -84,7 +71,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 28
     summary: >-
       Cliffe talks with college students about science, faith and whether they conflict.
@@ -96,11 +82,22 @@ resources:
     creator: null
     organization: Stanford Encyclopedia of Philosophy
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A scholarly overview of the philosophical debate over miracles, including Hume's argument and
       its critics.
+  - slug: craig-definition-of-miracle
+    title: 'Doctrine of Creation (Part 15): The Definition of "Miracle"'
+    url: https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/doctrine-of-god-part-1/doctrine-of-creation-part-15/
+    type: podcast
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: intermediate
+    duration_minutes: 38
+    summary: >-
+      A recorded class with a transcript. Craig explains why a miracle doesn't break the laws of
+      nature.
 related:
   - slug: do-science-and-faith-conflict
     title: Do science and faith conflict?
@@ -111,5 +108,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

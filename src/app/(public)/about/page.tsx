@@ -64,8 +64,11 @@ export default function AboutPage() {
           <p>
             Below each answer are a few articles, videos, podcasts and books. Each names its author
             and ministry and links to the original. We never copy anyone&rsquo;s work: we write a
-            one-line summary and send you to the source. For videos, we look for the speaker&rsquo;s
-            or ministry&rsquo;s own channel first.
+            one-line summary and send you to the source. Every ministry has to meet the standard in{" "}
+            <Link href="/standard" className="text-primary underline underline-offset-4">
+              what we believe and how we choose sources
+            </Link>
+            . For videos, we look for the speaker&rsquo;s or ministry&rsquo;s own channel first.
           </p>
           <p>
             Some questions include an <strong>Other perspectives</strong> section with a thoughtful

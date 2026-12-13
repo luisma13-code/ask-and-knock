@@ -44,7 +44,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: Answers the claim that the Bible has been translated too many times to trust.
   - slug: knechtle-only-original-greek
@@ -55,20 +54,8 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 36
     summary: Cliffe Knechtle talks with a student who trusts only the original Greek.
-  - slug: mcdowell-ward-why-so-many-translations
-    title: Why So Many Bible Translations/Which One is Best? (ft. Mark Ward)
-    url: https://www.youtube.com/watch?v=13gzStbU9qs
-    type: video
-    role: go_deeper
-    creator: Sean McDowell
-    organization: Sean McDowell
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 46
-    summary: An interview with Mark Ward about why translations differ and how to choose one.
   - slug: tgc-three-ways-not-to-use-greek
     title: 3 Ways Not to Use Greek in Bible Study
     url: >-
@@ -78,20 +65,8 @@ resources:
     creator: Justin Dillehay
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Three common mistakes with Greek words, with everyday English examples.
-  - slug: logos-original-language-research
-    title: "Original Language Research: What to Do, What Not to Do"
-    url: https://www.logos.com/grow/original-language-research-dos-donts/
-    type: article
-    role: go_deeper
-    creator: Mark Ward
-    organization: Logos
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: null
-    summary: Practical advice for looking up Hebrew and Greek words without misusing them.
 related:
   - slug: hasnt-the-bible-been-changed
     title: Hasn't the Bible been changed over time?
@@ -104,5 +79,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

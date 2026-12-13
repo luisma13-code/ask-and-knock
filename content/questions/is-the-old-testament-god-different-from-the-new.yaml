@@ -61,7 +61,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Shows that God's love and his judgment appear in both testaments.
   - slug: str-two-different-gods
@@ -72,7 +71,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Responds both to skeptics and to Christians who treat the Old Testament picture of God as
@@ -85,7 +83,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains how God's way of judging has changed since Jesus, while his character has not.
@@ -97,7 +94,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 8
     summary: >-
       Turek answers questions about the morality of God's actions in the Old Testament.
@@ -109,7 +105,6 @@ resources:
     creator: Paul Copan
     organization: Apologetics Canada
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 63
     summary: >-
       A conference talk by the author of the book of the same name on the hardest Old Testament

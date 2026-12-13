@@ -42,7 +42,6 @@ resources:
     creator: Melinda Penner
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains that Jesus usually claimed divinity through actions and titles his Jewish audience
@@ -55,7 +54,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A compact list of what Jesus said about himself in the Gospels, with the verses for each.
@@ -67,24 +65,10 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 33
     summary: >-
       Harvard students press on why so many people suffer and on whether Jesus really claimed to be
       God; the answers come in real time, not from a script.
-  - slug: godlogic-bible-study-jesus-is-god
-    title: The Ultimate Bible Study to Prove That Jesus Is God
-    url: https://www.youtube.com/watch?v=pOndWEohmkg
-    type: video
-    role: go_deeper
-    creator: Avery Austin (GodLogic)
-    organization: GodLogic Apologetics
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 126
-    summary: >-
-      A long livestream walking through the Bible passages Christians point to for the deity of
-      Jesus, aimed at people who discuss this with Muslims and Jehovah's Witnesses.
   - slug: str-response-alex-oconnor-jesus-deity
     title: A Response to Alex O'Connor on Jesus' Deity
     url: https://www.str.org/w/a-response-to-alex-o-connor-on-jesus-deity
@@ -93,7 +77,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Takes up a popular skeptic's argument that Jesus denies being God in John 10, and offers a
@@ -106,36 +89,10 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Answers the objection that Jesus calls the Father "my God," explaining it in light of Jesus
       being both human and divine.
-  - slug: godlogic-debate-is-jesus-the-most-high-god
-    title: "Debate: Is Jesus the Most High God? (GodLogic vs an Orthodox Muslim)"
-    url: https://www.youtube.com/watch?v=-I2k2jtCpH0
-    type: video
-    role: other_view
-    creator: Avery Austin (GodLogic)
-    organization: GodLogic Apologetics
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: 147
-    summary: >-
-      A formal debate with a Muslim scholar on the deity of Jesus, useful for hearing the main
-      Islamic objections and a Christian reply side by side.
-  - slug: godlogic-prove-jesus-is-god-to-muslim
-    title: How to Prove That Jesus Is God to a Muslim
-    url: https://www.youtube.com/watch?v=-VA-M3hP01Q
-    type: video
-    role: go_deeper
-    creator: GodLogic
-    organization: GodLogic Apologetics
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 8
-    summary: >-
-      Compares the titles and attributes the Quran gives to God with those the Bible gives to Jesus.
 related:
   - slug: wasnt-jesus-just-a-good-moral-teacher
     title: Wasn't Jesus just a good moral teacher?
@@ -150,5 +107,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

@@ -8,11 +8,20 @@
  * - "unverified" (401/403/429: the site blocks bots) is listed for a person to
  *   open in a browser, but doesn't fail the run.
  *
+ * Each video must also be on its publisher's official channel, as listed in
+ * content/sources.yaml.
+ *
  * Requests to the same site run one at a time with a short pause, because some
  * sites (Got Questions, for example) refuse bursts of requests.
  */
+import { isYouTube } from "../src/content/publishers";
 import { checkTarget, classifyStatus, collectLinks, type LinkStatus } from "../src/content/links";
-import { readBooks, readPassages, readQuestions } from "../src/server/content/files";
+import {
+  readBooks,
+  readPassages,
+  readPublishers,
+  readQuestions,
+} from "../src/server/content/files";
 
 const TIMEOUT_MS = 15_000;
 const PAUSE_MS = 400;
@@ -37,6 +46,32 @@ async function fetchStatus(url: string): Promise<number | null> {
     await sleep(2000);
   }
   return null;
+}
+
+/** Videos whose YouTube channel isn't one the publisher has listed. */
+async function findWrongChannels(): Promise<string[]> {
+  const channels = new Map(readPublishers().map((p) => [p.name, p.channels ?? []]));
+  const videos = new Map<string, { organization: string; usedIn: string }>();
+  for (const q of readQuestions()) {
+    for (const r of q.resources) {
+      if (isYouTube(r.url)) videos.set(r.url, { organization: r.organization, usedIn: q.slug });
+    }
+  }
+  const wrong: string[] = [];
+  for (const [url, { organization, usedIn }] of videos) {
+    try {
+      const res = await fetch(checkTarget(url), { signal: AbortSignal.timeout(TIMEOUT_MS) });
+      if (!res.ok) continue; // already reported as a broken link
+      const { author_url } = (await res.json()) as { author_url: string };
+      const handle = decodeURIComponent(author_url.split("/").pop() ?? "").toLowerCase();
+      const listed = (channels.get(organization) ?? []).map((c) => c.toLowerCase());
+      if (!listed.includes(handle))
+        wrong.push(`${url} is on ${handle}, not ${organization}'s channel (${usedIn})`);
+    } catch {
+      wrong.push(`${url}: couldn't read its channel (${usedIn})`);
+    }
+  }
+  return wrong;
 }
 
 async function main() {
@@ -81,7 +116,10 @@ async function main() {
     `\nChecked ${results.length} links on ${byHost.size} sites: ${count("ok")} ok, ` +
       `${count("broken")} broken, ${count("unverified")} to check by hand.`,
   );
-  if (count("broken") > 0) process.exitCode = 1;
+
+  const wrongChannels = await findWrongChannels();
+  for (const w of wrongChannels) console.log(`wrong channel: ${w}`);
+  if (count("broken") > 0 || wrongChannels.length > 0) process.exitCode = 1;
 }
 
 void main();

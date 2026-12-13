@@ -8,6 +8,7 @@ Jump to [How to add a question](#how-to-add-a-question).
 
 ```text
 content/
+  sources.yaml            publishers we may link to (see SOURCES.md)
   _schema.yaml            generated field reference (don't edit by hand)
   questions/<slug>.yaml   one question: answer, sources, verses, resources
   passages/<slug>.yaml    one "Read in context" page: passage + study notes
@@ -34,7 +35,7 @@ The schema itself is in `src/content/schema.ts`. If you change it, run `npm run 
 ## How to add a question
 
 1. **Pick the slug and topic.** The slug is the question in lowercase with hyphens, like `why-did-jesus-have-to-die`. The topic is one of the nine `category` slugs in `src/content/categories.ts`.
-2. **Find 2–3 sources.** Use named ministries or scholars with a clear position (Got Questions, Stand to Reason, The Gospel Coalition, CrossExamined, Crossway, BioLogos and so on). Where Christians disagree, include a source for each main view.
+2. **Find 2–3 sources.** Use publishers listed in [`content/sources.yaml`](../content/sources.yaml), and at least one marked `approved`. `npm run content:check` fails on any other publisher. To suggest a new one, follow [Sources](SOURCES.md#how-to-add-a-publisher). Where Christians who trust the Bible disagree, include a source for each main view.
 3. **Copy a similar file.** Copy a question in `content/questions/` to `<your-slug>.yaml`, change `slug`, `question` and `category`, and set `status: draft` while you work.
 4. **Write the answer.** `answer_summary` is about 100–150 words in your own words, drawn only from the sources you list under `sources` (name, title, URL). Name a source in the text when you use its idea. Never paste paragraphs from a source.
 5. **Add 2–4 verses.** For each one, write the `reference`, put `text: TODO`, and run `npm run content:check`. The check prints the exact BSB text; paste it in. Never type a verse from memory.

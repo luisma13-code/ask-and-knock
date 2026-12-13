@@ -18,7 +18,6 @@ export async function getPublishedResourceBySlug(slug: string) {
         type: r.type,
         summary: r.summary,
         audience: r.audience,
-        tradition: r.tradition,
         durationMinutes: r.duration_minutes,
         creatorName: r.creator,
         organizationName: r.organization,

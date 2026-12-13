@@ -4,22 +4,18 @@ question: "Was Jesus really born of a virgin?"
 category: jesus-and-the-resurrection
 seasons: [christmas]
 answer_summary: >-
-  Matthew and Luke both say plainly that he was. Mary herself asks how it could happen, and the
+  Yes. Matthew and Luke both say plainly that he was. Mary herself asks how it could happen, and the
   angel says it will be God's work. This is a claim about a miracle, so it can't be tested like an
   ordinary event. If God made the world, though, it isn't impossible. George Sinclair points out
-  that people then knew how babies are made, and that Joseph didn't believe it at first. Lydia
-  McGrew argues that the accounts look early and Jewish. They are nothing like the myths in which
-  gods desire women, and they don't read like something invented to win people over. Skeptics
+  that people then knew how babies are made, and that Joseph didn't believe it at first. Skeptics
   often reply that a miracle can't count as history, but that assumes the answer before looking.
-  Christians also believe it for a larger reason: if Jesus rose from the dead, his birth fits who
-  he is. It shows that he is fully human and fully God.
+  There is a larger reason to believe it too: if Jesus rose from the dead, his birth fits who he is.
+  Got Questions explains why it matters. Jesus had a human mother, yet he came from heaven, so his
+  birth shows that he is fully human and fully God.
 sources:
   - name: "Got Questions Ministries"
     title: "Why is the virgin birth so important?"
     url: https://www.gotquestions.org/virgin-birth.html
-  - name: "Premier Unbelievable? (Lydia McGrew)"
-    title: "Why The Virgin Birth Makes Remarkable Historical Sense"
-    url: https://www.patheos.com/blogs/unbelievable/2020/12/why-the-virgin-birth-makes-remarkable-historical-sense/
   - name: "The Gospel Coalition Canada (George Sinclair)"
     title: "Do Matthew And Luke Naively Accept the Virgin Birth?"
     url: https://ca.thegospelcoalition.org/article/do-matthew-and-luke-naively-accept-the-virgin-birth/
@@ -27,16 +23,16 @@ verses:
   - reference: Luke 1:34–35
     translation: BSB
     text: >-
-      “How can this be,” Mary asked the angel, “since I am a virgin?” The angel replied,
-      “The Holy Spirit will come upon you, and the power of the Most High will overshadow
-      you. So the Holy One to be born will be called the Son of God.
+      “How can this be,” Mary asked the angel, “since I am a virgin?” The angel replied, “The Holy
+      Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One
+      to be born will be called the Son of God.
     context_page_slug: luke-1-26-38
   - reference: Matthew 1:24–25
     translation: BSB
     text: >-
-      When Joseph woke up, he did as the angel of the Lord had commanded him and embraced
-      Mary as his wife. But he had no union with her until she gave birth to a Son. And he
-      gave Him the name Jesus.
+      When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as
+      his wife. But he had no union with her until she gave birth to a Son. And he gave Him the name
+      Jesus.
     context_page_slug: matthew-1-18-25
 resources:
   - slug: tgc-canada-naively-accept-virgin-birth
@@ -47,23 +43,9 @@ resources:
     creator: "George Sinclair"
     organization: "The Gospel Coalition Canada"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Four short replies to the idea that the story belongs to a time before science.
-  - slug: mcgrew-virgin-birth-historical-sense
-    title: "Why The Virgin Birth Makes Remarkable Historical Sense"
-    url: https://www.patheos.com/blogs/unbelievable/2020/12/why-the-virgin-birth-makes-remarkable-historical-sense/
-    type: article
-    role: go_deeper
-    creator: "Lydia McGrew"
-    organization: "Premier Unbelievable?"
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Goes through details in Matthew and Luke that a later Christian would have had
-      little reason to invent.
   - slug: got-questions-virgin-birth
     title: "Why is the virgin birth so important?"
     url: https://www.gotquestions.org/virgin-birth.html
@@ -72,11 +54,9 @@ resources:
     creator: null
     organization: "Got Questions Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Gathers the Bible passages and explains why the virgin birth matters for who Jesus
-      is.
+      Gathers the Bible passages and explains why the virgin birth matters for who Jesus is.
   - slug: knechtle-born-of-a-virgin
     title: "Jesus Is God Born Of A Virgin"
     url: https://www.youtube.com/watch?v=dxLpfRffwwQ
@@ -85,7 +65,6 @@ resources:
     creator: "Stuart and Cliffe Knechtle"
     organization: "Give Me An Answer"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 27
     summary: >-
       Stuart and Cliffe talk with college students in Texas about Jesus' claim to be God.

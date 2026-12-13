@@ -26,6 +26,13 @@ export function shareDescription(text: string, max = 160): string {
   return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.]$/, "")}…`;
 }
 
+/** Quoted on /standard. A test checks it against the BSB text. */
+export const STANDARD_VERSE = {
+  reference: "John 17:17",
+  text: "Sanctify them by the truth; Your word is truth.",
+  href: "/bible/john/17",
+} as const;
+
 /** The verse the name comes from. tests/unit/site.test.ts checks it against the BSB text. */
 export const THEME_VERSE = {
   reference: "Matthew 7:7",

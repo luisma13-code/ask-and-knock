@@ -8,7 +8,8 @@
  */
 import { parseReference } from "@/lib/bible-reference";
 import { BIBLE_BOOKS, getBook } from "./bible-books";
-import type { BookFile, PassageFile, QuestionFile } from "./schema";
+import { checkPublishers } from "./publishers";
+import type { BookFile, PassageFile, Publisher, QuestionFile } from "./schema";
 
 export type ContentSet = {
   questions: QuestionFile[];
@@ -26,10 +27,12 @@ const wordCount = (text: string) => text.trim().split(/\s+/).length;
 /**
  * `bible` is optional so the rules can be unit tested without the Bible data;
  * `npm run content:check` always passes it, so verse text is always checked there.
+ * The same goes for `publishers`, the approved-source list.
  */
 export function checkContent(
   { questions, passages, books }: ContentSet,
   bible?: BibleText,
+  publishers?: Publisher[],
 ): CheckResult {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -97,6 +100,10 @@ export function checkContent(
       if (ref && (ref.book.testament === "new") !== (n.language === "greek")) {
         errors.push(`${at}: "${n.transliteration}" is ${n.language} but cites ${n.reference}.`);
       }
+    }
+
+    if (publishers) {
+      for (const problem of checkPublishers(q, publishers)) errors.push(`${at}: ${problem}`);
     }
 
     if (q.sources.length < 2) warnings.push(`${at}: has ${q.sources.length} sources (needs 2–3).`);

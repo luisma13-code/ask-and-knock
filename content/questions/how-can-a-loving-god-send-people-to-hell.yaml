@@ -56,20 +56,8 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Defines love and justice from the Bible and shows how both meet at the cross.
-  - slug: mcdowell-loving-god-hell
-    title: How Can a Loving God Send Someone to Hell?
-    url: https://www.youtube.com/watch?v=DCIagUoqMvE
-    type: video
-    role: go_deeper
-    creator: Sean McDowell
-    organization: Sean McDowell
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: 8
-    summary: A short teaching video on hell, justice and human choice.
   - slug: str-why-do-people-go-to-hell
     title: Why Do People Go to Hell?
     url: https://www.str.org/w/why-do-people-go-to-hell-
@@ -78,7 +66,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Uses the picture of a just judge to explain whether God sends people to hell or people choose
@@ -91,7 +78,6 @@ resources:
     creator: Dane Ortlund
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Walks through what Scripture teaches about hell, alongside the grace offered in the gospel.
@@ -103,7 +89,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: A short answer to one of the sharpest follow-up questions about hell.
 related:
@@ -116,5 +101,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

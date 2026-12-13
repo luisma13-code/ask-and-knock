@@ -42,7 +42,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short overview of discoveries that support the biblical record, with a note on archaeology's
@@ -55,7 +54,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 18
     summary: >-
       Filmed on location in Israel, Turek looks at the Tel Dan Stele and what it shows about King
@@ -68,7 +66,6 @@ resources:
     creator: Titus Kennedy
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 51
     summary: >-
       Archaeologist Titus Kennedy walks through archaeological evidence for eleven people named in
@@ -82,7 +79,6 @@ resources:
     creator: Lawrence Mykytiuk
     organization: Biblical Archaeology Society
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A scholarly list of Old Testament figures identified in inscriptions from their own time, with

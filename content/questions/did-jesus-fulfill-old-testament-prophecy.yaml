@@ -49,7 +49,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains the difference between direct prophecies and "types," with a long table of passages
@@ -62,22 +61,8 @@ resources:
     creator: Got Questions Ministries
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: A three-minute video version of the article.
-  - slug: godlogic-muslim-ot-prophecies
-    title: Muslim Surprised by Old Testament Prophecies About Jesus
-    url: https://www.youtube.com/watch?v=shDZgK2Lqeo
-    type: video
-    role: go_deeper
-    creator: GodLogic
-    organization: Beyond Logic
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 61
-    summary: >-
-      GodLogic walks a Muslim guest through Old Testament passages Christians believe Jesus
-      fulfilled.
   - slug: rtb-fulfilled-prophecy
     title: "Fulfilled Prophecy: Evidence for the Reliability of the Bible"
     url: >-
@@ -87,7 +72,6 @@ resources:
     creator: Hugh Ross
     organization: Reasons to Believe
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An astronomer explains why biblical prophecy convinced him the Bible is inspired.
@@ -103,5 +87,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

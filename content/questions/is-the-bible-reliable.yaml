@@ -55,7 +55,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short overview of manuscript evidence, archaeology and the dating of the New Testament,
@@ -69,7 +68,6 @@ resources:
     creator: Peter J. Williams
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A Cambridge New Testament scholar discusses how the New Testament was copied and why scholars
@@ -82,7 +80,6 @@ resources:
     creator: Peter J. Williams
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short book by a New Testament scholar weighing non-Christian sources, how well the Gospels
@@ -95,7 +92,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Addresses the common claim that the Bible was changed over the centuries, looking at how
@@ -108,7 +104,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 10
     summary: >-
       A friendly skeptic challenges Turek with claims about the Bible found in a quick internet

@@ -58,7 +58,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Argues that biblical faith is active trust based on knowledge, not a blind leap, using
@@ -71,7 +70,6 @@ resources:
     creator: Tim Barnett
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       A short video clearing up a common misunderstanding of what the Bible means by faith.
@@ -83,7 +81,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 38
     summary: >-
       A campus conversation with students about agnosticism and blind faith, followed by questions
@@ -96,7 +93,6 @@ resources:
     creator: John Lennox
     organization: Oxford Centre for Christian Apologetics
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 41
     summary: >-
       An extended conversation with John Lennox on how faith relates to reason, science and evidence.
@@ -108,7 +104,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Uses Abraham and other biblical examples to show that faith in Scripture involves reasoning

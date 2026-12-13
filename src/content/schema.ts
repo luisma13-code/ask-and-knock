@@ -90,9 +90,13 @@ export const resourceSchema = z.object({
       "Page section. Exactly one start_here per question. Order in the file = order shown.",
     ),
   creator: z.string().nullable().describe("Person who made it, if known."),
-  organization: z.string().min(1).describe("Ministry or publisher credited on the card."),
+  organization: z
+    .string()
+    .min(1)
+    .describe(
+      "Ministry or publisher credited on the card. Must be a name in content/sources.yaml.",
+    ),
   audience: z.enum(AUDIENCES),
-  tradition: z.string().min(1).describe("e.g. Evangelical, Catholic, Skeptic"),
   duration_minutes: z.number().int().positive().nullable(),
   summary: z.string().min(1).max(600).describe("40–80 words, in our words, never copied."),
 });
@@ -162,6 +166,40 @@ export const bookSchema = z
   })
   .strict();
 
+export const PUBLISHER_KINDS = ["approved", "reference", "other_view", "own_teaching"] as const;
+
+/** One publisher in content/sources.yaml. docs/SOURCES.md explains the standard. */
+export const publisherSchema = z
+  .object({
+    name: z.string().min(1).describe("Exactly as used in a resource's organization field."),
+    kind: z.enum(PUBLISHER_KINDS).describe("What the publisher may be used for."),
+    sites: z.array(z.string().min(1)).describe("Its own web addresses, without https://."),
+    channels: z
+      .array(z.string().startsWith("@"))
+      .optional()
+      .describe("Its official YouTube channel handles."),
+    authors: z
+      .array(z.string().min(1))
+      .optional()
+      .describe("For a general publisher: the only authors approved."),
+    statement: url.nullable().describe("Its statement of faith. Required when approved."),
+    statement_from: z
+      .string()
+      .min(1)
+      .optional()
+      .describe("Whose statement it is, when it isn't the publisher's own."),
+    note: z.string().optional().describe("Anything an editor should know."),
+    checked_at: isoDate.describe("When it was last checked. Check again after a year."),
+  })
+  .strict()
+  .refine((p) => p.kind !== "approved" || p.statement !== null, {
+    message: "An approved publisher needs a statement of faith link.",
+    path: ["statement"],
+  });
+
+export const publisherListSchema = z.object({ publishers: z.array(publisherSchema) }).strict();
+
+export type Publisher = z.infer<typeof publisherSchema>;
 export type QuestionFile = z.infer<typeof questionSchema>;
 export type LanguageNote = z.infer<typeof languageNoteSchema>;
 export type ResourceEntry = z.infer<typeof resourceSchema>;

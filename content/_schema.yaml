@@ -190,17 +190,13 @@ definitions:
             organization:
               type: string
               minLength: 1
-              description: Ministry or publisher credited on the card.
+              description: Ministry or publisher credited on the card. Must be a name in content/sources.yaml.
             audience:
               type: string
               enum:
                 - beginner
                 - intermediate
                 - advanced
-            tradition:
-              type: string
-              minLength: 1
-              description: e.g. Evangelical, Catholic, Skeptic
             duration_minutes:
               anyOf:
                 - type: integer
@@ -221,7 +217,6 @@ definitions:
             - creator
             - organization
             - audience
-            - tradition
             - duration_minutes
             - summary
       related:
@@ -537,4 +532,73 @@ definitions:
       - created_at
       - updated_at
       - locale
+    additionalProperties: false
+  Sources:
+    type: object
+    properties:
+      publishers:
+        type: array
+        items:
+          type: object
+          properties:
+            name:
+              type: string
+              minLength: 1
+              description: Exactly as used in a resource's organization field.
+            kind:
+              type: string
+              enum:
+                - approved
+                - reference
+                - other_view
+                - own_teaching
+              description: What the publisher may be used for.
+            sites:
+              type: array
+              items:
+                type: string
+                minLength: 1
+              description: Its own web addresses, without https://.
+            channels:
+              description: Its official YouTube channel handles.
+              type: array
+              items:
+                type: string
+                format: starts_with
+                pattern: ^@.*
+            authors:
+              description: "For a general publisher: the only authors approved."
+              type: array
+              items:
+                type: string
+                minLength: 1
+            statement:
+              anyOf:
+                - type: string
+                  maxLength: 2048
+                  format: uri
+                  description: https link to the original.
+                - type: "null"
+              description: Its statement of faith. Required when approved.
+            statement_from:
+              description: Whose statement it is, when it isn't the publisher's own.
+              type: string
+              minLength: 1
+            note:
+              description: Anything an editor should know.
+              type: string
+            checked_at:
+              type: string
+              format: date
+              pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+              description: When it was last checked. Check again after a year.
+          required:
+            - name
+            - kind
+            - sites
+            - statement
+            - checked_at
+          additionalProperties: false
+    required:
+      - publishers
     additionalProperties: false

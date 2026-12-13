@@ -4,15 +4,15 @@ question: "Is Christmas a pagan holiday?"
 category: jesus-and-the-resurrection
 seasons: [christmas]
 answer_summary: >-
-  Christmas celebrates the birth of Jesus, not a pagan god. The Bible doesn't give the date,
-  and it doesn't tell Christians to keep the day. A common claim is that the church borrowed
-  December 25 from Roman festivals such as Saturnalia. Christians answer this in different
-  ways. Kevin DeYoung, drawing on the historian Andrew McGowan, says nobody made that link
-  until the 12th century. He thinks the date more likely came from an old belief that Jesus
-  was conceived and died on the same day, March 25. Greg Koukl accepts that the church chose
-  the season to stand in contrast to a pagan feast, and sees nothing wrong with that. Some
-  customs, such as candles, may have older pagan roots. What matters is what they mean to the
-  people who use them now. Christians are free to celebrate or not.
+  Christmas celebrates the birth of Jesus, not a pagan god. The Bible doesn't give the date, and it
+  doesn't tell Christians to keep the day. A common claim is that the church borrowed December 25
+  from Roman festivals such as Saturnalia. Christians answer this in different ways. Kevin DeYoung,
+  drawing on the historian Andrew McGowan, says nobody made that link until the 12th century. He
+  thinks the date more likely came from an old belief that Jesus was conceived and died on the same
+  day, March 25. Greg Koukl accepts that the church chose the season to stand in contrast to a pagan
+  feast, and sees nothing wrong with that. Some customs, such as candles, may have older pagan
+  roots. What matters is what they mean to the people who use them now. Christians are free to
+  celebrate or not.
 sources:
   - name: "The Gospel Coalition (Kevin DeYoung)"
     title: "Is Christmas a Pagan Rip-off?"
@@ -27,17 +27,17 @@ verses:
   - reference: Romans 14:5–6
     translation: BSB
     text: >-
-      One person regards a certain day above the others, while someone else considers
-      every day alike. Each one should be fully convinced in his own mind. He who observes
-      a special day does so to the Lord; he who eats does so to the Lord, for he gives
-      thanks to God; and he who abstains does so to the Lord and gives thanks to God.
+      One person regards a certain day above the others, while someone else considers every day
+      alike. Each one should be fully convinced in his own mind. He who observes a special day does
+      so to the Lord; he who eats does so to the Lord, for he gives thanks to God; and he who
+      abstains does so to the Lord and gives thanks to God.
     context_page_slug: romans-14-1-9
   - reference: Luke 2:10–11
     translation: BSB
     text: >-
-      But the angel said to them, “Do not be afraid! For behold, I bring you good news of
-      great joy that will be for all the people: Today in the city of David a Savior has
-      been born to you. He is Christ the Lord!
+      But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy
+      that will be for all the people: Today in the city of David a Savior has been born to you. He
+      is Christ the Lord!
     context_page_slug: luke-2-1-14
 resources:
   - slug: str-no-christmas-is-not-pagan
@@ -48,11 +48,10 @@ resources:
     creator: null
     organization: "Stand to Reason"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
-      A short answer to the claim that Christmas has pagan origins, including where the
-      December 25 date comes from.
+      A short answer to the claim that Christmas has pagan origins, including where the December 25
+      date comes from.
   - slug: tgc-christmas-pagan-rip-off
     title: "Is Christmas a Pagan Rip-off?"
     url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/is-christmas-a-pagan-rip-off/
@@ -61,11 +60,10 @@ resources:
     creator: "Kevin DeYoung"
     organization: "The Gospel Coalition"
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Looks at when Christians first kept December 25, when the pagan theory began, and
-      why the date may come from the date given for Jesus' death.
+      Looks at when Christians first kept December 25, when the pagan theory began, and why the date
+      may come from the date given for Jesus' death.
   - slug: str-is-christmas-pagan
     title: "Is Christmas Pagan?"
     url: https://www.str.org/w/is-christmas-pagan-
@@ -74,23 +72,10 @@ resources:
     creator: "Greg Koukl"
     organization: "Stand to Reason"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Argues that Christians can take an old custom and give it a new meaning, and that
-      nobody has to celebrate.
-  - slug: winger-is-christmas-pagan
-    title: "Is Christmas PAGAN? In defense of Christmas"
-    url: https://www.youtube.com/watch?v=ugxJBb0lPXQ
-    type: video
-    role: objection
-    creator: "Mike Winger"
-    organization: "Mike Winger"
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 60
-    summary: >-
-      A long answer to claims about pagan gods, December 25, Christmas trees and Santa.
+      Argues that Christians can take an old custom and give it a new meaning, and that nobody has
+      to celebrate.
 related:
   - slug: was-jesus-copied-from-pagan-myths
     title: "Was Jesus copied from pagan myths?"

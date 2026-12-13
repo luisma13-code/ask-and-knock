@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { shareDescription, SITE, THEME_VERSE } from "@/lib/site";
+import { shareDescription, SITE, STANDARD_VERSE, THEME_VERSE } from "@/lib/site";
 import { switchTheme } from "@/lib/theme";
 import { getVerseText } from "@/server/content/bible";
 
 describe("theme verse", () => {
   it("is the exact BSB text", () => {
     expect(THEME_VERSE.text).toBe(getVerseText("matthew", 7, 7));
+    expect(STANDARD_VERSE.text).toBe(getVerseText("john", 17, 17));
   });
 });
 

@@ -42,7 +42,6 @@ resources:
     creator: null
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Introduces the "grounding problem": if moral rules are real, what makes them binding, and does
@@ -55,7 +54,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated video explaining the argument that objective moral values and duties are best
@@ -68,7 +66,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short post from a campus event: when asked, students struggled to name an objective basis
@@ -81,7 +78,6 @@ resources:
     creator: null
     organization: bethinking.org (UCCF)
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Considers the claim that evolution explains morality, and asks whether that explains where
@@ -95,7 +91,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A debate transcript between a Christian philosopher and a secular philosopher who argues that

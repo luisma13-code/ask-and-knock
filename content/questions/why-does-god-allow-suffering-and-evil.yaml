@@ -47,7 +47,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short answer centered on human free will, the consequences of sin, and the hope that God can
@@ -61,7 +60,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated video that asks whether God and evil are logically incompatible, and explains why
@@ -75,7 +73,6 @@ resources:
     creator: Timothy Keller
     organization: Penguin Random House
     audience: intermediate
-    tradition: Reformed
     duration_minutes: null
     summary: >-
       Combines the intellectual problem of evil with pastoral help for people who are hurting, and
@@ -89,7 +86,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A recorded campus talk asking whether evil disproves God, why God would allow evil that seems
@@ -102,7 +98,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: >-
       A short clip in which Turek separates the logical problem of evil from the emotional one, a
@@ -115,7 +110,6 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 33
     summary: >-
       Harvard students press on why so many people suffer and on whether Jesus really claimed to be
@@ -128,7 +122,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Takes on the common objection that suffering seems unfair to innocent people, and questions

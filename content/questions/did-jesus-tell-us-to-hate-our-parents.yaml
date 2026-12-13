@@ -56,7 +56,6 @@ resources:
     creator: null
     organization: Southern Seminary
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: A seminary video on what Jesus meant by this hard saying.
   - slug: gotquestions-video-hate-father-mother
@@ -68,7 +67,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 6
     summary: Explains the verse alongside what the Bible says about honoring parents.
   - slug: crossway-should-we-hate-our-families
@@ -80,7 +78,6 @@ resources:
     creator: null
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Walks through the whole passage, including the two stories about counting the cost.

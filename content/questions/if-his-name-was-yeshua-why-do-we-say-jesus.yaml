@@ -69,7 +69,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: A short answer to whether it matters which form of the name we use.
   - slug: tgc-name-isnt-jesus
@@ -80,23 +79,10 @@ resources:
     creator: Benjamin L. Gladd
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Follows the name from Hebrew to Greek, Latin and English, with the spellings in early English
       Bibles.
-  - slug: jfj-yehoshua-yeshua-jesus-yeshu
-    title: An Introduction to the Names Yehoshua/Joshua, Yeshua, Jesus and Yeshu
-    url: >-
-      https://jewsforjesus.org/answers/an-introduction-to-the-names-yehoshua-joshua-yeshua-jesus-and-yeshu
-    type: article
-    role: go_deeper
-    creator: Kai Kjær-Hansen
-    organization: Jews for Jesus
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: null
-    summary: A detailed study of which form of the name people in Galilee would have used.
   - slug: gotquestions-podcast-does-pronunciation-matter
     title: "Yahweh - Yeshua: Does Pronunciation Matter? - Podcast Episode 289"
     url: https://www.youtube.com/watch?v=XfwaexNfgqc
@@ -105,7 +91,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 30
     summary: A longer conversation about the claim that God's names must be said in Hebrew.
   - slug: gotquestions-jesus-hail-zeus
@@ -116,7 +101,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Answers the online claim that the name Jesus comes from Zeus.
 related:
@@ -131,5 +115,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en
