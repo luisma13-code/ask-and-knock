@@ -4,6 +4,10 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ## Unreleased
 
+### Added
+
+- Two word studies: what the Bible means by "the Word" and what "blessed" means in the Beatitudes, with Greek and Hebrew notes and three new passage pages.
+
 ### Changed
 
 - Answers now say what the Bible teaches and what the evidence shows, instead of "Christians believe" or "For Christians."

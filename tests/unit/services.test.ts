@@ -28,6 +28,21 @@ describe("question and resource services (content files)", () => {
     expect(page!.review).toBeNull();
   });
 
+  it("explains the Greek and Hebrew behind the word-study answers", async () => {
+    const word = await getPublishedQuestionBySlug("what-does-the-bible-mean-by-the-word");
+    expect(word?.languageNotes.map((n) => n.transliteration)).toEqual([
+      "logos",
+      "dabar",
+      "eskenosen",
+    ]);
+    const blessed = await getPublishedQuestionBySlug("what-does-blessed-mean-in-the-beatitudes");
+    expect(blessed?.languageNotes.map((n) => n.transliteration)).toEqual([
+      "makarios",
+      "ashre",
+      "barak",
+    ]);
+  });
+
   it("returns null for an unknown question", async () => {
     expect(await getPublishedQuestionBySlug("no-such-question")).toBeNull();
   });
