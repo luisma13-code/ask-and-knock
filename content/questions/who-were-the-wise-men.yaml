@@ -45,7 +45,6 @@ resources:
     creator: null
     organization: "Got Questions Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
       A quick look at what the Bible says about the wise men.
@@ -57,7 +56,6 @@ resources:
     creator: "Greg Lanier"
     organization: "The Gospel Coalition"
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Asks six questions about the Magi, including how many there were, where they came
@@ -70,7 +68,6 @@ resources:
     creator: "Bryan Windle"
     organization: "Associates for Biblical Research"
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 28
     summary: >-
       An archaeologist discusses the history of the Magi, later traditions about them, and

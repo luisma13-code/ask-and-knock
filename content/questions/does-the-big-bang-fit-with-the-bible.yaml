@@ -43,7 +43,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Tells the story of the theory, and why some Christians welcome it while others are wary.
@@ -55,7 +54,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 6
     summary: >-
       Turek walks through scientific evidence, and one philosophical argument, that the universe had
@@ -68,7 +66,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: Craig gives a short case that the Big Bang and Christianity are not in conflict.
   - slug: rtb-bible-and-big-bang
@@ -80,7 +77,6 @@ resources:
     creator: Hugh Ross
     organization: Reasons to Believe
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An astronomer argues that the Bible described key features of the Big Bang long before science
@@ -93,7 +89,6 @@ resources:
     creator: Norman L. Geisler and Frank Turek
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A book-length case for Christianity that starts with whether truth exists and moves on to the
@@ -106,7 +101,6 @@ resources:
     creator: Jason Lisle
     organization: Answers in Genesis
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A young-earth astrophysicist argues that Christians should reject the Big Bang, for biblical

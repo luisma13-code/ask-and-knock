@@ -51,7 +51,6 @@ resources:
     creator: null
     organization: bethinking.org (UCCF)
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An accessible overview of the main reasons people give for believing in God, from the origin
@@ -64,7 +63,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short animated video explaining the argument that the universe had a beginning and therefore
@@ -77,7 +75,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated walk-through of the classic question "why is there something rather than nothing?"
@@ -91,7 +88,6 @@ resources:
     creator: Timothy Keller
     organization: Penguin Random House
     audience: beginner
-    tradition: Reformed
     duration_minutes: null
     summary: >-
       A New York pastor answers the most common doubts skeptics raise about Christianity, then lays
@@ -104,7 +100,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated video on why the physical constants seem finely balanced for life, and what
@@ -117,7 +112,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 49
     summary: >-
       A full talk that starts with whether truth can be known at all, then builds a step-by-step
@@ -130,7 +124,6 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 31
     summary: >-
       Open-air conversations with university students about doubt and what kind of evidence for God
@@ -144,7 +137,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A public debate between a Christian philosopher and an atheist philosopher of science, useful
@@ -157,7 +149,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 132
     summary: >-
       A full university debate between a Christian apologist and one of the best-known atheist

@@ -59,7 +59,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Weighs respect for the law together with compassion, and explains why Christians may disagree.
@@ -71,7 +70,6 @@ resources:
     creator: Matthew Soerens and Darren Guerra
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 63
     summary: >-
       A World Relief director and a political science professor debate whether laws should be
@@ -84,7 +82,6 @@ resources:
     creator: Russell Moore, Edgar Aponte and Rúben Cabrera
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 11
     summary: Three Christian leaders discuss how the church can think about immigration.
   - slug: hoffmeier-immigrants-old-testament
@@ -96,7 +93,6 @@ resources:
     creator: James Hoffmeier
     organization: Crossway
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An Old Testament scholar looks at the Hebrew words for foreigners and what they meant in law.
@@ -108,7 +104,6 @@ resources:
     creator: Got Questions Ministries
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: >-
       Argues that breaking immigration law is wrong, while calling for a compassionate policy.

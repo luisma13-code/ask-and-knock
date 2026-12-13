@@ -27,6 +27,19 @@ test("the about page explains review and links from the footer", async ({ page }
   await expect(page.getByText("Not yet reviewed by a minister.")).toBeVisible();
 });
 
+test("the standard page names the beliefs and the approved sources", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("contentinfo").getByRole("link", { name: "What we believe" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "What we believe" })).toBeVisible();
+  const main = page.getByRole("main");
+  await expect(main.getByText("Your word is truth.")).toBeVisible();
+  await expect(main.getByRole("link", { name: "Got Questions Ministries" })).toHaveAttribute(
+    "href",
+    "https://www.gotquestions.org/faith.html",
+  );
+  await expect(main.getByRole("list", { name: "Other perspectives" })).toContainText("O'Connor");
+});
+
 test("the site says ministerial review is still to come", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("main").getByText(/Ministerial review is coming soon/)).toBeVisible();
@@ -36,6 +49,13 @@ test("the site says ministerial review is still to come", async ({ page }) => {
 
   await page.goto("/questions/does-god-exist");
   await expect(page.getByText("Not yet reviewed by a minister.").first()).toBeVisible();
+});
+
+test("the about page leads to what we believe", async ({ page }) => {
+  await page.goto("/about");
+  await expect(page.getByRole("heading", { level: 2 }).first()).toHaveText("What we believe");
+  await page.getByRole("link", { name: "Read what we believe" }).click();
+  await expect(page).toHaveURL(/\/standard$/);
 });
 
 test("visitors can reach the about page from the top bar and the home page", async ({ page }) => {

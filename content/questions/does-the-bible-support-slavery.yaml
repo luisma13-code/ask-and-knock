@@ -66,7 +66,6 @@ resources:
     creator: Jonathan Noyes
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Three reasons the Bible doesn't condone slavery in the way critics claim, including the harder
@@ -79,7 +78,6 @@ resources:
     creator: Gavin Ortlund
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Defines biblical slavery, reads it in the whole story of Scripture and looks closely at
@@ -92,7 +90,6 @@ resources:
     creator: Paul Copan and Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 50
     summary: >-
       An Old Testament scholar explains what passages like Leviticus 25 actually teach.
@@ -104,7 +101,6 @@ resources:
     creator: Stuart & Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: A short campus exchange on race, slavery and the Bible.
   - slug: oconnor-pressing-knechtles-slavery
@@ -115,7 +111,6 @@ resources:
     creator: Alex O'Connor
     organization: Alex O'Connor
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 14
     summary: >-
       A skeptic presses the Knechtles on the hardest slavery passages; useful for hearing the

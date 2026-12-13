@@ -4,13 +4,15 @@ question: Do science and faith conflict?
 category: science-and-faith
 answer_summary: >-
   Not in the way people often assume. The idea of a long war between science and religion was
-  popularized in the 1800s, and historians now see it as a myth. Even the Galileo affair was more
-  about competing scientific theories and church politics than about Bible versus science. Modern
-  science grew up largely among people who believed God made an orderly world worth studying, and
-  many scientists today are Christians. Science explains how nature works; faith asks why there is a
-  nature at all and what it is for. Real questions remain, especially about origins, and Christians
-  don't all agree on them. But most of the tension comes from how particular findings or passages
-  are interpreted, not from science and faith as such.
+  popularized in the 1800s, and the history doesn't support it. Even the Galileo affair was more
+  about competing scientific theories and church politics than about Bible versus science, and
+  Galileo himself quoted Scripture to defend his views. The Bible opens by saying that God made the
+  heavens and the earth. Derek Rishmawy points out that science depends on what Genesis 1 describes:
+  an orderly world, made by a wise God, that people can study and understand. It is no accident that
+  many leaders of early modern science, such as Robert Boyle, were Christians. Real questions
+  remain, especially about origins. But most of the tension comes from how particular findings or
+  passages are interpreted, not from science and faith as such. The God who speaks in Scripture also
+  made the world that science studies.
 sources:
   - name: Crossway (Hans Madueme)
     title: Debunking the War Between Science and Faith
@@ -18,9 +20,6 @@ sources:
   - name: The Gospel Coalition (Derek Rishmawy)
     title: Is Science Incompatible with Christianity?
     url: https://www.thegospelcoalition.org/article/science-incompatible-christianity/
-  - name: BioLogos
-    title: Are Science and Christianity at War?
-    url: https://biologos.org/common-questions/are-science-and-christianity-at-war
 verses:
   - reference: Genesis 1:1
     translation: BSB
@@ -40,45 +39,18 @@ verses:
       for Him. He is before all things, and in Him all things hold together.
     context_page_slug: colossians-1-15-20
 resources:
-  - slug: biologos-are-science-and-christianity-at-war
-    title: Are science and Christianity at war?
-    url: https://biologos.org/common-questions/are-science-and-christianity-at-war
+  - slug: crossway-debunking-war-science-faith
+    title: Debunking the War Between Science and Faith
+    url: https://www.crossway.org/articles/debunking-the-war-between-science-and-faith/
     type: article
     role: start_here
-    creator: null
-    organization: BioLogos
+    creator: Hans Madueme
+    organization: Crossway
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Questions the popular "warfare" story about science and faith, while being honest about the
-      specific topics where Christians feel tension.
-  - slug: biologos-can-science-and-scripture-be-reconciled
-    title: Can science and Scripture be reconciled?
-    url: https://biologos.org/common-questions/can-science-and-scripture-be-reconciled
-    type: article
-    role: go_deeper
-    creator: null
-    organization: BioLogos
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Argues that apparent conflicts usually sit at the level of human interpretation, of nature or
-      of Scripture, rather than between the two themselves.
-  - slug: language-of-god-human-genome
-    title: "The Language of God: A Believer Looks at the Human Genome"
-    url: https://www.youtube.com/watch?v=TFPLdJoUW0A
-    type: video
-    role: go_deeper
-    creator: Francis Collins
-    organization: The Faraday Institute for Science and Religion
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      The scientist who led the Human Genome Project describes how he came to faith and why he sees
-      no conflict between his science and his belief.
+      Looks at what really happened to Galileo and at the Scopes trial, and why the "war" story is
+      mostly a myth.
   - slug: fine-tuning-of-the-universe
     title: The Fine-Tuning of the Universe
     url: https://www.youtube.com/watch?v=EE76nwimuT0
@@ -87,7 +59,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       An animated video on why the physical constants seem finely balanced for life, and what
@@ -100,9 +71,20 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 6
     summary: Practical ways to talk with skeptics who think science has ruled God out.
+  - slug: tgc-science-incompatible
+    title: Is Science Incompatible with Christianity?
+    url: https://www.thegospelcoalition.org/article/science-incompatible-christianity/
+    type: article
+    role: go_deeper
+    creator: Derek Rishmawy
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Argues that Genesis 1 gives science the foundation it needs: an orderly world that people can
+      understand.
 related:
   - slug: does-evolution-disprove-god
     title: Does evolution disprove God?
@@ -117,5 +99,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

@@ -44,7 +44,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short, pastoral answer: God is everywhere and near to those who trust him, Jesus also cried
@@ -57,7 +56,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 1
     summary: >-
       A one-minute answer from Greg Koukl to the question of whether God cares when we hurt.
@@ -69,11 +67,10 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: >-
-      Turek responds to a student's questions about suffering in their family and explains why he thinks only the
-      gospel makes sense of suffering.
+      Turek responds to a student's questions about suffering in their family and explains why he
+      thinks only the gospel makes sense of suffering.
   - slug: songs-of-suffering-joni-eareckson-tada
     title: "Songs of Suffering: Joni Eareckson Tada"
     url: https://www.youtube.com/watch?v=gG0xdP576cc
@@ -82,24 +79,10 @@ resources:
     creator: Joni Eareckson Tada
     organization: Crossway
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 13
     summary: >-
       Joni Eareckson Tada, paralyzed since a diving accident as a teenager, reflects on decades of
       hardship and chronic pain and how she has found God in it.
-  - slug: lennox-where-is-god-in-suffering
-    title: "The Loud Absence: Where is God in Suffering?"
-    url: https://www.youtube.com/watch?v=MPm6Y-pANYI
-    type: video
-    role: go_deeper
-    creator: John Lennox
-    organization: The Veritas Forum
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: 78
-    summary: >-
-      A full lecture and Q&A at Harvard Medical School on where God is in suffering, given by Oxford
-      mathematician John Lennox.
 related:
   - slug: why-does-god-allow-suffering-and-evil
     title: Why does God allow suffering and evil?
@@ -110,5 +93,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-10
-updated_at: 2026-12-10
+updated_at: 2026-12-13
 locale: en

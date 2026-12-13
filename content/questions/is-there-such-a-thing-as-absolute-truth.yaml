@@ -43,7 +43,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 10
     summary: >-
       Turek compares absolute and relative truth and asks whether moral truths are more than
@@ -56,7 +55,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains the two main views of truth and the problems with saying everything is relative.
@@ -68,7 +66,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Lists the things that must already be true before anyone can say "there is no truth."
@@ -80,7 +77,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 28
     summary: >-
       Conversations with students at the University of South Carolina, beginning with truth.
@@ -92,7 +88,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: A short explanation of why relativism can't meet its own standard.
   - slug: turek-geisler-not-enough-faith-book
@@ -103,7 +98,6 @@ resources:
     creator: Norman L. Geisler and Frank Turek
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A book-length case for Christianity that starts with whether truth exists and moves on to the

@@ -52,7 +52,6 @@ resources:
     creator: Matt Smethurst
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains the inclusivist and exclusivist views in fair terms before arguing for the
@@ -65,7 +64,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: Turek answers what happens to people who never hear the gospel.
   - slug: knechtle-people-who-never-hear-gospel
@@ -76,7 +74,6 @@ resources:
     creator: Stuart & Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 9
     summary: >-
       Texas A&M students ask the Knechtles about God's knowledge and about people who never hear the
@@ -89,7 +86,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Argues that people need to hear the gospel, using the story of Cornelius in Acts 10.
@@ -102,7 +98,6 @@ resources:
     creator: null
     organization: Ligonier Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Teachers wrestle honestly with whether God is unfair to those who never hear, and why this

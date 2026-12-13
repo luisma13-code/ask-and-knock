@@ -57,7 +57,6 @@ resources:
     creator: null
     organization: BibleProject
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: An animated word study of hesed, or "loyal love."
   - slug: ligonier-loyal-love-hesed
@@ -68,7 +67,6 @@ resources:
     creator: Iain Duguid
     organization: Ligonier Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: An Old Testament professor explains the word and why it's hard to translate.
   - slug: gotquestions-meaning-of-hesed
@@ -79,7 +77,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: A short overview with examples from Exodus, Ruth and the Psalms.
 related:

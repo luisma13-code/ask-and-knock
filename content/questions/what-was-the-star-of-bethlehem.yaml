@@ -5,14 +5,13 @@ category: jesus-and-the-resurrection
 seasons: [christmas]
 answer_summary: >-
   Nobody knows for certain. Matthew says the Magi saw a star that told them a king had been born.
-  Later it went ahead of them and stood over the place where Jesus was. Some Christians think it
-  was a natural event that God timed. Suggestions include a comet, planets that appeared close
-  together, or an exploding star. R.C. Sproul describes Colin Nicholl's case for a great comet,
-  and adds that God often works through nature. Others think it was a miracle. Got Questions and
-  the Christian Research Institute point out that an ordinary star doesn't lead people south to
-  Bethlehem and stop over one house. They suggest a light from heaven, perhaps like the glory of
-  God that led Israel through the wilderness. Matthew doesn't explain it. His interest is in where
-  it led: the Magi found Jesus and worshiped him.
+  Later it went ahead of them and stood over the place where Jesus was. Some Christians think it was
+  a natural event that God timed. Suggestions include a comet, planets that appeared close together,
+  or an exploding star. R.C. Sproul describes Colin Nicholl's case for a great comet, and adds that
+  God often works through nature. Others think it was a miracle. Got Questions points out that an
+  ordinary star doesn't lead people south to Bethlehem and stop over one place. It suggests an angel
+  or the glory of God, like the pillar of fire that led Israel through the wilderness. Matthew
+  doesn't explain it. His interest is in where it led: the Magi found Jesus and worshiped him.
 sources:
   - name: "Ligonier Ministries (R.C. Sproul)"
     title: "What Was the Star of Bethlehem?"
@@ -20,23 +19,20 @@ sources:
   - name: "Got Questions Ministries"
     title: "What was the star of Bethlehem?"
     url: https://www.gotquestions.org/star-of-Bethlehem.html
-  - name: "Christian Research Institute"
-    title: "The Star of Bethlehem: Light from Heaven"
-    url: https://www.equip.org/articles/the-star-of-bethlehem/
 verses:
   - reference: Matthew 2:9–10
     translation: BSB
     text: >-
-      After they had heard the king, they went on their way, and the star they had seen in
-      the east went ahead of them until it stood over the place where the Child was. When
-      they saw the star, they rejoiced with great delight.
+      After they had heard the king, they went on their way, and the star they had seen in the east
+      went ahead of them until it stood over the place where the Child was. When they saw the star,
+      they rejoiced with great delight.
     context_page_slug: matthew-2-1-12
   - reference: Numbers 24:17
     translation: BSB
     text: >-
-      I see him, but not now; I behold him, but not near. A star will come forth from
-      Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and
-      strike down all the sons of Sheth.
+      I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a
+      scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons
+      of Sheth.
     context_page_slug: numbers-24-15-19
 resources:
   - slug: got-questions-star-of-bethlehem-video
@@ -47,7 +43,6 @@ resources:
     creator: null
     organization: "Got Questions Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: >-
       Asks whether the Magi followed an actual star or something else.
@@ -59,24 +54,9 @@ resources:
     creator: "R.C. Sproul"
     organization: "Ligonier Ministries"
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      Describes the case for a great comet, and how God can use natural events for his
-      purposes.
-  - slug: cri-star-light-from-heaven
-    title: "The Star of Bethlehem: Light from Heaven"
-    url: https://www.equip.org/articles/the-star-of-bethlehem/
-    type: article
-    role: go_deeper
-    creator: null
-    organization: "Christian Research Institute"
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Reviews the natural theories in detail, then argues that the star was a supernatural
-      light.
+      Describes the case for a great comet, and how God can use natural events for his purposes.
   - slug: aig-scientific-explanation-christmas-star
     title: "A Scientific Explanation of the Christmas Star"
     url: https://www.youtube.com/watch?v=ozxqp0B1npU
@@ -85,7 +65,6 @@ resources:
     creator: "Danny Faulkner"
     organization: "Answers in Genesis"
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 16
     summary: >-
       Danny Faulkner goes through the scientific possibilities for the star.

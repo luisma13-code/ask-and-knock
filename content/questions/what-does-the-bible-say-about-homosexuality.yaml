@@ -3,27 +3,25 @@ slug: what-does-the-bible-say-about-homosexuality
 question: What does the Bible say about homosexuality?
 category: society-and-politics
 answer_summary: >-
-  Christians have historically understood the Bible to teach that sex belongs in marriage between
-  one man and one woman. Andrew Bunt of Living Out, who is himself attracted to men, says most
-  churches worldwide still hold this view. He points to Jesus, who answered a question about
-  marriage by going back to creation: God made them male and female. Paul also lists same-sex sexual
-  activity among many sins, next to greed, theft and drunkenness. Got Questions makes an important
-  distinction: being tempted or attracted is not itself a sinful act. And Paul's list ends with
-  hope, because some of his readers had been washed and made new. Not everyone agrees. Some
-  Christians today affirm same-sex marriage and read these passages differently; the conversation
-  between Sean McDowell and Matthew Vines below lets you hear both. Whatever someone's attractions,
-  the Bible says they are made in God's image and loved by him.
+  The Bible teaches that sex belongs in marriage between one man and one woman. When Jesus was asked
+  about marriage, he went back to creation: God made them male and female. Paul also lists same-sex
+  sexual activity among many sins, next to greed, theft and drunkenness. Got Questions makes an
+  important distinction: the Bible never says it is a sin to be tempted. And Paul's list ends with
+  hope, because some of his readers had been washed and made new. Some people argue that these
+  passages only had abusive relationships in view. Kevin DeYoung answers that they point back to
+  God's design in creation, and that the ancient world knew of lasting same-sex relationships too.
+  Whatever someone's attractions, they are made in God's image and loved by him. All of us need the
+  forgiveness that Christ offers, and it is open to everyone.
 sources:
-  - name: Living Out (Andrew Bunt)
-    title: What Does the Bible Say About Homosexuality?
-    url: >-
-      https://www.livingout.org/resources/articles/18/what-does-the-bible-say-about-homosexuality
   - name: Got Questions Ministries
     title: What does the Bible say about homosexuality?
     url: https://www.gotquestions.org/homosexuality-Bible.html
   - name: Got Questions Ministries
     title: Why are Christians opposed to marriage equality?
     url: https://www.gotquestions.org/marriage-equality.html
+  - name: Crossway (Kevin DeYoung)
+    title: What about Scholars Who Deny that the Bible Condemns Homosexual Practice?
+    url: https://www.crossway.org/articles/what-about-scholars-who-deny-that-the-bible-condemns-homosexual-practice/
 verses:
   - reference: Matthew 19:4–6
     translation: BSB
@@ -46,20 +44,18 @@ verses:
       Him shall not perish but have eternal life.
     context_page_slug: john-3-16-21
 resources:
-  - slug: living-out-bible-homosexuality
-    title: What Does the Bible Say About Homosexuality?
-    url: >-
-      https://www.livingout.org/resources/articles/18/what-does-the-bible-say-about-homosexuality
+  - slug: got-questions-homosexuality
+    title: What does the Bible say about homosexuality?
+    url: https://www.gotquestions.org/homosexuality-Bible.html
     type: article
     role: start_here
-    creator: Andrew Bunt
-    organization: Living Out
+    creator: null
+    organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
-      A same-sex attracted Christian tells his own story and explains why he finds the Bible's
-      teaching good.
+      Goes through the main passages, separates temptation from action, and points to the hope in
+      Paul's letter.
   - slug: turek-question-for-lgbtq-friends
     title: "The #1 Question to Ask Your LGBTQ Friends"
     url: https://www.youtube.com/watch?v=_Lfpo9wN4_M
@@ -68,7 +64,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 6
     summary: >-
       Turek talks about sharing the gospel with LGBTQ friends in a way that is both loving and
@@ -81,7 +76,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: A student asks Turek directly, and he separates feelings from moral standards.
   - slug: mclaughlin-marriage-and-slavery
@@ -92,7 +86,6 @@ resources:
     creator: Rebecca McLaughlin and Taylor Turkington
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 7
     summary: >-
       Two authors discuss a common comparison, and how the Bible has been used in both debates.
@@ -104,20 +97,28 @@ resources:
     creator: Sam Allberry
     organization: The Good Book Company
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short book on what the Bible says about same-sex attraction and how churches can respond.
+  - slug: deyoung-scholars-who-deny
+    title: What about Scholars Who Deny that the Bible Condemns Homosexual Practice?
+    url: https://www.crossway.org/articles/what-about-scholars-who-deny-that-the-bible-condemns-homosexual-practice/
+    type: article
+    role: objection
+    creator: Kevin DeYoung
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Answers the claim that the Bible only had abusive relationships in view.
   - slug: mcdowell-vines-conversation
-    title: >-
-      What Does the Bible Say About Homosexuality? Sean McDowell and Matthew Vines in Conversation
+    title: What Does the Bible Say About Homosexuality? Sean McDowell and Matthew Vines in Conversation
     url: https://www.youtube.com/watch?v=yFY4VtCWgyI
     type: video
     role: other_view
     creator: Sean McDowell and Matthew Vines
     organization: Sean McDowell
     audience: advanced
-    tradition: Evangelical
     duration_minutes: 131
     summary: >-
       A long, friendly debate. Vines argues that the Bible allows committed same-sex relationships;
@@ -134,5 +135,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

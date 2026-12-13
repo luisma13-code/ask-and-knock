@@ -43,9 +43,9 @@ language_notes:
       the cover of the ark of the covenant, where blood was sprinkled on the Day of Atonement
       (Hebrews 9:5). Some scholars think Paul had that picture in mind.
     source:
-      name: Thayer's Greek Lexicon
-      title: hilasterion (Strong's Greek 2435)
-      url: https://biblehub.com/greek/2435.htm
+      name: Got Questions Ministries
+      title: What is the mercy seat?
+      url: https://www.gotquestions.org/mercy-seat.html
 resources:
   - slug: tgc-2-reasons-jesus-died
     title: 2 Reasons Jesus Died on the Cross
@@ -55,7 +55,6 @@ resources:
     creator: Brian Rosner
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains that Jesus died to bring us near to God and to reveal God's love and justice.
@@ -67,7 +66,6 @@ resources:
     creator: Frank Turek and David Wood
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: >-
       How a three-day death can pay for sin forever, and other tough questions about the cross.
@@ -79,7 +77,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 28
     summary: Cliffe talks with college students about who Jesus is and why his death matters.
   - slug: got-questions-why-jesus-die
@@ -90,20 +87,8 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: Explains sin, justice and substitution with the key Bible passages.
-  - slug: godlogic-questioned-about-jesus-death
-    title: She Questioned GodLogic About Jesus' Death
-    url: https://www.youtube.com/watch?v=R6EjT3Cbysg
-    type: video
-    role: go_deeper
-    creator: GodLogic
-    organization: GodLogic 2.0
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 19
-    summary: GodLogic answers a Muslim's questions about why Jesus died.
 related:
   - slug: is-the-resurrection-historical
     title: Is the resurrection historical?
@@ -114,5 +99,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

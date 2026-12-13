@@ -45,7 +45,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Traces how the Old and New Testament books were recognized and the tests early Christians used.
@@ -57,7 +56,6 @@ resources:
     creator: Michael Kruger
     organization: Ligonier Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
       Kruger explains why early Christians expected new Scripture after Jesus and quickly recognized
@@ -70,7 +68,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: Turek corrects common myths about what church councils did and didn't do.
   - slug: str-new-testament-canon
@@ -81,7 +78,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A longer article answering both the Da Vinci Code story and the claim that a church council
@@ -94,7 +90,6 @@ resources:
     creator: Michael Kruger
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: >-
       Kruger responds to the claim that the church left out whole books, like the Gospel of Thomas.

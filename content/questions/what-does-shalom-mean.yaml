@@ -62,7 +62,6 @@ resources:
     creator: null
     organization: BibleProject
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: An animated word study that follows peace through the Bible to Jesus.
   - slug: themelios-shalom-content-for-a-slogan
@@ -74,7 +73,6 @@ resources:
     creator: David Gillett
     organization: Themelios (The Gospel Coalition)
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A journal article on how the Old Testament uses shalom and how the word gets misused.

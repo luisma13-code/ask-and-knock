@@ -50,7 +50,6 @@ resources:
     creator: Amy K. Hall
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Shows that the earliest Christians believed in a bodily resurrection, using an early creed in
@@ -64,7 +63,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A two-minute summary of the historical facts most scholars accept about Jesus' death and the
@@ -77,7 +75,6 @@ resources:
     creator: Brett Kunkle
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Walks through each group of witnesses Paul lists in 1 Corinthians 15 and asks how well each
@@ -90,7 +87,6 @@ resources:
     creator: Lee Strobel
     organization: Lee Strobel
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A former legal journalist and atheist interviews scholars about the evidence for Jesus,
@@ -103,7 +99,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 2
     summary: >-
       A quick summary of the historical case for the resurrection and why it matters so much if it
@@ -116,7 +111,6 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 39
     summary: >-
       Students ask about the resurrection and the historical evidence for Jesus, and whether
@@ -129,7 +123,6 @@ resources:
     creator: null
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Responds to the claim that the resurrection story was borrowed from ancient dying-and-rising
@@ -142,7 +135,6 @@ resources:
     creator: Gary Habermas
     organization: Gary Habermas
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       Habermas summarizes the historical facts he uses to argue for the resurrection, ones that most
@@ -155,7 +147,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 46
     summary: >-
       Cliffe talks with students at VCU about the evidence that Jesus rose from the dead.
@@ -167,7 +158,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 7
     summary: >-
       A skeptic asks whether the apostles' martyrdom is well attested and whether the eyewitnesses
@@ -184,5 +174,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

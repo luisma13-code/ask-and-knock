@@ -40,7 +40,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short answer explaining why the question is a category mistake: God is uncaused and
@@ -53,7 +52,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 1
     summary: A one-minute answer to one of the most common objections to God's existence.
   - slug: wallace-who-created-god
@@ -64,7 +62,6 @@ resources:
     creator: J. Warner Wallace
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A former cold-case detective responds to Richard Dawkins' "who designed the designer?" and
@@ -77,7 +74,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 32
     summary: >-
       A campus conversation in which Stuart and Cliffe Knechtle explain to students why a universe
@@ -90,7 +86,6 @@ resources:
     creator: William Lane Craig
     organization: Reasonable Faith
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short animated video explaining the argument that the universe had a beginning and therefore

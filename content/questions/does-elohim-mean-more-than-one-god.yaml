@@ -56,7 +56,6 @@ resources:
     creator: null
     organization: BibleProject
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 3
     summary: Explains the difference between God's name and the more general word elohim.
   - slug: gotquestions-video-let-us-make-man
@@ -67,7 +66,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: Covers the main explanations of "Us" and "Our" in the creation story.
   - slug: tgc-trinity-in-genesis-1
@@ -78,21 +76,9 @@ resources:
     creator: Scott R. Swain
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Asks how much Genesis 1 says about the Trinity when it is read with the rest of the Bible.
-  - slug: godlogic-hebrew-israelites-trinity
-    title: Hebrew Israelites Join to Refute the Trinity… and Leave Believing It
-    url: https://www.youtube.com/watch?v=1QHJ1mHdGQM
-    type: video
-    role: objection
-    creator: Avery Austin (GodLogic)
-    organization: GodLogic Apologetics
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 26
-    summary: A live conversation with people who don't believe in the Trinity.
 related:
   - slug: why-does-the-bible-say-lord-in-capital-letters
     title: Why does the Bible say "LORD" in capital letters?
@@ -105,5 +91,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

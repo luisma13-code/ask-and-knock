@@ -17,7 +17,7 @@ Thank you for helping! [Ask & Knock](https://askandknock.com) is a free library 
 
 ## Content
 
-- **Sources:** write summaries in your own words and link to the original. If you must quote a source, quote only a sentence or two.
+- **Sources:** use publishers that meet [our standard](docs/SOURCES.md). Write summaries in your own words and link to the original. If you must quote a source, quote only a sentence or two.
 - **Scripture:** copy the exact Berean Standard Bible text. The content check prints it for you.
 - **Tone:** be charitable, honest about other views, and grounded in Scripture. Where faithful Christians disagree, describe each side from a named source.
 - **Reviews:** leave `reviewed_by` empty. It is filled in only after a minister has checked the answer.

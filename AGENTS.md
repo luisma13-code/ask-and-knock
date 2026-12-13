@@ -31,6 +31,7 @@ drizzle/, supabase/; git tag v0-db-prototype).
 
 ```text
 content/           one YAML file per question, passage or Bible book
+content/sources.yaml  publishers we may link to, and what each may be used for
 content/_schema.yaml  generated from src/content/schema.ts; never edit by hand
 src/app            routes
 src/content        Zod schemas, categories, cross-file content rules
@@ -48,6 +49,7 @@ tests/             unit and e2e
 - Content changes go in /content. Change the shape only in src/content/schema.ts, then run `npm run content:schema`.
 - Keep files self-contained and flat (one entity per file, simple typed fields) so they map 1:1 to CMS fields in v2.
 - `npm run content:check` must pass. Every question needs 2–3 cited sources (name, title, URL) and 2–4 verses with a context page.
+- Link only to publishers in content/sources.yaml (the standard is in docs/SOURCES.md). Adding one is Luis's decision, not yours.
 - Verse text is exact BSB text. Never type or paraphrase a verse from memory; copy it from the Bible data.
 - Answer summaries and study notes are short and in our own words, with a citation. Never copy paragraphs from a source. Link to the original.
 - AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed by a minister.") until a minister reviews them. Never fill in reviewed_by, reviewer_title, reviewer_organization or reviewed_at yourself.

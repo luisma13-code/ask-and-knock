@@ -45,7 +45,6 @@ resources:
     creator: Timothy Paul Jones
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Compares the claimed parallels, like Mithras's birth, with the Gospels and shows why they
@@ -58,7 +57,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 5
     summary: Turek checks the common internet claims about dying and rising gods.
   - slug: got-questions-jesus-myth
@@ -69,7 +67,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Goes through the Horus claims point by point and names the logical mistakes behind the copycat
@@ -82,7 +79,6 @@ resources:
     creator: null
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Responds to the claim that the resurrection story was borrowed from ancient dying-and-rising

@@ -1,0 +1,44 @@
+# Sources
+
+Who we may link to, and how we decide. The list is [`content/sources.yaml`](../content/sources.yaml), and the public version is the site's [What we believe](https://askandknock.com/standard) page.
+
+## The standard
+
+We hold to the historic Christian faith summed up in the Nicene Creed, with Scripture as the final authority. An approved publisher affirms these four points in a published statement:
+
+1. One God in three persons: Father, Son and Holy Spirit.
+2. Jesus Christ is fully God and fully man. He died for our sins and rose bodily.
+3. Salvation is by grace, through faith in Christ.
+4. The 66 books of the Bible are inspired by God and are the final authority.
+
+Christians who share these points can still differ, for example on the age of the earth. Both sides can be approved.
+
+CrossExamined and BibleProject publish shorter statements that don't spell out every point. Luis knows their work and approved them himself; `note` in the list records this.
+
+## What each kind may do
+
+| `kind`         | What it is                    | May be a source for an answer               | May be a resource card          |
+| -------------- | ----------------------------- | ------------------------------------------- | ------------------------------- |
+| `approved`     | Affirms the standard          | Yes. Every answer needs at least one        | Yes, in any section             |
+| `reference`    | Scholarly facts, not doctrine | Yes, for history, manuscripts or words only | Yes, except as `start_here`     |
+| `other_view`   | Someone who disagrees         | No                                          | Only under "Other perspectives" |
+| `own_teaching` | Another group's own website   | Yes, only to show what that group teaches   | Only under "Other perspectives" |
+
+`npm run content:check` enforces this table, and that every link is on the publisher's own site. `npm run content:links` checks that each video is on the publisher's own YouTube channel. Neither can tell whether a summary is faithful to its source. A person has to read for that.
+
+## How to add a publisher
+
+1. Find its statement of faith on its own website. If it has none, stop and ask Luis.
+2. Read the whole statement and check all four points. Silence on a point is a question for Luis, not a yes.
+3. Look for anything in its recent work that contradicts the statement.
+4. Add it to `content/sources.yaml` with the statement link and today's date in `checked_at`. Explain your check in the pull request. Luis decides.
+
+For a general publisher, such as a large book company, list the approved `authors`.
+
+For one person without a published statement, use the statement of the church or school they belong to, and name it in `statement_from`. Luis approves each person himself.
+
+## Checking again
+
+Read each statement again once a year, and whenever a ministry changes leaders or its statement. Then update `checked_at`. If a publisher no longer meets the standard, remove it from the list. The content check then names every answer that still uses it.
+
+Bible Hub hosts Thayer's Greek lexicon, whose editor was a Unitarian. It is fine for what a word means, but a note about who Christ is or what he did needs an approved source.

@@ -42,7 +42,6 @@ resources:
     creator: Amy Hall
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A short, gentle explanation that also speaks to women facing an unplanned pregnancy.
@@ -54,7 +53,6 @@ resources:
     creator: Mike Adams
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       Advice on talking with someone for whom abortion is an emotional subject, not only an argument.
@@ -66,7 +64,6 @@ resources:
     creator: Greg Koukl
     organization: Stand to Reason
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 3
     summary: >-
       Koukl asks whether there is a real dividing line between a human being and a person.
@@ -78,7 +75,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 5
     summary: >-
       Pro-life Christians disagree about strategy. Turek argues for changing laws step by step.
@@ -90,7 +86,6 @@ resources:
     creator: Scott Klusendorf
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Sets out the pro-life case in a few numbered points, with answers to common objections.
@@ -102,7 +97,6 @@ resources:
     creator: Scott Klusendorf
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: A book that helps Christians explain the pro-life view clearly and respectfully.
 related:

@@ -4,21 +4,21 @@ question: Does evolution disprove God?
 category: science-and-faith
 answer_summary: >-
   No. Evolution, if true, describes how living things changed over time. It doesn't answer why there
-  is a universe at all, why it has laws that allow life, or where those laws came from. Even Darwin
-  didn't see his theory as disproving God. Christians disagree about evolution itself. Young-earth
-  creationists reject it, and many old-earth creationists accept an old earth but not common
-  descent. Evolutionary creationists, like those at BioLogos, accept evolution as the best
-  scientific explanation and see it as the way God created. They affirm the Bible's authority, the
-  resurrection and that humans are made in God's image. What would rule out God is not evolution but
-  naturalism, the belief that nature is all there is, and that is a philosophical claim, not a
-  scientific finding.
+  is a universe at all, why it has laws that allow life, or where those laws came from. The Bible is
+  clear on the main point: God made everything, and he made people in his image. Christians who
+  trust the Bible differ on how he did it. Young-earth creationists reject evolution, and many
+  old-earth creationists accept an old earth but not common descent. Others, called theistic
+  evolutionists, believe God worked through evolution. Got Questions, which favors special creation,
+  says that view is hard to fit with a literal reading of Genesis 1 and 2. What would rule out God
+  is not evolution but naturalism, the belief that nature is all there is. That is a philosophical
+  claim, not a scientific finding.
 sources:
-  - name: BioLogos
-    title: What is Evolutionary Creation?
-    url: https://biologos.org/common-questions/what-is-evolutionary-creation
   - name: Got Questions Ministries
     title: What does the Bible say about creation vs. evolution?
     url: https://www.gotquestions.org/creation-evolution.html
+  - name: Got Questions Ministries
+    title: What is theistic evolution?
+    url: https://www.gotquestions.org/theistic-evolution.html
 verses:
   - reference: Genesis 2:7
     translation: BSB
@@ -48,22 +48,8 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: A student at Sam Houston State asks whether God and evolution can both be true.
-  - slug: biologos-what-is-evolutionary-creation
-    title: What is Evolutionary Creation?
-    url: https://biologos.org/common-questions/what-is-evolutionary-creation
-    type: article
-    role: go_deeper
-    creator: null
-    organization: BioLogos
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: null
-    summary: >-
-      Explains the view that God is the Creator and that evolution is the best scientific account of
-      how life developed.
   - slug: got-questions-creation-vs-evolution
     title: What does the Bible say about creation vs. evolution?
     url: https://www.gotquestions.org/creation-evolution.html
@@ -72,7 +58,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains why many Christians resist evolutionary theory and the worldview often attached to it.
@@ -84,7 +69,6 @@ resources:
     creator: Stuart & Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 30
     summary: >-
       The Knechtles answer a seeking atheist and ask whether, on evolution alone, love and moral
@@ -97,7 +81,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Describes the range of theistic evolution views and the theological questions critics raise
@@ -110,7 +93,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 7
     summary: >-
       Turek explains why he doesn't accept large-scale evolution, in four main arguments.
@@ -124,5 +106,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

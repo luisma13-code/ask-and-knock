@@ -55,20 +55,8 @@ resources:
     creator: J. P. Moreland
     organization: Biola University
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 13
     summary: Moreland explains what brain science can and can't tell us about the soul.
-  - slug: dirckx-am-i-just-my-brain
-    title: Am I just my brain?
-    url: https://www.youtube.com/watch?v=JZeehbzzTN0
-    type: video
-    role: go_deeper
-    creator: Sharon Dirckx
-    organization: Oxford Inter-Collegiate Christian Union
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: 22
-    summary: A talk to Oxford students by a Christian author and former neuroscientist.
   - slug: turek-soul-and-consciousness
     title: Is our soul attached to our consciousness?
     url: https://www.youtube.com/watch?v=kuxVEcC0ASE
@@ -77,7 +65,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       Does someone who is unconscious stop being a person? Turek connects the soul to human worth.
@@ -90,7 +77,6 @@ resources:
     creator: Justin Taylor
     organization: The Gospel Coalition
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: Short definitions and four arguments for the soul, drawn from Moreland's book.
   - slug: got-questions-human-consciousness
@@ -101,7 +87,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: Sets out what the Bible says about the mind, and what it leaves open.
   - slug: bibleproject-soul-nephesh
@@ -112,7 +97,6 @@ resources:
     creator: null
     organization: BibleProject
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: An animated word study of nephesh, the Hebrew word often translated "soul."
 related:
@@ -127,5 +111,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

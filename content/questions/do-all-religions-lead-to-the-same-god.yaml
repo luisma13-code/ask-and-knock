@@ -39,7 +39,6 @@ resources:
     creator: null
     organization: Stand to Reason
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains why religions that make opposite claims about God and salvation cannot all be right
@@ -52,7 +51,6 @@ resources:
     creator: null
     organization: bethinking.org (UCCF)
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A collection of articles on religious pluralism and the claim that Jesus is the way to God,
@@ -65,7 +63,6 @@ resources:
     creator: null
     organization: The Gospel Coalition
     audience: beginner
-    tradition: Reformed
     duration_minutes: null
     summary: >-
       Points out that not all religions are even trying to reach God, and asks whether "many ways"
@@ -79,7 +76,6 @@ resources:
     creator: Timothy Keller
     organization: Penguin Random House
     audience: beginner
-    tradition: Reformed
     duration_minutes: null
     summary: >-
       A New York pastor answers the most common doubts skeptics raise about Christianity, then lays
@@ -92,7 +88,6 @@ resources:
     creator: Cliffe & Stuart Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 31
     summary: >-
       Students ask how anyone can call a religion false and what makes Christianity different, in a
@@ -105,24 +100,10 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Takes on the objection that so many religions must mean none is uniquely true, and offers a
       reason why people have so many beliefs about God.
-  - slug: godlogic-does-feeling-god-mean-religion-true
-    title: Does Feeling God Mean Your Religion Is True?
-    url: https://www.youtube.com/watch?v=s-ivfmGvjvk
-    type: video
-    role: objection
-    creator: Avery Austin (GodLogic)
-    organization: GodLogic Apologetics
-    audience: beginner
-    tradition: Evangelical
-    duration_minutes: 2
-    summary: >-
-      A short clip on why a strong spiritual experience, on its own, can't settle which religion is
-      true.
   - slug: turek-all-religions-are-equal
     title: Frank Responds to "All Religions Are Equal"
     url: https://www.youtube.com/watch?v=Nv9lLVywul8
@@ -131,7 +112,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: Practical ways to help someone see the contradictions between religions.
 related:
@@ -146,5 +126,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

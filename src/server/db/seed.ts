@@ -118,7 +118,6 @@ async function main() {
           type: r.type,
           summary: r.summary,
           audience: r.audience,
-          tradition: r.tradition,
           durationMinutes: r.duration_minutes,
           creatorId: creatorId(r.creator),
           organizationId: orgId(r.organization),

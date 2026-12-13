@@ -41,7 +41,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Explains why a difference is not a contradiction and suggests how to work through a passage
@@ -54,7 +53,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 4
     summary: >-
       A short answer on apparent contradictions, the original text of the Gospels and translations.
@@ -67,7 +65,6 @@ resources:
     creator: Peter J. Williams
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A Cambridge New Testament scholar discusses how the New Testament was copied and why scholars
@@ -80,7 +77,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 6
     summary: >-
       A former Christian presses Turek on a puzzling detail in John's resurrection account and how

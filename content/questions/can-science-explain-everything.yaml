@@ -47,7 +47,6 @@ resources:
     creator: null
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Defines scientism, quotes people who hold it, and gives simple reasons it doesn't work.
@@ -59,7 +58,6 @@ resources:
     creator: John Lennox and Frank Turek
     organization: CrossExamined
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: 50
     summary: An Oxford mathematician on why science and faith in God belong together.
   - slug: knechtle-science-vs-faith
@@ -70,7 +68,6 @@ resources:
     creator: Cliffe Knechtle
     organization: Give Me An Answer
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 28
     summary: Cliffe talks with college students about science and faith.
   - slug: tgc-scientism-and-secularism-review
@@ -81,7 +78,6 @@ resources:
     creator: Paul Copan
     organization: The Gospel Coalition
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: A review that sums up J. P. Moreland's case against scientism.
   - slug: moreland-scientism-and-secularism
@@ -92,22 +88,9 @@ resources:
     creator: J. P. Moreland
     organization: Crossway
     audience: advanced
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A philosopher's book-length answer to the idea that only science gives real knowledge.
-  - slug: lennox-vs-atkins-debate
-    title: "Lennox vs Atkins: Can science explain everything?"
-    url: https://www.youtube.com/watch?v=fSYwCaFkYno
-    type: video
-    role: other_view
-    creator: John Lennox and Peter Atkins
-    organization: Premier Unbelievable?
-    audience: advanced
-    tradition: Evangelical
-    duration_minutes: 99
-    summary: >-
-      A full debate in which atheist chemist Peter Atkins makes the case for science alone.
 related:
   - slug: do-science-and-faith-conflict
     title: Do science and faith conflict?
@@ -120,5 +103,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

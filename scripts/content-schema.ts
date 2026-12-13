@@ -11,7 +11,12 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
 import { z } from "zod";
-import { bookSchema, passageSchema, questionSchema } from "../src/content/schema";
+import {
+  bookSchema,
+  passageSchema,
+  publisherListSchema,
+  questionSchema,
+} from "../src/content/schema";
 
 function definition(schema: z.ZodType) {
   const json = z.toJSONSchema(schema, { target: "draft-7", io: "input" }) as Record<
@@ -31,6 +36,7 @@ const doc = {
     Question: definition(questionSchema),
     Passage: definition(passageSchema),
     Book: definition(bookSchema),
+    Sources: definition(publisherListSchema),
   },
 };
 

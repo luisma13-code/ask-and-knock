@@ -38,7 +38,6 @@ resources:
     creator: null
     organization: Got Questions Ministries
     audience: beginner
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       Addresses the common claim that the Bible was changed over the centuries, looking at how
@@ -51,7 +50,6 @@ resources:
     creator: Frank Turek
     organization: CrossExamined
     audience: beginner
-    tradition: Evangelical
     duration_minutes: 1
     summary: >-
       A one-minute answer to whether so many generations of copies mean we can't know what the
@@ -65,24 +63,10 @@ resources:
     creator: Peter J. Williams
     organization: Crossway
     audience: intermediate
-    tradition: Evangelical
     duration_minutes: null
     summary: >-
       A Cambridge New Testament scholar discusses how the New Testament was copied and why scholars
       can be confident about what it originally said.
-  - slug: godlogic-bible-corrupt
-    title: TikTok Muslim Sees He Was Lied To About the Bible Being "Corrupt"
-    url: https://www.youtube.com/watch?v=XB83I9YYMeg
-    type: video
-    role: go_deeper
-    creator: GodLogic
-    organization: GodLogic Apologetics
-    audience: intermediate
-    tradition: Evangelical
-    duration_minutes: 29
-    summary: >-
-      A live conversation in which GodLogic challenges a Muslim's claim that the Bible has been
-      corrupted.
 related:
   - slug: is-the-bible-reliable
     title: Is the Bible reliable?
@@ -95,5 +79,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en
