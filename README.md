@@ -148,7 +148,7 @@ The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` 
 
 Set it up once:
 
-1. **Receiving:** in Resend, open **Domains → askandknock.com** and check that receiving is on and its MX record is verified. (The record was already in the DNS in December 2026.)
+1. **Receiving:** in Resend, open **Domains → askandknock.com** and check that receiving is on and its MX record is verified.
 2. **Key:** in Resend, create a second API key with **Full access**. The contact form's key can only send, and forwarding has to read the received email. Keep both.
 3. **Webhook:** in Resend, open **Webhooks → Add Webhook**. The address is `https://askandknock.com/api/inbound-email` and the only event is `email.received`. Copy its signing secret, which starts with `whsec_`.
 4. **Settings:** add these under Vercel's **Settings → Environment Variables**, for Production only, and redeploy:
@@ -178,42 +178,29 @@ v1 needs no database or `vercel.json`, and its environment variables are optiona
 
 ## Services and accounts
 
-Everything outside this repo that the site depends on. This file is public, so it never holds keys, passwords or private email addresses. **❓ marks something the repo can't show: the owner should fill it in, or keep it in a password manager.** Last checked December 12, 2026.
+What the site uses outside this repo. Logins, renewal dates, DNS records and recovery details are kept privately by the owner, never here.
 
-| Service                                                           | What it's for                                                                                        | Account                                                                                                                                                           | If it lapses                                                                             |
-| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| [Vercel](https://vercel.com)                                      | Hosting, deploys from `main`, environment variables, DNS, visit counts                               | ❓ login email                                                                                                                                                    | The site goes down, and so does email, because the DNS is here                           |
-| Domain `askandknock.com`                                          | The address. Registered December 12, 2026 and **expires December 12, 2027**                          | Registrar on record: Name.com. ❓ where it was bought (Vercel sells domains through registrars, so check **Vercel → Domains** first) and whether auto-renew is on | The site and `hello@` both stop, and someone else could buy the name                     |
-| [Resend](https://resend.com)                                      | Sends contact form messages. Receives mail for `hello@` and calls the forwarding webhook             | ❓ login email                                                                                                                                                    | The form shows an error and mail to `hello@` is lost. The rest of the site keeps working |
-| The team's Gmail inbox                                            | Receives forwarded `hello@` mail, and the contact form's messages if `CONTACT_TO_EMAIL` points to it | Address kept out of this public file                                                                                                                              | Messages have nowhere to go                                                              |
-| [GitHub](https://github.com/luisma13-code/ask-and-knock)          | The code and content, the "Protect main" ruleset, and the automatic checks (Actions)                 | `luisma13-code`                                                                                                                                                   | The live site stays up, but nothing new can be published                                 |
-| [Ko-fi](https://ko-fi.com/askandknock)                            | Gifts toward hosting                                                                                 | Page `askandknock`. ❓ login email and payout account                                                                                                             | The giving links break                                                                   |
-| [Google Search Console](https://search.google.com/search-console) | Shows how the site does in Google Search                                                             | ❓ Google account. A verification record is in the DNS                                                                                                            | Only the reports. The site stays in search results                                       |
-| [Bing Webmaster Tools](https://www.bing.com/webmasters)           | The same for Bing                                                                                    | ❓ whether it was set up                                                                                                                                          | Only the reports                                                                         |
-| [YouVersion Platform](https://platform.youversion.com)            | Optional: other translations on passage pages                                                        | Not set up (postponed)                                                                                                                                            | Nothing. Pages link to YouVersion instead                                                |
+| Service                                                                                                                       | What it's for                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [Vercel](https://vercel.com)                                                                                                  | Hosting, deploys from `main`, environment variables, DNS, visit counts   |
+| [Resend](https://resend.com)                                                                                                  | Sends contact form messages, and receives and forwards mail for `hello@` |
+| [GitHub](https://github.com/luisma13-code/ask-and-knock)                                                                      | Code, content and automatic checks                                       |
+| [Ko-fi](https://ko-fi.com/askandknock)                                                                                        | Gifts toward hosting                                                     |
+| [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) | Search reports                                                           |
+| [YouVersion Platform](https://platform.youversion.com)                                                                        | Optional: other translations on passage pages                            |
 
-**Environment variables** are set in Vercel under **Settings → Environment Variables**. Redeploy after changing one.
+Settings are environment variables: in Vercel for the live site, and in `.env.local` on your computer. Only their names belong in this repo, never their values.
 
-| Variable                 | Service                 | Needed for                                          |
-| ------------------------ | ----------------------- | --------------------------------------------------- |
-| `RESEND_API_KEY`         | Resend (sending access) | Contact form                                        |
-| `CONTACT_TO_EMAIL`       | Inbox                   | Contact form: where messages go                     |
-| `CONTACT_FROM_EMAIL`     | Resend                  | Contact form: sender address (optional)             |
-| `RESEND_INBOUND_API_KEY` | Resend (full access)    | Forwarding `hello@`                                 |
-| `RESEND_WEBHOOK_SECRET`  | Resend webhook          | Forwarding `hello@`: proves a call came from Resend |
-| `INBOUND_FORWARD_TO`     | Inbox                   | Forwarding `hello@`: where mail goes                |
-| `SHOW_SAMPLE_PAGES`      | None                    | Demo pages only                                     |
-| `YVP_APP_KEY`            | YouVersion              | Other translations (optional)                       |
-
-**DNS records** are in Vercel under **Domains → askandknock.com**, because the domain uses Vercel's nameservers. Don't delete these:
-
-| Name                | Type                             | For                                                         |
-| ------------------- | -------------------------------- | ----------------------------------------------------------- |
-| `@` and `www`       | Managed by Vercel                | The site                                                    |
-| `@`                 | MX                               | Resend: receiving mail. Must be the domain's only MX record |
-| `send`              | Set by Resend                    | Resend: sending mail                                        |
-| `resend._domainkey` | TXT                              | Resend: signs mail so it isn't marked as spam               |
-| `@`                 | TXT `google-site-verification=…` | Google Search Console                                       |
+| Variable                 | Needed for                                                  |
+| ------------------------ | ----------------------------------------------------------- |
+| `RESEND_API_KEY`         | Contact form                                                |
+| `CONTACT_TO_EMAIL`       | Contact form: where messages go                             |
+| `CONTACT_FROM_EMAIL`     | Contact form: sender address (optional)                     |
+| `RESEND_INBOUND_API_KEY` | Forwarding `hello@`: reads received mail and sends the copy |
+| `RESEND_WEBHOOK_SECRET`  | Forwarding `hello@`: proves a call came from Resend         |
+| `INBOUND_FORWARD_TO`     | Forwarding `hello@`: where mail goes                        |
+| `SHOW_SAMPLE_PAGES`      | Demo pages                                                  |
+| `YVP_APP_KEY`            | Other translations (optional)                               |
 
 When you add or drop a service, update this section, `.env.example`, and the `/privacy` page if the service handles visitors' data.
 
