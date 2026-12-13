@@ -53,6 +53,18 @@ resources:
     summary: >-
       Explains why nearly all historians, including skeptical ones, agree that Jesus of Nazareth was
       a real person, and points to the sources they rely on.
+  - slug: the-case-for-christ
+    title: The Case for Christ
+    url: https://leestrobel.com/books
+    type: book
+    role: go_deeper
+    creator: Lee Strobel
+    organization: Lee Strobel
+    audience: beginner
+    duration_minutes: null
+    summary: >-
+      A former legal journalist and atheist interviews scholars about the evidence for Jesus,
+      written like an investigation. A popular first book for skeptics.
   - slug: knechtle-resurrection-and-historical-jesus
     title: Is Faith Just Blind Foolishness? (University of Texas)
     url: https://www.youtube.com/watch?v=MG4BgCDFKlc

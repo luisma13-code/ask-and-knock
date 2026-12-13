@@ -111,6 +111,18 @@ resources:
     duration_minutes: null
     summary: >-
       Answers the claim that the Bible only had abusive relationships in view.
+  - slug: mcdowell-vines-conversation
+    title: What Does the Bible Say About Homosexuality? Sean McDowell and Matthew Vines in Conversation
+    url: https://www.youtube.com/watch?v=yFY4VtCWgyI
+    type: video
+    role: other_view
+    creator: Sean McDowell and Matthew Vines
+    organization: Sean McDowell
+    audience: advanced
+    duration_minutes: 131
+    summary: >-
+      A long, friendly debate. Vines argues that the Bible allows committed same-sex relationships;
+      McDowell disagrees.
 related:
   - slug: where-does-morality-come-from
     title: Where does morality come from?

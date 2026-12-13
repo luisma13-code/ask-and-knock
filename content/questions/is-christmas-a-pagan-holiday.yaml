@@ -76,6 +76,17 @@ resources:
     summary: >-
       Argues that Christians can take an old custom and give it a new meaning, and that nobody has
       to celebrate.
+  - slug: winger-is-christmas-pagan
+    title: Is Christmas PAGAN? In defense of Christmas
+    url: https://www.youtube.com/watch?v=ugxJBb0lPXQ
+    type: video
+    role: objection
+    creator: Mike Winger
+    organization: Mike Winger
+    audience: intermediate
+    duration_minutes: 60
+    summary: >-
+      A long answer to claims about pagan gods, December 25, Christmas trees and Santa.
 related:
   - slug: was-jesus-copied-from-pagan-myths
     title: "Was Jesus copied from pagan myths?"
