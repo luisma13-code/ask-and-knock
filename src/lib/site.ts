@@ -3,8 +3,8 @@ export const SITE = {
   name: "Ask & Knock",
   url: "https://askandknock.com",
   /**
-   * The public contact address. Mail to it is forwarded to the team's inbox by a
-   * service set up in the domain's DNS (see "Contact email" in README.md).
+   * The public contact address. Resend receives its mail, and
+   * src/server/services/inbound-email.ts forwards it to the team's inbox.
    */
   email: "hello@askandknock.com",
   /** The open-source code and content. */

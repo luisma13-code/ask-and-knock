@@ -51,9 +51,9 @@ export default function PrivacyPage() {
               email stays in our inbox until we delete it.
             </li>
             <li>
-              <strong>Emails you send.</strong> If you write to <EmailLink />, an email forwarding
-              service passes your message to the same inbox. We see your email address and whatever
-              you write.
+              <strong>Emails you send.</strong> If you write to <EmailLink />, Resend receives your
+              message and this site forwards it to the same inbox without saving it. We see your
+              email address and whatever you write. Resend keeps its copy for up to 30 days.
             </li>
             <li>
               <strong>Your IP address, briefly.</strong> When you send a message, the site keeps
@@ -116,7 +116,7 @@ export default function PrivacyPage() {
               >
                 Resend
               </a>{" "}
-              delivers contact form messages to our inbox.
+              delivers contact form messages and emails sent to <EmailLink /> to our inbox.
             </li>
             <li>
               <a

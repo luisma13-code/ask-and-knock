@@ -144,7 +144,24 @@ The key stays on the server (`src/server/services/translations.ts`). Publishers 
 
 ### Contact email
 
-The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` in `src/lib/site.ts`). Resend only sends mail, so receiving at that address needs a forwarding service. The domain uses Vercel's DNS, which has a ready-made preset for [ImprovMX](https://improvmx.com/guides/vercel). Create an alias from `hello` to the team's inbox there, add the preset to the domain in Vercel, and send a test email. Keep the records Resend asked for (`send` and `resend._domainkey`).
+The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` in `src/lib/site.ts`). Resend receives mail for the whole domain, then calls `/api/inbound-email` on this site, which forwards mail for `hello@` to the team's inbox (`src/server/services/inbound-email.ts`). Pressing Reply there writes to the person who sent it, from the inbox's own address. Mail to any other address at the domain is not forwarded. All received mail also stays in Resend, under **Emails → Receiving**, for 30 days.
+
+Set it up once:
+
+1. **Receiving:** in Resend, open **Domains → askandknock.com** and check that receiving is on and its MX record is verified. (The record was already in the DNS in December 2026.)
+2. **Key:** in Resend, create a second API key with **Full access**. The contact form's key can only send, and forwarding has to read the received email. Keep both.
+3. **Webhook:** in Resend, open **Webhooks → Add Webhook**. The address is `https://askandknock.com/api/inbound-email` and the only event is `email.received`. Copy its signing secret, which starts with `whsec_`.
+4. **Settings:** add these under Vercel's **Settings → Environment Variables**, for Production only, and redeploy:
+
+   ```text
+   RESEND_INBOUND_API_KEY=the full access key
+   RESEND_WEBHOOK_SECRET=whsec_...
+   INBOUND_FORWARD_TO=you@example.com
+   ```
+
+5. **Test:** from an address other than the inbox's own, send an email with an attachment to `hello@askandknock.com`. Check the spam folder the first time.
+
+If a forward fails, Resend tries again for about a day. Its **Webhooks** page shows each attempt and can replay one, and Vercel's **Logs** show the reason. Attachments over 18 MB in total, or of a type Resend won't send, are left out, and the forwarded email says so. "[Sender not verified]" in a subject means the sender's address may be faked. Each forwarded email counts twice toward Resend's free 100 emails a day, which the contact form shares.
 
 **Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
 
@@ -152,12 +169,53 @@ The privacy note is in `src/components/contact-form.tsx`, and the full policy is
 
 ## Deploy (Vercel)
 
-v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and the email settings for the contact form and `hello@` (all listed in [Services and accounts](#services-and-accounts)). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
 3. Before each deploy, run `npm run content:links`. CI runs everything else (lint, types, formatting, strict content check, unit tests, build and end-to-end tests) on every pull request.
 4. **Custom domain:** in the project's **Settings → Domains**, add `askandknock.com` and `www.askandknock.com`, then add the DNS records Vercel shows at your domain registrar. Set `askandknock.com` as the main domain and let `www` redirect to it. `SITE.url` in `src/lib/site.ts` must match, because the canonical links, sitemap and share previews use it.
+
+## Services and accounts
+
+Everything outside this repo that the site depends on. This file is public, so it never holds keys, passwords or private email addresses. **❓ marks something the repo can't show: the owner should fill it in, or keep it in a password manager.** Last checked December 12, 2026.
+
+| Service                                                           | What it's for                                                                                        | Account                                                                                                                                                           | If it lapses                                                                             |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| [Vercel](https://vercel.com)                                      | Hosting, deploys from `main`, environment variables, DNS, visit counts                               | ❓ login email                                                                                                                                                    | The site goes down, and so does email, because the DNS is here                           |
+| Domain `askandknock.com`                                          | The address. Registered December 12, 2026 and **expires December 12, 2027**                          | Registrar on record: Name.com. ❓ where it was bought (Vercel sells domains through registrars, so check **Vercel → Domains** first) and whether auto-renew is on | The site and `hello@` both stop, and someone else could buy the name                     |
+| [Resend](https://resend.com)                                      | Sends contact form messages. Receives mail for `hello@` and calls the forwarding webhook             | ❓ login email                                                                                                                                                    | The form shows an error and mail to `hello@` is lost. The rest of the site keeps working |
+| The team's Gmail inbox                                            | Receives forwarded `hello@` mail, and the contact form's messages if `CONTACT_TO_EMAIL` points to it | Address kept out of this public file                                                                                                                              | Messages have nowhere to go                                                              |
+| [GitHub](https://github.com/luisma13-code/ask-and-knock)          | The code and content, the "Protect main" ruleset, and the automatic checks (Actions)                 | `luisma13-code`                                                                                                                                                   | The live site stays up, but nothing new can be published                                 |
+| [Ko-fi](https://ko-fi.com/askandknock)                            | Gifts toward hosting                                                                                 | Page `askandknock`. ❓ login email and payout account                                                                                                             | The giving links break                                                                   |
+| [Google Search Console](https://search.google.com/search-console) | Shows how the site does in Google Search                                                             | ❓ Google account. A verification record is in the DNS                                                                                                            | Only the reports. The site stays in search results                                       |
+| [Bing Webmaster Tools](https://www.bing.com/webmasters)           | The same for Bing                                                                                    | ❓ whether it was set up                                                                                                                                          | Only the reports                                                                         |
+| [YouVersion Platform](https://platform.youversion.com)            | Optional: other translations on passage pages                                                        | Not set up (postponed)                                                                                                                                            | Nothing. Pages link to YouVersion instead                                                |
+
+**Environment variables** are set in Vercel under **Settings → Environment Variables**. Redeploy after changing one.
+
+| Variable                 | Service                 | Needed for                                          |
+| ------------------------ | ----------------------- | --------------------------------------------------- |
+| `RESEND_API_KEY`         | Resend (sending access) | Contact form                                        |
+| `CONTACT_TO_EMAIL`       | Inbox                   | Contact form: where messages go                     |
+| `CONTACT_FROM_EMAIL`     | Resend                  | Contact form: sender address (optional)             |
+| `RESEND_INBOUND_API_KEY` | Resend (full access)    | Forwarding `hello@`                                 |
+| `RESEND_WEBHOOK_SECRET`  | Resend webhook          | Forwarding `hello@`: proves a call came from Resend |
+| `INBOUND_FORWARD_TO`     | Inbox                   | Forwarding `hello@`: where mail goes                |
+| `SHOW_SAMPLE_PAGES`      | None                    | Demo pages only                                     |
+| `YVP_APP_KEY`            | YouVersion              | Other translations (optional)                       |
+
+**DNS records** are in Vercel under **Domains → askandknock.com**, because the domain uses Vercel's nameservers. Don't delete these:
+
+| Name                | Type                             | For                                                         |
+| ------------------- | -------------------------------- | ----------------------------------------------------------- |
+| `@` and `www`       | Managed by Vercel                | The site                                                    |
+| `@`                 | MX                               | Resend: receiving mail. Must be the domain's only MX record |
+| `send`              | Set by Resend                    | Resend: sending mail                                        |
+| `resend._domainkey` | TXT                              | Resend: signs mail so it isn't marked as spam               |
+| `@`                 | TXT `google-site-verification=…` | Google Search Console                                       |
+
+When you add or drop a service, update this section, `.env.example`, and the `/privacy` page if the service handles visitors' data.
 
 ## Search engines and sharing
 
