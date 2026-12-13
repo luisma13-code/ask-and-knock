@@ -32,3 +32,10 @@ test("a question explains a Hebrew word and links to the lexicon", async ({ page
   await expect(section.locator('bdi[lang="he"]')).toBeVisible();
   await expect(section.getByRole("link").first()).toHaveAttribute("href", /^https:/);
 });
+
+test("an answer shows its key idea in bold and links to a passage", async ({ page }) => {
+  await page.goto("/questions/why-did-jesus-have-to-die");
+  await expect(page.locator("strong", { hasText: "took our place" })).toBeVisible();
+  await page.getByRole("link", { name: "pierced for our transgressions" }).click();
+  await expect(page).toHaveURL(/\/passages\/isaiah-53-1-6/);
+});

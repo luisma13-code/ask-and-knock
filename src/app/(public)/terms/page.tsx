@@ -31,10 +31,10 @@ export default function TermsPage() {
         <section aria-labelledby="advice">
           <h2 id="advice">Not professional advice</h2>
           <p>
-            The answers here are general information about what Christians believe and why. They are
-            not pastoral counseling, and they are not legal, medical, financial or mental-health
-            advice. For decisions about your life, health or faith, talk with a pastor, a qualified
-            professional or people you trust.
+            The answers here are general information about what the Bible teaches and the evidence
+            for it. They are not pastoral counseling, and they are not legal, medical, financial or
+            mental-health advice. For decisions about your life, health or faith, talk with a
+            pastor, a qualified professional or people you trust.
           </p>
           <p>
             If you are thinking about ending your life or are in danger, in the US call or text{" "}

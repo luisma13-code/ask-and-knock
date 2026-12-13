@@ -5,7 +5,10 @@ test("a question shows full verses that open a Read in context page", async ({ p
   await expect(page.getByRole("heading", { name: "What the Bible says" })).toBeVisible();
   await expect(page.getByText("before Abraham was born, I am!")).toBeVisible();
 
-  await page.locator('a[href="/passages/john-8-48-59"]').click();
+  await page
+    .getByRole("link", { name: "Read in context" })
+    .and(page.locator('[href="/passages/john-8-48-59"]'))
+    .click();
   await expect(page.getByRole("heading", { level: 1, name: "John 8:48–59" })).toBeVisible();
   await expect(page.locator("#v58:visible")).toContainText("before Abraham was born, I am!");
   await expect(page.getByRole("heading", { name: "Study notes" })).toBeVisible();

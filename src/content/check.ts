@@ -6,6 +6,7 @@
  * Errors fail the check. Warnings flag content that later v1 phases will fill
  * in (sources, verses); `--strict` turns them into errors before launch.
  */
+import { parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { parseReference } from "@/lib/bible-reference";
 import { BIBLE_BOOKS, getBook } from "./bible-books";
 import { checkPublishers } from "./publishers";
@@ -22,9 +23,15 @@ export type CheckResult = { errors: string[]; warnings: string[] };
 /** Returns the exact BSB text of verses from–to in one chapter, or null if out of range. */
 export type BibleText = (book: string, chapter: number, from: number, to?: number) => string | null;
 
-/** Phrases that lean on how many people agree instead of on Scripture or a named person. */
+/**
+ * Phrases that lean on how many people agree, or speak of Christians as "those
+ * people", instead of pointing to Scripture, the evidence or a named person.
+ */
 const VAGUE_AUTHORITY =
-  /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b/i;
+  /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b|\bfor christians\b|\bchristianity (says|claims|teaches)\b|\bchristian beliefs?\b/i;
+
+/** More bold than this and nothing stands out. */
+const MAX_BOLD = 2;
 
 const wordCount = (text: string) => text.trim().split(/\s+/).length;
 
@@ -106,10 +113,33 @@ export function checkContent(
       }
     }
 
-    const vague = q.answer_summary.match(VAGUE_AUTHORITY);
+    const answer = plainAnswer(q.answer_summary);
+    const parts = parseAnswer(q.answer_summary);
+    if (/\*\*|\]\(/.test(answer)) {
+      errors.push(
+        `${at}: the answer has a bold mark or link that isn't closed or isn't a site path.`,
+      );
+    }
+    if (parts.filter((p) => p.kind === "strong").length > MAX_BOLD) {
+      errors.push(`${at}: bold at most ${MAX_BOLD} key ideas in the answer.`);
+    }
+    for (const part of parts) {
+      if (part.kind !== "link") continue;
+      const [, section, slug] = /^\/(questions|passages)\/([a-z0-9-]+)$/.exec(part.href) ?? [];
+      const exists = section === "questions" ? questionTitles.has(slug) : passagesBySlug.has(slug);
+      if (!section || !exists) {
+        errors.push(
+          `${at}: the answer links to "${part.href}", which isn't a question or passage.`,
+        );
+      } else if (section === "questions" && slug === q.slug) {
+        errors.push(`${at}: the answer links to itself.`);
+      }
+    }
+
+    const vague = answer.match(VAGUE_AUTHORITY);
     if (vague) {
       errors.push(
-        `${at}: "${vague[0]}" rests on numbers. Say what the Bible teaches, or name who holds the view.`,
+        `${at}: "${vague[0]}" rests on numbers or on "what Christians think". Say what the Bible teaches, give the evidence, or name who holds the view.`,
       );
     }
 
@@ -119,7 +149,7 @@ export function checkContent(
 
     if (q.sources.length < 2) warnings.push(`${at}: has ${q.sources.length} sources (needs 2–3).`);
     if (q.verses.length < 2) warnings.push(`${at}: has ${q.verses.length} verses (needs 2–4).`);
-    const words = wordCount(q.answer_summary);
+    const words = wordCount(answer);
     if (words < 80 || words > 170) warnings.push(`${at}: answer is ${words} words (aim 100–150).`);
   }
 

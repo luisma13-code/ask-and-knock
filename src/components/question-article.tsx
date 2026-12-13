@@ -55,7 +55,25 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
               </p>
               <ReviewStatus review={q.review} />
             </div>
-            <p className="text-lg leading-relaxed">{q.shortAnswer}</p>
+            <p className="text-lg leading-relaxed">
+              {q.answerParts.map((part, i) =>
+                part.kind === "link" ? (
+                  <Link
+                    key={i}
+                    href={part.href}
+                    className="text-primary decoration-highlight underline underline-offset-4 hover:decoration-2"
+                  >
+                    {part.text}
+                  </Link>
+                ) : part.kind === "strong" ? (
+                  <strong key={i} className="font-semibold">
+                    {part.text}
+                  </strong>
+                ) : (
+                  part.text
+                ),
+              )}
+            </p>
             {q.sources.length > 0 && (
               <div className="mt-5 border-t pt-4">
                 <p className="text-muted-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
