@@ -58,6 +58,7 @@ The site runs without any settings. Each one turns on an optional part. Copy [`.
 | `CONTACT_FROM_EMAIL` | Contact form: sender address on a domain verified in Resend (optional)                              |
 | `YVP_APP_KEY`        | More translations on passage pages, from the [YouVersion Platform](https://platform.youversion.com) |
 | `SHOW_SAMPLE_PAGES`  | The made-up minister pages, when set to `true` on a deployed site                                   |
+| `SEASON`             | Which season the home page shows: by date when empty. See [Seasons](#seasons)                       |
 
 To deploy your own copy, import the repo in [Vercel](https://vercel.com), which detects Next.js, and add any settings there. No database is needed. Change `SITE` in `src/lib/site.ts` to your own name, address and links first.
 
@@ -73,6 +74,23 @@ To deploy your own copy, import the repo in [Vercel](https://vercel.com), which 
 - **Sample minister pages** are under `/samples`. They are made up, carry a banner and always show with `npm run dev`. When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, their two test files and the sample link check in `tests/e2e/contact.spec.ts`.
 - **Search engines** get `/sitemap.xml` and `/robots.txt` (`src/app/sitemap.ts`, `src/app/robots.ts`). Share images come from `src/lib/share-image.tsx`.
 - **Visit counts** use Vercel Web Analytics, without cookies (`<Analytics />` in `src/app/layout.tsx`).
+
+## Seasons
+
+The home page can show one seasonal panel between the search box and "Explore by topic". Christmas is the first, from December 1 to January 6.
+
+- **By date:** this is the default. The page checks the date in US Eastern time about once an hour, so a season starts and ends without a redeploy.
+- **By hand:** in Vercel, open **Settings → Environment Variables**, set `SEASON`, and redeploy. Choose the Preview environment to try it without changing the live site.
+
+  | `SEASON`        | What the home page shows            |
+  | --------------- | ----------------------------------- |
+  | empty or `auto` | The season for today's date, if any |
+  | `christmas`     | That season, whatever the date      |
+  | `off`           | No season                           |
+
+- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
+- **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
+- **Dates, heading and verse** are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
 
 ## Rules to keep
 

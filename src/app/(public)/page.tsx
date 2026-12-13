@@ -8,16 +8,19 @@ import {
   Users,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { cache, Suspense } from "react";
 import { CategoryIcon } from "@/components/icons";
 import { OpenDoor } from "@/components/open-door";
 import { SearchBox } from "@/components/search-box";
+import { SeasonPanel } from "@/components/season-panel";
 import { ThemeVerse } from "@/components/theme-verse";
 import { groupByCategory } from "@/lib/group-by-category";
 import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE, THEME_VERSE } from "@/lib/site";
 import { listPublishedQuestions, type QuestionSummary } from "@/server/services/questions";
+import { getCurrentSeason } from "@/server/services/seasons";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -117,6 +120,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <CurrentSeason />
+
       <section
         id="questions"
         aria-labelledby="questions-heading"
@@ -209,6 +214,19 @@ export default function HomePage() {
   );
 }
 
+/**
+ * The seasonal panel, or nothing out of season. "use cache" with the "hours"
+ * profile re-renders this at most once an hour, so a season starts and ends by
+ * itself without a redeploy while the page stays as fast as a static one.
+ */
+async function CurrentSeason() {
+  "use cache";
+  cacheLife("hours");
+  const current = await getCurrentSeason();
+  if (!current) return null;
+  return <SeasonPanel {...current} className="mx-auto max-w-6xl px-4 pt-2 pb-4 sm:px-6" />;
+}
+
 /** "Ask", "Seek" or "Knock" above a section heading. */
 function StepLabel({ children }: { children: string }) {
   return (
@@ -220,8 +238,8 @@ function StepLabel({ children }: { children: string }) {
 }
 
 /**
- * Content comes from the files in /content, so this page is rendered once at
- * build time. React's cache() lets both sections below share one read.
+ * Content comes from the files in /content, so these lists only change with a
+ * deploy. React's cache() lets both sections below share one read.
  */
 const loadQuestions = cache((): Promise<QuestionSummary[]> => listPublishedQuestions());
 

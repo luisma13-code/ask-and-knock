@@ -19,6 +19,8 @@ export default defineConfig({
   ],
   webServer: {
     command: "npm run dev",
+    // Show the Christmas panel whatever the date, so its tests pass all year.
+    env: { SEASON: "christmas" },
     url: "http://localhost:3000",
     reuseExistingServer: !process.env.CI,
   },

@@ -11,6 +11,7 @@
  */
 import { z } from "zod";
 import { CATEGORY_SLUGS } from "./categories";
+import { SEASON_SLUGS } from "./seasons";
 
 const slug = z
   .string()
@@ -101,6 +102,11 @@ export const questionSchema = z
     slug,
     question: z.string().min(5).max(200).describe("The question as a visitor would ask it."),
     category: z.enum(CATEGORY_SLUGS),
+    seasons: z
+      .array(z.enum(SEASON_SLUGS))
+      .min(1)
+      .optional()
+      .describe("Optional. Seasons whose home page panel and page list this question."),
     answer_summary: z
       .string()
       .min(1)

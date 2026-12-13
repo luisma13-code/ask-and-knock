@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: hebrews-2-14-18
+reference: Hebrews 2:14–18
+book: hebrews
+chapter: 2
+verse_start: 14
+verse_end: 18
+focus_verses:
+  - 14
+  - 15
+  - 17
+  - 18
+translation: BSB
+passage_verses:
+  - number: 14
+    text: >-
+      Now since the children have flesh and blood, He too shared in their humanity, so
+      that by His death He might destroy him who holds the power of death, that is, the
+      devil,
+  - number: 15
+    text: >-
+      and free those who all their lives were held in slavery by their fear of death.
+  - number: 16
+    text: >-
+      For surely it is not the angels He helps, but the descendants of Abraham.
+  - number: 17
+    text: >-
+      For this reason He had to be made like His brothers in every way, so that He might
+      become a merciful and faithful high priest in service to God, in order to make
+      atonement for the sins of the people.
+  - number: 18
+    text: >-
+      Because He Himself suffered when He was tempted, He is able to help those who are
+      being tempted.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Hebrews 2
+    source_url: https://biblehub.com/commentaries/barnes/hebrews/2.htm
+    text: >-
+      Barnes says the Son of God became human because the work he came to do required him
+      to die, and neither God nor an angel can die. By dying he broke the devil's hold.
+      Sharing our nature also means he knows how to feel compassion for us in our
+      troubles.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Hebrews 2
+    source_url: https://biblehub.com/commentaries/jfb/hebrews/2.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary says the word for "helps" in verse 16 pictures
+      taking someone by the hand. It adds that Jesus didn't need suffering to teach him
+      mercy. He took on human life, with its sorrows, so that he could be a priest who
+      truly feels with us.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

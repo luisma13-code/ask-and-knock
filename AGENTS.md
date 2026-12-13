@@ -13,7 +13,7 @@ summarize; we never copy others' content.
 
 ## Current phase
 
-v1: a read-only public site built from files. 55 questions in 9 categories,
+v1: a read-only public site built from files. 62 questions in 9 categories,
 full Bible verses (Berean Standard Bible, public domain) with "Read in
 context" pages, a Read the Bible page, and a contact form that emails the owner
 (src/server/services/contact.ts; nothing is stored). No logins, roles, admin screen or

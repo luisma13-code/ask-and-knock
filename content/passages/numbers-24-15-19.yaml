@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: numbers-24-15-19
+reference: Numbers 24:15–19
+book: numbers
+chapter: 24
+verse_start: 15
+verse_end: 19
+focus_verses:
+  - 17
+translation: BSB
+passage_verses:
+  - number: 15
+    text: >-
+      Then Balaam lifted up an oracle, saying, “This is the prophecy of Balaam son of
+      Beor, the prophecy of a man whose eyes are open,
+  - number: 16
+    text: >-
+      the prophecy of one who hears the words of God, who has knowledge from the Most
+      High, who sees a vision from the Almighty, who bows down with eyes wide open:
+  - number: 17
+    text: >-
+      I see him, but not now; I behold him, but not near. A star will come forth from
+      Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and
+      strike down all the sons of Sheth.
+  - number: 18
+    text: >-
+      Edom will become a possession, as will Seir, his enemy; but Israel will perform with
+      valor.
+  - number: 19
+    text: >-
+      A ruler will come from Jacob and destroy the survivors of the city.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Numbers 24
+    source_url: https://biblehub.com/commentaries/barnes/numbers/24.htm
+    text: >-
+      Barnes says many nations used a star as a picture of royal power, and believed that
+      stars or comets announced the birth of great kings. He sees Israel's line of kings
+      here first, and then a greater fulfillment in the Messiah. For Christians, he says,
+      the link to the star the wise men saw is plain.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Numbers 24
+    source_url: https://biblehub.com/commentaries/jfb/numbers/24.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary says the star and scepter are picture language
+      for a great ruler. It takes that ruler to be David first, and above all the Messiah.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -3,6 +3,7 @@ import { BIBLE_BOOKS } from "@/content/bible-books";
 import { SITE } from "@/lib/site";
 import { listPublishedPassageSlugs } from "@/server/services/passages";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
+import { listSeasonSlugs } from "@/server/services/seasons";
 
 /**
  * /sitemap.xml, so search engines find every question. Built from the content
@@ -36,6 +37,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   }
 
+  for (const slug of await listSeasonSlugs()) {
+    pages.push({ url: url(`/seasons/${slug}`), changeFrequency: "monthly", priority: 0.7 });
+  }
   for (const slug of await listPublishedPassageSlugs()) {
     pages.push({ url: url(`/passages/${slug}`), changeFrequency: "yearly", priority: 0.4 });
   }
