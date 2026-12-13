@@ -144,7 +144,12 @@ The key stays on the server (`src/server/services/translations.ts`). Publishers 
 
 ### Contact email
 
-The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` in `src/lib/site.ts`). Resend only sends mail, so receiving at that address needs a forwarding service. The domain uses Vercel's DNS, which has a ready-made preset for [ImprovMX](https://improvmx.com/guides/vercel). Create an alias from `hello` to the team's inbox there, add the preset to the domain in Vercel, and send a test email. Keep the records Resend asked for (`send` and `resend._domainkey`).
+The Contact, Privacy and Terms pages show `hello@askandknock.com` (`SITE.email` in `src/lib/site.ts`). The contact form's mail goes out through Resend. Mail sent to `hello@` comes in through [ImprovMX](https://improvmx.com/guides/vercel), which forwards it to the team's inbox. No code in this repo is involved.
+
+1. In ImprovMX, add `askandknock.com` with an alias from `hello` to the team's inbox.
+2. In Vercel, open **Domains → askandknock.com** and delete Resend's **MX** record on the root domain (`@`), if there is one. Only one service can receive a domain's mail.
+3. Choose **Add DNS Preset → ImprovMX**. Keep the records Resend needs for sending (`send` and `resend._domainkey`).
+4. Send a test email to `hello@askandknock.com` from an address other than the team's inbox.
 
 **Spam protection:** a hidden field that only bots fill in, a minimum time to complete the form, and a limit of 5 messages an hour per visitor and 20 in total. Those counts live in each server's memory, so for a firmer limit add a rate limiting rule in Vercel's **Firewall** for `POST` requests to `/contact`, counted by IP address (the free plan includes one). If spam still gets through, the next step is a Cloudflare Turnstile check.
 
@@ -152,12 +157,38 @@ The privacy note is in `src/components/contact-form.tsx`, and the full policy is
 
 ## Deploy (Vercel)
 
-v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and `RESEND_API_KEY` and `CONTACT_TO_EMAIL` for the contact form (see above). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
+v1 needs no database or `vercel.json`, and its environment variables are optional: `YVP_APP_KEY` for translations, `SHOW_SAMPLE_PAGES` for the demo pages, and the contact form's email settings (all listed in [Services and accounts](#services-and-accounts)). Every page except search and contact is built ahead of time, and Next.js copies the `content/` and `data/bible/` files the search page reads into the deployment.
 
 1. Push the repo to GitHub, then in Vercel choose **Add New → Project** and import it. Vercel detects Next.js; keep the default build command (`next build`).
 2. Node 24 comes from `engines` in `package.json`.
 3. Before each deploy, run `npm run content:links`. CI runs everything else (lint, types, formatting, strict content check, unit tests, build and end-to-end tests) on every pull request.
 4. **Custom domain:** in the project's **Settings → Domains**, add `askandknock.com` and `www.askandknock.com`, then add the DNS records Vercel shows at your domain registrar. Set `askandknock.com` as the main domain and let `www` redirect to it. `SITE.url` in `src/lib/site.ts` must match, because the canonical links, sitemap and share previews use it.
+
+## Services and accounts
+
+What the site uses outside this repo. Logins, renewal dates, DNS records and recovery details are kept privately by the owner, never here.
+
+| Service                                                                                                                       | What it's for                                                                 |
+| ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| [Vercel](https://vercel.com)                                                                                                  | Hosting, deploys from `main`, environment variables, DNS, visit counts        |
+| [Resend](https://resend.com)                                                                                                  | Sends contact form messages                                                   |
+| [ImprovMX](https://improvmx.com)                                                                                              | Receives mail for `hello@askandknock.com` and forwards it to the team's inbox |
+| [GitHub](https://github.com/luisma13-code/ask-and-knock)                                                                      | Code, content and automatic checks                                            |
+| [Ko-fi](https://ko-fi.com/askandknock)                                                                                        | Gifts toward hosting                                                          |
+| [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) | Search reports                                                                |
+| [YouVersion Platform](https://platform.youversion.com)                                                                        | Optional: other translations on passage pages                                 |
+
+Settings are environment variables: in Vercel for the live site, and in `.env.local` on your computer. Only their names belong in this repo, never their values.
+
+| Variable             | Needed for                              |
+| -------------------- | --------------------------------------- |
+| `RESEND_API_KEY`     | Contact form                            |
+| `CONTACT_TO_EMAIL`   | Contact form: where messages go         |
+| `CONTACT_FROM_EMAIL` | Contact form: sender address (optional) |
+| `SHOW_SAMPLE_PAGES`  | Demo pages                              |
+| `YVP_APP_KEY`        | Other translations (optional)           |
+
+When you add or drop a service, update this section, `.env.example`, and the `/privacy` page if the service handles visitors' data.
 
 ## Search engines and sharing
 
