@@ -35,6 +35,8 @@ CrossExamined and BibleProject publish shorter statements that don't spell out e
 
 For a general publisher, such as a large book company, list the approved `authors`.
 
+For one person without a published statement, use the statement of the church or school they belong to, and name it in `statement_from`. Luis approves each person himself.
+
 ## Checking again
 
 Read each statement again once a year, and whenever a ministry changes leaders or its statement. Then update `checked_at`. If a publisher no longer meets the standard, remove it from the list. The content check then names every answer that still uses it.
