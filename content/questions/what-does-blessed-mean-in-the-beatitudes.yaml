@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-blessed-mean-in-the-beatitudes
+question: What does "blessed" mean in the Beatitudes?
+category: hebrew-and-greek-words
+answer_summary: >-
+  In [the Beatitudes](/passages/matthew-5-1-12), "blessed" translates the Greek word makarios. It
+  means more than feeling cheerful or having an easy life. It describes **someone who is truly well
+  off with God**, even when life is hard. The Greek Old Testament uses the same word in [Psalm
+  1](/passages/psalm-1-1-6), where the blessed person is like a tree planted by streams of water. No
+  English word fits perfectly. Some Bibles say "happy," BibleProject explains the Hebrew behind it
+  as "the good life," and Jonathan Pennington prefers "flourishing." The surprise is whom Jesus
+  calls blessed: the poor in spirit, those who mourn, the persecuted. He gives the reason each time:
+  the kingdom of heaven is theirs, and they will be comforted. Brandon Crowe points out that Jesus
+  announces the kingdom before he describes how its people live. So the Beatitudes aren't a way to
+  earn God's favor. They are **a gift and a way of life**.
+sources:
+  - name: Ligonier Ministries (Brandon Crowe)
+    title: "To Be Blessed"
+    url: https://learn.ligonier.org/articles/be-blessed
+  - name: The Gospel Coalition (Trevin Wax, on Jonathan Pennington)
+    title: "How the Beatitudes Invite You to Experience True Human Flourishing"
+    url: https://www.thegospelcoalition.org/blogs/trevin-wax/how-the-beatitudes-invite-you-to-experience-true-human-flourishing/
+  - name: BibleProject
+    title: 'What Does "Blessed" Mean? (The Beatitudes Pt. 1)'
+    url: https://bibleproject.com/podcasts/what-does-blessed-mean-beatitudes-pt-1/
+verses:
+  - reference: Matthew 5:3–4
+    translation: BSB
+    text: >-
+      “Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who
+      mourn, for they will be comforted.
+    context_page_slug: matthew-5-1-12
+  - reference: Matthew 5:10
+    translation: BSB
+    text: >-
+      Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of
+      heaven.
+    context_page_slug: matthew-5-1-12
+  - reference: Psalm 1:1
+    translation: BSB
+    text: >-
+      Blessed is the man who does not walk in the counsel of the wicked, or set foot on the path of
+      sinners, or sit in the seat of mockers.
+    context_page_slug: psalm-1-1-6
+language_notes:
+  - word: μακάριος
+    transliteration: makarios
+    language: greek
+    reference: Matthew 5:3
+    text: >-
+      The lexicon gives "blessed" and "happy." It links the pattern "blessed is the one who…" to the
+      Hebrew ashre in Psalm 1:1. Jesus uses the same word in John 20:29 for those who believe in him
+      without having seen him.
+    source:
+      name: Thayer's Greek Lexicon
+      title: "makarios (Strong's Greek 3107)"
+      url: https://biblehub.com/greek/3107.htm
+  - word: אַשְׁרֵי
+    transliteration: ashre
+    language: hebrew
+    reference: Psalm 1:1
+    text: >-
+      This is the first word of the book of Psalms. BibleProject explains it as "the good life," and
+      matches it with the Greek makarios. It is a different word from barukh, which is about
+      receiving blessings from God.
+    source:
+      name: BibleProject
+      title: 'What Does "Blessed" Mean? (The Beatitudes Pt. 1)'
+      url: https://bibleproject.com/podcasts/what-does-blessed-mean-beatitudes-pt-1/
+  - word: בָּרַךְ
+    transliteration: barak
+    language: hebrew
+    reference: Genesis 1:28
+    text: >-
+      Hebrew has a different word for giving a blessing, as when God blesses Adam and Eve. In the
+      New Testament, the word for that is eulogeo, which is about speaking good words. English uses
+      "bless" for both ideas, so it's easy to miss that the Beatitudes use the other word.
+    source:
+      name: Got Questions Ministries
+      title: "What is a blessing according to the Bible?"
+      url: https://www.gotquestions.org/blessing-Bible.html
+resources:
+  - slug: bibleproject-meaning-of-the-beatitudes
+    title: "“Blessed are the Poor in Spirit”: Explore the Meaning of the Beatitudes"
+    url: https://www.youtube.com/watch?v=s9246LGlngs
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    duration_minutes: 7
+    summary: >-
+      An animated look at the Beatitudes and the kinds of people in the crowd when Jesus spoke them.
+  - slug: bibleproject-what-does-blessed-mean-podcast
+    title: 'What Does "Blessed" Mean? (The Beatitudes Pt. 1)'
+    url: https://bibleproject.com/podcasts/what-does-blessed-mean-beatitudes-pt-1/
+    type: podcast
+    role: go_deeper
+    creator: null
+    organization: BibleProject
+    audience: intermediate
+    duration_minutes: 34
+    summary: >-
+      A conversation about makarios, the Hebrew words ashre and barukh, and what Jesus means by the
+      good life.
+  - slug: ligonier-to-be-blessed
+    title: "To Be Blessed"
+    url: https://learn.ligonier.org/articles/be-blessed
+    type: article
+    role: go_deeper
+    creator: Brandon Crowe
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Reads the Beatitudes alongside Psalm 1 and Deuteronomy, and shows how Jesus himself lives them
+      out.
+  - slug: tgc-beatitudes-human-flourishing
+    title: "How the Beatitudes Invite You to Experience True Human Flourishing"
+    url: https://www.thegospelcoalition.org/blogs/trevin-wax/how-the-beatitudes-invite-you-to-experience-true-human-flourishing/
+    type: article
+    role: go_deeper
+    creator: Trevin Wax
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Introduces Jonathan Pennington's book on the Sermon on the Mount and his case for reading
+      makarios as "flourishing."
+  - slug: ligonier-sproul-who-is-blessed
+    title: "Who Is Blessed?"
+    url: https://www.youtube.com/watch?v=HUtdHf0rXcQ
+    type: video
+    role: go_deeper
+    creator: R.C. Sproul
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: 4
+    summary: >-
+      A short clip on how Jesus turns this world's idea of a blessed life upside down.
+related:
+  - slug: what-does-shalom-mean
+    title: 'What does "shalom" mean in the Bible?'
+  - slug: where-is-god-when-i-am-suffering
+    title: "Where is God when I'm suffering?"
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: "Do I need Hebrew and Greek to understand the Bible?"
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

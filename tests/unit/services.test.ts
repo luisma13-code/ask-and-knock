@@ -28,6 +28,31 @@ describe("question and resource services (content files)", () => {
     expect(page!.review).toBeNull();
   });
 
+  it("explains the Greek and Hebrew behind the word-study answers", async () => {
+    const word = await getPublishedQuestionBySlug("what-does-the-bible-mean-by-the-word");
+    expect(word?.languageNotes.map((n) => n.transliteration)).toEqual([
+      "logos",
+      "dabar",
+      "eskenosen",
+    ]);
+    const blessed = await getPublishedQuestionBySlug("what-does-blessed-mean-in-the-beatitudes");
+    expect(blessed?.languageNotes.map((n) => n.transliteration)).toEqual([
+      "makarios",
+      "ashre",
+      "barak",
+    ]);
+  });
+
+  it("links the Ethiopian Bible answer from the questions on canon", async () => {
+    for (const slug of [
+      "which-books-are-not-in-the-bible-and-why",
+      "what-does-it-mean-for-a-book-to-be-canon",
+    ]) {
+      const page = await getPublishedQuestionBySlug(slug);
+      expect(page?.related.map((q) => q.slug)).toContain("what-is-the-ethiopian-bible");
+    }
+  });
+
   it("returns null for an unknown question", async () => {
     expect(await getPublishedQuestionBySlug("no-such-question")).toBeNull();
   });
