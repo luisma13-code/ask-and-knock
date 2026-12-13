@@ -7,7 +7,9 @@ test("the home page shows the Christmas panel above the topics", async ({ page }
   const panel = page.getByRole("region", { name: /What happened in Bethlehem/ });
   await expect(panel).toBeVisible();
   await expect(panel.getByText(/a Savior has been born to you/)).toBeVisible();
-  await expect(panel.getByRole("listitem")).not.toHaveCount(0);
+  await expect(panel.getByRole("listitem").first()).toContainText(
+    "What is the real meaning of Christmas?",
+  );
 
   const topics = page.getByRole("heading", { name: "Explore by topic" });
   expect((await panel.boundingBox())!.y).toBeLessThan((await topics.boundingBox())!.y);

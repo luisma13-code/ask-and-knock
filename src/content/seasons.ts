@@ -29,6 +29,7 @@ export const SEASONS: ReadonlyArray<Season & { slug: SeasonSlug }> = [
     name: "Christmas",
     heading: "What happened in Bethlehem, and does it matter?",
     featured: [
+      "what-is-the-real-meaning-of-christmas",
       "is-christmas-a-pagan-holiday",
       "was-jesus-really-born-of-a-virgin",
       "did-luke-get-the-census-wrong",
