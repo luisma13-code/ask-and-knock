@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-racism
+question: What does the Bible say about racism?
+category: society-and-politics
+seasons: [martin-luther-king-jr-day]
+answer_summary: >-
+  The Bible teaches that **there is one human race**. God [made us in his
+  image](/passages/genesis-1-26-31), and [he made every nation from one
+  man](/passages/acts-17-22-31). Got Questions says that what we call "races" are really different
+  ethnic groups in one human family. God doesn't play favorites, so we shouldn't either. Charles
+  Ware compares our broken relationships to the story of Cain, who killed his own brother and then
+  asked, "Am I my brother's keeper?" The first churches faced a deep divide too, between Jews and
+  Gentiles. Paul wrote that [Jesus tore down that wall through the
+  cross](/passages/ephesians-2-11-18) and made the two into one new people. That is why Got
+  Questions calls every form of racism an insult to what Christ did there. It also speaks to both
+  sides of the hurt. Those who have been racist need to repent, and those who have been wronged are
+  called to forgive, as God forgives us.
+sources:
+  - name: Got Questions Ministries
+    title: "What does the Bible say about racism?"
+    url: https://www.gotquestions.org/racism-Bible.html
+  - name: Answers in Genesis (Charles Ware)
+    title: "Racial Reconciliation That Matters"
+    url: https://answersingenesis.org/racism/racial-reconciliation-matters/
+  - name: Ligonier Ministries
+    title: "The One New Man"
+    url: https://learn.ligonier.org/devotionals/one-new-man
+verses:
+  - reference: Genesis 1:27
+    translation: BSB
+    text: >-
+      So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+    context_page_slug: genesis-1-26-31
+  - reference: Acts 17:26
+    translation: BSB
+    text: >-
+      From one man He made every nation of men, that they should inhabit the whole earth; and He
+      determined their appointed times and the boundaries of their lands.
+    context_page_slug: acts-17-22-31
+  - reference: Ephesians 2:14–16
+    translation: BSB
+    text: >-
+      For He Himself is our peace, who has made the two one and has torn down the dividing wall of
+      hostility by abolishing in His flesh the law of commandments and decrees. He did this to
+      create in Himself one new man out of the two, thus making peace and reconciling both of them
+      to God in one body through the cross, by which He put to death their hostility.
+    context_page_slug: ephesians-2-11-18
+resources:
+  - slug: gotquestions-racism
+    title: "What does the Bible say about racism?"
+    url: https://www.gotquestions.org/racism-Bible.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: >-
+      A short answer that starts with one human race made in God's image, and ends with what the
+      Bible asks of those who have been racist and those who have been hurt by it.
+  - slug: aig-racial-reconciliation-that-matters
+    title: "Racial Reconciliation That Matters"
+    url: https://answersingenesis.org/racism/racial-reconciliation-matters/
+    type: article
+    role: go_deeper
+    creator: Charles Ware
+    organization: Answers in Genesis
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      A Bible college president who has worked on this since 1968 explains why one common ancestor
+      and one Savior should change how churches live together.
+  - slug: southern-equip-christmas-end-of-racism
+    title: "Merry Christmas should mean the end of racism"
+    url: https://equip.sbts.edu/article/merry-christmas-should-mean-the-end-of-racism/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Southern Seminary
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Follows God's promise to bless every family on earth from Genesis to the birth of Jesus, and
+      shows why racism doesn't fit with it.
+related:
+  - slug: do-human-rights-come-from-god
+    title: "Do human rights come from God?"
+  - slug: does-the-bible-support-slavery
+    title: "Does the Bible support slavery?"
+  - slug: what-does-the-bible-say-about-immigration
+    title: "What does the Bible say about immigration?"
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

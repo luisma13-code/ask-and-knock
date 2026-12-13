@@ -22,7 +22,7 @@ export async function generateMetadata({
   const data = await getSeasonBySlug((await params).slug);
   if (!data) return {};
   const title = `${data.season.name} questions`;
-  const description = `Short, cited answers to questions about ${data.season.name}, with Bible verses and trusted resources.`;
+  const description = `Short, cited answers to questions ${data.season.display === "light" ? "for" : "about"} ${data.season.name}, with Bible verses and trusted resources.`;
   const path = `/seasons/${data.season.slug}`;
   return {
     title,

@@ -32,3 +32,15 @@ test("the Christmas page is in the sitemap", async ({ request }) => {
   const sitemap = await (await request.get("/sitemap.xml")).text();
   expect(sitemap).toContain("<loc>https://askandknock.com/seasons/christmas</loc>");
 });
+
+test("a light holiday's page shows its verse and questions", async ({ page }) => {
+  await page.goto("/seasons/martin-luther-king-jr-day");
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Where does justice come from?" }),
+  ).toBeVisible();
+  await expect(page.getByText(/let justice roll on like a river/)).toBeVisible();
+  await page.getByRole("link", { name: "What does the Bible say about racism?" }).click();
+  await expect(
+    page.getByRole("heading", { level: 1, name: "What does the Bible say about racism?" }),
+  ).toBeVisible();
+});

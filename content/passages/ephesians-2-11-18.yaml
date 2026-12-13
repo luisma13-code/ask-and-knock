@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: ephesians-2-11-18
+reference: Ephesians 2:11–18
+book: ephesians
+chapter: 2
+verse_start: 11
+verse_end: 18
+focus_verses:
+  - 14
+  - 15
+  - 16
+translation: BSB
+passage_verses:
+  - number: 11
+    text: >-
+      Therefore remember that formerly you who are Gentiles in the flesh and called uncircumcised by
+      the so-called circumcision (that done in the body by human hands)—
+  - number: 12
+    text: >-
+      remember that at that time you were separate from Christ, alienated from the commonwealth of
+      Israel, and strangers to the covenants of the promise, without hope and without God in the
+      world.
+  - number: 13
+    text: >-
+      But now in Christ Jesus you who once were far away have been brought near through the blood of
+      Christ.
+  - number: 14
+    text: >-
+      For He Himself is our peace, who has made the two one and has torn down the dividing wall of
+      hostility
+  - number: 15
+    text: >-
+      by abolishing in His flesh the law of commandments and decrees. He did this to create in
+      Himself one new man out of the two, thus making peace
+  - number: 16
+    text: >-
+      and reconciling both of them to God in one body through the cross, by which He put to death
+      their hostility.
+  - number: 17
+    text: >-
+      He came and preached peace to you who were far away and peace to those who were near.
+  - number: 18
+    text: >-
+      For through Him we both have access to the Father by one Spirit.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Ephesians 2
+    source_url: https://biblehub.com/commentaries/barnes/ephesians/2.htm
+    text: >-
+      Barnes says Jews and Gentiles had looked on each other with hatred and scorn. Now they worship
+      the same God and share the same Savior, the same hope and the same family. He concludes that
+      the best way to make peace between divided people is to bring them to the same Savior.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Ephesians 2
+    source_url: https://biblehub.com/commentaries/mhc/ephesians/2.htm
+    text: >-
+      Matthew Henry says Jesus made peace by giving himself as the sacrifice. He is the source of
+      our peace with God, and of the unity between Jewish and Gentile believers in one church.
+      Through him, sinners can come near to God as a Father, with the Holy Spirit teaching them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

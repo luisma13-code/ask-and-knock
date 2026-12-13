@@ -29,6 +29,30 @@ describe("season dates", () => {
   });
 });
 
+describe("Martin Luther King Jr. Day", () => {
+  it("shows from a week before the third Monday in January through that Monday", () => {
+    const season = SEASONS.find((s) => s.slug === "martin-luther-king-jr-day")!;
+    expect(season.window(2027)).toEqual({ start: "2027-01-11", end: "2027-01-18" });
+    // January 1 is a Monday in 2029 and a Tuesday in 2030: the earliest and latest dates.
+    expect(season.window(2029)).toEqual({ start: "2029-01-08", end: "2029-01-15" });
+    expect(season.window(2030)).toEqual({ start: "2030-01-14", end: "2030-01-21" });
+
+    expect(seasonByDate(new Date("2027-01-11T04:59:59Z"))).toBeNull();
+    expect(seasonByDate(new Date("2027-01-11T05:00:00Z"))?.slug).toBe(season.slug);
+    expect(seasonByDate(new Date("2027-01-19T04:59:59Z"))?.slug).toBe(season.slug);
+    expect(seasonByDate(new Date("2027-01-19T05:00:00Z"))).toBeNull();
+  });
+});
+
+it("never shows two seasons on the same day", () => {
+  for (let year = 2026; year < 2056; year++) {
+    const windows = SEASONS.flatMap((s) => [s.window(year), s.window(year + 1)]).toSorted((a, b) =>
+      a.start.localeCompare(b.start),
+    );
+    windows.slice(1).forEach((w, i) => expect(w.start > windows[i].end).toBe(true));
+  }
+});
+
 describe("the SEASON setting", () => {
   it("can force a season or turn every season off", () => {
     expect(pickSeason("christmas", JULY)?.slug).toBe("christmas");
@@ -73,7 +97,9 @@ describe("season questions", () => {
   });
 
   it("hides a season with too few questions, even when the setting names it", async () => {
-    const tagged = (await fileContentSource.listQuestions()).filter((q) => q.seasons);
+    const tagged = (await fileContentSource.listQuestions()).filter((q) =>
+      q.seasons?.includes("christmas"),
+    );
     vi.spyOn(fileContentSource, "listQuestions").mockResolvedValue(
       tagged.slice(0, MIN_SEASON_QUESTIONS - 1),
     );

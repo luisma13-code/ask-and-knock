@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-human-rights-come-from-god
+question: Do human rights come from God?
+category: society-and-politics
+seasons: [martin-luther-king-jr-day]
+answer_summary: >-
+  The Bible doesn't use the phrase "human rights," but it gives the reason for them: **God made
+  every person in his image**. After the flood, God gave that as the reason [why murder is so
+  serious](/passages/genesis-9-1-7). His law also protected life, marriage, property and the truth,
+  and it told Israel to [treat foreigners
+  well](/questions/what-does-the-bible-say-about-immigration) and provide for the poor. Got
+  Questions says the American Declaration of Independence agrees with Scripture when it says our
+  rights come from our Creator. Stand to Reason asks what else could make us equal. We differ in
+  strength, skill and health, but no one has more of God's image than anyone else. If our worth
+  depends on what we can do, we can lose it. If rights come only from the people in power, they can
+  take them away. But **if our worth comes from God, it belongs to every person**, at every age.
+sources:
+  - name: Got Questions Ministries
+    title: "What does the Bible say about human rights?"
+    url: https://www.gotquestions.org/human-rights.html
+  - name: Stand to Reason
+    title: "The Imago Dei in Man"
+    url: https://www.str.org/w/the-imago-dei-in-man
+  - name: Stand to Reason
+    title: "Atheism and Universal Human Rights"
+    url: https://www.str.org/w/atheism-and-universal-human-rights
+verses:
+  - reference: Genesis 1:27
+    translation: BSB
+    text: >-
+      So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+    context_page_slug: genesis-1-26-31
+  - reference: Genesis 9:6
+    translation: BSB
+    text: >-
+      Whoever sheds the blood of man, by man his blood will be shed; for in His own image God has
+      made mankind.
+    context_page_slug: genesis-9-1-7
+resources:
+  - slug: gotquestions-human-rights
+    title: "What does the Bible say about human rights?"
+    url: https://www.gotquestions.org/human-rights.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: >-
+      Shows how being made in God's image shaped the Bible's laws on life, property, foreigners and
+      the poor, and why serving others is part of serving God.
+  - slug: str-imago-dei-in-man
+    title: "The Imago Dei in Man"
+    url: https://www.str.org/w/the-imago-dei-in-man
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Argues that God's image is the only thing every person shares equally, so it's the only solid
+      ground for human value and equality.
+  - slug: str-atheism-universal-human-rights
+    title: "Atheism and Universal Human Rights"
+    url: https://www.str.org/w/atheism-and-universal-human-rights
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: >-
+      Uses comments from a skeptic to ask what happens to human rights if they are only given by the
+      people in power.
+related:
+  - slug: where-does-morality-come-from
+    title: "Where does morality come from?"
+  - slug: what-does-the-bible-say-about-racism
+    title: "What does the Bible say about racism?"
+  - slug: what-does-the-bible-say-about-abortion
+    title: "What does the Bible say about abortion?"
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en
