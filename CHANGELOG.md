@@ -4,6 +4,10 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ## Unreleased
 
+### Changed
+
+- Answers now say what the Bible teaches and what the evidence shows, instead of "Christians believe" or "For Christians."
+
 ## 0.1.0 - 2026-12-13
 
 The first public version.

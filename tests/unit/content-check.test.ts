@@ -61,6 +61,9 @@ describe("checkContent rules", () => {
     expect(check("Most Christians agree.")).toHaveLength(1);
     expect(check("Christians believe God is one.")).toHaveLength(1);
     expect(check("Many scholars date it early.")).toHaveLength(1);
+    expect(check("For Christians, Christmas is about Jesus.")).toHaveLength(1);
+    expect(check("Christianity teaches that God is one.")).toHaveLength(1);
+    expect(check("This is a core Christian belief.")).toHaveLength(1);
     expect(check("The Bible teaches that God is one.")).toEqual([]);
     expect(check("Christians who trust the Bible differ on this.")).toEqual([]);
   });

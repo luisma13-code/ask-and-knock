@@ -34,7 +34,7 @@ The schema itself is in `src/content/schema.ts`. If you change it, run `npm run 
 
 ## Wording
 
-The answer rests on Scripture, not on how many people agree. `npm run content:check` flags phrases like "most Christians," "Christians believe" and "many scholars."
+The answer rests on Scripture, not on how many people agree. It also never speaks of Christians as "those people." Say what is true and what shows it, so the reader can weigh the reason. `npm run content:check` flags phrases like "most Christians," "Christians believe," "For Christians" and "many scholars."
 
 | When                                  | Write                                                      | Not                                      |
 | ------------------------------------- | ---------------------------------------------------------- | ---------------------------------------- |
@@ -43,6 +43,10 @@ The answer rests on Scripture, not on how many people agree. `npm run content:ch
 | It's a fact about history or language | Name the scholar, the inscription or the manuscript        | "Most scholars agree…"                   |
 | It's an argument from reason          | State the argument, or credit the person who makes it      | "Christians argue…"                      |
 | Scripture doesn't say                 | "The Bible doesn't tell us why."                           | A guess                                  |
+| The evidence supports it              | "Yes. The evidence supports it:" and then the evidence     | "For Christians, this really happened."  |
+| It applies to the reader              | "The Bible tells us to…"                                   | "The Bible tells Christians to…"         |
+
+Claim only what the evidence shows. "Points to" and "fits" suit an argument; keep "proves" for what is proven. "Christians" is still the right word for a named group, in history ("the earliest Christians"), in a comparison with another religion, or where "Christians who trust the Bible differ."
 
 Being clear isn't being harsh. Keep compassion in answers about pain, and be honest about hard passages.
 

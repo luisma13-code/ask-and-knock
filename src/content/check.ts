@@ -22,9 +22,12 @@ export type CheckResult = { errors: string[]; warnings: string[] };
 /** Returns the exact BSB text of verses from–to in one chapter, or null if out of range. */
 export type BibleText = (book: string, chapter: number, from: number, to?: number) => string | null;
 
-/** Phrases that lean on how many people agree instead of on Scripture or a named person. */
+/**
+ * Phrases that lean on how many people agree, or speak of Christians as "those
+ * people", instead of pointing to Scripture, the evidence or a named person.
+ */
 const VAGUE_AUTHORITY =
-  /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b/i;
+  /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b|\bfor christians\b|\bchristianity (says|claims|teaches)\b|\bchristian beliefs?\b/i;
 
 const wordCount = (text: string) => text.trim().split(/\s+/).length;
 
@@ -109,7 +112,7 @@ export function checkContent(
     const vague = q.answer_summary.match(VAGUE_AUTHORITY);
     if (vague) {
       errors.push(
-        `${at}: "${vague[0]}" rests on numbers. Say what the Bible teaches, or name who holds the view.`,
+        `${at}: "${vague[0]}" rests on numbers or on "what Christians think". Say what the Bible teaches, give the evidence, or name who holds the view.`,
       );
     }
 
