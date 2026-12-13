@@ -1,6 +1,7 @@
 import "server-only";
 import { categoryName, categoryOrder } from "@/content/categories";
 import type { QuestionFile } from "@/content/schema";
+import type { SeasonSlug } from "@/content/seasons";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
@@ -29,10 +30,13 @@ function toSummary(q: QuestionFile): QuestionSummary {
   };
 }
 
-/** Published questions, grouped in category order, then alphabetical. */
-export async function listPublishedQuestions(): Promise<QuestionSummary[]> {
+/** Published questions, grouped in category order, then alphabetical. Optionally one season's only. */
+export async function listPublishedQuestions({ season }: { season?: SeasonSlug } = {}): Promise<
+  QuestionSummary[]
+> {
   const questions = await content.listQuestions();
   return questions
+    .filter((q) => !season || q.seasons?.includes(season))
     .toSorted(
       (a, b) =>
         categoryOrder(a.category) - categoryOrder(b.category) ||

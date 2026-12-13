@@ -217,6 +217,23 @@ They always show with `npm run dev`. On the live site one setting controls them:
 
 When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, `tests/unit/samples.test.ts` and `tests/e2e/samples.spec.ts`, and the sample link check in `tests/e2e/contact.spec.ts`.
 
+## Seasons
+
+The home page can show one seasonal panel between the search box and "Explore by topic". Christmas is the first, from December 1 to January 6.
+
+- **By date:** this is the default. The page checks the date in US Eastern time about once an hour, so a season starts and ends without a redeploy.
+- **By hand:** in Vercel, open **Settings → Environment Variables**, set `SEASON`, and redeploy. Choose the Preview environment to try it without changing the live site.
+
+  | `SEASON`        | What the home page shows            |
+  | --------------- | ----------------------------------- |
+  | empty or `auto` | The season for today's date, if any |
+  | `christmas`     | That season, whatever the date      |
+  | `off`           | No season                           |
+
+- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, and `/seasons/christmas` lists them all, in or out of season.
+- **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
+- **Dates, heading and verse** are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
+
 ## License
 
 - **Code:** [MIT](LICENSE), © 2026 Luis Alvarado.

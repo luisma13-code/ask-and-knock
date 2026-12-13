@@ -28,6 +28,14 @@ definitions:
           - character-of-god
           - society-and-politics
           - hebrew-and-greek-words
+      seasons:
+        description: Optional. Seasons whose home page panel and page list this question.
+        minItems: 1
+        type: array
+        items:
+          type: string
+          enum:
+            - christmas
       answer_summary:
         type: string
         minLength: 1
