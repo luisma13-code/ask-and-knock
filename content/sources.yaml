@@ -214,6 +214,19 @@ publishers:
     statement: null
     checked_at: 2026-12-13
 
+  - name: The Church of Jesus Christ of Latter-day Saints
+    kind: own_teaching
+    sites: [churchofjesuschrist.org]
+    statement: null
+    note: Cited only to show what this church teaches. It doesn't affirm the standard.
+    checked_at: 2026-12-13
+  - name: Jehovah's Witnesses
+    kind: own_teaching
+    sites: [jw.org]
+    statement: null
+    note: Cited only to show what this group teaches. It doesn't affirm the standard.
+    checked_at: 2026-12-13
+
   - name: Alex O'Connor
     kind: other_view
     sites: []

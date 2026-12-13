@@ -34,3 +34,17 @@ test("lookup works without JavaScript", async ({ request }) => {
   expect(res.status()).toBe(303);
   expect(res.headers().location).toMatch(/\/bible\/psalms\/23$/);
 });
+
+test("the reader says when a passage isn't in the earliest manuscripts", async ({ page }) => {
+  await page.goto("/bible/mark/16");
+  const note = page.getByRole("complementary", { name: "About this passage" });
+  await expect(note).toContainText("Mark 16:9–20");
+  await note.getByRole("link").click();
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Why are some verses missing from newer Bibles?" }),
+  ).toBeVisible();
+
+  await page.goto("/bible/john/3");
+  await expect(page.getByRole("heading", { level: 1, name: "John 3" })).toBeVisible();
+  await expect(note).toHaveCount(0);
+});

@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-it-mean-for-a-book-to-be-canon
+question: What does it mean for a book to be canon?
+category: the-bible
+answer_summary: >-
+  Canon comes from a word for a rule or measuring standard. The canon of Scripture is the set of
+  books God inspired, and they are the standard for every teaching. A book isn't canon because people
+  chose it. It is canon because God gave it, and God's people recognized it. "All Scripture is
+  God-breathed," Paul wrote. Michael Kruger gives three marks of these books: they show God's own
+  qualities, the churches as a whole received them, and the New Testament books come from an apostle
+  or someone close to one. There is history behind this. The Jewish historian Josephus described a
+  settled list that appears to match our Old Testament. By the middle of the 100s, churches were
+  already using about 22 of the 27 New Testament books as Scripture. The smaller books took longer,
+  and the full list was widely settled in the 300s.
+sources:
+  - name: Got Questions Ministries
+    title: What is the canon of Scripture?
+    url: https://www.gotquestions.org/canon-of-Scripture.html
+  - name: The Gospel Coalition (Michael J. Kruger)
+    title: The Biblical Canon
+    url: https://www.thegospelcoalition.org/essay/the-biblical-canon/
+  - name: Got Questions Ministries
+    title: "The closed canon: what are the implications?"
+    url: https://www.gotquestions.org/closed-canon.html
+verses:
+  - reference: 2 Timothy 3:16–17
+    translation: BSB
+    text: >-
+      All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+  - reference: 2 Peter 1:21
+    translation: BSB
+    text: >-
+      For no such prophecy was ever brought forth by the will of man, but men spoke from God as they
+      were carried along by the Holy Spirit.
+    context_page_slug: 2-peter-1-16-21
+resources:
+  - slug: got-questions-canon-of-scripture
+    title: What is the canon of Scripture?
+    url: https://www.gotquestions.org/canon-of-Scripture.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: >-
+      Explains the word "canon" and the tests used to recognize which books are Scripture.
+  - slug: kruger-biblical-canon-essay
+    title: The Biblical Canon
+    url: https://www.thegospelcoalition.org/essay/the-biblical-canon/
+    type: article
+    role: go_deeper
+    creator: Michael J. Kruger
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: An essay on when the books were recognized and why we can trust the list.
+  - slug: kruger-early-christians-view-books
+    title: How Did the Early Christians View the Books of the Bible?
+    url: https://www.youtube.com/watch?v=_9yJ2TMCAuE
+    type: video
+    role: go_deeper
+    creator: Michael Kruger
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: 3
+    summary: >-
+      Kruger explains why early Christians expected new Scripture after Jesus and quickly recognized
+      the New Testament books.
+  - slug: turek-did-councils-give-us-the-bible
+    title: Did church councils give us the Bible?
+    url: https://www.youtube.com/watch?v=2BQV10KMyog
+    type: video
+    role: objection
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 3
+    summary: Turek corrects common myths about what church councils did and didn't do.
+related:
+  - slug: who-decided-which-books-are-in-the-bible
+    title: Who decided which books are in the Bible?
+  - slug: which-books-are-not-in-the-bible-and-why
+    title: Which books are not in the Bible, and why?
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en
