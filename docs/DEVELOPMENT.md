@@ -1,0 +1,105 @@
+# Development guide
+
+How the code is organized and how its parts work. To run the site, see [README.md](../README.md#run-it-locally). To edit questions, see the [content guide](CONTENT.md).
+
+## Project layout
+
+```text
+content/                   the site's content, one YAML file per entity
+src/app/                   routes
+src/content/               Zod schemas, categories, content rules
+src/server/content/        reads and validates content/ (ContentSource)
+src/server/services/       what pages call; the only place that reads content
+src/server/db/             v2: database schema, client, seed
+src/components/            shared UI (shadcn components live in ui/)
+src/lib/                   pure helpers
+scripts/                   content:check, content:links, content:schema, bible:import
+drizzle/, supabase/        v2: migrations and local Supabase settings
+tests/unit, tests/e2e      Vitest and Playwright tests
+docs/                      guides, plans, learning log, ideas
+```
+
+## Commands
+
+| Command                  | What it does                                                    |
+| ------------------------ | --------------------------------------------------------------- |
+| `npm run dev`            | Start the dev server on http://localhost:3000                   |
+| `npm run build`          | Production build                                                |
+| `npm run lint`           | ESLint                                                          |
+| `npm run typecheck`      | TypeScript, no output files                                     |
+| `npm run format`         | Prettier (`format:check` only checks)                           |
+| `npm test`               | Vitest unit, service and content tests                          |
+| `npm run e2e`            | Playwright end-to-end tests (starts the dev server for you)     |
+| `npm run content:check`  | Validate every file in `content/` (`-- --strict` before launch) |
+| `npm run content:links`  | Check every external URL in `content/` (needs the network)      |
+| `npm run content:schema` | Regenerate `content/_schema.yaml` from the Zod schema           |
+| `npm run bible:import`   | Re-import the Berean Standard Bible into `data/bible/bsb/`      |
+| `npm run db:start`       | v2 only: start local Supabase in Docker                         |
+| `npm run db:stop`        | Stop it                                                         |
+| `npm run db:generate`    | Create a new migration after editing `src/server/db/schema.ts`  |
+| `npm run db:migrate`     | Apply pending migrations                                        |
+| `npm run db:seed`        | v2 only: load `content/` into the local database                |
+| `npm run db:reset`       | Wipe the local database, migrate, and seed                      |
+
+The first time you run `npm run e2e`, download the test browser once:
+
+```bash
+npx playwright install chromium
+```
+
+## Settings
+
+The site runs without any settings. Each one turns on an optional part. Copy [`.env.example`](../.env.example) to `.env.local`, fill in what you need and restart `npm run dev`. Git ignores `.env.local`; never commit a key.
+
+| Variable             | Turns on                                                                                            |
+| -------------------- | --------------------------------------------------------------------------------------------------- |
+| `RESEND_API_KEY`     | Contact form: sends messages with [Resend](https://resend.com). A key with sending access is enough |
+| `CONTACT_TO_EMAIL`   | Contact form: where messages go                                                                     |
+| `CONTACT_FROM_EMAIL` | Contact form: sender address on a domain verified in Resend (optional)                              |
+| `YVP_APP_KEY`        | More translations on passage pages, from the [YouVersion Platform](https://platform.youversion.com) |
+| `SHOW_SAMPLE_PAGES`  | The made-up minister pages, when set to `true` on a deployed site                                   |
+| `SEASON`             | Which season the home page shows: by date when empty. See [Seasons](#seasons)                       |
+
+To deploy your own copy, import the repo in [Vercel](https://vercel.com), which detects Next.js, and add any settings there. No database is needed. Change `SITE` in `src/lib/site.ts` to your own name, address and links first.
+
+## How the parts work
+
+- **Pages** are built ahead of time from `content/` and `data/bible/`, except search and contact. Search tolerates typos.
+- **Name, address and verse** are in `src/lib/site.ts`. The logo is drawn in `src/app/icon.svg` and `src/components/open-door.tsx`; change both together.
+- **Light and dark mode** follow the system setting until a visitor presses the switch (`src/lib/theme.ts`). Colors are in `src/app/globals.css`.
+- **Bible text** is the Berean Standard Bible, in `data/bible/bsb/`. `content:check` fails if a quoted verse differs from it.
+- **Other translations** load on request through the server, so the key stays private (`src/server/services/translations.ts`). Publishers license this text for display only: never save it in the repo or the build, and always show its copyright notice. The API doesn't offer the ESV, KJV or NLT in English (checked December 2026), so those are links.
+- **The contact form** checks each message and emails it (`src/server/services/contact.ts`). Nothing is stored. A hidden field, a minimum time and hourly limits slow down spam; the limits live in each server's memory.
+- **The public email address** is `SITE.email`. [ImprovMX](https://improvmx.com) forwards its mail, outside this code.
+- **Sample minister pages** are under `/samples`. They are made up, carry a banner and always show with `npm run dev`. When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, their two test files and the sample link check in `tests/e2e/contact.spec.ts`.
+- **Search engines** get `/sitemap.xml` and `/robots.txt` (`src/app/sitemap.ts`, `src/app/robots.ts`). Share images come from `src/lib/share-image.tsx`.
+- **Visit counts** use Vercel Web Analytics, without cookies (`<Analytics />` in `src/app/layout.tsx`).
+
+## Seasons
+
+The home page can show one seasonal panel between the search box and "Explore by topic". Christmas is the first, from December 1 to January 6.
+
+- **By date:** this is the default. The page checks the date in US Eastern time about once an hour, so a season starts and ends without a redeploy.
+- **By hand:** in Vercel, open **Settings → Environment Variables**, set `SEASON`, and redeploy. Choose the Preview environment to try it without changing the live site.
+
+  | `SEASON`        | What the home page shows            |
+  | --------------- | ----------------------------------- |
+  | empty or `auto` | The season for today's date, if any |
+  | `christmas`     | That season, whatever the date      |
+  | `off`           | No season                           |
+
+- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
+- **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
+- **Dates, heading and verse** are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
+
+## Rules to keep
+
+- **Privacy:** if you change what the site collects, or add a service that handles visitors' data, update `/privacy`, the note in `src/components/contact-form.tsx`, and `POLICIES_UPDATED` in `src/lib/legal.ts`.
+- **Giving:** show `GIVING_NOTICE` next to any giving link. Gifts pay for hosting and upkeep and are not tax-deductible, so don't call them donations to a ministry or charity.
+- **Suffering:** answers about it show a crisis line. The list is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
+
+## The parked database (v2)
+
+v2 adds logins and editor, reviewer and admin roles, which bring the database back. You don't need any of this for v1. To try it, you need Docker Desktop and the Supabase CLI (`brew install supabase/tap/supabase`); copy `.env.example` to `.env.local`, then run `npm run db:start` and `npm run db:reset`, which loads the `content/` files into the database. This project's local Supabase uses ports 55321 and 55322.
+
+To change the database schema: edit `src/server/db/schema.ts`, run `npm run db:generate`, read the SQL it writes in `drizzle/`, then `npm run db:migrate`. RLS policies and functions are hand-written migrations, like `drizzle/0002_rls.sql`.

@@ -22,7 +22,7 @@ export async function getSeasonBySlug(slug: string) {
 
 export type SeasonData = NonNullable<Awaited<ReturnType<typeof getSeasonBySlug>>>;
 
-/** The season to show on the home page right now, or null. See SEASON in README.md. */
+/** The season to show on the home page right now, or null. See "Seasons" in docs/DEVELOPMENT.md. */
 export async function getCurrentSeason(now = new Date()) {
   const season = pickSeason(process.env.SEASON, now);
   return season && getSeasonBySlug(season.slug);

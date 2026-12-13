@@ -12,7 +12,7 @@ Thank you for helping! [Ask & Knock](https://askandknock.com) is a free library 
 ## How
 
 - **Suggest a question or report an error:** [open an issue](../../issues/new/choose), or use the site's contact form if you don't have a GitHub account.
-- **Propose an edit:** fork the repo, make your change on a new branch, and open a pull request that explains why. "How to add a question" in [README.md](README.md) covers the content files.
+- **Propose an edit:** fork the repo, make your change on a new branch, and open a pull request that explains why. The [content guide](docs/CONTENT.md) explains the content files and how to add a question. For code, see the [development guide](docs/DEVELOPMENT.md).
 - **Before you open it,** run `npm run content:check -- --strict`, `npm run lint` and `npm test`. The same checks run on every pull request.
 
 ## Content
