@@ -51,6 +51,13 @@ test("the site says ministerial review is still to come", async ({ page }) => {
   await expect(page.getByText("Not yet reviewed by a minister.").first()).toBeVisible();
 });
 
+test("the about page leads to what we believe", async ({ page }) => {
+  await page.goto("/about");
+  await expect(page.getByRole("heading", { level: 2 }).first()).toHaveText("What we believe");
+  await page.getByRole("link", { name: "Read what we believe" }).click();
+  await expect(page).toHaveURL(/\/standard$/);
+});
+
 test("visitors can reach the about page from the top bar and the home page", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "About" }).click();
