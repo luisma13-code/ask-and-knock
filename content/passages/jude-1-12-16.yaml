@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: jude-1-12-16
+reference: Jude 1:12–16
+book: jude
+chapter: 1
+verse_start: 12
+verse_end: 16
+focus_verses:
+  - 14
+  - 15
+translation: BSB
+passage_verses:
+  - number: 12
+    text: >-
+      These men are hidden reefs in your love feasts, shamelessly feasting with you but shepherding
+      only themselves. They are clouds without water, carried along by the wind; fruitless trees in
+      autumn, twice dead after being uprooted.
+  - number: 13
+    text: >-
+      They are wild waves of the sea, foaming up their own shame; wandering stars, for whom blackest
+      darkness has been reserved forever.
+  - number: 14
+    text: >-
+      Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with
+      myriads of His holy ones
+  - number: 15
+    text: >-
+      to execute judgment on everyone, and to convict all the ungodly of every ungodly act of
+      wickedness and every harsh word spoken against Him by ungodly sinners.”
+  - number: 16
+    text: >-
+      These men are discontented grumblers, following after their own lusts; their mouths spew
+      arrogance; they flatter others for their own advantage.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Jude 1
+    source_url: https://biblehub.com/commentaries/jfb/jude/1.htm
+    text: >-
+      The Jamieson-Fausset-Brown commentary says that if Jude is quoting the Book of Enoch, he
+      confirms only that one passage, not the whole book. It compares this to Paul quoting Greek
+      poets. Its own view is that Jude drew on a Jewish tradition about what Enoch had said.
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Jude 1
+    source_url: https://biblehub.com/commentaries/barnes/jude/1.htm
+    text: >-
+      Barnes says we don't know where Jude found these words, and that he sees no clear evidence
+      that Jude took them from a book. He thinks a true prophecy could have been handed down for
+      generations, and that an inspired writer could be led to pick it out from many other
+      traditions.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

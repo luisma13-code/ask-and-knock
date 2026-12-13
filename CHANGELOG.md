@@ -7,6 +7,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 ### Added
 
 - Two word studies: what the Bible means by "the Word" and what "blessed" means in the Beatitudes, with Greek and Hebrew notes and three new passage pages.
+- "What is the Ethiopian Bible?", on its extra books, why they aren't canon and how to read them, with three new passage pages.
 
 ### Changed
 
