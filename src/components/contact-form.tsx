@@ -56,7 +56,7 @@ export function ContactForm({
         <p className="text-muted-foreground mt-2">
           {state.status === "sent"
             ? "Your message is on its way to us. If you left an email address, we may reply there."
-            : "The form works. Add the email settings from README.md to .env.local to deliver messages."}
+            : "The form works. Add the email settings in docs/DEVELOPMENT.md to .env.local to deliver messages."}
         </p>
       </div>
     );

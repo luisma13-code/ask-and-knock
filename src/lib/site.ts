@@ -4,7 +4,7 @@ export const SITE = {
   url: "https://askandknock.com",
   /**
    * The public contact address. Mail to it is forwarded to the team's inbox by a
-   * service set up in the domain's DNS (see "Contact email" in README.md).
+   * service set up in the domain's DNS (see docs/DEVELOPMENT.md).
    */
   email: "hello@askandknock.com",
   /** The open-source code and content. */
