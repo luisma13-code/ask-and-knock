@@ -1,6 +1,6 @@
 /**
  * An invented minister for demos. Not a real person, church or giving link.
- * SHOW_SAMPLE_PAGES turns these pages on or off (see README, "Sample minister pages").
+ * SHOW_SAMPLE_PAGES turns these pages on or off (see docs/DEVELOPMENT.md).
  */
 export const SAMPLE_MINISTER = {
   id: "jane-doe-sample",

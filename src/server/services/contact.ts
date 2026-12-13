@@ -36,7 +36,7 @@ export const canSendMessages = () => settings() !== null;
 /**
  * Recent sends, kept in memory only. Each Vercel server has its own copy and
  * loses it when it stops, so this slows down abuse rather than ruling it out.
- * See "Contact form" in README.md for the stricter limit in Vercel's firewall.
+ * A firmer limit is a rate limiting rule in Vercel's firewall for POST /contact.
  */
 let recent: { visitor: string; at: number }[] = [];
 export const resetLimits = () => void (recent = []);

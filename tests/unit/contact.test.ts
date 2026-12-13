@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { contactHref, parseKind } from "@/lib/contact";
+import { SITE } from "@/lib/site";
 import { resetLimits, submitContact } from "@/server/services/contact";
 
 const form = (fields: Record<string, string> = {}) => {
@@ -47,6 +48,15 @@ describe("submitContact", () => {
       subject: "[Ask & Knock] Offer to review or edit",
       reply_to: "ann@example.com",
       text: "About: Help review answers\nName: Ann\nEmail: ann@example.com\nChurch or ministry: Grace\n\nWho wrote Hebrews?\n",
+    });
+  });
+
+  it("sends from the site's own address once it is set", async () => {
+    vi.stubEnv("CONTACT_FROM_EMAIL", `${SITE.name} <${SITE.email}>`);
+    expect(await submitContact(form(), "1.1.1.1")).toEqual({ status: "sent" });
+    expect(sentEmail()).toMatchObject({
+      from: "Ask & Knock <hello@askandknock.com>",
+      to: ["owner@example.com"],
     });
   });
 

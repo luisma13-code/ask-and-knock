@@ -3,7 +3,7 @@
  * page says the same thing. Pure module: unit tested in tests/unit/legal.test.ts.
  */
 
-/** Shown in the footer and on the terms page. The README says the same. */
+/** Shown in the footer and on the terms page. docs/DEVELOPMENT.md says the same. */
 export const NO_ENDORSEMENT =
   "Linking to a ministry, author or video doesn’t mean they endorse this site, and they aren’t responsible for our summaries.";
 

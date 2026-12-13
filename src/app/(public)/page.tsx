@@ -1,4 +1,12 @@
-import { ArrowRight, BookOpenText, HandHeart, Library, MessagesSquare, Users } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BookOpenText,
+  HandHeart,
+  Library,
+  MessagesSquare,
+  Users,
+} from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cache, Suspense } from "react";
@@ -33,18 +41,25 @@ const NEXT_STEPS = [
     title: "Read it for yourself",
     text: "Meet Jesus in the words of people who knew him. The Gospel of John is a good place to begin.",
     link: { href: "/bible/john/1", label: "Start with John 1" },
+    external: null,
   },
   {
     icon: HandHeart,
     title: "Ask God",
     text: "Jesus was talking about prayer when he said these words. You can tell God honestly what you doubt and what you hope for.",
     link: { href: THEME_VERSE.href, label: "Read Matthew 7:7 in context" },
+    external: null,
   },
   {
     icon: MessagesSquare,
     title: "Talk with someone",
     text: "Take your question to a pastor, a local church or a Christian you trust. A conversation can go where a web page can’t.",
     link: null,
+    external: {
+      href: "https://www.churchfinder.com/",
+      label: "Find a church on Church Finder",
+      note: "Church Finder is a separate website, and Ask & Knock doesn’t endorse the churches it lists. Read a church’s statement of faith before you visit.",
+    },
   },
 ];
 
@@ -133,7 +148,7 @@ export default function HomePage() {
           </p>
         </div>
         <ul className="grid gap-5 md:grid-cols-3">
-          {NEXT_STEPS.map(({ icon: Icon, title, text, link }) => (
+          {NEXT_STEPS.map(({ icon: Icon, title, text, link, external }) => (
             <li
               key={title}
               className="bg-night text-night-foreground flex flex-col rounded-2xl border p-6"
@@ -151,6 +166,21 @@ export default function HomePage() {
                   {link.label}
                   <ArrowRight className="size-4 shrink-0" aria-hidden />
                 </Link>
+              )}
+              {external && (
+                <div className="mt-auto pt-4">
+                  <a
+                    href={external.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline"
+                  >
+                    {external.label}
+                    <ArrowUpRight className="size-4 shrink-0" aria-hidden />
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </a>
+                  <p className="mt-2 text-sm leading-relaxed opacity-85">{external.note}</p>
+                </div>
               )}
             </li>
           ))}

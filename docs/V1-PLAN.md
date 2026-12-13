@@ -182,7 +182,7 @@ Each phase ends with something you can click through, passing checks, and a comm
 
 Phases 1–3 are code; phase 4 is mostly research and writing and is the longest. I'd show you one finished category before writing the rest, so you can adjust tone and length early.
 
-## 8. v2 roadmap (also goes in the README)
+## 8. v2 roadmap
 
 - **Login and roles:** Supabase Auth with `editor`, `reviewer` and `admin` roles. Editors submit drafts, reviewers approve, admins manage people. The parked schema, RLS policies and `is_editor()` function are the starting point.
 - **CMS or admin panel:** the file schema maps 1:1 to CMS fields (one entity per file, flat typed fields, `status`, `author`, `reviewed_by`). An import script loads `/content` into the database or a headless CMS without restructuring.
