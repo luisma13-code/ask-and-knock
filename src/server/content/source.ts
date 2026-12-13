@@ -6,8 +6,8 @@
  * database-backed source (the parked Drizzle code, git tag v0-db-prototype)
  * can implement the same interface, and pages won't need to change.
  */
-import type { PassageFile, QuestionFile } from "@/content/schema";
-import { readPassages, readQuestions } from "./files";
+import type { EvidenceFile, PassageFile, QuestionFile } from "@/content/schema";
+import { readEvidence, readPassages, readQuestions } from "./files";
 
 export interface ContentSource {
   /** Every published question. */
@@ -18,6 +18,8 @@ export interface ContentSource {
   listPassages(): Promise<PassageFile[]>;
   /** One published passage, or null. */
   getPassage(slug: string): Promise<PassageFile | null>;
+  /** Every published find from history. */
+  listEvidence(): Promise<EvidenceFile[]>;
 }
 
 // Filter once per loaded set of files, so callers get the same array back while
@@ -45,6 +47,9 @@ export const fileContentSource: ContentSource = {
   },
   async getPassage(slug) {
     return readPassages().find((p) => p.slug === slug && p.status === "published") ?? null;
+  },
+  async listEvidence() {
+    return readEvidence().filter((e) => e.status === "published");
   },
 };
 

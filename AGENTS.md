@@ -30,7 +30,7 @@ drizzle/, supabase/; git tag v0-db-prototype).
 ## Structure
 
 ```text
-content/           one YAML file per question, passage or Bible book
+content/           one YAML file per question, passage, Bible book or find from history
 content/sources.yaml  publishers we may link to, and what each may be used for
 content/_schema.yaml  generated from src/content/schema.ts; never edit by hand
 src/app            routes

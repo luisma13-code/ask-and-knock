@@ -33,6 +33,10 @@ export function collectLinks(set: ContentSet): LinkUse[] {
     for (const n of b.study_notes) add(n.source_url, `books/${b.slug}`);
   }
 
+  for (const e of set.evidence ?? []) {
+    for (const s of e.sources) add(s.url, `evidence/${e.slug}`);
+  }
+
   return [...uses]
     .map(([url, usedIn]) => ({ url, usedIn }))
     .sort((a, b) => a.url.localeCompare(b.url));

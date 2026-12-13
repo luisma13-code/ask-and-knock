@@ -1,9 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { checkTarget, classifyStatus, collectLinks } from "@/content/links";
-import { readBooks, readPassages, readQuestions } from "@/server/content/files";
+import { readBooks, readEvidence, readPassages, readQuestions } from "@/server/content/files";
 
 describe("collectLinks", () => {
-  const set = { questions: readQuestions(), passages: readPassages(), books: readBooks() };
+  const set = {
+    questions: readQuestions(),
+    passages: readPassages(),
+    books: readBooks(),
+    evidence: readEvidence(),
+  };
   const links = collectLinks(set);
 
   it("lists each URL once, with every file that uses it", () => {
@@ -16,6 +21,11 @@ describe("collectLinks", () => {
   it("includes language note sources", () => {
     const q = set.questions.find((x) => x.language_notes?.length)!;
     expect(links.some((l) => l.url === q.language_notes![0].source.url)).toBe(true);
+  });
+
+  it("includes evidence sources", () => {
+    const [e] = set.evidence;
+    expect(links.find((l) => l.url === e.sources[0].url)?.usedIn).toContain(`evidence/${e.slug}`);
   });
 
   it("includes question sources, resources and passage study notes", () => {

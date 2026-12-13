@@ -14,10 +14,12 @@ import { parse } from "yaml";
 import type { z } from "zod";
 import {
   bookSchema,
+  evidenceSchema,
   passageSchema,
   publisherListSchema,
   questionSchema,
   type BookFile,
+  type EvidenceFile,
   type PassageFile,
   type Publisher,
   type QuestionFile,
@@ -82,6 +84,10 @@ export function readQuestions(): QuestionFile[] {
 
 export function readPassages(): PassageFile[] {
   return cached("passages", () => readFolder("passages", passageSchema));
+}
+
+export function readEvidence(): EvidenceFile[] {
+  return cached("evidence", () => readFolder("evidence", evidenceSchema));
 }
 
 export function readBooks(): BookFile[] {

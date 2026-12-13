@@ -6,6 +6,7 @@
 # kind:
 #   approved       affirms the standard; may support an answer and appear as a resource
 #   reference      supports facts about history, manuscripts or word meanings, never a doctrine
+#   museum         holds a find; may be cited on an evidence card for that object, nowhere else
 #   other_view     appears only under "Other perspectives"
 #   own_teaching   a group's own site, cited only to show what that group teaches
 publishers:
@@ -212,6 +213,25 @@ publishers:
     kind: reference
     sites: [plato.stanford.edu]
     statement: null
+    checked_at: 2026-12-13
+
+  - name: The British Museum
+    kind: museum
+    sites: [britishmuseum.org]
+    statement: null
+    note: Linked only as the source for a historical piece it holds. Approved by the site owner for that use.
+    checked_at: 2026-12-13
+  - name: The Israel Museum, Jerusalem
+    kind: museum
+    sites: [imj.org.il]
+    statement: null
+    note: Linked only as the source for a historical piece it holds. Approved by the site owner for that use.
+    checked_at: 2026-12-13
+  - name: The John Rylands Library
+    kind: museum
+    sites: [digitalcollections.manchester.ac.uk]
+    statement: null
+    note: Linked only as the source for a historical piece it holds. Approved by the site owner for that use.
     checked_at: 2026-12-13
 
   - name: The Church of Jesus Christ of Latter-day Saints

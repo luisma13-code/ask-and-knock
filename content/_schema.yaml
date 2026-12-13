@@ -39,8 +39,7 @@ definitions:
       answer_summary:
         type: string
         minLength: 1
-        description:
-          100–150 words in our words, synthesized from the sources below. May use **bold** for
+        description: 100–150 words in our words, synthesized from the sources below. May use **bold** for
           one or two key ideas and [words](/passages/slug) or [words](/questions/slug) links.
       sources:
         type: array
@@ -151,6 +150,16 @@ definitions:
             - reference
             - text
             - source
+      evidence:
+        description: Optional. Slugs of files in content/evidence, in the order shown.
+        minItems: 1
+        maxItems: 3
+        type: array
+        items:
+          type: string
+          maxLength: 120
+          pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+          description: URL-safe id, unique within its folder. Must match the file name.
       resources:
         type: array
         items:
@@ -350,6 +359,16 @@ definitions:
           required:
             - number
             - text
+      evidence:
+        description: Optional. Slugs of files in content/evidence, in the order shown.
+        minItems: 1
+        maxItems: 3
+        type: array
+        items:
+          type: string
+          maxLength: 120
+          pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+          description: URL-safe id, unique within its folder. Must match the file name.
       study_notes:
         type: array
         items:
@@ -535,6 +554,126 @@ definitions:
       - updated_at
       - locale
     additionalProperties: false
+  Evidence:
+    type: object
+    properties:
+      slug:
+        type: string
+        maxLength: 120
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        description: URL-safe id, unique within its folder. Must match the file name.
+      name:
+        type: string
+        minLength: 1
+        maxLength: 80
+        description: What the find is usually called.
+      kind:
+        type: string
+        enum:
+          - inscription
+          - manuscript
+          - ancient_writing
+      date:
+        type: string
+        minLength: 1
+        description: When it was made, as a range or 'about'. Check two sources.
+      found:
+        description: Where, and when if known. Leave out for a writing that was never lost.
+        type: string
+        minLength: 1
+      shows:
+        type: string
+        minLength: 1
+        maxLength: 500
+        description: "1–3 sentences: what the find itself supports."
+      does_not_show:
+        type: string
+        minLength: 1
+        maxLength: 500
+        description: "1–3 sentences: what it can't tell us, and anything specialists dispute."
+      sources:
+        minItems: 1
+        maxItems: 3
+        type: array
+        items:
+          type: object
+          properties:
+            name:
+              type: string
+              minLength: 1
+              description: Ministry or site name, e.g. Stand to Reason.
+            title:
+              type: string
+              minLength: 1
+              description: Title of the page or video.
+            url:
+              type: string
+              maxLength: 2048
+              format: uri
+              description: https link to the original.
+          required:
+            - name
+            - title
+            - url
+        description: Where the facts come from.
+      status:
+        type: string
+        enum:
+          - draft
+          - published
+        description: Only published files appear on the site. v1 marks everything published.
+      author:
+        type: string
+        minLength: 1
+        description: Who wrote or compiled this entry.
+      reviewed_by:
+        type: string
+        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
+          reviewed by a minister."
+      reviewer_title:
+        description: Reviewer's title, e.g. Rev. or Dr.
+        type: string
+      reviewer_organization:
+        description: Reviewer's church or ministry.
+        type: string
+      reviewed_at:
+        anyOf:
+          - type: string
+            format: date
+            pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+            description: YYYY-MM-DD
+          - type: "null"
+        description: Date of the review, YYYY-MM-DD. null until it is reviewed.
+      created_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      updated_at:
+        type: string
+        format: date
+        pattern: ^(?:(?:\d\d[2468][048]|\d\d[13579][26]|\d\d0[48]|[02468][048]00|[13579][26]00)-02-29|\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\d|30)|(?:02)-(?:0[1-9]|1\d|2[0-8])))$
+        description: YYYY-MM-DD
+      locale:
+        type: string
+        const: en
+        description: Language. Only English in v1.
+    required:
+      - slug
+      - name
+      - kind
+      - date
+      - shows
+      - does_not_show
+      - sources
+      - status
+      - author
+      - reviewed_by
+      - reviewed_at
+      - created_at
+      - updated_at
+      - locale
+    additionalProperties: false
   Sources:
     type: object
     properties:
@@ -552,6 +691,7 @@ definitions:
               enum:
                 - approved
                 - reference
+                - museum
                 - other_view
                 - own_teaching
               description: What the publisher may be used for.
