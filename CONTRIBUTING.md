@@ -19,7 +19,7 @@ Thank you for helping! [Ask & Knock](https://askandknock.com) is a free library 
 
 - **Sources:** use publishers that meet [our standard](docs/SOURCES.md). Write summaries in your own words and link to the original. If you must quote a source, quote only a sentence or two.
 - **Scripture:** copy the exact Berean Standard Bible text. The content check prints it for you.
-- **Tone:** be charitable, honest about other views, and grounded in Scripture. Where faithful Christians disagree, describe each side from a named source.
+- **Tone:** be charitable and honest about other views. Where Scripture is plain, say "The Bible teaches." Where Christians who trust the Bible differ, describe each side from a named source. See [wording](docs/CONTENT.md#wording).
 - **Reviews:** leave `reviewed_by` empty. It is filled in only after a minister has checked the answer.
 
 ## Licenses

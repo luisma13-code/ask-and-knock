@@ -52,6 +52,7 @@ tests/             unit and e2e
 - Link only to publishers in content/sources.yaml (the standard is in docs/SOURCES.md). Adding one is Luis's decision, not yours.
 - Verse text is exact BSB text. Never type or paraphrase a verse from memory; copy it from the Bible data.
 - Answer summaries and study notes are short and in our own words, with a citation. Never copy paragraphs from a source. Link to the original.
+- Ground answers in Scripture: "The Bible teaches…" where it is plain; name each side where Christians who trust it differ. Never "most Christians" or "Christians believe" (docs/CONTENT.md, Wording).
 - AI may draft summaries and notes only from the cited sources. Drafts stay `reviewed_by: ""` (shown as "Not yet reviewed by a minister.") until a minister reviews them. Never fill in reviewed_by, reviewer_title, reviewer_organization or reviewed_at yourself.
 - Answers and passages quote the BSB only. Other translations load from YouVersion when a visitor asks (src/server/services/translations.ts): never save that text, and always show its copyright notice.
 - Never store copies of third-party content; YouTube uses links or the official embed.
