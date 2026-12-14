@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/json-ld";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { QuestionArticle } from "@/components/question-article";
 import { shareDescription, SITE } from "@/lib/site";
+import { answerStructuredData } from "@/lib/structured-data";
 import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
 
 /**
@@ -43,5 +45,10 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
   const q = await getPublishedQuestionBySlug(slug);
   if (!q) notFound();
 
-  return <QuestionArticle q={q} />;
+  return (
+    <>
+      <JsonLd data={answerStructuredData(q)} />
+      <QuestionArticle q={q} />
+    </>
+  );
 }

@@ -5,7 +5,10 @@ import { requireSamplePages } from "@/lib/samples";
 import { getPublishedQuestionBySlug } from "@/server/services/questions";
 import { SAMPLE_MINISTER } from "../sample-minister";
 
-export const metadata: Metadata = { title: "Sample reviewed answer" };
+export const metadata: Metadata = {
+  title: "Sample reviewed answer",
+  alternates: { canonical: "/samples/reviewed-answer" },
+};
 
 /**
  * Shows a real answer as it will look after review. The review is added here,

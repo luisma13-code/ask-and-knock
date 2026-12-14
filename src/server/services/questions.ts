@@ -72,6 +72,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
     shortAnswer: plainAnswer(q.answer_summary),
     answerParts: parseAnswer(q.answer_summary),
     review: toReview(q),
+    createdAt: q.created_at,
     updatedAt: q.updated_at,
     sources: q.sources,
     verses: q.verses.map((v) => ({
