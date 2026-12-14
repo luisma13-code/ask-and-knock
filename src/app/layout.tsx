@@ -2,9 +2,11 @@ import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Fraunces, Geist, Geist_Mono } from "next/font/google";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/json-ld";
 import { PageLoading } from "@/components/page-loading";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { SITE } from "@/lib/site";
+import { siteStructuredData } from "@/lib/structured-data";
 import { THEME_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
@@ -35,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <JsonLd data={siteStructuredData()} />
       </head>
       <body className="flex min-h-full flex-col">
         <SiteHeader />

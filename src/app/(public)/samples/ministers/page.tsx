@@ -6,7 +6,10 @@ import { requireSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 import { SAMPLE_MINISTER as minister } from "../sample-minister";
 
-export const metadata: Metadata = { title: "About the ministers (sample)" };
+export const metadata: Metadata = {
+  title: "About the ministers (sample)",
+  alternates: { canonical: "/samples/ministers" },
+};
 
 export default function SampleMinistersPage() {
   requireSamplePages();

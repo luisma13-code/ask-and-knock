@@ -72,7 +72,7 @@ To deploy your own copy, import the repo in [Vercel](https://vercel.com), which 
 - **The contact form** checks each message and emails it (`src/server/services/contact.ts`). Nothing is stored. A hidden field, a minimum time and hourly limits slow down spam; the limits live in each server's memory.
 - **The public email address** is `SITE.email`. [ImprovMX](https://improvmx.com) forwards its mail, outside this code.
 - **Sample minister pages** are under `/samples`. They are made up, carry a banner and always show with `npm run dev`. When real reviewers replace them, delete `src/app/(public)/samples/`, `src/lib/samples.ts`, their two test files and the sample link check in `tests/e2e/contact.spec.ts`.
-- **Search engines** get `/sitemap.xml` and `/robots.txt` (`src/app/sitemap.ts`, `src/app/robots.ts`). Share images come from `src/lib/share-image.tsx`.
+- **Search engines** get `/sitemap.xml` and `/robots.txt` (`src/app/sitemap.ts`, `src/app/robots.ts`). Share images come from `src/lib/share-image.tsx`, and structured data (JSON-LD) from `src/lib/structured-data.ts`. Every new page needs `alternates: { canonical: "/its-path" }` in its metadata.
 - **Visit counts** use Vercel Web Analytics, without cookies (`<Analytics />` in `src/app/layout.tsx`).
 
 ## Seasons

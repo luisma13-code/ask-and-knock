@@ -107,6 +107,66 @@ test("search engines get a sitemap and robots.txt on the .com domain", async ({ 
   expect(sitemap).not.toContain("/samples/");
 });
 
+test("every kind of page names its own .com address as the canonical one", async ({ page }) => {
+  const paths = [
+    "/about",
+    "/questions",
+    "/questions/does-god-exist",
+    "/seasons/christmas",
+    "/passages/matthew-7-7-11",
+    "/bible",
+    "/bible/john",
+    "/bible/john/3",
+    "/standard",
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/search",
+    "/samples/ministers",
+    "/samples/reviewed-answer",
+  ];
+  test.setTimeout(120_000); // the dev server compiles each page on its first visit
+  const canonical = page.locator('link[rel="canonical"]');
+  await page.goto("/");
+  await expect(canonical).toHaveAttribute("href", /^https:\/\/askandknock\.com\/?$/);
+  for (const path of paths) {
+    await page.goto(path);
+    await expect(canonical).toHaveAttribute("href", `https://askandknock.com${path}`);
+  }
+  await page.goto("/search?q=evil");
+  await expect(canonical).toHaveAttribute("href", "https://askandknock.com/search");
+});
+
+test("the sitemap lists only final .com addresses", async ({ request }) => {
+  const sitemap = await (await request.get("/sitemap.xml")).text();
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]));
+  expect(urls.length).toBeGreaterThan(200);
+  expect(new Set(urls.map(String)).size).toBe(urls.length);
+  for (const url of urls) {
+    expect(url.origin).toBe("https://askandknock.com");
+    expect(url.search + url.hash).toBe("");
+    expect(url.pathname).not.toMatch(/^\/(search|samples|api)|.\/$/);
+  }
+});
+
+test("structured data describes the site everywhere and the answer on its page", async ({
+  page,
+}) => {
+  const types = async () => {
+    const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+    return blocks
+      .map((text) => JSON.parse(text))
+      .flatMap((data) => data["@graph"] ?? [data])
+      .map((item) => item["@type"]);
+  };
+  await page.goto("/about");
+  expect(await types()).toEqual(["Organization", "WebSite"]);
+
+  await page.goto("/questions/does-god-exist");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  expect((await types()).toSorted()).toEqual(["Article", "Organization", "WebSite"]);
+});
+
 test("a question has its own share preview", async ({ page, request }) => {
   await page.goto("/questions/does-god-exist");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(

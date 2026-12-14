@@ -12,6 +12,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 - "Evidence from history" cards on four answers and five passages, each saying what a find shows and what it doesn't. The first six are the Pilate Stone, Tacitus, the Gallio inscription, Sennacherib's prism, the Great Isaiah Scroll and the Rylands fragment of John.
 - A passage page for Acts 18:12–17, Paul before Gallio.
 - A "Suggest it" link under search results and at the end of the Questions page, for when your exact question isn't there.
+- Structured data that tells search engines and AI assistants what the site is, how to contact it and which sources each answer cites.
 
 ### Changed
 

@@ -1,0 +1,103 @@
+/**
+ * Structured data (schema.org JSON-LD): a machine-readable description of the
+ * site and its answers for search engines and AI assistants.
+ * Pure module: unit tested in tests/unit/structured-data.test.ts.
+ *
+ * Only state what a visitor can also see on the page. Answers are described as
+ * articles, not with FAQPage or QAPage, which are meant for other kinds of pages.
+ */
+import { shareDescription, SITE } from "./site";
+
+const absolute = (path: string) => `${SITE.url}${path}`;
+
+/** Ids let one block refer to a thing described in another block on the same page. */
+const ORGANIZATION_ID = absolute("/#organization");
+const WEBSITE_ID = absolute("/#website");
+
+/** Who runs the site, and the site itself with its search. On every page. */
+export function siteStructuredData() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": ORGANIZATION_ID,
+        name: SITE.name,
+        url: absolute("/"),
+        logo: {
+          "@type": "ImageObject",
+          url: absolute("/apple-icon.png"), // src/app/apple-icon.png
+          width: 180,
+          height: 180,
+        },
+        email: SITE.email,
+      },
+      {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        name: SITE.name,
+        url: absolute("/"),
+        description: SITE.description,
+        inLanguage: "en",
+        publisher: { "@id": ORGANIZATION_ID },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: absolute("/search?q={search_term_string}"),
+          },
+          "query-input": "required name=search_term_string",
+        },
+      },
+    ],
+  };
+}
+
+type Answer = {
+  slug: string;
+  title: string;
+  shortAnswer: string;
+  categoryName: string | null;
+  createdAt: string;
+  updatedAt: string;
+  sources: { name: string; title: string; url: string }[];
+};
+
+/** One question page, with the sources its answer cites. */
+export function answerStructuredData(q: Answer) {
+  const url = absolute(`/questions/${q.slug}`);
+  const organization = {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: SITE.name,
+    url: absolute("/"),
+  };
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline: q.title,
+    description: shareDescription(q.shortAnswer),
+    url,
+    mainEntityOfPage: url,
+    ...(q.categoryName && { articleSection: q.categoryName }),
+    inLanguage: "en",
+    // dateCreated, not datePublished: some answers were written before the site went online.
+    dateCreated: q.createdAt,
+    dateModified: q.updatedAt,
+    author: organization,
+    publisher: organization,
+    isPartOf: { "@id": WEBSITE_ID },
+    citation: q.sources.map((s) => ({
+      "@type": "CreativeWork",
+      name: s.title,
+      url: s.url,
+      publisher: { "@type": "Organization", name: s.name },
+    })),
+  };
+}
+
+/** JSON for a script tag. Escapes "<" so no text in it can close the tag early. */
+export function toJsonLd(data: object): string {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}

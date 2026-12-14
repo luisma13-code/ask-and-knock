@@ -12,6 +12,7 @@ import { normalizeQuery, search } from "@/server/services/search";
 
 export const metadata: Metadata = {
   title: "Search",
+  alternates: { canonical: "/search" }, // the same for every search, so ?q= addresses never compete
   robots: { index: false }, // search result pages shouldn't be indexed
 };
 
