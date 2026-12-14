@@ -34,6 +34,9 @@ passage_verses:
     text: >-
       “What is truth?” Pilate asked. And having said this, he went out again to the Jews and told
       them, “I find no basis for a charge against Him.
+evidence:
+  - rylands-fragment-of-john
+  - pilate-stone
 study_notes:
   - source_name: Barnes' Notes on the Bible
     source_title: Barnes' Notes on John 18
@@ -54,5 +57,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

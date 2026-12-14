@@ -3,6 +3,7 @@ import { getBook } from "@/content/bible-books";
 import { toReview } from "@/lib/review";
 import { passageId } from "@/lib/youversion";
 import { content } from "@/server/content/source";
+import { getEvidence } from "./evidence";
 import { canCompareTranslations } from "./translations";
 
 /** Reads for the "Read in context" pages. */
@@ -34,6 +35,7 @@ export async function getPublishedPassageBySlug(slug: string) {
       p.passage_verses.at(-1)!.number,
     ),
     canCompare: canCompareTranslations(),
+    evidence: await getEvidence(p.evidence),
     notes: p.study_notes.map((n) => ({
       sourceName: n.source_name,
       sourceTitle: n.source_title,

@@ -34,7 +34,7 @@ const BELIEFS = [
 
 /** What the site believes and which publishers it uses. The list comes from content/sources.yaml. */
 export default async function StandardPage() {
-  const { approved, reference, otherView, ownTeaching } = await listPublishersByKind();
+  const { approved, reference, museum, otherView, ownTeaching } = await listPublishersByKind();
 
   return (
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
@@ -106,6 +106,20 @@ export default async function StandardPage() {
           </p>
           <ul aria-labelledby="reference" className="mt-4 list-disc space-y-1.5 pl-5">
             {reference.map((p) => (
+              <li key={p.name}>{p.name}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section aria-labelledby="museums">
+          <h2 id="museums">Museums and libraries</h2>
+          <p>
+            Some pages show a find from history, such as an inscription or a manuscript. We link to
+            the museum or library that holds it only as the source for that historical piece, not
+            for what it says about the Bible.
+          </p>
+          <ul aria-labelledby="museums" className="mt-4 list-disc space-y-1.5 pl-5">
+            {museum.map((p) => (
               <li key={p.name}>{p.name}</li>
             ))}
           </ul>

@@ -1,8 +1,19 @@
 import { describe, expect, it } from "vitest";
 import { checkContent } from "@/content/check";
-import type { QuestionFile } from "@/content/schema";
+import {
+  evidenceSchema,
+  type EvidenceFile,
+  type Publisher,
+  type QuestionFile,
+} from "@/content/schema";
 import { getVerseText } from "@/server/content/bible";
-import { readBooks, readPassages, readPublishers, readQuestions } from "@/server/content/files";
+import {
+  readBooks,
+  readEvidence,
+  readPassages,
+  readPublishers,
+  readQuestions,
+} from "@/server/content/files";
 
 describe("content files", () => {
   it("are all valid with no cross-file errors", () => {
@@ -11,6 +22,7 @@ describe("content files", () => {
         questions: readQuestions(),
         passages: readPassages(),
         books: readBooks(),
+        evidence: readEvidence(),
       },
       getVerseText,
       readPublishers(),
@@ -166,5 +178,72 @@ describe("checkContent rules", () => {
     expect(errors).toEqual([]);
     expect(warnings.join(" ")).toMatch(/sources.*verses/);
     expect(warnings.join(" ")).toMatch(/no study notes yet for Genesis/);
+  });
+});
+
+describe("evidence rules", () => {
+  const find: EvidenceFile = {
+    slug: "stone",
+    name: "A stone",
+    kind: "inscription",
+    date: "about AD 30",
+    shows: "It confirms that he was governor.",
+    does_not_show: "It doesn't prove the trial happened.",
+    sources: [{ name: "Museum", title: "Stone", url: "https://www.museum.org/stone" }],
+    status: "published",
+    author: "x",
+    reviewed_by: "",
+    reviewed_at: null,
+    created_at: "2026-12-13",
+    updated_at: "2026-12-13",
+    locale: "en",
+  };
+  const publisher = (kind: Publisher["kind"]): Publisher => ({
+    name: "Museum",
+    kind,
+    sites: ["museum.org"],
+    statement: null,
+    checked_at: "2026-12-13",
+  });
+  const check = (e: Partial<EvidenceFile>, kind?: Publisher["kind"], slugs = ["stone"]) =>
+    checkContent(
+      {
+        questions: kind ? [] : [{ ...base, evidence: slugs }],
+        passages: [],
+        books: [],
+        evidence: [{ ...find, ...e }],
+      },
+      undefined,
+      kind && [publisher(kind)],
+    ).errors;
+
+  it("accepts a find that a question lists", () => {
+    expect(check({})).toEqual([]);
+  });
+
+  it("catches a find that doesn't exist or is listed twice", () => {
+    expect(check({}, undefined, ["missing"])[0]).toContain('evidence "missing" doesn\'t exist');
+    expect(check({}, undefined, ["stone", "stone"])[0]).toContain("listed twice");
+  });
+
+  it("doesn't let a card claim proof or rest on numbers", () => {
+    expect(check({ shows: "It proves the Bible." })[0]).toContain("not what it proves");
+    expect(check({ does_not_show: "Many scholars doubt it." })[0]).toContain("rests on numbers");
+  });
+
+  it("only accepts approved, reference or museum sources", () => {
+    expect(check({}, "museum")).toEqual([]);
+    expect(check({}, "reference")).toEqual([]);
+    expect(check({}, "other_view")).toHaveLength(1);
+    expect(
+      check({ sources: [{ name: "n", title: "t", url: "https://else.org" }] }, "museum"),
+    ).toHaveLength(1);
+  });
+
+  it("needs a source, a date and what the find doesn't show", () => {
+    expect(evidenceSchema.safeParse(find).success).toBe(true);
+    expect(evidenceSchema.safeParse({ ...find, sources: [] }).success).toBe(false);
+    expect(evidenceSchema.safeParse({ ...find, date: "" }).success).toBe(false);
+    expect(evidenceSchema.safeParse({ ...find, does_not_show: undefined }).success).toBe(false);
   });
 });

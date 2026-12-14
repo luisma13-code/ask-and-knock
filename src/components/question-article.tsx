@@ -1,6 +1,7 @@
 import { ArrowRight, ArrowUpRight, BookOpenText, ChevronRight, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { CrisisLine } from "@/components/crisis-line";
+import { EvidenceCards } from "@/components/evidence-cards";
 import { CategoryIcon } from "@/components/icons";
 import { LanguageNotes } from "@/components/language-notes";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
@@ -133,6 +134,8 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
         )}
 
         <LanguageNotes notes={q.languageNotes} />
+
+        <EvidenceCards items={q.evidence} />
 
         {startHere && (
           <section aria-labelledby="start-here" className="space-y-4">

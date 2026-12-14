@@ -28,6 +28,8 @@ passage_verses:
     text: >-
       At that time Hezekiah stripped the gold with which he had plated the doors and doorposts of
       the temple of the LORD, and he gave it to the king of Assyria.
+evidence:
+  - sennacheribs-prism
 study_notes:
   - source_name: Jamieson-Fausset-Brown Bible Commentary
     source_title: Jamieson-Fausset-Brown on 2 Kings 18
@@ -50,5 +52,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

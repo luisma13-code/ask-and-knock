@@ -8,6 +8,7 @@ export async function listPublishersByKind() {
   return {
     approved: of("approved"),
     reference: of("reference"),
+    museum: of("museum"),
     otherView: of("other_view"),
     ownTeaching: of("own_teaching"),
   };

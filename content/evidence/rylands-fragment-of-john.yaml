@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: rylands-fragment-of-john
+name: The Rylands fragment of John (P52)
+kind: manuscript
+date: usually dated to the second century AD
+found: Egypt
+shows: >-
+  This scrap of papyrus has parts of John 18:31–33 on one side and 18:37–38 on the other, where
+  Jesus stands before Pilate. It is widely regarded as the oldest piece of the New Testament found
+  so far, and it shows that John's Gospel was being copied and read in Egypt early on.
+does_not_show: >-
+  It's about the size of a playing card, so it can't tell us about the rest of John. Its date rests
+  on the style of the handwriting, and specialists disagree: proposals run from the late first
+  century to the third.
+sources:
+  - name: The John Rylands Library
+    title: Greek P 457, the St John Fragment
+    url: https://www.digitalcollections.manchester.ac.uk/view/MS-GREEK-P-00457/1
+  - name: Biblical Archaeology Society
+    title: Earliest New Testament Fragment
+    url: https://library.biblicalarchaeology.org/sidebar/earliest-new-testament-fragment/
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

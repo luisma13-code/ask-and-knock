@@ -75,4 +75,13 @@ describe("passage service (content files)", () => {
       expect.arrayContaining(["did-jesus-really-exist", "is-the-resurrection-historical"]),
     );
   });
+
+  it("loads a passage's evidence in file order and marks museum sources", async () => {
+    const { getPublishedPassageBySlug } = await import("@/server/services/passages");
+    const p = await getPublishedPassageBySlug("john-18-33-38");
+    expect(p?.evidence.map((e) => e.slug)).toEqual(["rylands-fragment-of-john", "pilate-stone"]);
+    expect(p?.evidence[0].sources.map((s) => s.museum)).toEqual([true, false]);
+    expect(p?.evidence[0].review).toBeNull();
+    expect((await getPublishedPassageBySlug("1-corinthians-15-1-11"))?.evidence).toEqual([]);
+  });
 });

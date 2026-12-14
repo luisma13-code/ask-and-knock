@@ -2,7 +2,7 @@
  * Rules for which publishers the site may link to. The list itself is
  * content/sources.yaml. Pure module: no file system access here.
  */
-import type { Publisher, QuestionFile } from "./schema";
+import type { EvidenceFile, Publisher, QuestionFile } from "./schema";
 
 /** True when a URL is on a site or one of its subdomains. */
 function isOnSite(url: string, site: string) {
@@ -15,6 +15,25 @@ export const isYouTube = (url: string) => isOnSite(url, "youtube.com") || isOnSi
 /** The listed publishers whose own website this URL is on. */
 const bySite = (publishers: Publisher[], url: string) =>
   publishers.filter((p) => p.sites.some((s) => isOnSite(url, s)));
+
+/** True when a URL is on a listed museum's site. Evidence cards explain why we link there. */
+export const isMuseum = (url: string, publishers: Publisher[]) =>
+  bySite(publishers, url).some((p) => p.kind === "museum");
+
+const EVIDENCE_SOURCE_KINDS: Publisher["kind"][] = ["approved", "reference", "museum"];
+
+/** Problems with the publishers one find cites. Museums are allowed here and nowhere else. */
+export function checkEvidencePublishers(
+  e: Pick<EvidenceFile, "sources">,
+  publishers: Publisher[],
+): string[] {
+  return e.sources
+    .filter((s) => {
+      const [publisher] = bySite(publishers, s.url);
+      return !publisher || !EVIDENCE_SOURCE_KINDS.includes(publisher.kind);
+    })
+    .map((s) => `source ${s.url} isn't approved, a reference or a museum.`);
+}
 
 /** Problems with the publishers one question uses. Empty means every one is allowed. */
 export function checkPublishers(
@@ -31,6 +50,8 @@ export function checkPublishers(
       problems.push(`source ${s.url} isn't from a publisher in content/sources.yaml.`);
     else if (publisher.kind === "other_view")
       problems.push(`${publisher.name} is an other_view publisher, so it can't support an answer.`);
+    else if (publisher.kind === "museum")
+      problems.push(`${publisher.name} is a museum, so it can only be cited on an evidence card.`);
     else if (publisher.kind === "approved") approved++;
   }
   if (q.sources.length > 0 && approved === 0)
@@ -47,6 +68,10 @@ export function checkPublishers(
     const publisher = publishers.find((p) => p.name === r.organization);
     if (!publisher) {
       problems.push(`${at}: "${r.organization}" isn't in content/sources.yaml.`);
+      continue;
+    }
+    if (publisher.kind === "museum") {
+      problems.push(`${at}: ${publisher.name} is a museum, so it can't be a resource.`);
       continue;
     }
     // Video links only name the video; `npm run content:links` checks the channel.

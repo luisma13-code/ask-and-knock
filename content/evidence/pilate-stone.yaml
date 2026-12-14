@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: pilate-stone
+name: The Pilate Stone
+kind: inscription
+date: about AD 26–36
+found: Caesarea, 1961
+shows: >-
+  A block of limestone from a building honoring the emperor Tiberius names Pontius Pilate as prefect
+  of Judea. It confirms that the governor named in the Gospels was a real man who held that office
+  at that time.
+does_not_show: >-
+  It doesn't mention Jesus or his trial. The stone was trimmed and reused as a step, so part of the
+  text is missing, and scholars have restored some of the letters.
+sources:
+  - name: Biblical Archaeology Society (Lawrence Mykytiuk)
+    title: 30 People in the New Testament Confirmed
+    url: >-
+      https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/new-testament-political-figures-the-evidence/
+  - name: The Israel Museum, Jerusalem
+    title: Latin dedicatory inscription mentioning Pontius Pilate
+    url: https://www.imj.org.il/en/collections/395572-0
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

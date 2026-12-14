@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { CompareTranslations } from "@/components/compare-translations";
+import { EvidenceCards } from "@/components/evidence-cards";
 import { StudyNotes } from "@/components/study-notes";
 import { verseHash } from "@/lib/bible-reference";
 import { cn } from "@/lib/utils";
@@ -109,6 +110,12 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
       </div>
 
       <CompareTranslations slug={p.slug} passage={p.youVersionId} canLoad={p.canCompare} />
+
+      {p.evidence.length > 0 && (
+        <div className="mt-12">
+          <EvidenceCards items={p.evidence} />
+        </div>
+      )}
 
       <div className="mt-12">
         <StudyNotes heading="Study notes" notes={p.notes} review={p.review} />

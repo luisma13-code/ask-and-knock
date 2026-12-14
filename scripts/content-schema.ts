@@ -13,6 +13,7 @@ import { stringify } from "yaml";
 import { z } from "zod";
 import {
   bookSchema,
+  evidenceSchema,
   passageSchema,
   publisherListSchema,
   questionSchema,
@@ -36,6 +37,7 @@ const doc = {
     Question: definition(questionSchema),
     Passage: definition(passageSchema),
     Book: definition(bookSchema),
+    Evidence: definition(evidenceSchema),
     Sources: definition(publisherListSchema),
   },
 };

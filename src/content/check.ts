@@ -9,13 +9,15 @@
 import { parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { parseReference } from "@/lib/bible-reference";
 import { BIBLE_BOOKS, getBook } from "./bible-books";
-import { checkPublishers } from "./publishers";
-import type { BookFile, PassageFile, Publisher, QuestionFile } from "./schema";
+import { checkEvidencePublishers, checkPublishers } from "./publishers";
+import type { BookFile, EvidenceFile, PassageFile, Publisher, QuestionFile } from "./schema";
 
 export type ContentSet = {
   questions: QuestionFile[];
   passages: PassageFile[];
   books: BookFile[];
+  /** Optional so tests of other rules can leave it out. */
+  evidence?: EvidenceFile[];
 };
 
 export type CheckResult = { errors: string[]; warnings: string[] };
@@ -30,6 +32,9 @@ export type BibleText = (book: string, chapter: number, from: number, to?: numbe
 const VAGUE_AUTHORITY =
   /\b(most|many|some|nearly all|faithful) (christians|believers|scholars|historians)\b|\bchristians (believe|argue|say|think)\b|\bfor christians\b|\bchristianity (says|claims|teaches)\b|\bchristian beliefs?\b/i;
 
+/** A find can fit or confirm a detail. It can't prove the Bible, so a card never says so. */
+const PROOF = /\bpro(?:ve|ves|ved|ving|of)\b/i;
+
 /** More bold than this and nothing stands out. */
 const MAX_BOLD = 2;
 
@@ -41,7 +46,7 @@ const wordCount = (text: string) => text.trim().split(/\s+/).length;
  * The same goes for `publishers`, the approved-source list.
  */
 export function checkContent(
-  { questions, passages, books }: ContentSet,
+  { questions, passages, books, evidence = [] }: ContentSet,
   bible?: BibleText,
   publishers?: Publisher[],
 ): CheckResult {
@@ -50,9 +55,25 @@ export function checkContent(
   const questionTitles = new Map(questions.map((q) => [q.slug, q.question]));
   const passagesBySlug = new Map(passages.map((p) => [p.slug, p]));
 
+  const evidenceSlugs = new Set(evidence.map((e) => e.slug));
+  for (const e of evidence) {
+    const at = `evidence/${e.slug}`;
+    checkReview(at, e, errors);
+    if (PROOF.test(e.shows)) {
+      errors.push(`${at}: say what the find "fits" or "confirms", not what it proves.`);
+    }
+    const vague = `${e.shows} ${e.does_not_show}`.match(VAGUE_AUTHORITY);
+    if (vague) errors.push(`${at}: "${vague[0]}" rests on numbers. Name the source or the study.`);
+    if (publishers) {
+      for (const problem of checkEvidencePublishers(e, publishers))
+        errors.push(`${at}: ${problem}`);
+    }
+  }
+
   for (const q of questions) {
     const at = `questions/${q.slug}`;
     checkReview(at, q, errors);
+    checkEvidenceSlugs(at, q.evidence, evidenceSlugs, errors);
 
     const starts = q.resources.filter((r) => r.role === "start_here").length;
     if (starts !== 1) errors.push(`${at}: needs exactly one start_here resource (has ${starts}).`);
@@ -156,6 +177,7 @@ export function checkContent(
   for (const p of passages) {
     const at = `passages/${p.slug}`;
     checkReview(at, p, errors);
+    checkEvidenceSlugs(at, p.evidence, evidenceSlugs, errors);
     if (p.verse_end < p.verse_start) errors.push(`${at}: verse_end is before verse_start.`);
     const numbers = p.passage_verses.map((v) => v.number);
     const expected = Array.from(
@@ -201,6 +223,18 @@ export function checkContent(
   }
 
   return { errors, warnings };
+}
+
+function checkEvidenceSlugs(
+  at: string,
+  slugs: string[] | undefined,
+  known: Set<string>,
+  errors: string[],
+) {
+  for (const [i, slug] of (slugs ?? []).entries()) {
+    if (!known.has(slug)) errors.push(`${at}: evidence "${slug}" doesn't exist.`);
+    else if (slugs!.indexOf(slug) !== i) errors.push(`${at}: evidence "${slug}" is listed twice.`);
+  }
 }
 
 function checkNotes(at: string, notes: { source_name: string }[], errors: string[]) {

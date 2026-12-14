@@ -74,6 +74,38 @@ export const languageNoteSchema = z.object({
   source: sourceSchema.describe("The lexicon or ministry page the note draws on."),
 });
 
+export const EVIDENCE_KINDS = ["inscription", "manuscript", "ancient_writing"] as const;
+
+/** One find from history or archaeology. Questions and passages list the slugs they use. */
+export const evidenceSchema = z
+  .object({
+    slug,
+    name: z.string().min(1).max(80).describe("What the find is usually called."),
+    kind: z.enum(EVIDENCE_KINDS),
+    date: z.string().min(1).describe("When it was made, as a range or 'about'. Check two sources."),
+    found: z
+      .string()
+      .min(1)
+      .optional()
+      .describe("Where, and when if known. Leave out for a writing that was never lost."),
+    shows: z.string().min(1).max(500).describe("1–3 sentences: what the find itself supports."),
+    does_not_show: z
+      .string()
+      .min(1)
+      .max(500)
+      .describe("1–3 sentences: what it can't tell us, and anything specialists dispute."),
+    sources: z.array(sourceSchema).min(1).max(3).describe("Where the facts come from."),
+    ...common,
+  })
+  .strict();
+
+const evidenceSlugs = z
+  .array(slug)
+  .min(1)
+  .max(3)
+  .optional()
+  .describe("Optional. Slugs of files in content/evidence, in the order shown.");
+
 export const RESOURCE_TYPES = ["article", "video", "podcast", "book"] as const;
 export const AUDIENCES = ["beginner", "intermediate", "advanced"] as const;
 export const RESOURCE_ROLES = ["start_here", "go_deeper", "objection", "other_view"] as const;
@@ -124,6 +156,7 @@ export const questionSchema = z
       .max(3)
       .optional()
       .describe("Optional. Only where the Hebrew or Greek changes how a passage reads."),
+    evidence: evidenceSlugs,
     resources: z.array(resourceSchema),
     related: z
       .array(z.object({ slug, title: z.string().min(1) }))
@@ -152,6 +185,7 @@ export const passageSchema = z
     focus_verses: z.array(z.number().int().positive()).describe("Verses to highlight."),
     translation: z.literal("BSB"),
     passage_verses: z.array(z.object({ number: z.number().int().positive(), text: z.string() })),
+    evidence: evidenceSlugs,
     study_notes: z.array(studyNoteSchema).describe("2–3 notes, each from a different source."),
     ...common,
   })
@@ -168,7 +202,13 @@ export const bookSchema = z
   })
   .strict();
 
-export const PUBLISHER_KINDS = ["approved", "reference", "other_view", "own_teaching"] as const;
+export const PUBLISHER_KINDS = [
+  "approved",
+  "reference",
+  "museum",
+  "other_view",
+  "own_teaching",
+] as const;
 
 /** One publisher in content/sources.yaml. docs/SOURCES.md explains the standard. */
 export const publisherSchema = z
@@ -204,6 +244,7 @@ export const publisherListSchema = z.object({ publishers: z.array(publisherSchem
 export type Publisher = z.infer<typeof publisherSchema>;
 export type QuestionFile = z.infer<typeof questionSchema>;
 export type LanguageNote = z.infer<typeof languageNoteSchema>;
+export type EvidenceFile = z.infer<typeof evidenceSchema>;
 export type ResourceEntry = z.infer<typeof resourceSchema>;
 export type PassageFile = z.infer<typeof passageSchema>;
 export type BookFile = z.infer<typeof bookSchema>;

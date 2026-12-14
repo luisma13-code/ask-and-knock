@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: sennacheribs-prism
+name: Sennacherib's prism
+kind: inscription
+date: about 691 BC
+found: Nineveh, in modern Iraq
+shows: >-
+  On this clay prism the Assyrian king Sennacherib describes his campaign of 701 BC. He says he took
+  46 of Judah's fortified cities, shut Hezekiah in Jerusalem like a caged bird and received tribute
+  from him. He never claims to have captured Jerusalem, which fits 2 Kings 18–19.
+does_not_show: >-
+  It's a king's own account of his victories, written to honor him. It doesn't say why Jerusalem
+  survived. The Bible tells us that God saved the city, and a clay record can't settle that.
+sources:
+  - name: The Gospel Coalition
+    title: Why Biblical Archaeology Matters
+    url: https://www.thegospelcoalition.org/article/why-biblical-archaeology-matters/
+  - name: The British Museum
+    title: The Taylor Prism
+    url: https://www.britishmuseum.org/collection/object/W_1855-1003-1
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

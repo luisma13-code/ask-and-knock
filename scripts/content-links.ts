@@ -18,6 +18,7 @@ import { isYouTube } from "../src/content/publishers";
 import { checkTarget, classifyStatus, collectLinks, type LinkStatus } from "../src/content/links";
 import {
   readBooks,
+  readEvidence,
   readPassages,
   readPublishers,
   readQuestions,
@@ -79,6 +80,7 @@ async function main() {
     questions: readQuestions(),
     passages: readPassages(),
     books: readBooks(),
+    evidence: readEvidence(),
   });
 
   // Group by host so each site gets one request at a time, while sites run in parallel.

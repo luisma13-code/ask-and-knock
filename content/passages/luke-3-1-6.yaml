@@ -32,6 +32,8 @@ passage_verses:
       be made straight, and the rough ways smooth.
   - number: 6
     text: And all humanity will see God’s salvation.’”
+evidence:
+  - pilate-stone
 study_notes:
   - source_name: Barnes' Notes on the Bible
     source_title: Barnes' Notes on Luke 3
@@ -53,5 +55,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-11
+updated_at: 2026-12-13
 locale: en

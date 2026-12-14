@@ -10,6 +10,7 @@ import { getVerseText } from "../src/server/content/bible";
 import {
   ContentError,
   readBooks,
+  readEvidence,
   readPassages,
   readPublishers,
   readQuestions,
@@ -18,7 +19,12 @@ import {
 const strict = process.argv.includes("--strict");
 
 try {
-  const set = { questions: readQuestions(), passages: readPassages(), books: readBooks() };
+  const set = {
+    questions: readQuestions(),
+    passages: readPassages(),
+    books: readBooks(),
+    evidence: readEvidence(),
+  };
   const { errors, warnings } = checkContent(set, getVerseText, readPublishers());
 
   for (const w of warnings) console.warn(`${strict ? "error" : "warning"}: ${w}`);
@@ -26,7 +32,7 @@ try {
 
   const failed = errors.length + (strict ? warnings.length : 0);
   console.log(
-    `\nChecked ${set.questions.length} questions, ${set.passages.length} passages, ${set.books.length} books: ` +
+    `\nChecked ${set.questions.length} questions, ${set.passages.length} passages, ${set.books.length} books, ${set.evidence.length} finds: ` +
       `${errors.length} errors, ${warnings.length} warnings.`,
   );
   if (failed > 0) process.exitCode = 1;

@@ -6,6 +6,7 @@ import { parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
+import { getEvidence } from "./evidence";
 
 /**
  * Question reads for public pages. Pages call these and never read content
@@ -80,6 +81,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
       contextPageSlug: v.context_page_slug,
     })),
     languageNotes: q.language_notes ?? [],
+    evidence: await getEvidence(q.evidence),
     related: q.related,
     resources: groupByRole(links),
   };

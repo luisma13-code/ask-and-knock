@@ -13,6 +13,7 @@ const list = [
   publisher({ name: "Good", kind: "approved", sites: ["good.org"], channels: ["@good"] }),
   publisher({ name: "Books", kind: "approved", sites: ["books.com"], authors: ["A. Writer"] }),
   publisher({ name: "Lexicon", kind: "reference", sites: ["lexicon.com"] }),
+  publisher({ name: "Museum", kind: "museum", sites: ["museum.org"] }),
   publisher({ name: "Skeptic", kind: "other_view", sites: ["skeptic.org"] }),
   publisher({ name: "Group", kind: "own_teaching", sites: ["group.org"] }),
 ];
@@ -50,6 +51,15 @@ describe("checkPublishers", () => {
     );
     expect(check({ resources: [resource("Unknown", "https://unknown.org")] })[0]).toContain(
       '"Unknown" isn\'t in content/sources.yaml',
+    );
+  });
+
+  it("keeps museums to evidence cards", () => {
+    expect(
+      check({ sources: [source("https://good.org/a"), source("https://museum.org/a")] })[0],
+    ).toContain("only be cited on an evidence card");
+    expect(check({ resources: [resource("Museum", "https://museum.org/a")] })[0]).toContain(
+      "can't be a resource",
     );
   });
 
