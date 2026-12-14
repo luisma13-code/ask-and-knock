@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { ResourceCard } from "@/components/resource-card";
 import { SearchBox } from "@/components/search-box";
+import { SuggestPrompt } from "@/components/suggest-prompt";
 import { contactHref } from "@/lib/contact";
 import { listPublishedQuestions } from "@/server/services/questions";
 import { normalizeQuery, search } from "@/server/services/search";
@@ -101,6 +102,7 @@ async function SearchContent({ searchParams }: Pick<PageProps<"/search">, "searc
               </div>
             </section>
           )}
+          <SuggestPrompt query={query} />
         </div>
       )}
     </>
