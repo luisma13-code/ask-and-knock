@@ -7,6 +7,11 @@
 export type Season = {
   slug: string;
   name: string;
+  /**
+   * How it looks: "full" is the deep blue panel for the main seasons, "light" is
+   * a smaller card for holidays that last about a week.
+   */
+  display: "full" | "light";
   /** Headline of the panel and of the season's own page. */
   heading: string;
   /** Question slugs the panel shows first, in this order. Other tagged questions follow. */
@@ -20,13 +25,25 @@ export type Season = {
   window: (year: number) => { start: string; end: string };
 };
 
-export const SEASON_SLUGS = ["christmas"] as const;
+export const SEASON_SLUGS = ["christmas", "martin-luther-king-jr-day"] as const;
 export type SeasonSlug = (typeof SEASON_SLUGS)[number];
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** From a week before the nth Monday of a month (January is 1) through the Monday itself. */
+function weekToMonday(year: number, month: number, nth: number) {
+  const first = new Date(Date.UTC(year, month - 1, 1));
+  const daysToMonday = (8 - first.getUTCDay()) % 7;
+  const monday = first.getTime() + (daysToMonday + (nth - 1) * 7) * DAY_MS;
+  const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+  return { start: day(monday - 7 * DAY_MS), end: day(monday) };
+}
 
 export const SEASONS: ReadonlyArray<Season & { slug: SeasonSlug }> = [
   {
     slug: "christmas",
     name: "Christmas",
+    display: "full",
     heading: "What happened in Bethlehem, and does it matter?",
     featured: [
       "what-is-the-real-meaning-of-christmas",
@@ -44,12 +61,33 @@ export const SEASONS: ReadonlyArray<Season & { slug: SeasonSlug }> = [
     },
     window: (year) => ({ start: `${year}-12-01`, end: `${year + 1}-01-06` }),
   },
+  {
+    slug: "martin-luther-king-jr-day",
+    name: "Martin Luther King Jr. Day",
+    display: "light",
+    // About what the Bible teaches on justice, dignity and freedom, not about the man.
+    heading: "Where does justice come from?",
+    featured: [
+      "what-does-the-bible-say-about-racism",
+      "does-god-care-about-justice",
+      "do-human-rights-come-from-god",
+      "what-does-the-bible-mean-by-freedom",
+      "is-it-ever-right-to-break-an-unjust-law",
+    ],
+    verse: {
+      reference: "Amos 5:24",
+      text: "But let justice roll on like a river, and righteousness like an ever-flowing stream.",
+      href: "/passages/amos-5-21-24",
+    },
+    // The third Monday in January.
+    window: (year) => weekToMonday(year, 1, 3),
+  },
 ];
 
 /** A season with fewer published questions than this stays hidden everywhere. */
 export const MIN_SEASON_QUESTIONS = 3;
 /** The home page shows at most this many; the season's own page lists them all. */
-export const MAX_PANEL_QUESTIONS = 6;
+export const MAX_PANEL_QUESTIONS = { full: 6, light: 3 };
 
 export function getSeason(slug: string) {
   return SEASONS.find((s) => s.slug === slug) ?? null;

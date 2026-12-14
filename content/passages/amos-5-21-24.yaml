@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: amos-5-21-24
+reference: Amos 5:21–24
+book: amos
+chapter: 5
+verse_start: 21
+verse_end: 24
+focus_verses:
+  - 24
+translation: BSB
+passage_verses:
+  - number: 21
+    text: >-
+      “I hate, I despise your feasts! I cannot stand the stench of your solemn assemblies.
+  - number: 22
+    text: >-
+      Even though you offer Me burnt offerings and grain offerings, I will not accept them; for your
+      peace offerings of fattened cattle I will have no regard.
+  - number: 23
+    text: >-
+      Take away from Me the noise of your songs! I will not listen to the music of your harps.
+  - number: 24
+    text: >-
+      But let justice roll on like a river, and righteousness like an ever-flowing stream.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Amos 5
+    source_url: https://biblehub.com/commentaries/barnes/amos/5.htm
+    text: >-
+      Barnes pictures justice rolling on like a great tide that nothing can block and no bribe can
+      turn aside, refreshing everyone it reaches. The Hebrew word behind "ever-flowing" suggests a
+      stream that never dries up. Real righteousness is like that: steady, not here one day and gone
+      the next. He adds that we can't truly love people without loving God, or love God without
+      loving people.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Amos 5
+    source_url: https://biblehub.com/commentaries/jfb/amos/5.htm
+    text: >-
+      This commentary says that when someone offers a sacrifice with no desire to do what is right,
+      God hates the sacrifice. It points to other places that say the same, including 1 Samuel
+      15:22, Hosea 6:6 and Micah 6:8.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -77,7 +77,7 @@ To deploy your own copy, import the repo in [Vercel](https://vercel.com), which 
 
 ## Seasons
 
-The home page can show one seasonal panel between the search box and "Explore by topic". Christmas is the first, from December 1 to January 6.
+The home page can show one seasonal panel between the search box and "Explore by topic". Christmas has the full blue panel, from December 1 to January 6. Martin Luther King Jr. Day has the light card, from a week before the third Monday in January through that Monday.
 
 - **By date:** this is the default. The page checks the date in US Eastern time about once an hour, so a season starts and ends without a redeploy.
 - **By hand:** in Vercel, open **Settings → Environment Variables**, set `SEASON`, and redeploy. Choose the Preview environment to try it without changing the live site.
@@ -88,9 +88,9 @@ The home page can show one seasonal panel between the search box and "Explore by
   | `christmas`     | That season, whatever the date      |
   | `off`           | No season                           |
 
-- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The panel shows up to six, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
+- **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The full panel shows up to six and the light card three, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
 - **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
-- **Dates, heading and verse** are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
+- **Dates, heading, verse and display** (`full` or `light`) are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
 
 ## Rules to keep
 

@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-5-27-32
+reference: Acts 5:27–32
+book: acts
+chapter: 5
+verse_start: 27
+verse_end: 32
+focus_verses:
+  - 29
+translation: BSB
+passage_verses:
+  - number: 27
+    text: >-
+      They brought them in and made them stand before the Sanhedrin, where the high priest
+      interrogated them.
+  - number: 28
+    text: >-
+      “We gave you strict orders not to teach in this name,” he said. “Yet you have filled Jerusalem
+      with your teaching and are determined to make us responsible for this man’s blood.”
+  - number: 29
+    text: >-
+      But Peter and the other apostles replied, “We must obey God rather than men.
+  - number: 30
+    text: >-
+      The God of our fathers raised up Jesus, whom you had killed by hanging Him on a tree.
+  - number: 31
+    text: >-
+      God exalted Him to His right hand as Prince and Savior, in order to grant repentance and
+      forgiveness of sins to Israel.
+  - number: 32
+    text: >-
+      We are witnesses of these things, and so is the Holy Spirit, whom God has given to those who
+      obey Him.”
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Acts 5
+    source_url: https://biblehub.com/commentaries/mhc/acts/5.htm
+    text: >-
+      Matthew Henry says the leaders would have welcomed a Messiah who gave Israel power. Repentance
+      and forgiveness were gifts they didn't value or think they needed. He adds that the Holy
+      Spirit's coming is clear evidence that God wants us to obey Christ.
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 5
+    source_url: https://biblehub.com/commentaries/barnes/acts/5.htm
+    text: >-
+      For this verse, Barnes sends readers to his note on Acts 4:19, where the apostles gave the
+      same answer. He says the question for them was not their safety or reputation, but whether God
+      would call it right. The council knew its own authority came from God, so it couldn't deny
+      that God's command comes first.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

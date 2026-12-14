@@ -36,6 +36,7 @@ definitions:
           type: string
           enum:
             - christmas
+            - martin-luther-king-jr-day
       answer_summary:
         type: string
         minLength: 1

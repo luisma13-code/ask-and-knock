@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: galatians-5-13-15
+reference: Galatians 5:13–15
+book: galatians
+chapter: 5
+verse_start: 13
+verse_end: 15
+focus_verses:
+  - 13
+  - 14
+translation: BSB
+passage_verses:
+  - number: 13
+    text: >-
+      For you, brothers, were called to freedom; but do not use your freedom as an opportunity for
+      the flesh. Rather, serve one another in love.
+  - number: 14
+    text: >-
+      The entire law is fulfilled in a single decree: “Love your neighbor as yourself.”
+  - number: 15
+    text: >-
+      But if you keep on biting and devouring one another, watch out, or you will be consumed by one
+      another.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Galatians 5
+    source_url: https://biblehub.com/commentaries/barnes/galatians/5.htm
+    text: >-
+      Barnes explains that this is freedom from slavery to sin and from religious ceremonies, not
+      freedom from God's laws. He thinks Paul added the warning because new believers could easily
+      slip back into old habits, and because people in every age have twisted grace into an excuse
+      to sin.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Galatians 5
+    source_url: https://biblehub.com/commentaries/mhc/galatians/5.htm
+    text: >-
+      Matthew Henry says the gospel never encourages sin. It gives us the strongest reason to fight
+      it. He wishes that believers, instead of "biting and devouring" each other over their
+      differences, would stand against the sin in themselves and in the places where they live.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en
