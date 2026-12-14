@@ -1,6 +1,11 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: is-the-bible-reliable
 question: Is the Bible reliable?
+also_asked:
+  - "Can I trust the Bible?"
+  - "Is the Bible true?"
+  - "Is the Bible accurate?"
+  - "Is the Bible just written by men?"
 category: the-bible
 answer_summary: >-
   Reliability comes down to two questions: [has the text been copied

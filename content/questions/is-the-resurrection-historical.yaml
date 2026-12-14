@@ -1,6 +1,11 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: is-the-resurrection-historical
 question: Is the resurrection historical?
+also_asked:
+  - "Did Jesus rise from the dead?"
+  - "Is there evidence Jesus rose from the dead?"
+  - "Did Jesus really come back to life?"
+  - "Is the empty tomb true?"
 category: jesus-and-the-resurrection
 answer_summary: >-
   Yes. The Bible presents the resurrection as an event that happened, with named witnesses, and the

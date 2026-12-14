@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: wasnt-jesus-just-a-good-moral-teacher
 question: Wasn't Jesus just a good moral teacher?
+also_asked:
+  - "Was Jesus just a prophet?"
+  - "Was Jesus just a good man?"
 category: jesus-and-the-resurrection
 answer_summary: >-
   Almost everyone admires Jesus' teaching, and many religions honor him as a prophet or a wise man.

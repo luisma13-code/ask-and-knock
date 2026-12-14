@@ -137,6 +137,13 @@ export const questionSchema = z
   .object({
     slug,
     question: z.string().min(5).max(200).describe("The question as a visitor would ask it."),
+    also_asked: z
+      .array(z.string().min(3).max(200))
+      .max(12)
+      .optional()
+      .describe(
+        'Optional. Other ways visitors word this question, such as "Is God real?". Used only by search, never shown.',
+      ),
     category: z.enum(CATEGORY_SLUGS),
     seasons: z
       .array(z.enum(SEASON_SLUGS))

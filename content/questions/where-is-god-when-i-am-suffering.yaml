@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: where-is-god-when-i-am-suffering
 question: Where is God when I'm suffering?
+also_asked:
+  - "Why is God letting me go through this?"
+  - "Does God care when I hurt?"
+  - "Where is God in my pain?"
 category: suffering-and-evil
 answer_summary: >-
   When you're hurting, arguments often aren't what you need first. The Bible says God is [close to

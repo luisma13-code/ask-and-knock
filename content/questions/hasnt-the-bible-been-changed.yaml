@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: hasnt-the-bible-been-changed
 question: Hasn't the Bible been changed over time?
+also_asked:
+  - "Was the Bible changed?"
+  - "Has the Bible been corrupted?"
+  - "Is the Bible we have the original?"
 category: the-bible
 answer_summary: >-
   We don't have the original documents, but that's true of every ancient book. What we do have are

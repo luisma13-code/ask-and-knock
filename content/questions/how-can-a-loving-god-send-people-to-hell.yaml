@@ -1,6 +1,11 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: how-can-a-loving-god-send-people-to-hell
 question: How can a loving God send people to hell?
+also_asked:
+  - "Is hell real?"
+  - "Why would God send people to hell?"
+  - "Is hell forever?"
+  - "Do good people go to hell?"
 category: character-of-god
 answer_summary: >-
   The question often assumes love means approving of whatever people do. But in the Bible, love

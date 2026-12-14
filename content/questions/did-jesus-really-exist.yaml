@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: did-jesus-really-exist
 question: Did Jesus really exist?
+also_asked:
+  - "Was Jesus a real person?"
+  - "Is there proof Jesus existed?"
+  - "Was Jesus a myth?"
 category: jesus-and-the-resurrection
 answer_summary: >-
   Yes, and **the evidence comes from his followers and from people who weren't**. Our earliest

@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: isnt-it-arrogant-to-say-jesus-is-the-only-way
 question: Isn't it arrogant to say Jesus is the only way?
+also_asked:
+  - "Is Jesus the only way to heaven?"
+  - "Why is Jesus the only way?"
+  - "Is Christianity the only true religion?"
 category: other-religions
 answer_summary: >-
   It can sound arrogant, and it can certainly be said arrogantly. But **believing something is true

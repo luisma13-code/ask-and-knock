@@ -1,6 +1,11 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: does-god-exist
 question: Does God exist?
+also_asked:
+  - "Is God real?"
+  - "How do we know God exists?"
+  - "Is there proof of God?"
+  - "Is there evidence for God?"
 category: gods-existence
 answer_summary: >-
   Yes. The Bible says [creation itself makes God's power and nature

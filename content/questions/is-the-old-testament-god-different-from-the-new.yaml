@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: is-the-old-testament-god-different-from-the-new
 question: Is the God of the Old Testament different from the God of the New?
+also_asked:
+  - "Why is God so angry in the Old Testament?"
+  - "Is the Old Testament God cruel?"
 category: character-of-god
 answer_summary: >-
   Many people feel the Old Testament shows an angry God and the New Testament a loving one. But

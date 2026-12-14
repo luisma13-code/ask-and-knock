@@ -1,6 +1,6 @@
 /** Search service tests, run against the real files in /content. */
 import { describe, expect, it } from "vitest";
-import { normalizeQuery, search } from "@/server/services/search";
+import { isStrongMatch, normalizeQuery, queryTerms, search } from "@/server/services/search";
 
 describe("normalizeQuery", () => {
   it("trims, collapses spaces and caps length", () => {
@@ -46,10 +46,54 @@ describe("search (content files)", () => {
 
   it("returns nothing for gibberish or an empty query", async () => {
     expect((await search("zzqxwv")).questions).toHaveLength(0);
-    expect(await search("   ")).toEqual({ query: "", questions: [], resources: [] });
+    expect(await search("   ")).toEqual({ query: "", questions: [], resources: [], match: "none" });
   });
 
   it("is safe with quotes and operators in the query", async () => {
     await expect(search(`"god" OR -evil ' ; drop table question`)).resolves.toBeDefined();
+  });
+});
+
+describe("match strength", () => {
+  it("keeps only the meaningful words of a query", () => {
+    expect(queryTerms("Is it ok to eat pork?")).toEqual(["eat", "pork"]);
+    expect(queryTerms("Should I really trust the Bible?")).toEqual(["trust", "bible"]);
+  });
+
+  it("needs every word of a short query, and all but one of a long one", () => {
+    expect(isStrongMatch(2, 2)).toBe(true);
+    expect(isStrongMatch(2, 3)).toBe(false);
+    expect(isStrongMatch(3, 4)).toBe(true);
+    expect(isStrongMatch(2, 4)).toBe(false);
+    expect(isStrongMatch(0, 0)).toBe(false);
+  });
+
+  // Questions a visitor asked that we haven't answered yet (2026-12-14). They must
+  // say so honestly instead of passing off loosely related pages as the answer.
+  it.each([
+    "Can I pray to the Virgin Mary?",
+    "Is it ok to eat pork?",
+    "Is it ok to go to a strip club?",
+  ])("labels %s as not answered yet, without resources", async (q) => {
+    const r = await search(q);
+    expect(r.match).not.toBe("strong");
+    expect(r.questions.length).toBeLessThanOrEqual(5);
+    expect(r.resources).toEqual([]);
+  });
+
+  it("says none when nothing matches", async () => {
+    expect((await search("zzqxwv")).match).toBe("none");
+  });
+
+  it.each([
+    ["Is God real?", "does-god-exist"],
+    ["Why do bad things happen to good people?", "why-does-god-allow-suffering-and-evil"],
+    ["Is being gay a sin?", "what-does-the-bible-say-about-homosexuality"],
+    ["Did Jesus rise from the dead?", "is-the-resurrection-historical"],
+    ["Is hell real?", "how-can-a-loving-god-send-people-to-hell"],
+  ])("finds %s through its other phrasings", async (q, slug) => {
+    const r = await search(q);
+    expect(r.match).toBe("strong");
+    expect(r.questions[0]?.slug).toBe(slug);
   });
 });

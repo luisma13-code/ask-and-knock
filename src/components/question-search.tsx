@@ -9,7 +9,9 @@ import { SuggestionList } from "./suggestion-list";
 import { useCombobox } from "./use-combobox";
 
 /**
- * Question search with suggestions. Picking a suggestion opens that question;
+ * Search over the library of answered questions, with suggestions. The wording
+ * says "search our answered questions", not "ask anything": it finds answers we
+ * have written; it doesn't write new ones. Picking a suggestion opens that question;
  * pressing Search (or Enter with nothing highlighted) runs a full search.
  */
 export function QuestionSearch({
@@ -38,50 +40,57 @@ export function QuestionSearch({
       }}
       className="relative z-30 w-full"
     >
-      <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
-        <Search className="text-muted-foreground size-5 shrink-0" aria-hidden />
-        <label htmlFor="q" className="sr-only">
-          Ask your question
-        </label>
-        <input
-          id="q"
-          name="q"
-          type="search"
-          value={value}
-          placeholder="Ask your question"
-          className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
-          {...cb.inputProps}
-          onChange={(e) => {
-            setValue(e.target.value);
-            cb.onType();
-          }}
+      {/* The suggestion list opens right under the pill, over the helper line. */}
+      <div className="relative">
+        <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
+          <Search className="text-muted-foreground size-5 shrink-0" aria-hidden />
+          <label htmlFor="q" className="sr-only">
+            Search our answered questions
+          </label>
+          <input
+            id="q"
+            name="q"
+            type="search"
+            value={value}
+            placeholder="Search our answered questions"
+            aria-describedby="q-help"
+            className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
+            {...cb.inputProps}
+            onChange={(e) => {
+              setValue(e.target.value);
+              cb.onType();
+            }}
+          />
+          <button
+            type="submit"
+            className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+          >
+            Search
+          </button>
+        </div>
+        <SuggestionList
+          id={cb.listId}
+          label="Suggested questions"
+          items={matches}
+          show={cb.showList}
+          active={cb.active}
+          optionId={cb.optionId}
+          onPick={cb.pick}
+          onHover={cb.setActive}
+          getKey={(s) => s.slug}
+          render={(s) => (
+            <>
+              <span className="font-medium">{s.title}</span>
+              {s.categoryName && (
+                <span className="text-muted-foreground text-xs">{s.categoryName}</span>
+              )}
+            </>
+          )}
         />
-        <button
-          type="submit"
-          className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
-        >
-          Ask
-        </button>
       </div>
-      <SuggestionList
-        id={cb.listId}
-        label="Suggested questions"
-        items={matches}
-        show={cb.showList}
-        active={cb.active}
-        optionId={cb.optionId}
-        onPick={cb.pick}
-        onHover={cb.setActive}
-        getKey={(s) => s.slug}
-        render={(s) => (
-          <>
-            <span className="font-medium">{s.title}</span>
-            {s.categoryName && (
-              <span className="text-muted-foreground text-xs">{s.categoryName}</span>
-            )}
-          </>
-        )}
-      />
+      <p id="q-help" className="text-muted-foreground mt-2 px-5 text-xs">
+        Finds answers already in our library. Don’t see yours? You can suggest it.
+      </p>
     </form>
   );
 }

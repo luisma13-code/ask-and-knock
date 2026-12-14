@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: doesnt-the-bible-contradict-itself
 question: Doesn't the Bible contradict itself?
+also_asked:
+  - "Are there contradictions in the Bible?"
+  - "Is the Bible full of errors?"
 category: the-bible
 answer_summary: >-
   The Bible was written by about 40 authors over roughly 1,500 years, in different styles and for

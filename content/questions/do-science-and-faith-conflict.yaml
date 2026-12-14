@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: do-science-and-faith-conflict
 question: Do science and faith conflict?
+also_asked:
+  - "Is science against religion?"
+  - "Can a scientist believe in God?"
+  - "Does science disprove God?"
 category: science-and-faith
 answer_summary: >-
   Not in the way people often assume. The idea of a long war between science and religion was

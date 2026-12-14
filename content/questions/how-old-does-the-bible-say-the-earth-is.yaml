@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: how-old-does-the-bible-say-the-earth-is
 question: How old does the Bible say the earth is?
+also_asked:
+  - "How old is the earth?"
+  - "Is the earth 6,000 years old?"
+  - "Young earth or old earth?"
 category: science-and-faith
 answer_summary: >-
   The Bible teaches that God made the heavens and the earth, but **it never states the earth's

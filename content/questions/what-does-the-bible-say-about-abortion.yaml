@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: what-does-the-bible-say-about-abortion
 question: What does the Bible say about abortion?
+also_asked:
+  - "Is abortion a sin?"
+  - "Is abortion murder?"
+  - "When does life begin according to the Bible?"
 category: society-and-politics
 answer_summary: >-
   The Bible never mentions abortion by name, but it teaches that human life belongs to God,

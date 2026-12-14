@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: where-does-morality-come-from
 question: Where does morality come from?
+also_asked:
+  - "Can you be good without God?"
+  - "Do we need God to be moral?"
+  - "Who decides what is right and wrong?"
 category: gods-existence
 answer_summary: >-
   Almost everyone believes some things are really wrong, like torturing a child for fun, and not

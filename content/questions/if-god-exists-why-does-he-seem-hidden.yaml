@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: if-god-exists-why-does-he-seem-hidden
 question: If God exists, why does he seem hidden?
+also_asked:
+  - "Why doesn't God show himself?"
+  - "Why is God silent?"
+  - "Why can't I feel God?"
 category: character-of-god
 answer_summary: >-
   Many honest people wish God would make himself obvious. The philosopher J. L. Schellenberg argues
