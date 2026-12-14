@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CategoryIcon } from "@/components/icons";
+import { SuggestPrompt } from "@/components/suggest-prompt";
 import { groupByCategory } from "@/lib/group-by-category";
 import { SITE } from "@/lib/site";
 import { listPublishedQuestions } from "@/server/services/questions";
@@ -89,6 +90,7 @@ export default async function QuestionsPage() {
             </ul>
           </section>
         ))}
+        <SuggestPrompt />
       </div>
     </div>
   );
