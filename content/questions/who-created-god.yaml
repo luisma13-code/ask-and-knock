@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: who-created-god
 question: If everything needs a cause, who created God?
+also_asked:
+  - "Who made God?"
+  - "Where did God come from?"
+  - "What created God?"
 category: gods-existence
 answer_summary: >-
   The question assumes God is the kind of thing that needs a maker. But the argument for a creator

@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: is-jesus-really-god
 question: Is Jesus really God?
+also_asked:
+  - "Did Jesus claim to be God?"
+  - "Is Jesus the Son of God?"
+  - "Did Jesus ever say he was God?"
 category: jesus-and-the-resurrection
 answer_summary: >-
   Yes. John opens his Gospel by saying that "[the Word was God](/passages/john-1-1-14)." Jesus never

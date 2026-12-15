@@ -16,14 +16,16 @@ test("an unanswered search can be suggested as a question", async ({ page }) => 
 test("a search with results still offers to suggest the exact question", async ({ page }) => {
   await page.goto("/search?q=Jesus");
   await expect(page.getByRole("link", { name: /Is Jesus really God\?/ })).toBeVisible();
-  await page.getByRole("main").getByRole("link", { name: "Suggest it" }).click();
+  // The last one is under the results; the first is the line under the search box.
+  await page.getByRole("main").getByRole("link", { name: "Suggest it" }).last().click();
   await expect(page.getByRole("radio", { name: "Suggest a question" })).toBeChecked();
   await expect(page.getByLabel("What would you like answered?")).toHaveValue("Jesus");
 });
 
 test("the Questions page offers to suggest a question, with an empty form", async ({ page }) => {
   await page.goto("/questions");
-  await page.getByRole("main").getByRole("link", { name: "Suggest it" }).click();
+  // The line at the end of the list (the search box at the top has its own).
+  await page.getByRole("main").getByRole("link", { name: "Suggest it" }).last().click();
   await expect(page.getByRole("radio", { name: "Suggest a question" })).toBeChecked();
   await expect(page.getByLabel("What would you like answered?")).toHaveValue("");
 });
@@ -62,4 +64,10 @@ test("the contact, privacy and terms pages show the contact email", async ({ pag
       page.getByRole("main").getByRole("link", { name: "hello@askandknock.com" }).first(),
     ).toHaveAttribute("href", "mailto:hello@askandknock.com");
   }
+});
+
+test("the line under the search box links to the suggestion form", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#q-help").getByRole("link", { name: "Suggest it" }).click();
+  await expect(page.getByRole("radio", { name: "Suggest a question" })).toBeChecked();
 });

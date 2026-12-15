@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: are-miracles-possible
 question: Are miracles possible?
+also_asked:
+  - "Do miracles happen?"
+  - "Are miracles real?"
+  - "Can miracles be proven?"
 category: science-and-faith
 answer_summary: >-
   **If God exists, miracles are possible**. Science studies the regular patterns of nature, and the

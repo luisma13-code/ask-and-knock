@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: why-did-jesus-have-to-die
 question: Why did Jesus have to die?
+also_asked:
+  - "Why did Jesus die on the cross?"
+  - "What does it mean that Jesus died for our sins?"
+  - "Why did God need a sacrifice?"
 category: character-of-god
 answer_summary: >-
   Historically, Jesus died because religious leaders opposed him and the Romans crucified him. But

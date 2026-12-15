@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: how-should-christians-think-about-gender-identity
 question: How should Christians think about gender identity?
+also_asked:
+  - "What does the Bible say about transgender people?"
+  - "Is being transgender a sin?"
 category: society-and-politics
 answer_summary: >-
   Some people feel a painful conflict between their body and their inner sense of being a man or a

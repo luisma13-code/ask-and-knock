@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: does-evolution-disprove-god
 question: Does evolution disprove God?
+also_asked:
+  - "Is evolution true?"
+  - "Can a Christian believe in evolution?"
+  - "Does evolution contradict the Bible?"
 category: science-and-faith
 answer_summary: >-
   No. Evolution, if true, describes how living things changed over time. It doesn't answer [why

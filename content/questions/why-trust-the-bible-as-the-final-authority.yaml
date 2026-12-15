@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: why-trust-the-bible-as-the-final-authority
 question: Why trust the Bible as the final authority?
+also_asked:
+  - "Why should I believe the Bible?"
+  - "Why is the Bible the word of God?"
 category: the-bible
 answer_summary: >-
   **Because Jesus did, and he rose from the dead**. Isn't it circular to trust the Bible because the

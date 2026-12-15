@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: does-the-bible-support-slavery
 question: Does the Bible support slavery?
+also_asked:
+  - "Why does the Bible allow slavery?"
+  - "Does God approve of slavery?"
 category: character-of-god
 seasons: [martin-luther-king-jr-day]
 answer_summary: >-

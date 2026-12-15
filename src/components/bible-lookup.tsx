@@ -8,6 +8,7 @@ import verseCounts from "@/content/verse-counts.json";
 import { findBook, parseReference, referenceHref } from "@/lib/bible-reference";
 import { startNavigation } from "@/lib/page-loading";
 import { suggestReference } from "@/lib/suggest";
+import { cn } from "@/lib/utils";
 import { SuggestionList } from "./suggestion-list";
 import { useCombobox } from "./use-combobox";
 
@@ -17,7 +18,14 @@ import { useCombobox } from "./use-combobox";
  * and a verse opens it. Enter at any point goes to what's typed so far.
  * Without JavaScript, the form submits to /bible/lookup, which redirects.
  */
-export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
+export function BibleLookup({
+  defaultValue = "",
+  compact = false,
+}: {
+  defaultValue?: string;
+  /** A slimmer box, for use inside a card. */
+  compact?: boolean;
+}) {
   const router = useRouter();
   const pathname = usePathname();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -61,8 +69,16 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
       }}
       className="relative z-30 w-full"
     >
-      <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
-        <BookOpenText className="text-muted-foreground size-5 shrink-0" aria-hidden />
+      <div
+        className={cn(
+          "bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border shadow-lg transition-shadow focus-within:ring-4",
+          compact ? "p-1 pl-4 shadow-sm" : "p-1.5 pl-5",
+        )}
+      >
+        <BookOpenText
+          className={cn("text-muted-foreground shrink-0", compact ? "size-4" : "size-5")}
+          aria-hidden
+        />
         <label htmlFor="ref" className="sr-only">
           Bible reference
         </label>
@@ -73,7 +89,11 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
           value={value}
           placeholder="Go to a passage, e.g. John 3:16"
           aria-describedby={error ? "ref-error" : undefined}
-          className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
+          // Smaller placeholder on phones so it fits; typed text stays 16px so iPhones don't zoom in.
+          className={cn(
+            "placeholder:text-muted-foreground/80 min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-sm sm:placeholder:text-base",
+            compact ? "h-9 sm:placeholder:text-sm" : "h-11",
+          )}
           {...cb.inputProps}
           onChange={(e) => {
             setValue(e.target.value);
@@ -82,7 +102,10 @@ export function BibleLookup({ defaultValue = "" }: { defaultValue?: string }) {
         />
         <button
           type="submit"
-          className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+          className={cn(
+            "bg-primary text-primary-foreground shrink-0 rounded-full text-sm font-medium transition-opacity hover:opacity-90",
+            compact ? "h-9 px-4" : "h-11 px-5",
+          )}
         >
           Go
         </button>

@@ -9,7 +9,7 @@ const door = (page: Page) => page.getByRole("status").filter({ hasText: "Loading
  */
 async function openHome(page: Page) {
   await page.goto("/");
-  const search = page.getByRole("combobox", { name: "Ask your question" });
+  const search = page.getByRole("combobox", { name: "Search our answered questions" });
   await expect(async () => {
     await search.fill("");
     await search.fill("suffering");
@@ -49,7 +49,7 @@ test("the door opens while a slow page loads, then goes away", async ({ page }) 
 test("the door covers a slow search too", async ({ page }) => {
   const release = await holdBack(page, "/search");
   await openHome(page);
-  await page.getByRole("button", { name: "Ask", exact: true }).click();
+  await page.getByRole("button", { name: "Search", exact: true }).click();
   await expect(door(page)).toBeVisible();
   release();
   await expect(page).toHaveURL(/\/search\?q=suffering/);

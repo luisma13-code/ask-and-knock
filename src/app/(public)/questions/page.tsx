@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CategoryIcon } from "@/components/icons";
+import { SearchBox } from "@/components/search-box";
 import { SuggestPrompt } from "@/components/suggest-prompt";
 import { groupByCategory } from "@/lib/group-by-category";
 import { SITE } from "@/lib/site";
@@ -30,13 +31,16 @@ export default async function QuestionsPage() {
         />
         <div className="mx-auto max-w-3xl px-4 pt-14 pb-10 text-center sm:px-6">
           <p className="text-highlight-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
-            Seek
+            Ask
           </p>
           <h1 className="text-4xl font-semibold sm:text-5xl">All questions</h1>
           <p className="text-muted-foreground mt-4 text-lg">
             {total} questions in {groups.length} topics. Each has a short answer, Bible verses and a
             few trusted resources.
           </p>
+          <div className="mx-auto mt-8 max-w-xl text-left">
+            <SearchBox />
+          </div>
           <nav aria-label="Topics" className="mt-8">
             <ul className="flex flex-wrap justify-center gap-2 text-sm">
               {groups.map((g) => (

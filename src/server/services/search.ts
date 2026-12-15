@@ -8,8 +8,16 @@ import { content } from "@/server/content/source";
 /**
  * Site search over the content files, using MiniSearch (an in-memory index).
  *
- * - Questions match on their title (weighted most), category, answer, verses and
- *   original-language notes, so "hesed" or "Yeshua" finds the right page.
+ * - Questions match on their title and `also_asked` phrasings (weighted most),
+ *   category, answer, verses and original-language notes, so "hesed" or
+ *   "Yeshua" finds the right page.
+ * - Each question hit is "strong" when its title, other phrasings, topic or
+ *   original-language notes match every meaningful word of the query (or all
+ *   but one, for long queries). A word found only in the answer text or a
+ *   verse doesn't count: "Is it ok to drink?" shouldn't pass for an answer
+ *   because one answer mentions "a drink". Strong
+ *   hits come first. With none, the page says honestly that we haven't
+ *   answered that exact question yet and shows the rest as related.
  * - Resources match on title, summary, creator and ministry.
  * - Prefix matching finds "resurr" and fuzzy matching tolerates typos, so
  *   "ressurection" still finds "Is the resurrection historical?".
@@ -40,7 +48,17 @@ export type ResourceHit = {
   organizationName: string | null;
 };
 
-export type SearchResults = { query: string; questions: QuestionHit[]; resources: ResourceHit[] };
+export type SearchResults = {
+  query: string;
+  questions: QuestionHit[];
+  resources: ResourceHit[];
+  /**
+   * "strong": at least one question closely matches the query.
+   * "related": results share some words with the query but none answers it.
+   * "none": nothing matched.
+   */
+  match: "strong" | "related" | "none";
+};
 
 /** Trims, collapses spaces and caps length. Returns "" for an empty query. */
 export function normalizeQuery(raw: string | string[] | undefined): string {
@@ -48,11 +66,13 @@ export function normalizeQuery(raw: string | string[] | undefined): string {
   return (value ?? "").replace(/\s+/g, " ").trim().slice(0, MAX_QUERY_LENGTH);
 }
 
-// Very common words carry no meaning for ranking ("is the bible reliable").
+// Very common words carry no meaning for ranking ("is the bible reliable"), or for
+// deciding whether a question really matches ("is it ok to…", "should I…").
 const STOP_WORDS = new Set(
   (
     "a an and are as at be by can could did do does for from has have how i if in is it its of on " +
-    "or so that the this to was what when where who why will with would"
+    "or so that the this to was what when where who why will with would " +
+    "ok okay me my we our us you your should really just about"
   ).split(" "),
 );
 
@@ -95,17 +115,18 @@ const RESOURCE_FIELDS = [
 function buildIndexes(questions: QuestionFile[]) {
   const questionIndex = new MiniSearch({
     ...baseOptions,
-    fields: ["title", "categoryName", "shortAnswer", "verses", "languageNotes"],
+    fields: ["title", "alsoAsked", "categoryName", "shortAnswer", "verses", "languageNotes"],
     storeFields: [...QUESTION_FIELDS],
     searchOptions: {
       ...baseOptions.searchOptions,
-      boost: { title: 4, categoryName: 2, verses: 0.5, languageNotes: 0.5 },
+      boost: { title: 4, alsoAsked: 4, categoryName: 2, verses: 0.5, languageNotes: 0.5 },
     },
   });
   questionIndex.addAll(
     questions.map((q) => ({
       id: q.slug,
       title: q.question,
+      alsoAsked: (q.also_asked ?? []).join(" "),
       slug: q.slug,
       shortAnswer: plainAnswer(q.answer_summary),
       categoryName: categoryName(q.category),
@@ -154,23 +175,67 @@ function pick<K extends string>(hit: Record<string, unknown>, keys: readonly K[]
   return Object.fromEntries(keys.map((k) => [k, hit[k]])) as Record<K, unknown>;
 }
 
+/** The meaningful words of a query, as the index sees them ("Is it ok to eat pork?" → eat, pork). */
+export function queryTerms(query: string): string[] {
+  const terms = tokenize(query)
+    .map(processTerm)
+    .filter((t): t is string => t !== null);
+  return [...new Set(terms)];
+}
+
+/**
+ * Whether a hit that matched `matched` of `total` meaningful words is a close match.
+ * Short queries must match every word; from four words on, one may be missing
+ * ("why does a good god let bad things happen" still finds the suffering answer).
+ */
+export function isStrongMatch(matched: number, total: number): boolean {
+  if (total === 0) return false;
+  return total >= 4 ? matched >= total - 1 : matched === total;
+}
+
+// The fields that say what a question is about. Answers and verses are long and full
+// of everyday words ("drink", "eat", "pray"), so a word found only there doesn't make
+// a question a close match; those questions still show up as related answers.
+const CORE_FIELDS = ["title", "alsoAsked", "categoryName", "languageNotes"];
+// Likewise a resource matches closely by its title, speaker or ministry ("Knechtle").
+const RESOURCE_CORE_FIELDS = ["title", "credits"];
+
 export async function search(rawQuery: string): Promise<SearchResults> {
   const query = normalizeQuery(rawQuery);
-  if (!query) return { query, questions: [], resources: [] };
+  if (!query) return { query, questions: [], resources: [], match: "none" };
 
   const questions = await content.listQuestions();
   if (built?.source !== questions) built = { source: questions, indexes: buildIndexes(questions) };
   const { questionIndex, resourceIndex } = built.indexes;
 
+  const total = queryTerms(query).length;
+  // Close matches first, best first; then everything else the full search found.
+  const strong = questionIndex
+    .search(query, { fields: CORE_FIELDS })
+    .filter((h) => isStrongMatch(h.queryTerms.length, total));
+  const strongIds = new Set(strong.map((h) => h.id));
+  const hits = questionIndex.search(query);
+  const ranked = [...strong, ...hits.filter((h) => !strongIds.has(h.id))];
+  // A search for a speaker or ministry ("Knechtle") is a close match on resources alone.
+  const resourceHits = resourceIndex.search(query);
+  const strongResource = resourceIndex
+    .search(query, { fields: RESOURCE_CORE_FIELDS })
+    .some((h) => isStrongMatch(h.queryTerms.length, total));
+  const match =
+    strong.length > 0 || strongResource ? "strong" : hits.length > 0 ? "related" : "none";
+
   return {
     query,
-    questions: questionIndex
-      .search(query)
-      .slice(0, 10)
+    match,
+    // Without a close match, show only a few related answers and no resources:
+    // a long list of loosely related items is what made visitors think the site
+    // had misunderstood them.
+    questions: ranked
+      .slice(0, match === "strong" ? 10 : 5)
       .map((h) => pick(h, QUESTION_FIELDS) as QuestionHit),
-    resources: resourceIndex
-      .search(query)
-      .slice(0, 12)
-      .map((h) => pick(h, RESOURCE_FIELDS) as ResourceHit),
+    resources:
+      match === "strong"
+        ? resourceHits.slice(0, 12).map((h) => pick(h, RESOURCE_FIELDS) as ResourceHit)
+        : [],
   };
 }

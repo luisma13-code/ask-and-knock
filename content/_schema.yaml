@@ -16,6 +16,16 @@ definitions:
         minLength: 5
         maxLength: 200
         description: The question as a visitor would ask it.
+      also_asked:
+        description:
+          Optional. Other ways visitors word this question, such as "Is God real?". Used only by
+          search, never shown.
+        maxItems: 12
+        type: array
+        items:
+          type: string
+          minLength: 3
+          maxLength: 200
       category:
         type: string
         enum:

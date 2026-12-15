@@ -1,6 +1,12 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: what-does-the-bible-say-about-homosexuality
 question: What does the Bible say about homosexuality?
+also_asked:
+  - "Is being gay a sin?"
+  - "Is it a sin to be gay?"
+  - "Does God hate gay people?"
+  - "Does the Bible condemn same-sex relationships?"
+  - "Can a Christian be gay?"
 category: society-and-politics
 answer_summary: >-
   The Bible teaches that **sex belongs in marriage between one man and one woman**. When Jesus was

@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: do-all-religions-lead-to-the-same-god
 question: Do all religions lead to the same God?
+also_asked:
+  - "Are all religions the same?"
+  - "Can you get to heaven through any religion?"
 category: other-religions
 answer_summary: >-
   It is a generous idea, and religions do share some things, such as calls to love and do good. But

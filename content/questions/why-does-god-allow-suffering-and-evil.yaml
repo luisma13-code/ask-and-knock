@@ -1,6 +1,11 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: why-does-god-allow-suffering-and-evil
 question: Why does God allow suffering and evil?
+also_asked:
+  - "Why do bad things happen to good people?"
+  - "Why does a good God let bad things happen?"
+  - "Why is there evil in the world?"
+  - "Why is there pain in the world?"
 category: suffering-and-evil
 answer_summary: >-
   The Bible doesn't tell us every reason, but there are good ones we can see. First, love requires

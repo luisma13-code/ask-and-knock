@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: isnt-faith-just-believing-without-evidence
 question: Isn't faith just believing without evidence?
+also_asked:
+  - "Is faith blind?"
+  - "Is faith irrational?"
+  - "Is believing in God just wishful thinking?"
 category: gods-existence
 answer_summary: >-
   Biblical faith isn't believing something with no evidence or against the evidence. The New

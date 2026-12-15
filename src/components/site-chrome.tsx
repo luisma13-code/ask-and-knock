@@ -36,20 +36,20 @@ export function SiteHeader() {
         <div className="flex items-center sm:gap-1">
           <Link
             href="/questions"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             Questions
           </Link>
           <Link
             href="/bible"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             {/* Shorter on phones, where the header is tight */}
             <span className="sr-only sm:not-sr-only">Read the </span>Bible
           </Link>
           <Link
             href="/about"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             About
           </Link>

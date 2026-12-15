@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: what-about-people-who-never-hear-about-jesus
 question: What about people who never hear about Jesus?
+also_asked:
+  - "What happens to people who never heard of Jesus?"
+  - "Do people who never heard the gospel go to hell?"
 category: other-religions
 answer_summary: >-
   This is one of the hardest questions people ask. The Bible is clear on a few things. **God is
