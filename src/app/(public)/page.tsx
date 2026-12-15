@@ -12,24 +12,17 @@ import {
 import type { Metadata } from "next";
 import { cacheLife } from "next/cache";
 import Link from "next/link";
-import { cache, Suspense } from "react";
+import { Suspense } from "react";
 import { BibleLookup } from "@/components/bible-lookup";
-import { CategoryIcon } from "@/components/icons";
 import { OpenSearchLink } from "@/components/nav-search";
 import { OpenDoor } from "@/components/open-door";
 import { SeasonPanel } from "@/components/season-panel";
-import { SuggestPrompt } from "@/components/suggest-prompt";
 import { ThemeVerse } from "@/components/theme-verse";
-import { groupByCategory } from "@/lib/group-by-category";
 import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE, THEME_VERSE } from "@/lib/site";
 import { getLibraryOverview } from "@/server/services/library";
 import { listPublishedPassageSlugs } from "@/server/services/passages";
-import {
-  listPublishedQuestions,
-  listStartHereQuestions,
-  type QuestionSummary,
-} from "@/server/services/questions";
+import { listStartHereQuestions } from "@/server/services/questions";
 import { getCurrentSeason } from "@/server/services/seasons";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -120,57 +113,15 @@ export default function HomePage() {
                 <ArrowRight className="size-4" aria-hidden />
               </Link>
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href="#start-here"
-                className="bg-primary text-primary-foreground inline-flex h-11 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
-              >
-                See the questions
-                <ArrowRight className="size-4" aria-hidden />
-              </a>
-              <OpenSearchLink className="bg-card hover:border-primary/40 inline-flex h-11 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors">
-                <Search className="size-4" aria-hidden />
-                Search answered questions
-              </OpenSearchLink>
-            </div>
+            <Suspense fallback={<div className="mt-8 h-40" />}>
+              <StartHere />
+            </Suspense>
           </div>
           <OpenDoor className="mx-auto hidden w-full max-w-[21rem] lg:block" />
         </div>
       </section>
 
       <CurrentSeason />
-
-      <section
-        id="questions"
-        aria-labelledby="start-here"
-        className="mx-auto max-w-6xl scroll-mt-20 px-4 pt-8 sm:px-6"
-      >
-        <div className="mb-6 max-w-2xl">
-          <h2 id="start-here" className="scroll-mt-24 text-3xl font-semibold sm:text-4xl">
-            Start with these questions
-          </h2>
-          <p className="text-muted-foreground mt-2">
-            The questions people bring most often. Each has a short answer, the verses behind it and
-            trusted resources to go further.
-          </p>
-        </div>
-        <Suspense fallback={<CardGridSkeleton count={6} height="h-48" />}>
-          <StartHere />
-        </Suspense>
-
-        <div className="mt-16 mb-6 max-w-2xl">
-          <h2 id="topics-heading" className="text-2xl font-semibold sm:text-3xl">
-            Every question we’ve answered
-          </h2>
-          <p className="text-muted-foreground mt-2">Grouped by topic. The library keeps growing.</p>
-        </div>
-        <Suspense fallback={<CardGridSkeleton count={9} height="h-44" />}>
-          <TopicGrid />
-        </Suspense>
-        <div className="mt-8">
-          <SuggestPrompt />
-        </div>
-      </section>
 
       <section
         id="seek"
@@ -288,103 +239,44 @@ function StepLabel({ children }: { children: string }) {
 }
 
 /**
- * Content comes from the files in /content, so these lists only change with a
- * deploy. React's cache() lets the sections below share one read.
+ * Ask: the questions people bring most often, as a short list under the
+ * headline, then the way to every other answer.
  */
-const loadQuestions = cache((): Promise<QuestionSummary[]> => listPublishedQuestions());
-
 async function StartHere() {
   const questions = await listStartHereQuestions();
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {questions.map((q) => (
-        <li key={q.id}>
-          <Link
-            href={`/questions/${q.slug}`}
-            className="group bg-card flex h-full flex-col rounded-2xl border p-5 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
-          >
-            {q.categoryName && (
-              <span className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
-                {q.categoryName}
-              </span>
-            )}
-            <span className="font-heading mt-1 text-xl leading-snug font-semibold">{q.title}</span>
-            <span className="text-muted-foreground mt-2 line-clamp-3 text-sm leading-relaxed">
-              {q.shortAnswer}
-            </span>
-            <span className="text-primary mt-auto inline-flex items-center gap-1 pt-4 text-sm font-medium">
-              Read the answer
-              <ArrowRight
-                className="size-4 transition-transform group-hover:translate-x-0.5"
-                aria-hidden
-              />
-            </span>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-async function TopicGrid() {
-  const questions = await loadQuestions();
-
-  if (questions.length === 0) {
-    return <p className="text-muted-foreground">No published questions yet.</p>;
-  }
-
-  return (
-    <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      {groupByCategory(questions).map((group) => {
-        return (
-          <section
-            key={group.slug}
-            aria-labelledby={`cat-${group.slug}`}
-            className="group/card bg-card flex flex-col rounded-2xl border p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
-          >
-            <div className="mb-4 flex items-center gap-3">
-              <span className="bg-primary/10 text-primary arch grid size-11 shrink-0 place-items-center">
-                <CategoryIcon slug={group.slug} className="size-5" />
-              </span>
-              <h3 id={`cat-${group.slug}`} className="text-xl font-semibold">
-                {group.name}
-              </h3>
-            </div>
-            <ul className="-mx-2 space-y-0.5">
-              {group.items.slice(0, TOPIC_PREVIEW).map((q) => (
-                <li key={q.id}>
-                  <Link
-                    href={`/questions/${q.slug}`}
-                    className="group/link hover:bg-secondary flex items-center justify-between gap-3 rounded-lg px-2 py-2 transition-colors"
-                  >
-                    <span>{q.title}</span>
-                    <ArrowRight
-                      className="text-muted-foreground group-hover/link:text-primary size-4 shrink-0 transition-transform group-hover/link:translate-x-0.5"
-                      aria-hidden
-                    />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            {group.items.length > TOPIC_PREVIEW && (
-              <Link
-                href={`/questions#${group.slug}`}
-                className="text-primary mt-auto inline-flex items-center gap-1 pt-3 text-sm font-medium underline-offset-4 hover:underline"
-              >
-                All {group.items.length} questions
-                <span className="sr-only"> about {group.name}</span>
-                <ArrowRight className="size-4" aria-hidden />
-              </Link>
-            )}
-          </section>
-        );
-      })}
+    <div className="mt-8 max-w-xl">
+      <h2 id="start-here" className="text-muted-foreground text-sm font-semibold">
+        Start with a question people often ask
+      </h2>
+      <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+        {questions.map((q) => (
+          <li key={q.id}>
+            <Link
+              href={`/questions/${q.slug}`}
+              className="bg-card/70 hover:border-primary/40 hover:bg-card inline-block rounded-full border px-3 py-1.5 transition-colors"
+            >
+              {q.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <div className="mt-5 flex flex-wrap gap-3">
+        <Link
+          href="/questions"
+          className="bg-primary text-primary-foreground inline-flex h-11 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+        >
+          See all questions
+          <ArrowRight className="size-4" aria-hidden />
+        </Link>
+        <OpenSearchLink className="bg-card hover:border-primary/40 inline-flex h-11 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors">
+          <Search className="size-4" aria-hidden />
+          Search answered questions
+        </OpenSearchLink>
+      </div>
     </div>
   );
 }
-
-/** Questions shown per topic card; the rest are a click away on /questions. */
-const TOPIC_PREVIEW = 5;
 
 /** Seek: Scripture and the resources side by side, then the finds from history. */
 async function SeekSources() {
@@ -398,11 +290,11 @@ async function SeekSources() {
     [resourceCounts.book, "books"],
     [resourceCounts.podcast, "podcasts"],
   ] as const;
-  const shown = ministries.slice(0, 8);
+  const shown = ministries.slice(0, 6);
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
         <section
           aria-labelledby="scripture-heading"
           className="bg-card flex min-w-0 flex-col rounded-2xl border p-6 shadow-sm"
@@ -411,12 +303,11 @@ async function SeekSources() {
             Scripture
           </SeekHeading>
           <p className="text-muted-foreground mt-2 leading-relaxed">
-            Every answer quotes its verses in full, and {passages.length} passages have their own
-            page with the verses around them and short study notes. Or read any chapter of the
-            Bible.
+            Every answer quotes its verses in full. Read them in context, with study notes on{" "}
+            {passages.length} passages.
           </p>
           <div className="mt-5">
-            <BibleLookup />
+            <BibleLookup compact />
           </div>
           <ul className="mt-4 flex flex-wrap gap-2 text-sm">
             {SCRIPTURE_LINKS.map((l) => (
@@ -441,17 +332,16 @@ async function SeekSources() {
             Trusted resources
           </SeekHeading>
           <p className="text-muted-foreground mt-2 leading-relaxed">
-            Answers point to articles, videos and books from ministries that hold to the Nicene
-            Creed and treat Scripture as the final authority. We summarize and link; the full
-            teaching is on their sites.
+            Articles, videos and books from ministries that hold to the Nicene Creed and to
+            Scripture as the final authority.
           </p>
-          <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <dl className="mt-5 grid grid-cols-4 gap-2">
             {counts
               .filter(([n]) => n > 0)
               .map(([n, label]) => (
-                <div key={label} className="bg-background rounded-xl border px-3 py-2">
+                <div key={label} className="bg-background rounded-xl border px-2 py-1.5">
                   <dt className="text-muted-foreground text-xs">{label}</dt>
-                  <dd className="font-heading text-2xl font-semibold">{n}</dd>
+                  <dd className="font-heading text-xl font-semibold">{n}</dd>
                 </div>
               ))}
           </dl>
@@ -468,53 +358,39 @@ async function SeekSources() {
               </li>
             )}
           </ul>
-          <SeekLink href="/standard#approved">See every ministry we use, and why</SeekLink>
+          <SeekLink href="/standard#approved">Every ministry we use, and why</SeekLink>
         </section>
-      </div>
 
-      {evidence.length > 0 && (
-        <section aria-labelledby="history-heading" className="mt-12">
+        <section
+          aria-labelledby="history-heading"
+          className="bg-card flex min-w-0 flex-col rounded-2xl border p-6 shadow-sm"
+        >
           <SeekHeading id="history-heading" icon={Landmark}>
             Evidence from history
           </SeekHeading>
-          <p className="text-muted-foreground mt-2 max-w-2xl">
-            Inscriptions, manuscripts and ancient writers that touch the Bible’s story: what each
-            find shows, and what it can’t.
+          <p className="text-muted-foreground mt-2 leading-relaxed">
+            Inscriptions, manuscripts and ancient writers that touch the Bible’s story. Each answer
+            shows what a find supports, and what it can’t.
           </p>
-          <ul className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {evidence.map((e) => (
-              <li key={e.slug} className="bg-card flex flex-col rounded-2xl border p-5 shadow-sm">
-                <p className="text-muted-foreground text-xs">
-                  {[EVIDENCE_KIND[e.kind], e.date].join(" · ")}
-                </p>
-                <h4 className="font-heading mt-1 text-lg font-semibold">{e.name}</h4>
-                <dl className="mt-2 space-y-2 text-sm leading-relaxed">
-                  <div>
-                    <dt className="font-semibold">What it shows</dt>
-                    <dd>{e.shows}</dd>
-                  </div>
-                  <div className="border-highlight border-l-2 pl-3">
-                    <dt className="font-semibold">What it doesn’t show</dt>
-                    <dd className="text-muted-foreground">{e.doesNotShow}</dd>
-                  </div>
-                </dl>
-                {e.citedIn && (
+          <ul className="mt-5 flex flex-wrap gap-2 text-sm">
+            {evidence.map((e) =>
+              e.citedIn ? (
+                <li key={e.slug}>
                   <Link
                     href={e.citedIn.href}
-                    className="text-primary mt-auto inline-flex items-start gap-1 pt-4 text-sm font-medium underline-offset-4 hover:underline"
+                    className="bg-background hover:border-primary/40 inline-block rounded-full border px-3 py-1 transition-colors"
                   >
-                    <span>
-                      <span className="sr-only">{e.name}: </span>
-                      {e.citedIn.label}
-                    </span>
-                    <ArrowRight className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    {e.name}
                   </Link>
-                )}
-              </li>
-            ))}
+                </li>
+              ) : null,
+            )}
           </ul>
+          <SeekLink href="/questions/does-archaeology-support-the-bible">
+            Does archaeology support the Bible?
+          </SeekLink>
         </section>
-      )}
+      </div>
     </>
   );
 }
@@ -526,12 +402,6 @@ const SCRIPTURE_LINKS = [
   { href: "/bible/romans/8", label: "Romans 8" },
   { href: "/bible/1-corinthians/15", label: "1 Corinthians 15" },
 ];
-
-const EVIDENCE_KIND = {
-  inscription: "Inscription",
-  manuscript: "Manuscript",
-  ancient_writing: "Ancient writing",
-} as const;
 
 function SeekHeading({
   id,

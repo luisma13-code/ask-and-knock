@@ -11,7 +11,7 @@ test("the home page shows the Christmas panel above the topics", async ({ page }
     "What is the real meaning of Christmas?",
   );
 
-  const topics = page.getByRole("heading", { name: "Start with these questions" });
+  const topics = page.getByRole("heading", { name: "Go to the sources" });
   expect((await panel.boundingBox())!.y).toBeLessThan((await topics.boundingBox())!.y);
 
   await panel.getByRole("link", { name: /See all Christmas questions/ }).click();
