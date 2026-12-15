@@ -22,7 +22,7 @@ import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE, THEME_VERSE } from "@/lib/site";
 import { getLibraryOverview } from "@/server/services/library";
 import { listPublishedPassageSlugs } from "@/server/services/passages";
-import { listStartHereQuestions } from "@/server/services/questions";
+import { listPublishedQuestions, listStartHereQuestions } from "@/server/services/questions";
 import { getCurrentSeason } from "@/server/services/seasons";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -113,7 +113,7 @@ export default function HomePage() {
                 <ArrowRight className="size-4" aria-hidden />
               </Link>
             </p>
-            <Suspense fallback={<div className="mt-8 h-40" />}>
+            <Suspense fallback={<div className="mt-8 h-80" />}>
               <StartHere />
             </Suspense>
           </div>
@@ -239,22 +239,42 @@ function StepLabel({ children }: { children: string }) {
 }
 
 /**
- * Ask: the questions people bring most often, as a short list under the
- * headline, then the way to every other answer.
+ * Ask: a box with how many questions we have answered and the ones people
+ * bring most often. Counts come from the content files, so they grow with
+ * every deploy that adds a question.
  */
 async function StartHere() {
-  const questions = await listStartHereQuestions();
+  const [questions, all] = await Promise.all([listStartHereQuestions(), listPublishedQuestions()]);
+  const topics = new Set(all.map((q) => q.categorySlug)).size;
+  const counts = [
+    [all.length, "questions answered"],
+    [topics, "topics"],
+  ] as const;
   return (
-    <div className="mt-8 max-w-xl">
-      <h2 id="start-here" className="text-muted-foreground text-sm font-semibold">
+    <section
+      aria-labelledby="start-here"
+      className="bg-card mt-8 max-w-xl rounded-2xl border p-6 shadow-sm"
+    >
+      <h2 id="start-here" className="flex items-center gap-3 text-xl font-semibold">
+        <span className="bg-primary/10 text-primary arch grid size-11 shrink-0 place-items-center">
+          <MessagesSquare className="size-5" aria-hidden />
+        </span>
         Start with a question people often ask
       </h2>
-      <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+      <dl className="mt-5 grid grid-cols-2 gap-2">
+        {counts.map(([n, label]) => (
+          <div key={label} className="bg-background rounded-xl border px-3 py-1.5">
+            <dt className="text-muted-foreground text-xs">{label}</dt>
+            <dd className="font-heading text-xl font-semibold">{n}</dd>
+          </div>
+        ))}
+      </dl>
+      <ul className="mt-5 flex flex-wrap gap-2 text-sm">
         {questions.map((q) => (
           <li key={q.id}>
             <Link
               href={`/questions/${q.slug}`}
-              className="bg-card/70 hover:border-primary/40 hover:bg-card inline-block rounded-full border px-3 py-1.5 transition-colors"
+              className="bg-background hover:border-primary/40 inline-block rounded-full border px-3 py-1 transition-colors"
             >
               {q.title}
             </Link>
@@ -264,17 +284,17 @@ async function StartHere() {
       <div className="mt-5 flex flex-wrap gap-3">
         <Link
           href="/questions"
-          className="bg-primary text-primary-foreground inline-flex h-11 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+          className="bg-primary text-primary-foreground inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
         >
-          See all questions
+          See all {all.length} questions
           <ArrowRight className="size-4" aria-hidden />
         </Link>
-        <OpenSearchLink className="bg-card hover:border-primary/40 inline-flex h-11 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors">
+        <OpenSearchLink className="bg-background hover:border-primary/40 inline-flex h-10 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors">
           <Search className="size-4" aria-hidden />
           Search answered questions
         </OpenSearchLink>
       </div>
-    </div>
+    </section>
   );
 }
 

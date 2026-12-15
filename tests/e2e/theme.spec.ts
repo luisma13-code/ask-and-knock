@@ -39,7 +39,7 @@ test("the home page follows ask, seek, knock", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Evidence from history" })).toBeVisible();
   // Ask ends at the season panel: no full topic list on the home page.
   await expect(
-    page.getByRole("main").getByRole("link", { name: "See all questions" }),
+    page.getByRole("main").getByRole("link", { name: /See all \d+ questions/ }),
   ).toHaveAttribute("href", "/questions");
   await expect(page.getByRole("heading", { name: "Take the next step" })).toBeVisible();
 
