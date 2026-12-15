@@ -32,8 +32,9 @@ test("follows the system setting until the visitor switches, then remembers", as
 test("the home page follows ask, seek, knock", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle(/Ask & Knock/);
-  await expect(page.getByRole("combobox", { name: "Search our answered questions" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Explore by topic" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Start with these questions" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Go to the sources" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Evidence from history" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Take the next step" })).toBeVisible();
 
   await page.getByRole("main").getByRole("link", { name: "Matthew 7:7", exact: true }).click();

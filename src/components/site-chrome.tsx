@@ -1,11 +1,13 @@
 import { Heart } from "lucide-react";
 import Link from "next/link";
+import { NavSearch } from "@/components/nav-search";
 import { DoorMark } from "@/components/open-door";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { ThemeVerse } from "@/components/theme-verse";
 import { GIVING_NOTICE, NO_ENDORSEMENT } from "@/lib/legal";
 import { REVIEW_NOTICE } from "@/lib/review";
 import { SITE } from "@/lib/site";
+import { listPublishedQuestions } from "@/server/services/questions";
 
 export function Logo() {
   return (
@@ -36,28 +38,42 @@ export function SiteHeader() {
         <div className="flex items-center sm:gap-1">
           <Link
             href="/questions"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             Questions
           </Link>
           <Link
             href="/bible"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             {/* Shorter on phones, where the header is tight */}
             <span className="sr-only sm:not-sr-only">Read the </span>Bible
           </Link>
           <Link
             href="/about"
-            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors sm:px-4"
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground rounded-full px-2.5 py-2 text-sm font-medium transition-colors max-[359px]:px-1.5 sm:px-4"
           >
             About
           </Link>
+          <HeaderSearch />
           <ThemeToggle />
         </div>
       </nav>
     </header>
   );
+}
+
+/**
+ * The header search box. The question list is small (titles only), so it ships
+ * with the page and suggestions appear without a round trip.
+ */
+async function HeaderSearch() {
+  const questions = (await listPublishedQuestions()).map(({ slug, title, categoryName }) => ({
+    slug,
+    title,
+    categoryName,
+  }));
+  return <NavSearch questions={questions} />;
 }
 
 const FOOTER_LINKS = [

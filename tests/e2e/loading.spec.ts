@@ -1,4 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
+import { headerSearch } from "./site-search";
 
 const door = (page: Page) => page.getByRole("status").filter({ hasText: "Loading…" });
 
@@ -9,7 +10,7 @@ const door = (page: Page) => page.getByRole("status").filter({ hasText: "Loading
  */
 async function openHome(page: Page) {
   await page.goto("/");
-  const search = page.getByRole("combobox", { name: "Search our answered questions" });
+  const search = await headerSearch(page);
   await expect(async () => {
     await search.fill("");
     await search.fill("suffering");
@@ -49,7 +50,8 @@ test("the door opens while a slow page loads, then goes away", async ({ page }) 
 test("the door covers a slow search too", async ({ page }) => {
   const release = await holdBack(page, "/search");
   await openHome(page);
-  await page.getByRole("button", { name: "Search", exact: true }).click();
+  // On wide screens the header's Search button is for screen readers only; Enter submits.
+  await page.locator("#nav-q").press("Enter");
   await expect(door(page)).toBeVisible();
   release();
   await expect(page).toHaveURL(/\/search\?q=suffering/);

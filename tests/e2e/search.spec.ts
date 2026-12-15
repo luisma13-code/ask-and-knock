@@ -1,9 +1,11 @@
 import { expect, test } from "@playwright/test";
+import { headerSearch } from "./site-search";
 
-test("searching from the home page shows results", async ({ page }) => {
+test("searching from the header shows results", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("combobox", { name: "Search our answered questions" }).fill("Jesus");
-  await page.getByRole("button", { name: "Search", exact: true }).click();
+  const box = await headerSearch(page);
+  await box.fill("Jesus");
+  await box.press("Enter");
 
   await expect(page).toHaveURL(/\/search\?q=Jesus/);
   await expect(page.getByRole("heading", { name: "Questions" })).toBeVisible();
@@ -60,6 +62,33 @@ test("another way of asking finds the answer first", async ({ page }) => {
 
 test("the search box says it searches answered questions", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByPlaceholder("Search answered questions")).toBeVisible();
-  await expect(page.getByText("Finds answers already in our library.")).toBeVisible();
+  const box = await headerSearch(page);
+  await expect(box).toHaveAttribute("placeholder", "Search answered questions");
+  await box.focus();
+  await expect(page.locator("#nav-q-help")).toContainText("Finds answers already in our library.");
+});
+
+test("the header search is on other pages too, but not twice on /search", async ({ page }) => {
+  await page.goto("/questions/does-god-exist");
+  const box = await headerSearch(page);
+  await box.fill("resur");
+  await expect(
+    page.getByRole("option", { name: /Is the resurrection historical\?/ }),
+  ).toBeVisible();
+
+  await page.goto("/search");
+  await expect(page.locator("#nav-search")).toHaveCount(0);
+  await expect(page.getByRole("combobox", { name: "Search our answered questions" })).toHaveCount(
+    1,
+  );
+});
+
+test("the home page button opens the header search", async ({ page }) => {
+  await page.goto("/");
+  const box = page.locator("#nav-q");
+  await expect(async () => {
+    await page.getByRole("main").getByRole("link", { name: "Search answered questions" }).click();
+    await expect(box).toBeFocused({ timeout: 500 });
+  }).toPass();
+  await expect(page).toHaveURL(/\/$/);
 });

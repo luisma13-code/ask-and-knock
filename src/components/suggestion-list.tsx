@@ -14,6 +14,7 @@ export function SuggestionList<T>({
   onHover,
   getKey,
   render,
+  className,
 }: {
   id: string;
   label: string;
@@ -25,6 +26,7 @@ export function SuggestionList<T>({
   onHover: (i: number) => void;
   getKey: (item: T) => string;
   render: (item: T) => React.ReactNode;
+  className?: string;
 }) {
   return (
     <ul
@@ -32,7 +34,10 @@ export function SuggestionList<T>({
       role="listbox"
       aria-label={label}
       hidden={!show}
-      className="bg-card absolute inset-x-0 top-full z-30 mt-2 overflow-hidden rounded-2xl border py-1 text-left shadow-lg"
+      className={cn(
+        "bg-card absolute inset-x-0 top-full z-30 mt-2 overflow-hidden rounded-2xl border py-1 text-left shadow-lg",
+        className,
+      )}
     >
       {items.map((item, i) => (
         <li

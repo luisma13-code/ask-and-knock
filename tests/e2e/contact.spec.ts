@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { headerSearch } from "./site-search";
 
 // These tests never press Send on a complete form: on a computer with the email
 // settings in .env.local, that would send a real message. Unit tests cover sending.
@@ -67,6 +68,8 @@ test("the contact, privacy and terms pages show the contact email", async ({ pag
 
 test("the line under the search box links to the suggestion form", async ({ page }) => {
   await page.goto("/");
-  await page.locator("#q-help").getByRole("link", { name: "Suggest it" }).click();
+  const box = await headerSearch(page);
+  await box.focus();
+  await page.locator("#nav-q-help").getByRole("link", { name: "Suggest it" }).click();
   await expect(page.getByRole("radio", { name: "Suggest a question" })).toBeChecked();
 });

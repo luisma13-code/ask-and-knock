@@ -1,5 +1,6 @@
 import "server-only";
 import { categoryName, categoryOrder } from "@/content/categories";
+import { START_HERE_QUESTIONS } from "@/content/start-here";
 import type { QuestionFile } from "@/content/schema";
 import type { SeasonSlug } from "@/content/seasons";
 import { parseAnswer, plainAnswer } from "@/lib/answer-text";
@@ -45,6 +46,14 @@ export async function listPublishedQuestions({ season }: { season?: SeasonSlug }
         a.question.localeCompare(b.question),
     )
     .map(toSummary);
+}
+
+/** The questions to start with on the home page, in their set order, with a short answer. */
+export async function listStartHereQuestions() {
+  const all = new Map((await content.listQuestions()).map((q) => [q.slug, q]));
+  return START_HERE_QUESTIONS.map((slug) => all.get(slug))
+    .filter((q): q is QuestionFile => q !== undefined)
+    .map((q) => ({ ...toSummary(q), shortAnswer: plainAnswer(q.answer_summary) }));
 }
 
 export async function getPublishedQuestionBySlug(slug: string) {
