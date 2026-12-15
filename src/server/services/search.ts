@@ -11,8 +11,11 @@ import { content } from "@/server/content/source";
  * - Questions match on their title and `also_asked` phrasings (weighted most),
  *   category, answer, verses and original-language notes, so "hesed" or
  *   "Yeshua" finds the right page.
- * - Each question hit is "strong" when it matches every meaningful word of the
- *   query outside the Bible verses (or all but one, for long queries). Strong
+ * - Each question hit is "strong" when its title, other phrasings, topic or
+ *   original-language notes match every meaningful word of the query (or all
+ *   but one, for long queries). A word found only in the answer text or a
+ *   verse doesn't count: "Is it ok to drink?" shouldn't pass for an answer
+ *   because one answer mentions "a drink". Strong
  *   hits come first. With none, the page says honestly that we haven't
  *   answered that exact question yet and shows the rest as related.
  * - Resources match on title, summary, creator and ministry.
@@ -190,9 +193,12 @@ export function isStrongMatch(matched: number, total: number): boolean {
   return total >= 4 ? matched >= total - 1 : matched === total;
 }
 
-// Verses are long and full of everyday words ("eat", "pray", "go"), so a word that
-// appears only in a verse doesn't make a question a close match.
-const CORE_FIELDS = ["title", "alsoAsked", "categoryName", "shortAnswer", "languageNotes"];
+// The fields that say what a question is about. Answers and verses are long and full
+// of everyday words ("drink", "eat", "pray"), so a word found only there doesn't make
+// a question a close match; those questions still show up as related answers.
+const CORE_FIELDS = ["title", "alsoAsked", "categoryName", "languageNotes"];
+// Likewise a resource matches closely by its title, speaker or ministry ("Knechtle").
+const RESOURCE_CORE_FIELDS = ["title", "credits"];
 
 export async function search(rawQuery: string): Promise<SearchResults> {
   const query = normalizeQuery(rawQuery);
@@ -212,7 +218,9 @@ export async function search(rawQuery: string): Promise<SearchResults> {
   const ranked = [...strong, ...hits.filter((h) => !strongIds.has(h.id))];
   // A search for a speaker or ministry ("Knechtle") is a close match on resources alone.
   const resourceHits = resourceIndex.search(query);
-  const strongResource = resourceHits.some((h) => isStrongMatch(h.queryTerms.length, total));
+  const strongResource = resourceIndex
+    .search(query, { fields: RESOURCE_CORE_FIELDS })
+    .some((h) => isStrongMatch(h.queryTerms.length, total));
   const match =
     strong.length > 0 || strongResource ? "strong" : hits.length > 0 ? "related" : "none";
 

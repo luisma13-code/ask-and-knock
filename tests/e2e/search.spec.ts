@@ -60,6 +60,6 @@ test("another way of asking finds the answer first", async ({ page }) => {
 
 test("the search box says it searches answered questions", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByPlaceholder("Search our answered questions")).toBeVisible();
+  await expect(page.getByPlaceholder("Search answered questions")).toBeVisible();
   await expect(page.getByText("Finds answers already in our library.")).toBeVisible();
 });

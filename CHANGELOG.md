@@ -16,7 +16,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Changed
 
-- Search now says what it is: the box reads "Search our answered questions" with a short line under it. When no answer closely matches, the results say "We haven't answered that exact question yet", show a few related answers and offer to suggest the question. Questions can list other phrasings (`also_asked`) so "Is God real?" finds "Does God exist?".
+- Search now says what it is: the box reads "Search answered questions" with a short line under it that links to the suggestion form. When no answer closely matches, the results say "We haven't answered that exact question yet", show a few related answers and offer to suggest the question. Questions can list other phrasings (`also_asked`) so "Is God real?" finds "Does God exist?".
 - Answers now say what the Bible teaches and what the evidence shows, instead of "Christians believe" or "For Christians."
 - Answers put one or two key ideas in bold and link to the Bible passages and related answers they mention.
 

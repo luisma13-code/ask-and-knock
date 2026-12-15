@@ -1,8 +1,10 @@
 "use client";
 
 import { Search } from "lucide-react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { contactHref } from "@/lib/contact";
 import { startNavigation } from "@/lib/page-loading";
 import { type Suggestion, suggestQuestions } from "@/lib/suggest";
 import { SuggestionList } from "./suggestion-list";
@@ -52,9 +54,10 @@ export function QuestionSearch({
             name="q"
             type="search"
             value={value}
-            placeholder="Search our answered questions"
+            placeholder="Search answered questions"
             aria-describedby="q-help"
-            className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none"
+            // Smaller placeholder on phones so it fits; typed text stays 16px so iPhones don't zoom in.
+            className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-sm sm:placeholder:text-base"
             {...cb.inputProps}
             onChange={(e) => {
               setValue(e.target.value);
@@ -63,7 +66,7 @@ export function QuestionSearch({
           />
           <button
             type="submit"
-            className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
+            className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-4 text-sm font-medium transition-opacity hover:opacity-90 sm:px-5"
           >
             Search
           </button>
@@ -89,7 +92,13 @@ export function QuestionSearch({
         />
       </div>
       <p id="q-help" className="text-muted-foreground mt-2 px-5 text-xs">
-        Finds answers already in our library. Don’t see yours? You can suggest it.
+        Finds answers already in our library. Don’t see yours?{" "}
+        <Link
+          href={contactHref("question", value.trim() || undefined)}
+          className="text-primary font-medium underline underline-offset-4"
+        >
+          Suggest it
+        </Link>
       </p>
     </form>
   );

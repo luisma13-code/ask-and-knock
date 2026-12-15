@@ -74,6 +74,8 @@ describe("match strength", () => {
     "Can I pray to the Virgin Mary?",
     "Is it ok to eat pork?",
     "Is it ok to go to a strip club?",
+    // "drink" appears only in an answer's text ("a drink can change both").
+    "Is it ok to drink?",
   ])("labels %s as not answered yet, without resources", async (q) => {
     const r = await search(q);
     expect(r.match).not.toBe("strong");
