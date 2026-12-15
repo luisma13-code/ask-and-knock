@@ -17,7 +17,8 @@ definitions:
         maxLength: 200
         description: The question as a visitor would ask it.
       also_asked:
-        description: Optional. Other ways visitors word this question, such as "Is God real?". Used only by
+        description:
+          Optional. Other ways visitors word this question, such as "Is God real?". Used only by
           search, never shown.
         maxItems: 12
         type: array
@@ -49,7 +50,8 @@ definitions:
       answer_summary:
         type: string
         minLength: 1
-        description: 100–150 words in our words, synthesized from the sources below. May use **bold** for
+        description:
+          100–150 words in our words, synthesized from the sources below. May use **bold** for
           one or two key ideas and [words](/passages/slug) or [words](/questions/slug) links.
       sources:
         type: array
