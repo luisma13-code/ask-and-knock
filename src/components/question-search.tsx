@@ -44,7 +44,7 @@ export function QuestionSearch({
     >
       {/* The suggestion list opens right under the pill, over the helper line. */}
       <div className="relative">
-        <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-5 shadow-lg transition-shadow focus-within:ring-4">
+        <div className="bg-card shadow-primary/5 ring-highlight/40 flex w-full items-center gap-2 rounded-full border p-1.5 pl-4 shadow-lg transition-shadow focus-within:ring-4 sm:pl-5">
           <Search className="text-muted-foreground size-5 shrink-0" aria-hidden />
           <label htmlFor="q" className="sr-only">
             Search our answered questions
@@ -57,7 +57,7 @@ export function QuestionSearch({
             placeholder="Search answered questions"
             aria-describedby="q-help"
             // Smaller placeholder on phones so it fits; typed text stays 16px so iPhones don't zoom in.
-            className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-sm sm:placeholder:text-base"
+            className="placeholder:text-muted-foreground/80 h-11 min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-sm max-[380px]:placeholder:text-xs sm:placeholder:text-base"
             {...cb.inputProps}
             onChange={(e) => {
               setValue(e.target.value);
@@ -66,7 +66,7 @@ export function QuestionSearch({
           />
           <button
             type="submit"
-            className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-4 text-sm font-medium transition-opacity hover:opacity-90 sm:px-5"
+            className="bg-primary text-primary-foreground h-11 shrink-0 rounded-full px-3.5 text-sm font-medium transition-opacity hover:opacity-90 sm:px-5"
           >
             Search
           </button>

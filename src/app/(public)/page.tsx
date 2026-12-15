@@ -6,7 +6,6 @@ import {
   Landmark,
   Library,
   MessagesSquare,
-  Search,
   Users,
 } from "lucide-react";
 import type { Metadata } from "next";
@@ -14,8 +13,8 @@ import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { Suspense } from "react";
 import { BibleLookup } from "@/components/bible-lookup";
-import { OpenSearchLink } from "@/components/nav-search";
 import { OpenDoor } from "@/components/open-door";
+import { SearchBox } from "@/components/search-box";
 import { SeasonPanel } from "@/components/season-panel";
 import { ThemeVerse } from "@/components/theme-verse";
 import { REVIEW_NOTICE } from "@/lib/review";
@@ -72,7 +71,7 @@ const NEXT_STEPS = [
 /**
  * The page follows the verse the site is named after: Ask (the questions we
  * have answered), Seek (Scripture, trusted resources and evidence from
- * history), Knock (next steps beyond this site). Search lives in the header.
+ * history), Knock (next steps beyond this site).
  */
 export default function HomePage() {
   return (
@@ -239,8 +238,8 @@ function StepLabel({ children }: { children: string }) {
 }
 
 /**
- * Ask: a box with how many questions we have answered and the ones people
- * bring most often. Counts come from the content files, so they grow with
+ * Ask: a box with how many questions we have answered, the search box (with its
+ * "Suggest it" line) and the questions people bring most often. Counts come from the content files, so they grow with
  * every deploy that adds a question.
  */
 async function StartHere() {
@@ -253,13 +252,13 @@ async function StartHere() {
   return (
     <section
       aria-labelledby="start-here"
-      className="bg-card mt-8 max-w-xl rounded-2xl border p-6 shadow-sm"
+      className="bg-card mt-8 max-w-xl rounded-2xl border p-4 shadow-sm sm:p-6"
     >
       <h2 id="start-here" className="flex items-center gap-3 text-xl font-semibold">
         <span className="bg-primary/10 text-primary arch grid size-11 shrink-0 place-items-center">
           <MessagesSquare className="size-5" aria-hidden />
         </span>
-        Start with a question people often ask
+        Search the questions we’ve answered
       </h2>
       <dl className="mt-5 grid grid-cols-2 gap-2">
         {counts.map(([n, label]) => (
@@ -269,7 +268,11 @@ async function StartHere() {
           </div>
         ))}
       </dl>
-      <ul className="mt-5 flex flex-wrap gap-2 text-sm">
+      <div className="mt-5">
+        <SearchBox />
+      </div>
+      <p className="mt-5 text-sm font-medium">Or start with one of these</p>
+      <ul className="mt-2 flex flex-wrap gap-2 text-sm">
         {questions.map((q) => (
           <li key={q.id}>
             <Link
@@ -281,19 +284,13 @@ async function StartHere() {
           </li>
         ))}
       </ul>
-      <div className="mt-5 flex flex-wrap gap-3">
-        <Link
-          href="/questions"
-          className="bg-primary text-primary-foreground inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90"
-        >
-          See all {all.length} questions
-          <ArrowRight className="size-4" aria-hidden />
-        </Link>
-        <OpenSearchLink className="bg-background hover:border-primary/40 inline-flex h-10 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors">
-          <Search className="size-4" aria-hidden />
-          Search answered questions
-        </OpenSearchLink>
-      </div>
+      <Link
+        href="/questions"
+        className="text-primary mt-5 inline-flex items-center gap-1 text-sm font-medium underline-offset-4 hover:underline"
+      >
+        See all {all.length} questions
+        <ArrowRight className="size-4" aria-hidden />
+      </Link>
     </section>
   );
 }

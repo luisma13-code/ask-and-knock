@@ -16,8 +16,8 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Changed
 
-- A shorter home page that follows Ask, Seek, Knock. Ask offers six questions people often start with, then the season's panel. Seek has three short cards: Scripture (go to any verse), the trusted ministries behind the resources, and the finds from history.
-- Search moved to the header, on every page: a field on wide screens and a search icon on phones. Press "/" to jump to it.
+- A shorter home page that follows Ask, Seek, Knock. Ask has a box with the search, how many questions and topics we've answered and six questions people often start with, then the season's panel. Seek has three short cards: Scripture (go to any verse), the trusted ministries behind the resources, and the finds from history.
+- The Questions page has the search box at the top.
 - Search now says what it is: the box reads "Search answered questions" with a short line under it that links to the suggestion form. When no answer closely matches, the results say "We haven't answered that exact question yet", show a few related answers and offer to suggest the question. Questions can list other phrasings (`also_asked`) so "Is God real?" finds "Does God exist?".
 - Answers now say what the Bible teaches and what the evidence shows, instead of "Christians believe" or "For Christians."
 - Answers put one or two key ideas in bold and link to the Bible passages and related answers they mention.

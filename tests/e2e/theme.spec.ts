@@ -33,7 +33,7 @@ test("the home page follows ask, seek, knock", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle(/Ask & Knock/);
   await expect(
-    page.getByRole("heading", { name: "Start with a question people often ask" }),
+    page.getByRole("heading", { name: "Search the questions we’ve answered" }),
   ).toBeVisible();
   await expect(page.getByRole("heading", { name: "Go to the sources" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Evidence from history" })).toBeVisible();

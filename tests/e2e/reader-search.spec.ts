@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { headerSearch } from "./site-search";
+import { questionSearch } from "./site-search";
 
 test("looking up a verse range highlights every verse in it", async ({ page }) => {
   await page.goto("/bible");
@@ -23,7 +23,7 @@ test("Read all of the chapter keeps the passage highlighted", async ({ page }) =
 
 test("the search box suggests questions and opens one with the keyboard", async ({ page }) => {
   await page.goto("/");
-  const box = await headerSearch(page);
+  const box = await questionSearch(page);
   await box.fill("resur");
   await expect(
     page.getByRole("option", { name: /Is the resurrection historical\?/ }),

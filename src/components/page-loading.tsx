@@ -27,8 +27,6 @@ export function PageLoading() {
       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const link = (e.target as Element).closest?.("a");
       if (!link?.href || (link.target && link.target !== "_self") || link.download) return;
-      // Links that open something on this page instead of leaving it (the header search icon).
-      if (link.hasAttribute("data-no-loading")) return;
       startNavigation(link.href);
     };
     // Coming back with the Back button can restore the page as it was left.
