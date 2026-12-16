@@ -84,7 +84,11 @@ describe("review labels with the demo flag off", () => {
   it("says answers are checked on the About page, without claiming a review", () => {
     const page = plain(html(createElement(AboutPage)));
     expect(page).toContain(CHECKED_LINE);
-    expect(page).not.toMatch(REVIEW_WORDING);
+    // The invitation to ministers stays; it asks for help and claims no review.
+    const invitation =
+      /If you are a minister and would like to review or edit answers, we would love to hear from you\./;
+    expect(page).toMatch(invitation);
+    expect(page.replace(invitation, "")).not.toMatch(REVIEW_WORDING);
   });
 
   it("still lets ministers offer to help on the contact form", () => {

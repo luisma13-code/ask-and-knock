@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
 };
 
-/** A short, plain page on what we believe, what the name means, how answers are sourced and checked. The minister-review story shows only with the demo flag. */
+/** A short, plain page on what we believe, what the name means, how answers are sourced and checked. The minister-review story shows only with the demo flag; the invitation to ministers always shows. */
 export default function AboutPage() {
   const demo = showSamplePages();
   return (
@@ -195,18 +195,16 @@ export default function AboutPage() {
             </Link>
             .
           </p>
-          {demo && (
-            <p>
-              If you are a minister and would like to review or edit answers,{" "}
-              <Link
-                href={contactHref("review")}
-                className="text-primary underline underline-offset-4"
-              >
-                we would love to hear from you
-              </Link>
-              .
-            </p>
-          )}
+          <p>
+            If you are a minister and would like to review or edit answers,{" "}
+            <Link
+              href={contactHref("review")}
+              className="text-primary underline underline-offset-4"
+            >
+              we would love to hear from you
+            </Link>
+            .
+          </p>
         </section>
       </div>
     </div>

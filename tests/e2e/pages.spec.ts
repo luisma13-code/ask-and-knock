@@ -25,6 +25,10 @@ test("the about page explains review and links from the footer", async ({ page }
   await page.getByRole("link", { name: "How answers are made" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "About Ask & Knock" })).toBeVisible();
   await expect(page.getByText("Not yet reviewed by a minister.")).toBeVisible();
+  await expect(page.getByRole("link", { name: "we would love to hear from you" })).toHaveAttribute(
+    "href",
+    "/contact?kind=review",
+  );
 });
 
 test("the standard page names the beliefs and the approved sources", async ({ page }) => {
