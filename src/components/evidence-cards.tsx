@@ -1,5 +1,4 @@
 import { ArrowUpRight, Landmark } from "lucide-react";
-import { ReviewStatus } from "@/components/review-status";
 import type { EvidenceCardData } from "@/server/services/evidence";
 
 const KIND = {
@@ -60,9 +59,6 @@ export function EvidenceCards({ items }: { items: EvidenceCardData[] }) {
                 We link to the museum or library only as the source for this historical piece.
               </p>
             )}
-            <div className="mt-3">
-              <ReviewStatus review={e.review} />
-            </div>
           </li>
         ))}
       </ul>

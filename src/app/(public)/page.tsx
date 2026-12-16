@@ -17,7 +17,8 @@ import { OpenDoor } from "@/components/open-door";
 import { SearchBox } from "@/components/search-box";
 import { SeasonPanel } from "@/components/season-panel";
 import { ThemeVerse } from "@/components/theme-verse";
-import { REVIEW_NOTICE } from "@/lib/review";
+import { REVIEW_NOTICE, SITE_NOTICE } from "@/lib/review";
+import { showSamplePages } from "@/lib/samples";
 import { SITE, THEME_VERSE } from "@/lib/site";
 import { getLibraryOverview } from "@/server/services/library";
 import { listPublishedPassageSlugs } from "@/server/services/passages";
@@ -207,7 +208,7 @@ export default function HomePage() {
           ))}
         </ul>
         <p className="text-muted-foreground mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed">
-          {REVIEW_NOTICE}
+          {showSamplePages() ? REVIEW_NOTICE : SITE_NOTICE}
         </p>
       </section>
     </>

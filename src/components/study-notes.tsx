@@ -1,6 +1,4 @@
 import { ArrowUpRight } from "lucide-react";
-import { ReviewStatus } from "@/components/review-status";
-import type { Review } from "@/lib/review";
 
 export type StudyNote = {
   sourceName: string;
@@ -10,21 +8,10 @@ export type StudyNote = {
 };
 
 /** 2–3 short, cited notes about a passage or book. */
-export function StudyNotes({
-  heading,
-  notes,
-  review,
-}: {
-  heading: string;
-  notes: StudyNote[];
-  review: Review | null;
-}) {
+export function StudyNotes({ heading, notes }: { heading: string; notes: StudyNote[] }) {
   return (
     <section aria-label={heading} className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <h2 className="text-xl font-semibold">{heading}</h2>
-        <ReviewStatus review={review} />
-      </div>
+      <h2 className="text-xl font-semibold">{heading}</h2>
       <ul className="space-y-3">
         {notes.map((n) => (
           <li key={n.sourceUrl} className="bg-card rounded-2xl border p-5 shadow-sm">

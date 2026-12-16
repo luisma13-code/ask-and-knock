@@ -4,7 +4,8 @@ import { DoorMark } from "@/components/open-door";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { ThemeVerse } from "@/components/theme-verse";
 import { GIVING_NOTICE, NO_ENDORSEMENT } from "@/lib/legal";
-import { REVIEW_NOTICE } from "@/lib/review";
+import { REVIEW_NOTICE, SITE_NOTICE } from "@/lib/review";
+import { showSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 
 export function Logo() {
@@ -80,7 +81,8 @@ export function SiteFooter() {
           </p>
           <ThemeVerse className="max-w-md" />
           <p className="max-w-md text-sm leading-relaxed opacity-80">
-            A free library of short answers to hard questions about Christianity. {REVIEW_NOTICE}
+            A free library of short answers to hard questions about Christianity.{" "}
+            {showSamplePages() ? REVIEW_NOTICE : SITE_NOTICE}
           </p>
         </div>
         <div className="space-y-2 text-sm opacity-80 md:text-right">

@@ -3,14 +3,15 @@ import { Suspense } from "react";
 import { ContactForm } from "@/components/contact-form";
 import { EmailLink } from "@/components/email-link";
 import { PageLoadingSpace } from "@/components/page-loading";
-import { LIMITS, parseKind } from "@/lib/contact";
+import { type ContactKind, KIND_IDS, LIMITS, parseKind } from "@/lib/contact";
+import { showSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 import { canSendMessages } from "@/server/services/contact";
 import { sendContactMessage } from "./actions";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Suggest a question for ${SITE.name}, send feedback, or offer to review answers as a minister.`,
+  description: `Suggest a question for ${SITE.name}, or send feedback.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -20,8 +21,10 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
     <div className="mx-auto min-h-[100dvh] max-w-2xl px-4 pt-14 sm:px-6">
       <h1 className="text-4xl font-semibold sm:text-5xl">Contact us</h1>
       <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
-        Suggest a question, tell us what we could do better, or offer to help review answers. A
-        person reads every message.
+        {showSamplePages()
+          ? "Suggest a question, tell us what we could do better, or offer to help review answers."
+          : "Suggest a question or tell us what we could do better."}{" "}
+        A person reads every message.
       </p>
       <p className="mt-3 leading-relaxed">
         Prefer email? Write to us at <EmailLink />.
@@ -43,12 +46,18 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
 async function PrefilledForm({ searchParams }: Pick<PageProps<"/contact">, "searchParams">) {
   const { kind, message } = await searchParams;
   const prefill = typeof message === "string" ? message.slice(0, LIMITS.message) : "";
+  // Offering to review answers is part of the minister demo (SHOW_SAMPLE_PAGES).
+  const kinds: readonly ContactKind[] = showSamplePages()
+    ? KIND_IDS
+    : KIND_IDS.filter((k) => k !== "review");
+  const chosen = parseKind(kind);
   return (
     <ContactForm
       key={`${kind}-${prefill}`}
       action={sendContactMessage}
-      defaultKind={parseKind(kind)}
+      defaultKind={kinds.includes(chosen) ? chosen : "question"}
       defaultMessage={prefill}
+      kinds={kinds}
     />
   );
 }

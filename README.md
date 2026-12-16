@@ -9,7 +9,7 @@ Good answers exist, but they are scattered across dozens of ministries and chann
 - **Short answers** to common questions, each drawn from 2–3 cited sources. Where Christians disagree, the answer lays out the main views.
 - **Scripture in context.** Every answer quotes full Bible verses that link to the surrounding passage, with study notes.
 - **A Bible reader** with every chapter of the Berean Standard Bible.
-- **Honest labels.** An answer says "Not yet reviewed by a minister." until one has checked it.
+- **Checked against Scripture.** Every answer is checked against Scripture and the sources listed with it.
 
 The content is plain YAML files in [`content/`](content/), so you can fix or add an answer without touching code. The site is built with Next.js and TypeScript, and needs no database.
 
@@ -26,7 +26,7 @@ Open http://localhost:3000. Edit any file in `content/` and refresh to see the c
 
 ## Contribute
 
-Questions, corrections and better sources are all welcome, and ministers can offer to review answers. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or [contact us](https://askandknock.com/contact) if you don't use GitHub.
+Questions, corrections and better sources are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or [contact us](https://askandknock.com/contact) if you don't use GitHub.
 
 | Guide                                    | What it covers                                             |
 | ---------------------------------------- | ---------------------------------------------------------- |
