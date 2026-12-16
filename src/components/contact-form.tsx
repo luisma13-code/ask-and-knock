@@ -18,13 +18,10 @@ export function ContactForm({
   action,
   defaultKind,
   defaultMessage,
-  kinds = KIND_IDS,
 }: {
   action: (state: ContactState, form: FormData) => Promise<ContactState>;
   defaultKind: ContactKind;
   defaultMessage: string;
-  /** The choices to show. "review" is left out unless the minister demo is on. */
-  kinds?: readonly ContactKind[];
 }) {
   const [state, formAction, pending] = useActionState(action, { status: "idle" });
   const [kind, setKind] = useState(defaultKind);
@@ -93,7 +90,7 @@ export function ContactForm({
       <fieldset>
         <legend className="font-medium">What is this about?</legend>
         <div className="mt-2 grid gap-3 sm:grid-cols-3">
-          {kinds.map((id) => (
+          {KIND_IDS.map((id) => (
             <label
               key={id}
               className="bg-card has-checked:border-primary has-checked:bg-highlight-soft has-focus-visible:ring-ring/50 cursor-pointer rounded-xl border p-4 transition-colors has-focus-visible:ring-3"

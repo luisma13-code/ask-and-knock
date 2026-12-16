@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { createElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import AboutPage from "@/app/(public)/about/page";
+import { ContactForm } from "@/components/contact-form";
 import { QuestionArticle } from "@/components/question-article";
 import { ReviewStatus } from "@/components/review-status";
 import { CHECKED_LINE, NOT_REVIEWED, toReview } from "@/lib/review";
@@ -84,5 +85,16 @@ describe("review labels with the demo flag off", () => {
     const page = plain(html(createElement(AboutPage)));
     expect(page).toContain(CHECKED_LINE);
     expect(page).not.toMatch(REVIEW_WORDING);
+  });
+
+  it("still lets ministers offer to help on the contact form", () => {
+    const form = html(
+      createElement(ContactForm, {
+        action: async () => ({ status: "idle" as const }),
+        defaultKind: "question",
+        defaultMessage: "",
+      }),
+    );
+    expect(plain(form)).toContain("Help review answers");
   });
 });
