@@ -4,17 +4,19 @@ import Link from "next/link";
 import { ThemeVerse } from "@/components/theme-verse";
 import { contactHref } from "@/lib/contact";
 import { GIVING_NOTICE } from "@/lib/legal";
-import { NOT_REVIEWED } from "@/lib/review";
+import { CHECKED_LINE, NOT_REVIEWED } from "@/lib/review";
+import { showSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `What the name ${SITE.name} means, what we believe, how we choose sources and write answers, and where ministerial review stands.`,
+  description: `What the name ${SITE.name} means, what we believe, and how we choose sources and write answers.`,
   alternates: { canonical: "/about" },
 };
 
-/** A short, plain page on what we believe, what the name means, how answers are sourced, and where review stands. Static text only. */
+/** A short, plain page on what we believe, what the name means, how answers are sourced and checked. The minister-review story shows only with the demo flag; the invitation to ministers always shows. */
 export default function AboutPage() {
+  const demo = showSamplePages();
   return (
     <div className="mx-auto max-w-2xl px-4 pt-14 sm:px-6">
       <h1 className="text-4xl font-semibold sm:text-5xl">About {SITE.name}</h1>
@@ -69,12 +71,19 @@ export default function AboutPage() {
             each view and who holds it.
           </p>
           <p>
-            The first drafts were written with help from AI, working only from the cited sources.
-            Ministerial review is coming soon. Until a minister has reviewed an answer, it shows{" "}
-            <strong>{NOT_REVIEWED}</strong> Once one has, it shows the reviewer&rsquo;s name, their
-            church or ministry, and the date. Until then, please read the linked sources and test
-            everything against Scripture.
+            The first drafts were written with help from AI, working only from the cited sources.{" "}
+            {CHECKED_LINE}
           </p>
+          {demo ? (
+            <p>
+              Ministerial review is coming soon. Until a minister has reviewed an answer, it shows{" "}
+              <strong>{NOT_REVIEWED}</strong> Once one has, it shows the reviewer&rsquo;s name,
+              their church or ministry, and the date. Until then, please read the linked sources and
+              test everything against Scripture.
+            </p>
+          ) : (
+            <p>Please read the linked sources too, and test everything against Scripture.</p>
+          )}
         </section>
 
         <section aria-labelledby="resources">

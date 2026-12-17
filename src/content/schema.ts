@@ -35,7 +35,7 @@ const common = {
   reviewed_by: z
     .string()
     .describe(
-      'Reviewing minister\'s name, without a title. Empty means the page shows "Not yet reviewed by a minister."',
+      'Reviewing minister\'s name, without a title. Empty means a question page shows "Not yet reviewed by a minister." when SHOW_SAMPLE_PAGES is on.',
     ),
   reviewer_title: z.string().optional().describe("Reviewer's title, e.g. Rev. or Dr."),
   reviewer_organization: z.string().optional().describe("Reviewer's church or ministry."),

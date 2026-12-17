@@ -4,6 +4,7 @@ import { EmailLink } from "@/components/email-link";
 import { contactHref } from "@/lib/contact";
 import { GIVING_NOTICE, NO_ENDORSEMENT, POLICIES_UPDATED } from "@/lib/legal";
 import { formatReviewDate } from "@/lib/review";
+import { showSamplePages } from "@/lib/samples";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -53,9 +54,12 @@ export default function TermsPage() {
           <h2 id="accuracy">How accurate the answers are</h2>
           <p>
             Answers are short summaries of the sources they cite. Their first drafts were written
-            with help from AI, and they have not yet been reviewed by a minister unless the page
-            says so. We work to describe each source fairly, but we can make mistakes. Please read
-            the original sources, test everything against Scripture, and{" "}
+            with help from AI.{" "}
+            {showSamplePages()
+              ? "They have not yet been reviewed by a minister unless the page says so."
+              : "Each one is checked against Scripture and the sources listed with it."}{" "}
+            We work to describe each source fairly, but we can make mistakes. Please read the
+            original sources, test everything against Scripture, and{" "}
             <Link href={contactHref("feedback")} className={link}>
               tell us
             </Link>{" "}

@@ -7,6 +7,7 @@ import { LanguageNotes } from "@/components/language-notes";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
 import { ReviewStatus } from "@/components/review-status";
 import { showsCrisisLine } from "@/lib/legal";
+import { showSamplePages } from "@/lib/samples";
 import { ROLE_LABELS } from "@/lib/question-page";
 import type { QuestionPageData } from "@/server/services/questions";
 
@@ -48,14 +49,17 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
             </ol>
           </nav>
           <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">{q.title}</h1>
-
-          <div className="border-highlight bg-card mt-8 rounded-2xl border-l-4 p-6 shadow-sm">
-            <div className="mb-2 flex flex-wrap items-center gap-2">
-              <p className="text-highlight-foreground text-xs font-semibold tracking-wider uppercase">
-                The short answer
-              </p>
+          {/* The review label shows once per question, here, and only in the minister demo. */}
+          {showSamplePages() && (
+            <div className="mt-4">
               <ReviewStatus review={q.review} />
             </div>
+          )}
+
+          <div className="border-highlight bg-card mt-8 rounded-2xl border-l-4 p-6 shadow-sm">
+            <p className="text-highlight-foreground mb-2 text-xs font-semibold tracking-wider uppercase">
+              The short answer
+            </p>
             <p className="text-lg leading-relaxed">
               {q.answerParts.map((part, i) =>
                 part.kind === "link" ? (

@@ -3,9 +3,20 @@
  * Pure module: unit tested in tests/unit/review.test.ts.
  */
 
-/** Site-wide notice (home page and footer) while answers await ministerial review. */
+/** Site-wide notice (home page and footer). Says nothing about review. */
+export const SITE_NOTICE =
+  "Answers are written as short summaries that point you to trusted ministries’ original articles, videos and books. Please read the linked sources and test everything against Scripture.";
+
+/**
+ * The same notice with the minister-review story. Shown only with the demo flag
+ * (`showSamplePages()` in src/lib/samples.ts).
+ */
 export const REVIEW_NOTICE =
   "Answers are written as short summaries that point you to trusted ministries’ original articles, videos and books. Ministerial review is coming soon. Until then, please read the linked sources and test everything against Scripture.";
+
+/** How answers are checked today, on the About page. Must not suggest a person or minister reviewed them. */
+export const CHECKED_LINE =
+  "Every answer is checked against Scripture and the sources listed with it.";
 
 export const NOT_REVIEWED = "Not yet reviewed by a minister.";
 

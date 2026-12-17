@@ -1,8 +1,14 @@
 import Link from "next/link";
 import { formatReviewDate, NOT_REVIEWED, type Review } from "@/lib/review";
+import { showSamplePages } from "@/lib/samples";
 
-/** Says who reviewed an answer or set of notes, or that no minister has yet. */
+/**
+ * Says who reviewed an answer, or that no minister has yet. Part of the minister
+ * demo: renders nothing unless the sample pages are on (SHOW_SAMPLE_PAGES).
+ * Used once per question, under its title.
+ */
 export function ReviewStatus({ review }: { review: Review | null }) {
+  if (!showSamplePages()) return null;
   if (!review) {
     return (
       <span className="text-muted-foreground rounded-full border border-dashed px-2 py-0.5 text-xs">

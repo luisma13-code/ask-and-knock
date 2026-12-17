@@ -271,8 +271,9 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
-          reviewed by a minister."
+        description:
+          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+          reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
         type: string
@@ -420,8 +421,9 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
-          reviewed by a minister."
+        description:
+          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+          reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
         type: string
@@ -523,8 +525,9 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
-          reviewed by a minister."
+        description:
+          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+          reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
         type: string
@@ -640,8 +643,9 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description: Reviewing minister's name, without a title. Empty means the page shows "Not yet
-          reviewed by a minister."
+        description:
+          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+          reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
         type: string
