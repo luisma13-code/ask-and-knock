@@ -2,11 +2,12 @@
  * Where published content comes from.
  *
  * Services in src/server/services only talk to a ContentSource, never to files
- * or a database directly. v1 uses the YAML files in /content. In v2 a
- * database-backed source (the parked Drizzle code, git tag v0-db-prototype)
- * can implement the same interface, and pages won't need to change.
+ * or a database directly. The live site reads the database (./database.ts).
+ * Without database settings, as in CI or a fresh clone, the same content comes
+ * from the YAML files in /content.
  */
 import type { EvidenceFile, PassageFile, QuestionFile } from "@/content/schema";
+import { databaseConfig, databaseContentSource } from "./database";
 import { readEvidence, readPassages, readQuestions } from "./files";
 
 export interface ContentSource {
@@ -53,5 +54,19 @@ export const fileContentSource: ContentSource = {
   },
 };
 
-/** The source the site uses. Swap this line to change backends. */
-export const content: ContentSource = fileContentSource;
+/** The source the site uses: the database when its settings are there, otherwise the files. */
+export const content: ContentSource = databaseConfig() ? databaseContentSource : fileContentSource;
+
+/**
+ * Published questions for search, which runs on each visit instead of being
+ * prebuilt. If the database can't be reached, it searches the copy in the files
+ * rather than showing an error.
+ */
+export async function listSearchableQuestions(): Promise<QuestionFile[]> {
+  try {
+    return await content.listQuestions();
+  } catch (err) {
+    console.error("Search is using the content files:", err);
+    return fileContentSource.listQuestions();
+  }
+}

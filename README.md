@@ -11,7 +11,7 @@ Good answers exist, but they are scattered across dozens of ministries and chann
 - **A Bible reader** with every chapter of the Berean Standard Bible.
 - **Checked against Scripture.** Every answer is checked against Scripture and the sources listed with it.
 
-The content is plain YAML files in [`content/`](content/), so you can fix or add an answer without touching code. The site is built with Next.js and TypeScript, and needs no database.
+The content is plain YAML files in [`content/`](content/), so you can fix or add an answer without touching code. The site is built with Next.js and TypeScript, and runs without a database.
 
 ## Run it locally
 

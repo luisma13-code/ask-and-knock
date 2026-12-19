@@ -8,38 +8,40 @@ How the code is organized and how its parts work. To run the site, see [README.m
 content/                   the site's content, one YAML file per entity
 src/app/                   routes
 src/content/               Zod schemas, categories, content rules
-src/server/content/        reads and validates content/ (ContentSource)
+src/server/content/        reads and validates content, from the database or content/
 src/server/services/       what pages call; the only place that reads content
 src/server/db/             v2: database schema, client, seed
 src/components/            shared UI (shadcn components live in ui/)
 src/lib/                   pure helpers
-scripts/                   content:check, content:links, content:schema, bible:import
-drizzle/, supabase/        v2: migrations and local Supabase settings
+scripts/                   content:check, content:import, content:links, content:schema, bible:import
+supabase/                  the content table (migrations/) and local Supabase settings
+drizzle/                   v2: migrations
 tests/unit, tests/e2e      Vitest and Playwright tests
 docs/                      guides, plans, learning log, ideas
 ```
 
 ## Commands
 
-| Command                  | What it does                                                    |
-| ------------------------ | --------------------------------------------------------------- |
-| `npm run dev`            | Start the dev server on http://localhost:3000                   |
-| `npm run build`          | Production build                                                |
-| `npm run lint`           | ESLint                                                          |
-| `npm run typecheck`      | TypeScript, no output files                                     |
-| `npm run format`         | Prettier (`format:check` only checks)                           |
-| `npm test`               | Vitest unit, service and content tests                          |
-| `npm run e2e`            | Playwright end-to-end tests (starts the dev server for you)     |
-| `npm run content:check`  | Validate every file in `content/` (`-- --strict` before launch) |
-| `npm run content:links`  | Check every external URL in `content/` (needs the network)      |
-| `npm run content:schema` | Regenerate `content/_schema.yaml` from the Zod schema           |
-| `npm run bible:import`   | Re-import the Berean Standard Bible into `data/bible/bsb/`      |
-| `npm run db:start`       | v2 only: start local Supabase in Docker                         |
-| `npm run db:stop`        | Stop it                                                         |
-| `npm run db:generate`    | Create a new migration after editing `src/server/db/schema.ts`  |
-| `npm run db:migrate`     | Apply pending migrations                                        |
-| `npm run db:seed`        | v2 only: load `content/` into the local database                |
-| `npm run db:reset`       | Wipe the local database, migrate, and seed                      |
+| Command                  | What it does                                                     |
+| ------------------------ | ---------------------------------------------------------------- |
+| `npm run dev`            | Start the dev server on http://localhost:3000                    |
+| `npm run build`          | Production build                                                 |
+| `npm run lint`           | ESLint                                                           |
+| `npm run typecheck`      | TypeScript, no output files                                      |
+| `npm run format`         | Prettier (`format:check` only checks)                            |
+| `npm test`               | Vitest unit, service and content tests                           |
+| `npm run e2e`            | Playwright end-to-end tests (starts the dev server for you)      |
+| `npm run content:check`  | Validate every file in `content/` (`-- --strict` before launch)  |
+| `npm run content:links`  | Check every external URL in `content/` (needs the network)       |
+| `npm run content:import` | Compare `content/` with the database (`-- --write` copies it in) |
+| `npm run content:schema` | Regenerate `content/_schema.yaml` from the Zod schema            |
+| `npm run bible:import`   | Re-import the Berean Standard Bible into `data/bible/bsb/`       |
+| `npm run db:start`       | v2 only: start local Supabase in Docker                          |
+| `npm run db:stop`        | Stop it                                                          |
+| `npm run db:generate`    | Create a new migration after editing `src/server/db/schema.ts`   |
+| `npm run db:migrate`     | Apply pending migrations                                         |
+| `npm run db:seed`        | v2 only: load `content/` into the local database                 |
+| `npm run db:reset`       | Wipe the local database, migrate, and seed                       |
 
 The first time you run `npm run e2e`, download the test browser once:
 
@@ -51,16 +53,17 @@ npx playwright install chromium
 
 The site runs without any settings. Each one turns on an optional part. Copy [`.env.example`](../.env.example) to `.env.local`, fill in what you need and restart `npm run dev`. Git ignores `.env.local`; never commit a key.
 
-| Variable             | Turns on                                                                                            |
-| -------------------- | --------------------------------------------------------------------------------------------------- |
-| `RESEND_API_KEY`     | Contact form: sends messages with [Resend](https://resend.com). A key with sending access is enough |
-| `CONTACT_TO_EMAIL`   | Contact form: where messages go                                                                     |
-| `CONTACT_FROM_EMAIL` | Contact form: sender address on a domain verified in Resend (optional)                              |
-| `YVP_APP_KEY`        | More translations on passage pages, from the [YouVersion Platform](https://platform.youversion.com) |
-| `SHOW_SAMPLE_PAGES`  | The minister demo, when set to `true` on a deployed site: sample pages and review labels            |
-| `SEASON`             | Which season the home page shows: by date when empty. See [Seasons](#seasons)                       |
+| Variable                                   | Turns on                                                                                            |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| `RESEND_API_KEY`                           | Contact form: sends messages with [Resend](https://resend.com). A key with sending access is enough |
+| `CONTACT_TO_EMAIL`                         | Contact form: where messages go                                                                     |
+| `CONTACT_FROM_EMAIL`                       | Contact form: sender address on a domain verified in Resend (optional)                              |
+| `YVP_APP_KEY`                              | More translations on passage pages, from the [YouVersion Platform](https://platform.youversion.com) |
+| `SHOW_SAMPLE_PAGES`                        | The minister demo, when set to `true` on a deployed site: sample pages and review labels            |
+| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Reading questions, passages and finds from the database. See [The database](#the-database)          |
+| `SEASON`                                   | Which season the home page shows: by date when empty. See [Seasons](#seasons)                       |
 
-To deploy your own copy, import the repo in [Vercel](https://vercel.com), which detects Next.js, and add any settings there. No database is needed. Change `SITE` in `src/lib/site.ts` to your own name, address and links first.
+To deploy your own copy, import the repo in [Vercel](https://vercel.com), which detects Next.js, and add any settings there. No database is needed: without one, the site is built from `content/`. Change `SITE` in `src/lib/site.ts` to your own name, address and links first.
 
 ## How the parts work
 
@@ -97,6 +100,16 @@ The home page can show one seasonal panel between the search box and "Explore by
 - **Privacy:** if you change what the site collects, or add a service that handles visitors' data, update `/privacy`, the note in `src/components/contact-form.tsx`, and `POLICIES_UPDATED` in `src/lib/legal.ts`.
 - **Giving:** show `GIVING_NOTICE` next to any giving link. Gifts pay for hosting and upkeep and are not tax-deductible, so don't call them donations to a ministry or charity.
 - **Suffering:** answers about it show a crisis line. The list is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
+
+## The database
+
+The live site reads questions, passages and finds from one Supabase table, `content_entry`: one row per entry, with the same fields as its YAML file. Bible text, book notes and `content/sources.yaml` stay in files. Without the database settings, as in CI or a fresh clone, all content comes from `content/`.
+
+- **Access rules** are in `supabase/migrations/`. The public key can read published entries and nothing else. The site uses only that key.
+- **Caching:** Next.js keeps the content it read, under the tag `content`, so pages don't wait for the database. Search falls back to the files if the database can't be reached. A build stops instead, which leaves the last good version live.
+- **Content changes:** editing a file in `content/` doesn't change the live site by itself. After the pull request is merged, the owner runs `npm run content:import` to see what differs, then `npm run content:import -- --write`, and redeploys. The import never deletes. It needs `SUPABASE_URL` and the owner's `SUPABASE_SECRET_KEY` in `.env.database.local`, which Git ignores. That key can change anything in the database, so the site never uses it.
+
+To try it locally, start Docker Desktop, run `npm run db:start` and `supabase migration up --local`, then put the API URL and secret key from `supabase status` in `.env.database.local` and import.
 
 ## The parked database (v2)
 

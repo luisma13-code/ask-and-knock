@@ -13,11 +13,13 @@ summarize; we never copy others' content.
 
 ## Current phase
 
-v1: a read-only public site built from files. 77 questions in 9 categories,
+v1: a read-only public site. 77 questions in 9 categories,
 full Bible verses (Berean Standard Bible, public domain) with "Read in
 context" pages, a Read the Bible page, and a contact form that emails the owner
-(src/server/services/contact.ts; nothing is stored). No logins, roles, admin screen or
-database at runtime; those are v2. The v1 plan and phase status are in
+(src/server/services/contact.ts; nothing is stored). The live site reads questions,
+passages and finds from a Supabase table, and everything else from files; without database
+settings it reads them from /content too ("The database" in docs/DEVELOPMENT.md). A private
+admin page for Luis comes next. Logins and roles for others are v2. The v1 plan and phase status are in
 docs/V1-PLAN.md. New ideas go in docs/ideas.md, not in code.
 
 ## Stack
@@ -35,7 +37,7 @@ content/sources.yaml  publishers we may link to, and what each may be used for
 content/_schema.yaml  generated from src/content/schema.ts; never edit by hand
 src/app            routes
 src/content        Zod schemas, categories, cross-file content rules
-src/server/content reads and validates /content (the ContentSource)
+src/server/content reads and validates content (the ContentSource: database or files)
 src/server/services what pages call
 src/server/db      v2 only: database schema and seed (imports /content)
 src/components     shared UI

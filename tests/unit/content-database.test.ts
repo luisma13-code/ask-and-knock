@@ -1,0 +1,95 @@
+/** The database reader, against a stand-in for Supabase's REST API. */
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { databaseConfig, databaseContentSource } from "@/server/content/database";
+import { fileContentSource } from "@/server/content/source";
+
+// These only work inside Next.js; caching itself isn't what's tested here.
+vi.mock("next/cache", () => ({ cacheLife: vi.fn(), cacheTag: vi.fn() }));
+
+const fetchMock = vi.fn<typeof fetch>();
+
+/** Answers like the database would, with the rows in reverse to prove we sort them. */
+async function answerFromFiles(input: Parameters<typeof fetch>[0]) {
+  const kind = new URL(String(input)).searchParams.get("kind");
+  const entries =
+    kind === "eq.question"
+      ? await fileContentSource.listQuestions()
+      : kind === "eq.passage"
+        ? await fileContentSource.listPassages()
+        : await fileContentSource.listEvidence();
+  return Response.json(entries.map((data) => ({ data })).toReversed());
+}
+
+beforeEach(() => {
+  vi.stubEnv("SUPABASE_URL", "https://db.example");
+  vi.stubEnv("SUPABASE_PUBLISHABLE_KEY", "public-key");
+  vi.stubGlobal("fetch", fetchMock);
+  fetchMock.mockReset().mockImplementation(answerFromFiles);
+});
+afterEach(() => {
+  vi.unstubAllEnvs();
+  vi.unstubAllGlobals();
+});
+
+describe("database content source", () => {
+  it("returns exactly what the files return, in the same order", async () => {
+    expect(await databaseContentSource.listQuestions()).toEqual(
+      await fileContentSource.listQuestions(),
+    );
+    expect(await databaseContentSource.listPassages()).toEqual(
+      await fileContentSource.listPassages(),
+    );
+    expect(await databaseContentSource.listEvidence()).toEqual(
+      await fileContentSource.listEvidence(),
+    );
+  });
+
+  it("asks for published entries only, with the public key", async () => {
+    await databaseContentSource.listQuestions();
+    const [url, init] = fetchMock.mock.calls[0];
+    expect(String(url)).toContain("https://db.example/rest/v1/content_entry");
+    expect(String(url)).toContain("status=eq.published");
+    expect(new Headers(init?.headers).get("apikey")).toBe("public-key");
+  });
+
+  it("finds one entry by slug, or null", async () => {
+    expect((await databaseContentSource.getQuestion("does-god-exist"))?.slug).toBe(
+      "does-god-exist",
+    );
+    expect(await databaseContentSource.getQuestion("no-such-question")).toBeNull();
+    expect(await databaseContentSource.getPassage("no-such-passage")).toBeNull();
+  });
+
+  it("keeps the same array while the content is unchanged, so search reuses its index", async () => {
+    const first = await databaseContentSource.listQuestions();
+    expect(await databaseContentSource.listQuestions()).toBe(first);
+  });
+
+  it("fails rather than showing an empty or broken site", async () => {
+    fetchMock.mockResolvedValueOnce(new Response("no", { status: 503 }));
+    await expect(databaseContentSource.listQuestions()).rejects.toThrow("503");
+    fetchMock.mockResolvedValueOnce(Response.json([]));
+    await expect(databaseContentSource.listQuestions()).rejects.toThrow("no published");
+    fetchMock.mockResolvedValueOnce(Response.json([{ data: { slug: "half-an-entry" } }]));
+    await expect(databaseContentSource.listQuestions()).rejects.toThrow();
+  });
+});
+
+describe("databaseConfig", () => {
+  it("needs both an address and a public key", () => {
+    expect(databaseConfig({})).toBeNull();
+    expect(databaseConfig({ SUPABASE_URL: "https://db.example" })).toBeNull();
+    expect(
+      databaseConfig({
+        NEXT_PUBLIC_SUPABASE_URL: "https://db.example",
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: "k",
+      }),
+    ).toEqual({ url: "https://db.example", key: "k" });
+  });
+
+  it("never picks up a secret key", () => {
+    expect(
+      databaseConfig({ SUPABASE_URL: "https://db.example", SUPABASE_SECRET_KEY: "secret" }),
+    ).toBeNull();
+  });
+});

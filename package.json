@@ -22,6 +22,7 @@
     "db:reset": "supabase db reset --local && npm run db:migrate && npm run db:seed",
     "content:check": "tsx scripts/content-check.ts",
     "content:schema": "tsx scripts/content-schema.ts",
+    "content:import": "tsx scripts/content-import.ts",
     "bible:import": "tsx scripts/import-bsb.ts",
     "content:links": "tsx scripts/content-links.ts"
   },

@@ -3,7 +3,7 @@ import MiniSearch from "minisearch";
 import { categoryName } from "@/content/categories";
 import { plainAnswer } from "@/lib/answer-text";
 import type { QuestionFile } from "@/content/schema";
-import { content } from "@/server/content/source";
+import { listSearchableQuestions } from "@/server/content/source";
 
 /**
  * Site search over the content files, using MiniSearch (an in-memory index).
@@ -204,7 +204,7 @@ export async function search(rawQuery: string): Promise<SearchResults> {
   const query = normalizeQuery(rawQuery);
   if (!query) return { query, questions: [], resources: [], match: "none" };
 
-  const questions = await content.listQuestions();
+  const questions = await listSearchableQuestions();
   if (built?.source !== questions) built = { source: questions, indexes: buildIndexes(questions) };
   const { questionIndex, resourceIndex } = built.indexes;
 
