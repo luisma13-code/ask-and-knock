@@ -106,6 +106,7 @@ describe("search while the database is down", () => {
     expect(source.content).not.toBe(source.fileContentSource);
     expect((await source.listSearchableQuestions()).length).toBeGreaterThan(50);
     await source.listSearchableQuestions();
+    expect((await source.listSitemapContent()).passages.length).toBeGreaterThan(50);
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 

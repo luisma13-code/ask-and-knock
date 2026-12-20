@@ -1,17 +1,20 @@
 import type { MetadataRoute } from "next";
+import { connection } from "next/server";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import { SITE } from "@/lib/site";
-import { listPublishedPassageSlugs } from "@/server/services/passages";
-import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/services/questions";
-import { listSeasonSlugs } from "@/server/services/seasons";
+import { getSitemapEntries } from "@/server/services/sitemap";
 
 /**
- * /sitemap.xml, so search engines find every question. Built from the content
- * files at build time. Sample pages, search results and single Bible chapters are
- * left out: the first two shouldn't be indexed, and chapters are reached from
- * the book pages.
+ * /sitemap.xml, so search engines find every question. Sample pages, search
+ * results and single Bible chapters are left out: the first two shouldn't be
+ * indexed, and chapters are reached from the book pages.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // Built on request: Vercel kept serving a prebuilt one after a question was published.
+  // Like search, it uses the saved copy of the content when there is one, then the
+  // database, then the files.
+  await connection();
+
   const url = (path: string) => `${SITE.url}${path}`;
 
   const pages: MetadataRoute.Sitemap = [
@@ -25,11 +28,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/terms"), changeFrequency: "yearly", priority: 0.2 },
   ];
 
-  const questions = await Promise.all(
-    (await listPublishedQuestions()).map((q) => getPublishedQuestionBySlug(q.slug)),
-  );
+  const { questions, seasons, passages } = await getSitemapEntries();
   for (const q of questions) {
-    if (!q) continue;
     pages.push({
       url: url(`/questions/${q.slug}`),
       lastModified: q.updatedAt ?? undefined,
@@ -37,11 +37,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     });
   }
-
-  for (const slug of await listSeasonSlugs()) {
+  for (const slug of seasons) {
     pages.push({ url: url(`/seasons/${slug}`), changeFrequency: "monthly", priority: 0.7 });
   }
-  for (const slug of await listPublishedPassageSlugs()) {
+  for (const slug of passages) {
     pages.push({ url: url(`/passages/${slug}`), changeFrequency: "yearly", priority: 0.4 });
   }
   for (const book of BIBLE_BOOKS) {
