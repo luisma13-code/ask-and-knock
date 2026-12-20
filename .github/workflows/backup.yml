@@ -1,0 +1,53 @@
+# Saves the published answers to the content-backup branch every night.
+# How to set it up and restore from it: "The backup" in docs/DEVELOPMENT.md.
+name: Backup
+
+on:
+  schedule:
+    - cron: "17 8 * * *" # 08:17 UTC
+  workflow_dispatch: # or press "Run workflow" on GitHub
+
+permissions:
+  contents: write
+
+concurrency: backup
+
+jobs:
+  backup:
+    # A fork has no database to back up.
+    if: github.repository == 'luisma13-code/ask-and-knock'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Open the backup branch
+        run: |
+          if git ls-remote --exit-code --heads origin content-backup; then
+            git fetch --depth=1 origin content-backup
+            git worktree add -B content-backup backup origin/content-backup
+          else
+            git worktree add --detach backup
+            git -C backup switch --orphan content-backup
+          fi
+      - name: Copy the published answers
+        run: npm run content:export -- backup
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+      - name: Save what changed
+        working-directory: backup
+        run: |
+          # Vercel shouldn't build this branch: it holds content, not the site.
+          echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
+          cp ../content/LICENSE content/LICENSE
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Back up published answers"
+          git push origin content-backup

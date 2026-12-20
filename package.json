@@ -23,6 +23,7 @@
     "content:check": "tsx scripts/content-check.ts",
     "content:schema": "tsx scripts/content-schema.ts",
     "content:import": "tsx scripts/content-import.ts",
+    "content:export": "tsx scripts/content-export.ts",
     "bible:import": "tsx scripts/import-bsb.ts",
     "content:links": "tsx scripts/content-links.ts"
   },
