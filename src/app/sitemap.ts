@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { connection } from "next/server";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import { SITE } from "@/lib/site";
 import { listPublishedPassageSlugs } from "@/server/services/passages";
@@ -6,12 +7,15 @@ import { getPublishedQuestionBySlug, listPublishedQuestions } from "@/server/ser
 import { listSeasonSlugs } from "@/server/services/seasons";
 
 /**
- * /sitemap.xml, so search engines find every question. Built from the content
- * files at build time. Sample pages, search results and single Bible chapters are
- * left out: the first two shouldn't be indexed, and chapters are reached from
- * the book pages.
+ * /sitemap.xml, so search engines find every question. Sample pages, search
+ * results and single Bible chapters are left out: the first two shouldn't be
+ * indexed, and chapters are reached from the book pages.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // Built on request: Vercel kept serving a prebuilt one after a question was published.
+  // The content itself still comes from the cache.
+  await connection();
+
   const url = (path: string) => `${SITE.url}${path}`;
 
   const pages: MetadataRoute.Sitemap = [
