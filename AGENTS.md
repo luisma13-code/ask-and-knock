@@ -18,8 +18,8 @@ full Bible verses (Berean Standard Bible, public domain) with "Read in
 context" pages, a Read the Bible page, and a contact form that emails the owner
 (src/server/services/contact.ts; nothing is stored). The live site reads questions,
 passages and finds from a Supabase table, and everything else from files; without database
-settings it reads them from /content too ("The database" in docs/DEVELOPMENT.md). A private
-admin page for Luis comes next. Logins and roles for others are v2. The v1 plan and phase status are in
+settings it reads them from /content too ("The database" in docs/DEVELOPMENT.md). The
+owner publishes drafts on the private page /admin. Logins and roles for others are v2. The v1 plan and phase status are in
 docs/V1-PLAN.md. New ideas go in docs/ideas.md, not in code.
 
 ## Stack

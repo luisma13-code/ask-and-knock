@@ -164,6 +164,10 @@ export const questionSchema = z
       .optional()
       .describe("Optional. Only where the Hebrew or Greek changes how a passage reads."),
     evidence: evidenceSlugs,
+    show_crisis_line: z
+      .boolean()
+      .optional()
+      .describe("Optional. true shows crisis line help under the answer. Use it for suffering."),
     resources: z.array(resourceSchema),
     related: z
       .array(z.object({ slug, title: z.string().min(1) }))

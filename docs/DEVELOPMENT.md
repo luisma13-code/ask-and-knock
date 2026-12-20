@@ -99,7 +99,7 @@ The home page can show one seasonal panel between the search box and "Explore by
 
 - **Privacy:** if you change what the site collects, or add a service that handles visitors' data, update `/privacy`, the note in `src/components/contact-form.tsx`, and `POLICIES_UPDATED` in `src/lib/legal.ts`.
 - **Giving:** show `GIVING_NOTICE` next to any giving link. Gifts pay for hosting and upkeep and are not tax-deductible, so don't call them donations to a ministry or charity.
-- **Suffering:** answers about it show a crisis line. The list is `CRISIS_LINE_QUESTIONS` in `src/lib/legal.ts`.
+- **Suffering:** answers about it show a crisis line. Set `show_crisis_line: true` on the question. The private page reminds the owner.
 
 ## The database
 
@@ -107,10 +107,29 @@ The live site reads questions, passages and finds from one Supabase table, `cont
 
 - **Access rules** are in `supabase/migrations/`. The public key can read published entries and nothing else. The site uses only that key.
 - **Caching:** pages are prebuilt, so they don't wait for the database. Search runs on each visit and may read it. If the database is down or slow, search uses the files. A build stops instead, which leaves the last good version live.
-- **Content changes:** editing a file in `content/` doesn't change the live site by itself. After the pull request is merged, the owner runs `npm run content:import` to see what differs, then `npm run content:import -- --write`, and redeploys. That adds new entries. To replace entries already in the database, add `--overwrite`, after checking that the files have the newer text: it replaces every entry listed as "differs". It needs `SUPABASE_URL` and the owner's `SUPABASE_SECRET_KEY` in `.env.database.local`, which Git ignores. That key can change anything in the database, so the site never uses it.
-- **Removing or renaming an entry:** the import never deletes, so deleting a file leaves its page live. First set `status: draft` in the file, import it with `--overwrite` and redeploy. Then delete or rename the file.
+- **Content changes:** editing a file in `content/` doesn't change the live site by itself. After the pull request is merged, the owner runs `npm run content:import` to see what differs, then `npm run content:import -- --write`, and redeploys. That adds new entries. Answers published on [the private page](#the-private-page) are newer than their files, so entries that differ are left alone. To replace one anyway, name it: `--overwrite=does-god-exist`. It needs `SUPABASE_URL` and the owner's `SUPABASE_SECRET_KEY` in `.env.database.local`, which Git ignores. That key can change anything in the database, so the site never uses it.
+- **Removing or renaming an entry:** the import never deletes, so deleting a file leaves its page live. First set `status: draft` in the file, import it with `--overwrite=its-slug` and redeploy. Then delete or rename the file.
 
 To try it locally, start Docker Desktop, run `npm run db:start` and `supabase migration up --local`, then put the API URL and secret key from `supabase status` in `.env.database.local` and import.
+
+## The private page
+
+`/admin` is where the owner reads drafts, fixes their wording, sends them back with a note and publishes them. Publishing needs no release.
+
+- **Drafts** are in the table `content_draft`, apart from published entries. Publishing calls the database function `publish_drafts`, which moves drafts into `content_entry`, all of them or none.
+- **Who may use it:** one account, listed in `private.site_owner`. The database checks it on every read, edit and publish. The page checks too, but only for a clearer message.
+- **Checks:** a draft has to pass the same rules as `npm run content:check -- --strict` (`src/server/admin/check-drafts.ts`). A draft that changed after the owner opened it is refused.
+- **Where it's on:** the live site, and your own computer with a local database. Previews share the live database, so there it's off (`adminEnabled()`).
+- **Sign-in** is with Google, through Supabase Auth, using `@supabase/supabase-js` and `@supabase/ssr`. `src/proxy.ts` keeps it fresh. Any other Google account is turned away.
+
+To set it up:
+
+1. Run the SQL in `supabase/migrations/`.
+2. In Google Cloud, create an OAuth client for a web application. Its redirect address is the callback URL that Supabase shows for the Google provider. Paste the client ID and secret into that provider.
+3. In Supabase's Authentication settings, set the Site URL and add `https://your-address/admin/callback` to the redirect URLs.
+4. Sign in at `/admin` once with the owner's Google account. This creates the account, but the page still turns it away.
+5. Run `insert into private.site_owner select id from auth.users where email = '…'` with that address. It should add one row.
+6. Turn off new sign-ups and the Email provider in Supabase's Authentication settings, then sign in again.
 
 ## The parked database (v2)
 

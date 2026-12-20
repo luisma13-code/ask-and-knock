@@ -21,8 +21,9 @@ describe("legal wording", () => {
 
 describe("crisis line", () => {
   it("shows on the suffering answers and not elsewhere", () => {
-    expect(showsCrisisLine("where-is-god-when-i-am-suffering")).toBe(true);
-    expect(showsCrisisLine("does-god-exist")).toBe(false);
+    expect(showsCrisisLine({ slug: "where-is-god-when-i-am-suffering" })).toBe(true);
+    expect(showsCrisisLine({ slug: "does-god-exist" })).toBe(false);
+    expect(showsCrisisLine({ slug: "a-new-answer", show_crisis_line: true })).toBe(true);
   });
 
   it("only names questions that exist", async () => {

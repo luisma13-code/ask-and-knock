@@ -1,6 +1,7 @@
 /** The database reader, against a stand-in for Supabase's REST API. */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { databaseConfig, databaseContentSource } from "@/server/content/database";
+import { databaseContentSource } from "@/server/content/database";
+import { databaseConfig } from "@/server/content/database-config";
 import { fileContentSource } from "@/server/content/source";
 
 // These only work inside Next.js; caching itself isn't what's tested here.

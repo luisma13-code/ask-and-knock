@@ -172,6 +172,9 @@ definitions:
           maxLength: 120
           pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
           description: URL-safe id, unique within its folder. Must match the file name.
+      show_crisis_line:
+        description: Optional. true shows crisis line help under the answer. Use it for suffering.
+        type: boolean
       resources:
         type: array
         items:

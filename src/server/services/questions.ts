@@ -1,9 +1,10 @@
 import "server-only";
 import { categoryName, categoryOrder } from "@/content/categories";
 import { START_HERE_QUESTIONS } from "@/content/start-here";
-import type { QuestionFile } from "@/content/schema";
+import type { EvidenceFile, QuestionFile } from "@/content/schema";
 import type { SeasonSlug } from "@/content/seasons";
 import { parseAnswer, plainAnswer } from "@/lib/answer-text";
+import { showsCrisisLine } from "@/lib/legal";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
 import { content, listSearchableQuestions } from "@/server/content/source";
@@ -62,8 +63,11 @@ export async function listStartHereQuestions() {
 
 export async function getPublishedQuestionBySlug(slug: string) {
   const q = await content.getQuestion(slug);
-  if (!q) return null;
+  return q && toQuestionPage(q);
+}
 
+/** What a question page shows. `draftEvidence` is for previewing finds that aren't published yet. */
+export async function toQuestionPage(q: QuestionFile, draftEvidence: EvidenceFile[] = []) {
   // The file's order is the display order, so rank = position in the file.
   const links = q.resources.map((r, rank) => ({
     role: r.role,
@@ -84,6 +88,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
     ...toSummary(q),
     shortAnswer: plainAnswer(q.answer_summary),
     answerParts: parseAnswer(q.answer_summary),
+    crisisLine: showsCrisisLine(q),
     review: toReview(q),
     createdAt: q.created_at,
     updatedAt: q.updated_at,
@@ -95,7 +100,7 @@ export async function getPublishedQuestionBySlug(slug: string) {
       contextPageSlug: v.context_page_slug,
     })),
     languageNotes: q.language_notes ?? [],
-    evidence: await getEvidence(q.evidence),
+    evidence: await getEvidence(q.evidence, draftEvidence),
     related: q.related,
     resources: groupByRole(links),
   };

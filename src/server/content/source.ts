@@ -7,7 +7,8 @@
  * from the YAML files in /content.
  */
 import type { EvidenceFile, PassageFile, QuestionFile } from "@/content/schema";
-import { databaseConfig, databaseContentSource } from "./database";
+import { databaseContentSource } from "./database";
+import { databaseConfig } from "./database-config";
 import { readEvidence, readPassages, readQuestions } from "./files";
 
 export interface ContentSource {
