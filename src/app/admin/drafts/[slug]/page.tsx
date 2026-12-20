@@ -1,10 +1,13 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
+import { EvidenceCards } from "@/components/evidence-cards";
 import { QuestionArticle } from "@/components/question-article";
 import type { EvidenceFile, PassageFile } from "@/content/schema";
+import { mentionsCrisis, showsCrisisLine } from "@/lib/legal";
 import { draftId } from "@/server/admin/check-drafts";
 import { listDraftSets } from "@/server/admin/drafts";
 import { ownerClient } from "@/server/admin/supabase";
+import { getEvidence } from "@/server/services/evidence";
 import { toQuestionPage } from "@/server/services/questions";
 import { ActionForm, fieldClass, ProblemList } from "../../action-form";
 import { publish, returnDraft, saveDraft } from "../../actions";
@@ -17,7 +20,7 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
   const set = (await listDraftSets(client)).sets.find((s) => s.question.slug === slug);
   if (!set) notFound();
 
-  const { question, attached, problems, isUpdate } = set;
+  const { question, attached, problems, needsOthers, isUpdate } = set;
   const entry = question.kind === "question" ? question.entry : null;
   const passages = attached.flatMap((d) => (d.kind === "passage" && d.entry ? [d.entry] : []));
   const finds: EvidenceFile[] = attached.flatMap((d) =>
@@ -52,10 +55,24 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
               <ProblemList problems={problems} />
             </div>
           )}
+          {needsOthers.length > 0 && (
+            <div className="mt-3">
+              <p className="font-medium">
+                This links to another draft. Tick both in the list to publish them together:
+              </p>
+              <ProblemList problems={needsOthers} />
+            </div>
+          )}
+          {entry && mentionsCrisis(entry) && !showsCrisisLine(entry) && (
+            <p className="mt-3 font-medium">
+              This answer touches on suffering or self-harm. Consider adding the crisis line, under
+              &ldquo;Fix the wording.&rdquo;
+            </p>
+          )}
           <ActionForm
             action={publish}
             submit="Publish"
-            disabled={problems.length > 0 || question.note !== null}
+            disabled={problems.length + needsOthers.length > 0 || question.note !== null}
           >
             <input type="hidden" name="slug" value={slug} />
             {[question, ...attached].map((d) => (
@@ -80,6 +97,7 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
                   id={`question-${slug}`}
                   name="question"
                   required
+                  minLength={5}
                   maxLength={200}
                   defaultValue={entry.question}
                   className={fieldClass}
@@ -96,6 +114,15 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
                   defaultValue={entry.answer_summary}
                   className={fieldClass}
                 />
+                <label className="mt-4 flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    name="show_crisis_line"
+                    defaultChecked={entry.show_crisis_line}
+                    className="accent-primary size-5"
+                  />
+                  Show the crisis line under the answer
+                </label>
               </ActionForm>
             </details>
           )}
@@ -122,14 +149,14 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
 
       {entry && <QuestionArticle q={await toQuestionPage(entry, finds)} />}
       {passages.map((p) => (
-        <DraftPassage key={p.slug} p={p} />
+        <DraftPassage key={p.slug} p={p} finds={finds} />
       ))}
     </>
   );
 }
 
 /** A passage page that will go live with the question. */
-function DraftPassage({ p }: { p: PassageFile }) {
+async function DraftPassage({ p, finds }: { p: PassageFile; finds: EvidenceFile[] }) {
   return (
     <section
       aria-label={`Passage page: ${p.reference}`}
@@ -159,6 +186,9 @@ function DraftPassage({ p }: { p: PassageFile }) {
           </li>
         ))}
       </ul>
+      <div className="mt-8">
+        <EvidenceCards items={await getEvidence(p.evidence, finds)} />
+      </div>
     </section>
   );
 }

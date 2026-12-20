@@ -17,8 +17,7 @@ definitions:
         maxLength: 200
         description: The question as a visitor would ask it.
       also_asked:
-        description:
-          Optional. Other ways visitors word this question, such as "Is God real?". Used only by
+        description: Optional. Other ways visitors word this question, such as "Is God real?". Used only by
           search, never shown.
         maxItems: 12
         type: array
@@ -50,8 +49,7 @@ definitions:
       answer_summary:
         type: string
         minLength: 1
-        description:
-          100–150 words in our words, synthesized from the sources below. May use **bold** for
+        description: 100–150 words in our words, synthesized from the sources below. May use **bold** for
           one or two key ideas and [words](/passages/slug) or [words](/questions/slug) links.
       sources:
         type: array
@@ -172,6 +170,9 @@ definitions:
           maxLength: 120
           pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
           description: URL-safe id, unique within its folder. Must match the file name.
+      show_crisis_line:
+        description: Optional. true shows crisis line help under the answer. Use it for suffering.
+        type: boolean
       resources:
         type: array
         items:
@@ -271,8 +272,7 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description:
-          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+        description: Reviewing minister's name, without a title. Empty means a question page shows "Not yet
           reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
@@ -421,8 +421,7 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description:
-          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+        description: Reviewing minister's name, without a title. Empty means a question page shows "Not yet
           reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
@@ -525,8 +524,7 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description:
-          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+        description: Reviewing minister's name, without a title. Empty means a question page shows "Not yet
           reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.
@@ -643,8 +641,7 @@ definitions:
         description: Who wrote or compiled this entry.
       reviewed_by:
         type: string
-        description:
-          Reviewing minister's name, without a title. Empty means a question page shows "Not yet
+        description: Reviewing minister's name, without a title. Empty means a question page shows "Not yet
           reviewed by a minister." when SHOW_SAMPLE_PAGES is on.
       reviewer_title:
         description: Reviewer's title, e.g. Rev. or Dr.

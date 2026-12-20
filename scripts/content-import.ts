@@ -1,10 +1,10 @@
 /**
- * npm run content:import [-- --write [--overwrite]]
+ * npm run content:import [-- --write [--overwrite=slug,slug]]
  *
  * Compares the questions, passages and finds in /content with the database and
  * lists what differs. With --write it adds the missing entries, all or nothing.
- * Entries that differ are left alone unless --overwrite is given too, because the
- * database may hold the newer text. It never deletes: an entry that is only in the database is reported and kept.
+ * Entries that differ are left alone unless --overwrite names them, because the
+ * database usually holds the newer text: the owner edits it on the private page. It never deletes: an entry that is only in the database is reported and kept.
  *
  * Needs SUPABASE_URL and SUPABASE_SECRET_KEY, the owner's key, in
  * .env.database.local (see "The database" in docs/DEVELOPMENT.md).
@@ -24,7 +24,11 @@ import {
 config({ path: ".env.database.local", quiet: true });
 
 const write = process.argv.includes("--write");
-const overwrite = process.argv.includes("--overwrite");
+const named = process.argv.find((a) => a.startsWith("--overwrite"));
+const overwrite = new Set(named?.split("=")[1]?.split(",").filter(Boolean));
+if (named && overwrite.size === 0) {
+  throw new Error("Name the entries to replace, for example --overwrite=does-god-exist");
+}
 const { SUPABASE_URL: url, SUPABASE_SECRET_KEY: key } = process.env;
 if (!url || !key) {
   throw new Error("SUPABASE_URL or SUPABASE_SECRET_KEY is not set (see docs/DEVELOPMENT.md).");
@@ -82,7 +86,9 @@ async function main() {
     if (!fileIds.has(key)) console.log(`only in the database: ${key}`);
   }
 
-  const toCopy = changed.filter((f) => overwrite || !inDatabase.has(id(f.kind, f.data.slug)));
+  const toCopy = changed.filter(
+    (f) => overwrite.has(f.data.slug) || !inDatabase.has(id(f.kind, f.data.slug)),
+  );
   const keptBack = changed.length - toCopy.length;
 
   if (write && toCopy.length > 0) {
@@ -104,7 +110,7 @@ async function main() {
             ? `Copied ${toCopy.length}.`
             : `${toCopy.length} to copy: run again with -- --write.`) +
           (keptBack > 0
-            ? ` ${keptBack} differ and were left alone: add --overwrite to replace the database's text with the files'.`
+            ? ` ${keptBack} differ and were left alone: name one with --overwrite=its-slug to replace the database's text.`
             : "")),
   );
 }

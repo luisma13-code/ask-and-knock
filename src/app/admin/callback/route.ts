@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 import type { NextRequest } from "next/server";
-import { adminEnabled, userClient } from "@/server/admin/supabase";
+import { adminEnabled, isOwner, userClient } from "@/server/admin/supabase";
 
 /**
  * Where Google sends people back to. Supabase has already refused accounts that
@@ -19,8 +19,9 @@ export async function GET(request: NextRequest) {
   const { error } = await client.auth.exchangeCodeForSession(code);
   if (error) redirect("/admin?problem=failed");
 
-  const { data: isOwner } = await client.rpc("is_site_owner");
-  if (isOwner !== true) {
+  const allowed = await isOwner(client).catch(() => null);
+  if (allowed === null) redirect("/admin?problem=failed");
+  if (!allowed) {
     await client.auth.signOut({ scope: "local" });
     redirect("/admin?problem=account");
   }

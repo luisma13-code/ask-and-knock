@@ -61,9 +61,11 @@ describe("checking drafts", () => {
 
 describe("where the private page is on", () => {
   const db = { SUPABASE_URL: "https://db.example", SUPABASE_PUBLISHABLE_KEY: "k" };
-  it("is the live site and a developer's computer, never a preview", () => {
+  const local = { ...db, SUPABASE_URL: "http://127.0.0.1:55321" };
+  it("is the live site, or a computer with its own database, never a preview", () => {
     expect(adminEnabled({ ...db, VERCEL_ENV: "production" })).toBe(true);
-    expect(adminEnabled(db)).toBe(true);
+    expect(adminEnabled(local)).toBe(true);
+    expect(adminEnabled(db)).toBe(false); // a computer connected to the live database
     expect(adminEnabled({ ...db, VERCEL_ENV: "preview" })).toBe(false);
     expect(adminEnabled({ VERCEL_ENV: "production" })).toBe(false);
   });

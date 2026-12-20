@@ -71,7 +71,7 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
 }
 
 function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: boolean }) {
-  const { question, attached, problems, isUpdate } = set;
+  const { question, attached, problems, needsOthers, isUpdate } = set;
   const title = question.kind === "question" ? question.entry?.question : undefined;
   const extras = attached.length;
   return (
@@ -108,6 +108,9 @@ function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: bo
           {extras > 0 && ` · with ${extras} new or changed page${extras === 1 ? "" : "s"}`}
         </p>
         {question.note && <p className="mt-2 text-sm">Your note: {question.note}</p>}
+        {needsOthers.length > 0 && (
+          <p className="mt-2 text-sm">Links to another draft, so tick that one too.</p>
+        )}
         {problems.length > 0 && (
           <p className="text-destructive mt-2 text-sm font-medium">
             {problems.length === 1 ? "1 problem" : `${problems.length} problems`} to fix before it

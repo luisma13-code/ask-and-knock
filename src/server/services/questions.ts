@@ -4,6 +4,7 @@ import { START_HERE_QUESTIONS } from "@/content/start-here";
 import type { EvidenceFile, QuestionFile } from "@/content/schema";
 import type { SeasonSlug } from "@/content/seasons";
 import { parseAnswer, plainAnswer } from "@/lib/answer-text";
+import { showsCrisisLine } from "@/lib/legal";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
 import { content, listSearchableQuestions } from "@/server/content/source";
@@ -87,6 +88,7 @@ export async function toQuestionPage(q: QuestionFile, draftEvidence: EvidenceFil
     ...toSummary(q),
     shortAnswer: plainAnswer(q.answer_summary),
     answerParts: parseAnswer(q.answer_summary),
+    crisisLine: showsCrisisLine(q),
     review: toReview(q),
     createdAt: q.created_at,
     updatedAt: q.updated_at,

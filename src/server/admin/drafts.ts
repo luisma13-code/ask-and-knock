@@ -1,4 +1,5 @@
 import "server-only";
+import { questionSchema } from "@/content/schema";
 import { readBooks, readPublishers } from "@/server/content/files";
 import { content } from "@/server/content/source";
 import {
@@ -29,22 +30,28 @@ async function publishedContent() {
   return { questions, passages, evidence, books: readBooks() };
 }
 
-/** Each question draft with what goes live with it and anything that blocks it. */
+/** Each question draft with what goes live with it, what blocks it, and links to other drafts. */
 export async function listDraftSets(client: UserClient) {
   const drafts = await listDrafts(client);
   const published = await publishedContent();
   const publishers = readPublishers();
+  // What would still be wrong if everything waiting were published together. A problem that
+  // goes away then is only a link to another draft, so the two can be ticked together.
+  const waiting = drafts.filter((d) => !d.note);
+  const always = new Set(problemsWith(waiting, published, publishers));
   const live = new Set(published.questions.map((q) => q.slug));
 
   const sets = drafts
     .filter((d) => d.kind === "question")
     .map((question) => {
       const attached = attachedTo(question, drafts);
+      const alone = problemsWith([question, ...attached], published, publishers);
       return {
         question,
         attached,
         isUpdate: live.has(question.slug),
-        problems: problemsWith([question, ...attached], published, publishers),
+        problems: alone.filter((p) => question.note || always.has(p)),
+        needsOthers: question.note ? [] : alone.filter((p) => !always.has(p)),
       };
     });
   const used = new Set(sets.flatMap((s) => s.attached.map(draftId)));
@@ -91,20 +98,39 @@ export async function publishQuestions(
   return { problems: [], pages: ["/", "/questions", ...pages] };
 }
 
-/** Saves a small wording fix. False if the draft changed in the meantime. */
+/**
+ * Saves a small wording fix, and takes back the owner's note if there was one:
+ * they've now made the change themselves. Returns what's wrong, if anything.
+ */
 export async function saveWording(
   client: UserClient,
   slug: string,
   version: string,
-  wording: { question: string; answer_summary: string },
-): Promise<boolean> {
-  const { data: row } = await client
+  wording: { question: string; answer_summary: string; show_crisis_line: boolean },
+): Promise<string[]> {
+  const fields = questionSchema
+    .pick({ question: true, answer_summary: true, show_crisis_line: true })
+    .safeParse(wording);
+  if (!fields.success) {
+    return fields.error.issues.map((i) =>
+      i.path[0] === "question"
+        ? "The question needs 5 to 200 characters."
+        : "The short answer can't be empty.",
+    );
+  }
+  const changed = ["The draft changed in the meantime. Reload the page and try again."];
+  const { data: row, error } = await client
     .from("content_draft")
     .select("data")
     .match({ kind: "question", slug, updated_at: version })
     .maybeSingle();
-  if (!row) return false;
-  return update(client, slug, version, { data: { ...row.data, ...wording } });
+  if (error) throw new Error(`Couldn't read the draft: ${error.message}`);
+  if (!row) return changed;
+  const saved = await update(client, slug, version, {
+    data: { ...row.data, ...fields.data },
+    note: null,
+  });
+  return saved ? [] : changed;
 }
 
 export const sendBack = (client: UserClient, slug: string, version: string, note: string) =>

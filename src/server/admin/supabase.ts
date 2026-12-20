@@ -1,16 +1,21 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
+import { isAuthRetryableFetchError } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { connection } from "next/server";
 import { databaseConfig } from "@/server/content/database-config";
 
 /**
- * The private page works on the live site and on a developer's own computer.
- * Previews share the live database, so there it's off: pressing Publish on a
+ * The private page works on the live site, and on a developer's own computer
+ * with a database that also runs there. Previews share the live database, so there it's off: pressing Publish on a
  * preview would change the real answers.
  */
 export function adminEnabled(env: Record<string, string | undefined> = process.env): boolean {
-  return databaseConfig(env) !== null && (!env.VERCEL_ENV || env.VERCEL_ENV === "production");
+  const config = databaseConfig(env);
+  if (!config) return false;
+  if (env.VERCEL_ENV) return env.VERCEL_ENV === "production";
+  // Publishing from here to the live database wouldn't refresh the live site's saved pages.
+  return ["127.0.0.1", "localhost"].includes(new URL(config.url).hostname);
 }
 
 /** A database connection that acts as whoever is signed in, with the public key. */
@@ -37,15 +42,23 @@ export async function userClient() {
 export type UserClient = Awaited<ReturnType<typeof userClient>>;
 
 /**
- * The owner's connection, or null for anyone else. Asks the database each time,
+ * The owner's connection, or null for anyone else. Throws if the database can't
+ * say, so an outage isn't mistaken for being signed out. Asks the database each time,
  * so call it in every page and action. The database checks again on every read
  * and write, so a mistake here still can't let anyone else in.
  */
 export async function ownerClient(): Promise<UserClient | null> {
   if (!adminEnabled()) return null;
   const client = await userClient();
-  const { data } = await client.auth.getUser();
+  const { data, error } = await client.auth.getUser();
+  if (error && (isAuthRetryableFetchError(error) || (error.status ?? 0) >= 500)) throw error;
   if (!data.user) return null;
-  const { data: isOwner } = await client.rpc("is_site_owner");
-  return isOwner === true ? client : null;
+  return (await isOwner(client)) ? client : null;
+}
+
+/** Whether the signed-in account is the owner's. Throws if the database can't say. */
+export async function isOwner(client: UserClient): Promise<boolean> {
+  const { data, error } = await client.rpc("is_site_owner");
+  if (error) throw new Error(`Couldn't check the account: ${error.message}`);
+  return data === true;
 }
