@@ -179,7 +179,7 @@ function EmptyState({ query }: { query: string }) {
 }
 
 async function Suggestions({ heading }: { heading: string }) {
-  const questions = await listPublishedQuestions();
+  const questions = await listPublishedQuestions({ forSearch: true });
   if (questions.length === 0) return null;
   return (
     <section aria-labelledby="suggestions" className="mt-10">

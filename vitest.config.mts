@@ -3,6 +3,9 @@ import { config } from "dotenv";
 import { defineConfig } from "vitest/config";
 
 config({ path: ".env.local", quiet: true });
+// Tests run against the files in /content, whatever .env.local says.
+delete process.env.SUPABASE_URL;
+delete process.env.SUPABASE_PUBLISHABLE_KEY;
 
 export default defineConfig({
   resolve: {

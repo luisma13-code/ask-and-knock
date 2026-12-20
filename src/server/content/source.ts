@@ -2,11 +2,12 @@
  * Where published content comes from.
  *
  * Services in src/server/services only talk to a ContentSource, never to files
- * or a database directly. v1 uses the YAML files in /content. In v2 a
- * database-backed source (the parked Drizzle code, git tag v0-db-prototype)
- * can implement the same interface, and pages won't need to change.
+ * or a database directly. The live site reads the database (./database.ts).
+ * Without database settings, as in CI or a fresh clone, the same content comes
+ * from the YAML files in /content.
  */
 import type { EvidenceFile, PassageFile, QuestionFile } from "@/content/schema";
+import { databaseConfig, databaseContentSource } from "./database";
 import { readEvidence, readPassages, readQuestions } from "./files";
 
 export interface ContentSource {
@@ -53,5 +54,37 @@ export const fileContentSource: ContentSource = {
   },
 };
 
-/** The source the site uses. Swap this line to change backends. */
-export const content: ContentSource = fileContentSource;
+/** The source the site uses: the database when its settings are there, otherwise the files. */
+export const content: ContentSource = databaseConfig() ? databaseContentSource : fileContentSource;
+
+const RETRY_AFTER_MS = 30_000;
+let retryAt = 0;
+
+/**
+ * The database's answer, or the files' if it fails or times out. Only for
+ * reads that run on each visit, such as search: they should work, if a little
+ * out of date, while the database is down. After a failure, the next reads go
+ * straight to the files for a while instead of waiting again.
+ */
+async function orFromFiles<T>(read: (source: ContentSource) => Promise<T>): Promise<T> {
+  // A build must fail instead, so it can't publish old content.
+  if (content === fileContentSource || process.env.NEXT_PHASE === "phase-production-build") {
+    return read(content);
+  }
+  if (performance.now() < retryAt) return read(fileContentSource);
+
+  try {
+    return await read(content);
+  } catch (err) {
+    console.error("Using the content files instead of the database:", err);
+    retryAt = performance.now() + RETRY_AFTER_MS;
+    return read(fileContentSource);
+  }
+}
+
+/** Published questions for search. */
+export const listSearchableQuestions = () => orFromFiles((source) => source.listQuestions());
+
+/** One passage, for the translations a visitor asks for. */
+export const getPassageOnRequest = (slug: string) =>
+  orFromFiles((source) => source.getPassage(slug));

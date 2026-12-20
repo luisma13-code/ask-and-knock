@@ -1,7 +1,7 @@
 import "server-only";
 import { z } from "zod";
 import { COMPARED_VERSIONS, passageId, type Translation, verseRuns } from "@/lib/youversion";
-import { content } from "@/server/content/source";
+import { getPassageOnRequest } from "@/server/content/source";
 
 /**
  * Other translations of a passage's key verses, from the YouVersion Platform API.
@@ -54,7 +54,7 @@ export async function getTranslations(
 ): Promise<{ translations: Translation[]; maxAge: number } | null> {
   const key = appKey();
   // Only passages on this site, so the route can't be used to read whole Bibles.
-  const p = key ? await content.getPassage(slug) : null;
+  const p = key ? await getPassageOnRequest(slug) : null;
   if (!key || !p) return null;
 
   // One call lists the translations this key may use, with their copyright notices.

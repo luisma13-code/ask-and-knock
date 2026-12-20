@@ -7,10 +7,12 @@ import { QuestionSearch } from "./question-search";
  * question list is small (titles only), so it ships with the page.
  */
 export async function SearchBox({ defaultValue }: { defaultValue?: string }) {
-  const questions = (await listPublishedQuestions()).map(({ slug, title, categoryName }) => ({
-    slug,
-    title,
-    categoryName,
-  }));
+  const questions = (await listPublishedQuestions({ forSearch: true })).map(
+    ({ slug, title, categoryName }) => ({
+      slug,
+      title,
+      categoryName,
+    }),
+  );
   return <QuestionSearch questions={questions} defaultValue={defaultValue} />;
 }

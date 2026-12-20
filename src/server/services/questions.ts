@@ -6,7 +6,7 @@ import type { SeasonSlug } from "@/content/seasons";
 import { parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { groupByRole } from "@/lib/question-page";
 import { toReview } from "@/lib/review";
-import { content } from "@/server/content/source";
+import { content, listSearchableQuestions } from "@/server/content/source";
 import { getEvidence } from "./evidence";
 
 /**
@@ -33,11 +33,15 @@ function toSummary(q: QuestionFile): QuestionSummary {
   };
 }
 
-/** Published questions, grouped in category order, then alphabetical. Optionally one season's only. */
-export async function listPublishedQuestions({ season }: { season?: SeasonSlug } = {}): Promise<
-  QuestionSummary[]
-> {
-  const questions = await content.listQuestions();
+/**
+ * Published questions, grouped in category order, then alphabetical. Optionally
+ * one season's only. `forSearch` keeps search working if the database is down.
+ */
+export async function listPublishedQuestions({
+  season,
+  forSearch = false,
+}: { season?: SeasonSlug; forSearch?: boolean } = {}): Promise<QuestionSummary[]> {
+  const questions = await (forSearch ? listSearchableQuestions() : content.listQuestions());
   return questions
     .filter((q) => !season || q.seasons?.includes(season))
     .toSorted(
