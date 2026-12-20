@@ -120,9 +120,16 @@ To try it locally, start Docker Desktop, run `npm run db:start` and `supabase mi
 - **Who may use it:** one account, listed in `private.site_owner`. The database checks it on every read, edit and publish. The page checks too, but only for a clearer message.
 - **Checks:** a draft has to pass the same rules as `npm run content:check -- --strict` (`src/server/admin/check-drafts.ts`). A draft that changed after the owner opened it is refused.
 - **Where it's on:** the live site and your own computer. Previews share the live database, so there it's off (`adminEnabled()`).
-- **Sign-in** is an emailed link through Supabase Auth, using `@supabase/supabase-js` and `@supabase/ssr`. `src/proxy.ts` keeps it fresh.
+- **Sign-in** is with Google, through Supabase Auth, using `@supabase/supabase-js` and `@supabase/ssr`. `src/proxy.ts` keeps it fresh. Any other Google account is turned away.
 
-To set it up: run the SQL in `supabase/migrations/`. In Supabase's Authentication settings, turn off new sign-ups, set the Site URL, and make the "Magic Link" email link to `{{ .SiteURL }}/admin/confirm?token_hash={{ .TokenHash }}`. Add the owner under Users, then run `insert into private.site_owner select id from auth.users where email = '…'`. Supabase's own email service is limited, so connect an SMTP service.
+To set it up:
+
+1. Run the SQL in `supabase/migrations/`.
+2. In Google Cloud, create an OAuth client for a web application. Its redirect address is the callback URL that Supabase shows for the Google provider. Paste the client ID and secret into that provider.
+3. In Supabase's Authentication settings, set the Site URL and add `https://your-address/admin/callback` to the redirect URLs.
+4. Sign in at `/admin` once with the owner's Google account. This creates the account, but the page still turns it away.
+5. Run `insert into private.site_owner select id from auth.users where email = '…'` with that address. It should add one row.
+6. Turn off new sign-ups and the Email provider in Supabase's Authentication settings, then sign in again.
 
 ## The parked database (v2)
 

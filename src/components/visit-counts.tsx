@@ -4,7 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 
 /**
  * Cookie-free page view counts. Collects nothing until Web Analytics is turned on in Vercel.
- * The private page is left out: its sign-in link carries a one-time code in the address.
+ * The owner's private page is left out.
  */
 export function VisitCounts() {
   return (

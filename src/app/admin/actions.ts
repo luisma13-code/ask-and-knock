@@ -18,39 +18,34 @@ const text = (form: FormData, name: string, max: number) =>
     .trim()
     .slice(0, max);
 
+/** The live address, or this computer's while developing. */
+async function siteAddress() {
+  return process.env.VERCEL_ENV === "production"
+    ? SITE.url
+    : `http://${(await headers()).get("host")}`;
+}
+
 async function requireOwner() {
   const client = await ownerClient();
   if (!client) redirect("/admin");
   return client;
 }
 
-export async function requestLink(_: FormState, form: FormData): Promise<FormState> {
+/** Sends the visitor to Google, which sends them back to /admin/callback. */
+export async function signInWithGoogle(): Promise<FormState> {
   if (!adminEnabled()) return { message: "The private page is off here." };
-  const { error } = await (
+  const { data, error } = await (
     await userClient()
-  ).auth.signInWithOtp({
-    email: text(form, "email", 254),
-    options: { shouldCreateUser: false },
+  ).auth.signInWithOAuth({
+    provider: "google",
+    options: {
+      redirectTo: `${await siteAddress()}/admin/callback`,
+      // Always ask which account, so a wrong choice is easy to correct.
+      queryParams: { prompt: "select_account" },
+    },
   });
-  if (error) console.error("Sign-in link:", error.code, error.message);
-  // The same words every time, so this can't be used to find out the owner's address.
-  return { message: "If that's the owner's address, a sign-in link is on its way." };
-}
-
-export async function confirmSignIn(_: FormState, form: FormData): Promise<FormState> {
-  if (!adminEnabled()) return { message: "The private page is off here." };
-  const client = await userClient();
-  const { error } = await client.auth.verifyOtp({
-    type: "email",
-    token_hash: text(form, "token", 200),
-  });
-  if (error) return { message: "This link has expired or was already used. Ask for a new one." };
-  const { data: isOwner } = await client.rpc("is_site_owner");
-  if (isOwner !== true) {
-    await client.auth.signOut({ scope: "local" });
-    return { message: "This account can't open the private page." };
-  }
-  redirect("/admin");
+  if (error || !data.url) return { message: "Google sign-in isn't working. Try again later." };
+  redirect(data.url);
 }
 
 export async function signOut() {
@@ -73,8 +68,7 @@ export async function publish(_: FormState, form: FormData): Promise<FormState> 
   updateTag(CONTENT_TAG);
   // Next.js rebuilds a page when someone opens it, and that first visit can still get the
   // old one. So open each page once here. It also means a copy is saved right away.
-  const site =
-    process.env.VERCEL_ENV === "production" ? SITE.url : `http://${(await headers()).get("host")}`;
+  const site = await siteAddress();
   after(() => Promise.allSettled(pages.map((page) => fetch(site + page, { cache: "no-store" }))));
   redirect(`/admin?published=${slugs.length}`);
 }

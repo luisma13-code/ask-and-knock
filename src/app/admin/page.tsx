@@ -3,16 +3,17 @@ import { notFound } from "next/navigation";
 import { draftId } from "@/server/admin/check-drafts";
 import { type DraftSet, listDraftSets } from "@/server/admin/drafts";
 import { adminEnabled, ownerClient } from "@/server/admin/supabase";
-import { ActionForm, fieldClass } from "./action-form";
-import { publish, requestLink, signOut } from "./actions";
+import { ActionForm } from "./action-form";
+import { publish, signInWithGoogle, signOut } from "./actions";
 
 /** The owner's list of drafts, or the sign-in form for anyone else. */
 export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
   if (!adminEnabled()) notFound();
   const client = await ownerClient();
-  if (!client) return <SignIn />;
+  const { published: count, problem } = await searchParams;
+  if (!client) return <SignIn problem={problem} />;
 
-  const published = Number((await searchParams).published) || 0;
+  const published = Number(count) || 0;
   const { sets, loose } = await listDraftSets(client);
   const waiting = sets.filter((s) => !s.question.note);
   const sentBack = sets.filter((s) => s.question.note);
@@ -118,26 +119,23 @@ function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: bo
   );
 }
 
-function SignIn() {
+const PROBLEMS: Record<string, string> = {
+  account: "This account can't open the private page. Try again with the owner's account.",
+  failed: "Sign-in didn't finish. Please try again.",
+};
+
+function SignIn({ problem }: { problem?: string | string[] }) {
+  const message = typeof problem === "string" ? PROBLEMS[problem] : undefined;
   return (
     <div className="mx-auto max-w-md px-4 pt-16 sm:px-6">
       <h1 className="text-3xl font-semibold">Sign in</h1>
-      <p className="text-muted-foreground mt-2">
-        This page is only for the site&apos;s owner. We&apos;ll email you a link.
-      </p>
-      <ActionForm action={requestLink} submit="Email me a sign-in link" className="mt-6">
-        <label htmlFor="email" className="font-medium">
-          Email
-        </label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          autoComplete="email"
-          required
-          className={fieldClass}
-        />
-      </ActionForm>
+      <p className="text-muted-foreground mt-2">This page is only for the site&apos;s owner.</p>
+      {message && (
+        <p role="alert" className="bg-highlight-soft mt-6 rounded-xl p-4 text-sm font-medium">
+          {message}
+        </p>
+      )}
+      <ActionForm action={signInWithGoogle} submit="Continue with Google" className="mt-2" />
     </div>
   );
 }
