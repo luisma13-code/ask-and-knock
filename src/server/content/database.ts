@@ -13,7 +13,8 @@ import type { ContentSource } from "./source";
 /** Every cached read carries this tag, so publishing can refresh them all at once. */
 export const CONTENT_TAG = "content";
 
-const TIMEOUT_MS = 10_000;
+// A build can wait; a visitor who is searching shouldn't (then search uses the files).
+const timeoutMs = () => (process.env.NEXT_PHASE === "phase-production-build" ? 10_000 : 3_000);
 
 const schemas = {
   question: questionSchema,
@@ -45,7 +46,7 @@ async function fetchRows(kind: EntryKind): Promise<string> {
     `${config.url}/rest/v1/content_entry?select=data&kind=eq.${kind}&status=eq.published&order=slug`,
     {
       headers: { apikey: config.key },
-      signal: AbortSignal.timeout(TIMEOUT_MS),
+      signal: AbortSignal.timeout(timeoutMs()),
       // "use cache" above does the caching. Without this, Next.js also saves the response
       // between builds, and a redeploy could publish the content from the build before.
       cache: "no-store",

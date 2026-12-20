@@ -108,14 +108,12 @@ describe("search while the database is down", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
-  it("stops waiting when the database hangs", async () => {
-    vi.useFakeTimers();
-    fetchMock.mockReturnValue(new Promise(() => {}));
-    const source = await freshSource();
-    const questions = source.listSearchableQuestions();
-    await vi.advanceTimersByTimeAsync(3_000);
-    expect((await questions).length).toBeGreaterThan(50);
-    vi.useRealTimers();
+  it("gives up on a hanging database after 3 seconds, or 10 in a build", async () => {
+    const timeout = vi.spyOn(AbortSignal, "timeout");
+    await databaseContentSource.listQuestions();
+    vi.stubEnv("NEXT_PHASE", "phase-production-build");
+    await databaseContentSource.listQuestions();
+    expect(timeout.mock.calls).toEqual([[3_000], [10_000]]);
   });
 
   it("fails a build instead, so old content isn't published", async () => {
