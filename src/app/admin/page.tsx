@@ -1,0 +1,143 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { draftId } from "@/server/admin/check-drafts";
+import { type DraftSet, listDraftSets } from "@/server/admin/drafts";
+import { adminEnabled, ownerClient } from "@/server/admin/supabase";
+import { ActionForm, fieldClass } from "./action-form";
+import { publish, requestLink, signOut } from "./actions";
+
+/** The owner's list of drafts, or the sign-in form for anyone else. */
+export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
+  if (!adminEnabled()) notFound();
+  const client = await ownerClient();
+  if (!client) return <SignIn />;
+
+  const published = Number((await searchParams).published) || 0;
+  const { sets, loose } = await listDraftSets(client);
+  const waiting = sets.filter((s) => !s.question.note);
+  const sentBack = sets.filter((s) => s.question.note);
+
+  return (
+    <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-4xl font-semibold">Drafts</h1>
+        <form action={signOut}>
+          <button className="text-muted-foreground hover:text-foreground text-sm underline">
+            Sign out
+          </button>
+        </form>
+      </div>
+      {published > 0 && (
+        <p role="status" className="bg-highlight-soft mt-6 rounded-xl p-4 font-medium">
+          {published === 1 ? "1 question is live." : `${published} questions are live.`}
+        </p>
+      )}
+
+      {waiting.length === 0 ? (
+        <p className="text-muted-foreground mt-6">Nothing is waiting for you.</p>
+      ) : (
+        <ActionForm action={publish} submit="Publish the ones I ticked" className="mt-6">
+          <p className="text-muted-foreground">
+            Open a draft to read it as visitors will see it. Tick the ones to publish together.
+          </p>
+          <ul className="mt-4 space-y-3">
+            {waiting.map((set) => (
+              <DraftItem key={set.question.slug} set={set} selectable />
+            ))}
+          </ul>
+        </ActionForm>
+      )}
+
+      {sentBack.length > 0 && (
+        <section aria-labelledby="sent-back" className="mt-12">
+          <h2 id="sent-back" className="text-2xl font-semibold">
+            Sent back
+          </h2>
+          <ul className="mt-4 space-y-3">
+            {sentBack.map((set) => (
+              <DraftItem key={set.question.slug} set={set} />
+            ))}
+          </ul>
+        </section>
+      )}
+      {loose.length > 0 && (
+        <p className="text-muted-foreground mt-12 text-sm">
+          Not used by any draft question: {loose.map(draftId).join(", ")}.
+        </p>
+      )}
+    </div>
+  );
+}
+
+function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: boolean }) {
+  const { question, attached, problems, isUpdate } = set;
+  const title = question.kind === "question" ? question.entry?.question : undefined;
+  const extras = attached.length;
+  return (
+    <li className="bg-card flex gap-4 rounded-2xl border p-5 shadow-sm">
+      {selectable && (
+        <>
+          <input
+            type="checkbox"
+            name="slug"
+            value={question.slug}
+            disabled={problems.length > 0}
+            aria-label={`Publish "${title ?? question.slug}"`}
+            className="accent-primary mt-1.5 size-5 shrink-0"
+          />
+          {[question, ...attached].map((d) => (
+            <input
+              key={draftId(d)}
+              type="hidden"
+              name="version"
+              value={`${draftId(d)}|${d.updated_at}`}
+            />
+          ))}
+        </>
+      )}
+      <div className="min-w-0">
+        <Link
+          href={`/admin/drafts/${question.slug}`}
+          className="font-heading text-xl font-semibold hover:underline"
+        >
+          {title ?? question.slug}
+        </Link>
+        <p className="text-muted-foreground mt-1 text-sm">
+          {isUpdate ? "Changes a live answer" : "New question"}
+          {extras > 0 && ` · with ${extras} new or changed page${extras === 1 ? "" : "s"}`}
+        </p>
+        {question.note && <p className="mt-2 text-sm">Your note: {question.note}</p>}
+        {problems.length > 0 && (
+          <p className="text-destructive mt-2 text-sm font-medium">
+            {problems.length === 1 ? "1 problem" : `${problems.length} problems`} to fix before it
+            can be published
+          </p>
+        )}
+      </div>
+    </li>
+  );
+}
+
+function SignIn() {
+  return (
+    <div className="mx-auto max-w-md px-4 pt-16 sm:px-6">
+      <h1 className="text-3xl font-semibold">Sign in</h1>
+      <p className="text-muted-foreground mt-2">
+        This page is only for the site&apos;s owner. We&apos;ll email you a link.
+      </p>
+      <ActionForm action={requestLink} submit="Email me a sign-in link" className="mt-6">
+        <label htmlFor="email" className="font-medium">
+          Email
+        </label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autoComplete="email"
+          required
+          className={fieldClass}
+        />
+      </ActionForm>
+    </div>
+  );
+}

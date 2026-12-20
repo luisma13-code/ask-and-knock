@@ -5,10 +5,10 @@ import { toReview } from "@/lib/review";
 import { content } from "@/server/content/source";
 import { readPublishers } from "@/server/content/files";
 
-/** The finds a question or passage lists, in that order. Drafts are left out. */
-export async function getEvidence(slugs: string[] = []) {
+/** The finds a question or passage lists, in that order. Drafts are left out unless passed in. */
+export async function getEvidence(slugs: string[] = [], drafts: EvidenceFile[] = []) {
   if (slugs.length === 0) return [];
-  const all = new Map((await content.listEvidence()).map((e) => [e.slug, e]));
+  const all = new Map([...(await content.listEvidence()), ...drafts].map((e) => [e.slug, e]));
   const publishers = readPublishers();
   return slugs
     .map((slug) => all.get(slug))

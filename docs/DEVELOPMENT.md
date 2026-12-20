@@ -112,6 +112,18 @@ The live site reads questions, passages and finds from one Supabase table, `cont
 
 To try it locally, start Docker Desktop, run `npm run db:start` and `supabase migration up --local`, then put the API URL and secret key from `supabase status` in `.env.database.local` and import.
 
+## The private page
+
+`/admin` is where the owner reads drafts, fixes their wording, sends them back with a note and publishes them. Publishing needs no release.
+
+- **Drafts** are in the table `content_draft`, apart from published entries. Publishing calls the database function `publish_drafts`, which moves drafts into `content_entry`, all of them or none.
+- **Who may use it:** one account, listed in `private.site_owner`. The database checks it on every read, edit and publish. The page checks too, but only for a clearer message.
+- **Checks:** a draft has to pass the same rules as `npm run content:check -- --strict` (`src/server/admin/check-drafts.ts`). A draft that changed after the owner opened it is refused.
+- **Where it's on:** the live site and your own computer. Previews share the live database, so there it's off (`adminEnabled()`).
+- **Sign-in** is an emailed link through Supabase Auth, using `@supabase/supabase-js` and `@supabase/ssr`. `src/proxy.ts` keeps it fresh.
+
+To set it up: run the SQL in `supabase/migrations/`. In Supabase's Authentication settings, turn off new sign-ups, set the Site URL, and make the "Magic Link" email link to `{{ .SiteURL }}/admin/confirm?token_hash={{ .TokenHash }}`. Add the owner under Users, then run `insert into private.site_owner select id from auth.users where email = '…'`. Supabase's own email service is limited, so connect an SMTP service.
+
 ## The parked database (v2)
 
 v2 adds logins and editor, reviewer and admin roles, which bring the database back. You don't need any of this for v1. To try it, you need Docker Desktop and the Supabase CLI (`brew install supabase/tap/supabase`); copy `.env.example` to `.env.local`, then run `npm run db:start` and `npm run db:reset`, which loads the `content/` files into the database. This project's local Supabase uses ports 55321 and 55322.

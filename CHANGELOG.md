@@ -6,6 +6,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Added
 
+- A private page where the owner reads, corrects and publishes draft answers. They go live in seconds, without a release.
 - A small home page section for the week of Martin Luther King Jr. Day, with five new questions on racism, justice, human rights, freedom and unjust laws.
 - Two word studies: what the Bible means by "the Word" and what "blessed" means in the Beatitudes, with Greek and Hebrew notes and three new passage pages.
 - "What is the Ethiopian Bible?", on its extra books, why they aren't canon and how to read them, with three new passage pages.

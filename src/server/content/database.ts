@@ -8,6 +8,7 @@
 import { cacheLife, cacheTag } from "next/cache";
 import type { z } from "zod";
 import { evidenceSchema, passageSchema, questionSchema } from "@/content/schema";
+import { databaseConfig } from "./database-config";
 import type { ContentSource } from "./source";
 
 /** Every cached read carries this tag, so publishing can refresh them all at once. */
@@ -16,19 +17,13 @@ export const CONTENT_TAG = "content";
 // A build can wait; a visitor who is searching shouldn't (then search uses the files).
 const timeoutMs = () => (process.env.NEXT_PHASE === "phase-production-build" ? 10_000 : 3_000);
 
-const schemas = {
+export const ENTRY_SCHEMAS = {
   question: questionSchema,
   passage: passageSchema,
   evidence: evidenceSchema,
 };
-export type EntryKind = keyof typeof schemas;
-type Entry<K extends EntryKind> = z.infer<(typeof schemas)[K]>;
-
-/** The database's address and public key, or null when they aren't set. */
-export function databaseConfig(env: Record<string, string | undefined> = process.env) {
-  const { SUPABASE_URL: url, SUPABASE_PUBLISHABLE_KEY: key } = env;
-  return url && key ? { url, key } : null;
-}
+export type EntryKind = keyof typeof ENTRY_SCHEMAS;
+type Entry<K extends EntryKind> = z.infer<(typeof ENTRY_SCHEMAS)[K]>;
 
 /**
  * One kind's published rows, as JSON text. Next.js keeps the result, so pages
@@ -66,7 +61,9 @@ async function entries<K extends EntryKind>(kind: K): Promise<Entry<K>[]> {
   const rows = await fetchRows(kind);
   let hit = parsed.get(kind);
   if (hit?.rows !== rows) {
-    const list = (JSON.parse(rows) as { data: unknown }[]).map((r) => schemas[kind].parse(r.data));
+    const list = (JSON.parse(rows) as { data: unknown }[]).map((r) =>
+      ENTRY_SCHEMAS[kind].parse(r.data),
+    );
     hit = { rows, entries: list.toSorted(byFileName) };
     parsed.set(kind, hit);
   }
