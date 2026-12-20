@@ -131,6 +131,25 @@ To set it up:
 5. Run `insert into private.site_owner select id from auth.users where email = '…'` with that address. It should add one row.
 6. Turn off new sign-ups and the Email provider in Supabase's Authentication settings, then sign in again.
 
+## The backup
+
+Answers published on the private page exist only in the database, so every night `.github/workflows/backup.yml` saves all published entries to the [`content-backup`](../../tree/content-backup) branch. Each night with changes is one commit, so older versions stay available.
+
+- **What's in it:** published questions, passages and finds. Drafts aren't, because this repository is public.
+- **Settings:** the workflow needs two repository variables, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`. The public key can only read published entries.
+- **Run it now:** on GitHub, open Actions > Backup > Run workflow.
+- **If it fails,** GitHub emails the owner and the last backup stays as it was. GitHub also pauses scheduled jobs after 60 days without activity in the repository. To restart it, open Actions > Backup and enable it.
+
+To restore, copy the backup over `content/` and import it:
+
+```bash
+git fetch origin content-backup
+git restore --source origin/content-backup -- content/questions content/passages content/evidence
+npm run content:import -- --restore
+```
+
+The last command lists what differs. Add `--write` to put back missing entries, and `--overwrite=its-slug` for one whose text is wrong. `--restore` also lists links to entries that were unpublished, instead of stopping. Then redeploy. For an older version, use a commit from that branch instead of `origin/content-backup`.
+
 ## The parked database (v2)
 
 v2 adds logins and editor, reviewer and admin roles, which bring the database back. You don't need any of this for v1. To try it, you need Docker Desktop and the Supabase CLI (`brew install supabase/tap/supabase`); copy `.env.example` to `.env.local`, then run `npm run db:start` and `npm run db:reset`, which loads the `content/` files into the database. This project's local Supabase uses ports 55321 and 55322.
