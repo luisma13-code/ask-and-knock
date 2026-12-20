@@ -145,10 +145,10 @@ To restore, copy the backup over `content/` and import it:
 ```bash
 git fetch origin content-backup
 git restore --source origin/content-backup -- content/questions content/passages content/evidence
-npm run content:import
+npm run content:import -- --restore
 ```
 
-The last command lists what differs. Add `-- --write` to put back missing entries, and `--overwrite=its-slug` for one whose text is wrong. Then redeploy. For an older version, use a commit from that branch instead of `origin/content-backup`.
+The last command lists what differs. Add `--write` to put back missing entries, and `--overwrite=its-slug` for one whose text is wrong. `--restore` also lists links to entries that were unpublished, instead of stopping. Then redeploy. For an older version, use a commit from that branch instead of `origin/content-backup`.
 
 ## The parked database (v2)
 

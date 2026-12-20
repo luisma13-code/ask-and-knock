@@ -8,12 +8,13 @@ on:
   workflow_dispatch: # or press "Run workflow" on GitHub
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency: backup
 
+# Two jobs, so the packages npm installs never run where the repository can be changed.
 jobs:
-  backup:
+  copy:
     # A fork has no database to back up.
     if: github.repository == 'luisma13-code/ask-and-knock'
     runs-on: ubuntu-latest
@@ -25,6 +26,25 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run content:export -- backup
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: published-answers
+          path: backup/content
+          if-no-files-found: error
+          retention-days: 7
+
+  save:
+    needs: copy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
       - name: Open the backup branch
         run: |
           if git ls-remote --exit-code --heads origin content-backup; then
@@ -34,11 +54,12 @@ jobs:
             git worktree add --detach backup
             git -C backup switch --orphan content-backup
           fi
-      - name: Copy the published answers
-        run: npm run content:export -- backup
-        env:
-          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+          # Start empty, so an entry that was unpublished leaves the backup too.
+          rm -rf backup/content
+      - uses: actions/download-artifact@v4
+        with:
+          name: published-answers
+          path: backup/content
       - name: Save what changed
         working-directory: backup
         run: |

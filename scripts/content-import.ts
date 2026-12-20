@@ -1,10 +1,13 @@
 /**
- * npm run content:import [-- --write [--overwrite=slug,slug]]
+ * npm run content:import [-- --write [--overwrite=slug,slug] [--restore]]
  *
  * Compares the questions, passages and finds in /content with the database and
  * lists what differs. With --write it adds the missing entries, all or nothing.
  * Entries that differ are left alone unless --overwrite names them, because the
  * database usually holds the newer text: the owner edits it on the private page. It never deletes: an entry that is only in the database is reported and kept.
+ *
+ * With --restore, problems in the files are listed instead of stopping it. Only
+ * for putting back a backup.
  *
  * Needs SUPABASE_URL and SUPABASE_SECRET_KEY, the owner's key, in
  * .env.database.local (see "The database" in docs/DEVELOPMENT.md).
@@ -24,6 +27,7 @@ import {
 config({ path: ".env.database.local", quiet: true });
 
 const write = process.argv.includes("--write");
+const restore = process.argv.includes("--restore");
 const named = process.argv.find((a) => a.startsWith("--overwrite"));
 const overwrite = new Set(named?.split("=")[1]?.split(",").filter(Boolean));
 if (named && overwrite.size === 0) {
@@ -55,7 +59,11 @@ const { errors } = checkContent(
   getVerseText,
   readPublishers(),
 );
-if (errors.length > 0) throw new Error(`Fix the content files first:\n${errors.join("\n")}`);
+if (errors.length > 0) {
+  // A backup leaves out unpublished entries, so others may link to one that isn't there.
+  if (!restore) throw new Error(`Fix the content files first:\n${errors.join("\n")}`);
+  console.warn(`Restoring anyway. Fix these afterwards:\n${errors.join("\n")}\n`);
+}
 
 const files = [
   ...questions.map((data) => ({ kind: "question", data })),
