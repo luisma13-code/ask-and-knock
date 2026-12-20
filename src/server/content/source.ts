@@ -89,3 +89,13 @@ export const listSearchableQuestions = () => orFromFiles((source) => source.list
 /** One passage, for the translations a visitor asks for. */
 export const getPassageOnRequest = (slug: string) =>
   orFromFiles((source) => source.getPassage(slug));
+
+/** Everything the sitemap lists. */
+export const listSitemapContent = () =>
+  orFromFiles(async (source) => {
+    const [questions, passages] = await Promise.all([
+      source.listQuestions(),
+      source.listPassages(),
+    ]);
+    return { questions, passages };
+  });
