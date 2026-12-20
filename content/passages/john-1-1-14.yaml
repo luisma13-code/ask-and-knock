@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-1-1-14
+reference: John 1:1–14
+book: john
+chapter: 1
+verse_start: 1
+verse_end: 14
+focus_verses:
+  - 1
+  - 14
+translation: BSB
+passage_verses:
+  - number: 1
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+  - number: 2
+    text: He was with God in the beginning.
+  - number: 3
+    text: Through Him all things were made, and without Him nothing was made that has been made.
+  - number: 4
+    text: In Him was life, and that life was the light of men.
+  - number: 5
+    text: The Light shines in the darkness, and the darkness has not overcome it.
+  - number: 6
+    text: There came a man who was sent from God. His name was John.
+  - number: 7
+    text: He came as a witness to testify about the Light, so that through him everyone might believe.
+  - number: 8
+    text: He himself was not the Light, but he came to testify about the Light.
+  - number: 9
+    text: The true Light, who gives light to everyone, was coming into the world.
+  - number: 10
+    text: He was in the world, and though the world was made through Him, the world did not recognize
+      Him.
+  - number: 11
+    text: He came to His own, and His own did not receive Him.
+  - number: 12
+    text: But to all who did receive Him, to those who believed in His name, He gave the right to become
+      children of God—
+  - number: 13
+    text: children born not of blood, nor of the desire or will of man, but born of God.
+  - number: 14
+    text: The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the
+      one and only Son from the Father, full of grace and truth.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 1
+    source_url: https://biblehub.com/commentaries/barnes/john/1.htm
+    text: Barnes says "in the beginning" deliberately echoes Genesis 1:1 and means before anything was
+      created. He calls "the Word was God" one of the plainest statements in the Bible that the Son
+      is fully divine, and notes that the Greek manuscripts don't vary here.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 1
+    source_url: https://biblehub.com/commentaries/mhc/john/1.htm
+    text: Henry suggests Jesus is called "the Word" because, as our words express our minds, the Son
+      reveals the Father's mind to the world. John says the Word existed in the beginning, was with
+      God, was God, and made all things, and in verse 14 he became flesh.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

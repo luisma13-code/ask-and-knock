@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: ephesians-2-4-10
+reference: Ephesians 2:4–10
+book: ephesians
+chapter: 2
+verse_start: 4
+verse_end: 10
+focus_verses:
+  - 8
+  - 9
+translation: BSB
+passage_verses:
+  - number: 4
+    text: But because of His great love for us, God, who is rich in mercy,
+  - number: 5
+    text: made us alive with Christ even when we were dead in our trespasses. It is by grace you have
+      been saved!
+  - number: 6
+    text: And God raised us up with Christ and seated us with Him in the heavenly realms in Christ Jesus,
+  - number: 7
+    text: in order that in the coming ages He might display the surpassing riches of His grace,
+      demonstrated by His kindness to us in Christ Jesus.
+  - number: 8
+    text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God,
+  - number: 9
+    text: not by works, so that no one can boast.
+  - number: 10
+    text: For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in
+      advance as our way of life.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Ephesians 2
+    source_url: https://biblehub.com/commentaries/barnes/ephesians/2.htm
+    text: "Barnes stresses that \"grace\" means God's undeserved favor: we are saved not because of our
+      merit or any claim on God. He points out a grammar detail: \"this\" in verse 8 doesn't refer
+      only to faith but to the whole of salvation, which is God's gift. Because it isn't earned, no
+      one can boast about it."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Ephesians 2
+    source_url: https://biblehub.com/commentaries/mhc/ephesians/2.htm
+    text: Henry describes God's love as the source of every mercy, a great love and a rich mercy. Every
+      converted person is a rescued sinner. God saves through faith in Christ, not by keeping the
+      law, and this grace brings new life that shows itself in good works God prepared in advance.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

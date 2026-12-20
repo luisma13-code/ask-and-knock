@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-old-does-the-bible-say-the-earth-is
+question: How old does the Bible say the earth is?
+also_asked:
+  - How old is the earth?
+  - Is the earth 6,000 years old?
+  - Young earth or old earth?
+category: science-and-faith
+answer_summary: The Bible teaches that God made the heavens and the earth, but **it never states the
+  earth's age**. Christians who trust it read [the days of Genesis 1](/passages/genesis-1-1-5) in
+  different ways. Young-earth creationists, like Answers in Genesis, read the six days of Genesis 1
+  as ordinary days and add up the genealogies, arriving at about 6,000 to 10,000 years. Old-earth
+  creationists, like Reasons to Believe, read each "day" as a long period and accept the scientific
+  age of about 4.6 billion years. Others see the week as a literary framework that teaches who
+  created and why, not a timeline. Church leaders like Augustine were already puzzled by the days
+  long before modern geology. Got Questions, which favors a young earth, says there is no
+  irreconcilable conflict between Christianity and either view. All three agree with Genesis that
+  God created everything and called it good.
+sources:
+  - name: Got Questions Ministries
+    title: What is the age of the earth? How old is the earth?
+    url: https://www.gotquestions.org/earth-age.html
+  - name: Reasons to Believe
+    title: How Old is Earth According to the Bible?
+    url: https://reasons.org/creation/earth/how-old-earth-according-bible
+  - name: Got Questions Ministries
+    title: What is the framework hypothesis?
+    url: https://www.gotquestions.org/framework-hypothesis.html
+verses:
+  - reference: Genesis 1:5
+    translation: BSB
+    text: God called the light “day,” and the darkness He called “night.” And there was evening, and
+      there was morning—the first day.
+    context_page_slug: genesis-1-1-5
+  - reference: Psalm 90:4
+    translation: BSB
+    text: For in Your sight a thousand years are but a day that passes, or a watch of the night.
+    context_page_slug: psalm-90-1-4
+  - reference: 2 Peter 3:8
+    translation: BSB
+    text: "Beloved, do not let this one thing escape your notice: With the Lord a day is like a thousand
+      years, and a thousand years are like a day."
+    context_page_slug: 2-peter-3-8-10
+language_notes:
+  - word: יוֹם
+    transliteration: yom
+    language: hebrew
+    reference: Genesis 1:5
+    text: The Hebrew word for "day." Like the English word, it can mean the daylight hours, a full day,
+      or a period of time, as in "the day of the LORD." The word alone doesn't settle the debate.
+      Each side argues from how Genesis 1 uses it.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: yom (Strong's Hebrew 3117)
+      url: https://biblehub.com/hebrew/3117.htm
+resources:
+  - slug: got-questions-earth-age
+    title: What is the age of the earth? How old is the earth?
+    url: https://www.gotquestions.org/earth-age.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A fair overview of how both young-earth and old-earth ages are calculated, and the
+      assumptions behind each.
+  - slug: turek-young-or-old-earth
+    title: Young or Old Earth... God Still Created It!
+    url: https://www.youtube.com/watch?v=fnpQNfYKWio
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 7
+    summary: Turek explains why Christians should leave room for disagreement on the age of the earth.
+  - slug: aig-did-god-create-in-6-days
+    title: Did God Literally Create the Universe in 6 Days?
+    url: https://www.youtube.com/watch?v=aFjgW9UBG9E
+    type: video
+    role: other_view
+    creator: Ken Ham
+    organization: Answers in Genesis
+    audience: beginner
+    duration_minutes: 11
+    summary: "The young-earth view: why Ham reads the days of Genesis 1 as ordinary days."
+  - slug: rtb-scientific-evidence-old-earth
+    title: Scientific Evidence for Old Earth
+    url: https://www.youtube.com/watch?v=3v-uvh_KWkg
+    type: video
+    role: other_view
+    creator: Reasons to Believe
+    organization: Reasons to Believe
+    audience: beginner
+    duration_minutes: 4
+    summary: "The old-earth creationist view: the scientific evidence for an ancient earth."
+  - slug: mortenson-ross-debate
+    title: "Young Earth vs. Old Earth: Christian PhDs Face Off"
+    url: https://www.youtube.com/watch?v=wwvofiaLZl0
+    type: video
+    role: go_deeper
+    creator: Terry Mortenson and Hugh Ross
+    organization: Answers in Genesis
+    audience: intermediate
+    duration_minutes: 13
+    summary: Closing statements from a seminary debate between a young-earth and an old-earth scientist.
+  - slug: got-questions-framework-hypothesis
+    title: What is the framework hypothesis?
+    url: https://www.gotquestions.org/framework-hypothesis.html
+    type: article
+    role: other_view
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: The literary view of Genesis 1, with the main reasons people accept it and reject it.
+related:
+  - slug: does-evolution-disprove-god
+    title: Does evolution disprove God?
+  - slug: do-science-and-faith-conflict
+    title: Do science and faith conflict?
+  - slug: does-the-big-bang-fit-with-the-bible
+    title: Does the Big Bang fit with the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

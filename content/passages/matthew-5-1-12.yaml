@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-5-1-12
+reference: Matthew 5:1–12
+book: matthew
+chapter: 5
+verse_start: 1
+verse_end: 12
+focus_verses:
+  - 3
+  - 4
+translation: BSB
+passage_verses:
+  - number: 1
+    text: When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him,
+  - number: 2
+    text: "and He began to teach them, saying:"
+  - number: 3
+    text: “Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+  - number: 4
+    text: Blessed are those who mourn, for they will be comforted.
+  - number: 5
+    text: Blessed are the meek, for they will inherit the earth.
+  - number: 6
+    text: Blessed are those who hunger and thirst for righteousness, for they will be filled.
+  - number: 7
+    text: Blessed are the merciful, for they will be shown mercy.
+  - number: 8
+    text: Blessed are the pure in heart, for they will see God.
+  - number: 9
+    text: Blessed are the peacemakers, for they will be called sons of God.
+  - number: 10
+    text: Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of
+      heaven.
+  - number: 11
+    text: Blessed are you when people insult you, persecute you, and falsely say all kinds of evil
+      against you because of Me.
+  - number: 12
+    text: Rejoice and be glad, because great is your reward in heaven, for in the same way they
+      persecuted the prophets before you.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 5
+    source_url: https://biblehub.com/commentaries/jfb/matthew/5.htm
+    text: 'The Jamieson-Fausset-Brown commentary says the word for "blessed" here points to something
+      inward, so it could be translated "happy" in a lofty sense. It hears the language of the Old
+      Testament in these lines. It also sees two stages in each promise: a part that is true now,
+      and a part that is still to come.'
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 5
+    source_url: https://biblehub.com/commentaries/mhc/matthew/5.htm
+    text: Henry finds eight descriptions of blessed people here. The poor in spirit are humble, see
+      their need and long for a Redeemer. He takes the mourning mainly as sorrow over sin, and says
+      God himself will comfort those who mourn.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

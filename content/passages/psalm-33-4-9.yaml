@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-33-4-9
+reference: Psalm 33:4–9
+book: psalms
+chapter: 33
+verse_start: 4
+verse_end: 9
+focus_verses:
+  - 6
+  - 9
+translation: BSB
+passage_verses:
+  - number: 4
+    text: For the word of the LORD is upright, and all His work is trustworthy.
+  - number: 5
+    text: The LORD loves righteousness and justice; the earth is full of His loving devotion.
+  - number: 6
+    text: By the word of the LORD the heavens were made, and all the stars by the breath of His mouth.
+  - number: 7
+    text: He piles up the waters of the sea; He puts the depths into storehouses.
+  - number: 8
+    text: Let all the earth fear the LORD; let all the people of the world revere Him.
+  - number: 9
+    text: For He spoke, and it came to be; He commanded, and it stood firm.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 33
+    source_url: https://biblehub.com/commentaries/barnes/psalms/33.htm
+    text: "Barnes takes \"the word of the LORD\" in verse 6 as God's command, and points back to Genesis
+      1, where God speaks and things come to be. He says the Hebrew of verse 9 is even shorter and
+      stronger than the English: \"He spake, and it was.\""
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Psalm 33
+    source_url: https://biblehub.com/commentaries/jfb/psalms/33.htm
+    text: The Jamieson-Fausset-Brown commentary suggests that "word" and "breath" in verse 6 may hint at
+      the Son, whom John 1:1 calls the Word, and at the Holy Spirit, since the Hebrew for "breath"
+      can also mean "spirit."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

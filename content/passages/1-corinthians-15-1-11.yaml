@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-15-1-11
+reference: 1 Corinthians 15:1–11
+book: 1-corinthians
+chapter: 15
+verse_start: 1
+verse_end: 11
+focus_verses:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Now, brothers, I want to remind you of the gospel I preached to you, which you received, and
+      in which you stand firm.
+  - number: 2
+    text: By this gospel you are saved, if you hold firmly to the word I preached to you. Otherwise, you
+      have believed in vain.
+  - number: 3
+    text: "For what I received I passed on to you as of first importance: that Christ died for our sins
+      according to the Scriptures,"
+  - number: 4
+    text: that He was buried, that He was raised on the third day according to the Scriptures,
+  - number: 5
+    text: and that He appeared to Cephas and then to the Twelve.
+  - number: 6
+    text: After that, He appeared to more than five hundred brothers at once, most of whom are still
+      living, though some have fallen asleep.
+  - number: 7
+    text: Then He appeared to James, then to all the apostles.
+  - number: 8
+    text: And last of all He appeared to me also, as to one of untimely birth.
+  - number: 9
+    text: For I am the least of the apostles and am unworthy to be called an apostle, because I
+      persecuted the church of God.
+  - number: 10
+    text: But by the grace of God I am what I am, and His grace to me was not in vain. No, I worked
+      harder than all of them—yet not I, but the grace of God that was with me.
+  - number: 11
+    text: Whether, then, it was I or they, this is what we preach, and this is what you believed.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 15
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/15.htm
+    text: Barnes stresses that Paul is passing on what he "received," not something he invented, and
+      that these were the first things he taught. Barnes finds the appearance to more than 500
+      people at once remarkable, especially since Paul adds that most were still alive and could be
+      asked.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 15
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/15.htm
+    text: "Henry calls Christ's death and resurrection the foundation of Christianity: take it away and
+      every hope for eternity collapses. The fact is backed by the Old Testament Scriptures and by
+      the many people who saw Jesus alive. Paul, the last witness, credits everything to God's
+      grace."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

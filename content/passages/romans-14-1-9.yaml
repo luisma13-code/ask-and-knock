@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-14-1-9
+reference: Romans 14:1–9
+book: romans
+chapter: 14
+verse_start: 1
+verse_end: 9
+focus_verses:
+  - 5
+  - 6
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Accept him whose faith is weak, without passing judgment on his opinions.
+  - number: 2
+    text: For one person has faith to eat all things, while another, who is weak, eats only vegetables.
+  - number: 3
+    text: The one who eats everything must not belittle the one who does not, and the one who does not
+      eat everything must not judge the one who does, for God has accepted him.
+  - number: 4
+    text: Who are you to judge someone else’s servant? To his own master he stands or falls. And he will
+      stand, for the Lord is able to make him stand.
+  - number: 5
+    text: One person regards a certain day above the others, while someone else considers every day
+      alike. Each one should be fully convinced in his own mind.
+  - number: 6
+    text: He who observes a special day does so to the Lord; he who eats does so to the Lord, for he
+      gives thanks to God; and he who abstains does so to the Lord and gives thanks to God.
+  - number: 7
+    text: For none of us lives to himself alone, and none of us dies to himself alone.
+  - number: 8
+    text: If we live, we live to the Lord, and if we die, we die to the Lord. So whether we live or die,
+      we belong to the Lord.
+  - number: 9
+    text: For this reason Christ died and returned to life, that He might be the Lord of both the dead
+      and the living.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 14
+    source_url: https://biblehub.com/commentaries/barnes/romans/14.htm
+    text: Barnes explains that Jewish Christians often still honored the festivals they grew up with,
+      while Gentile Christians didn't. He applies this to days that remember Jesus' birth and death.
+      Those who find them helpful shouldn't be criticized, and they shouldn't force them on others.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Romans 14
+    source_url: https://biblehub.com/commentaries/jfb/romans/14.htm
+    text: The Jamieson-Fausset-Brown commentary says each person should follow a settled conscience in
+      these matters. Both the one who keeps the day and the one who doesn't are trying to do what
+      they believe the Lord wants. It argues that this passage is not about the weekly Sabbath.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

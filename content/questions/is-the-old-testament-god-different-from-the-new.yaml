@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-the-old-testament-god-different-from-the-new
+question: Is the God of the Old Testament different from the God of the New?
+also_asked:
+  - Why is God so angry in the Old Testament?
+  - Is the Old Testament God cruel?
+category: character-of-god
+answer_summary: "Many people feel the Old Testament shows an angry God and the New Testament a
+  loving one. But **both testaments show both sides**. In the Old Testament, God calls himself
+  \"[compassionate and gracious](/passages/exodus-34-5-9), slow to anger, abounding in [loving
+  devotion](/questions/what-does-hesed-mean),\" and he forgives Israel again and again. In the New
+  Testament, Jesus speaks about judgment more than anyone, and the cross shows how seriously God
+  takes sin. What changed is not God but how he deals with people. Tim Barnett puts it this way: in
+  the Old Testament God's wrath is often poured out at once, while today it is mostly [stored up for
+  a future judgment](/passages/romans-2-1-11), giving time to repent. The Bible reveals God
+  gradually, with Jesus as the clearest picture of who he has always been."
+sources:
+  - name: Got Questions Ministries
+    title: Why is God so different in the Old Testament than He is in the New Testament?
+    url: https://www.gotquestions.org/God-different.html
+  - name: Stand to Reason (Tim Barnett)
+    title: Does the Bible Depict Two Different Gods?
+    url: https://www.str.org/w/does-the-bible-depict-two-different-gods-
+  - name: Stand to Reason (Tim Barnett)
+    title: Is God More Tolerant Today?
+    url: https://www.str.org/w/is-god-more-tolerant-today-
+verses:
+  - reference: Exodus 34:6–7
+    translation: BSB
+    text: "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is
+      compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,
+      maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and
+      sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the
+      fathers on their children and grandchildren to the third and fourth generations.”"
+    context_page_slug: exodus-34-5-9
+  - reference: Romans 2:4–5
+    translation: BSB
+    text: Or do you disregard the riches of His kindness, tolerance, and patience, not realizing that
+      God’s kindness leads you to repentance? But because of your hard and unrepentant heart, you
+      are storing up wrath against yourself for the day of wrath, when God’s righteous judgment will
+      be revealed.
+    context_page_slug: romans-2-1-11
+language_notes:
+  - word: חֶסֶד
+    transliteration: hesed
+    language: hebrew
+    reference: Exodus 34:6
+    text: '"Loving devotion" translates hesed, a word for goodness and kindness that the Old Testament
+      uses again and again for God. Other Bibles say "steadfast love" or "mercy." It is part of how
+      God describes himself here.'
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: hesed (Strong's Hebrew 2617)
+      url: https://biblehub.com/hebrew/2617.htm
+resources:
+  - slug: got-questions-god-different
+    title: Why is God so different in the Old Testament than He is in the New Testament?
+    url: https://www.gotquestions.org/God-different.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Shows that God's love and his judgment appear in both testaments.
+  - slug: str-two-different-gods
+    title: Does the Bible Depict Two Different Gods?
+    url: https://www.str.org/w/does-the-bible-depict-two-different-gods-
+    type: article
+    role: go_deeper
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Responds both to skeptics and to Christians who treat the Old Testament picture of God as
+      mistaken.
+  - slug: str-is-god-more-tolerant-today
+    title: Is God More Tolerant Today?
+    url: https://www.str.org/w/is-god-more-tolerant-today-
+    type: article
+    role: go_deeper
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Explains how God's way of judging has changed since Jesus, while his character has not.
+  - slug: turek-is-god-immoral-ot
+    title: Is God Immoral Because of the Atrocities Committed in the Old Testament?
+    url: https://www.youtube.com/watch?v=zjBeR6f-NZ8
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 8
+    summary: Turek answers questions about the morality of God's actions in the Old Testament.
+  - slug: copan-is-god-a-moral-monster
+    title: Is God a Moral Monster?
+    url: https://www.youtube.com/watch?v=1C3q3Zr_R8E
+    type: video
+    role: go_deeper
+    creator: Paul Copan
+    organization: Apologetics Canada
+    audience: intermediate
+    duration_minutes: 63
+    summary: A conference talk by the author of the book of the same name on the hardest Old Testament
+      passages.
+related:
+  - slug: why-did-god-command-the-destruction-of-the-canaanites
+    title: Why did God command the destruction of the Canaanites?
+  - slug: does-the-bible-support-slavery
+    title: Does the Bible support slavery?
+  - slug: what-does-hesed-mean
+    title: What does the Hebrew word "hesed" mean?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

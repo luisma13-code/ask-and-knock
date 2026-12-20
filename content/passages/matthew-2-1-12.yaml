@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-2-1-12
+reference: Matthew 2:1–12
+book: matthew
+chapter: 2
+verse_start: 1
+verse_end: 12
+focus_verses:
+  - 1
+  - 2
+  - 9
+  - 10
+  - 11
+translation: BSB
+passage_verses:
+  - number: 1
+    text: After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east
+      arrived in Jerusalem,
+  - number: 2
+    text: asking, “Where is the One who has been born King of the Jews? We saw His star in the east and
+      have come to worship Him.”
+  - number: 3
+    text: When King Herod heard this, he was disturbed, and all Jerusalem with him.
+  - number: 4
+    text: And when he had assembled all the chief priests and scribes of the people, he asked them where
+      the Christ was to be born.
+  - number: 5
+    text: "“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:"
+  - number: 6
+    text: ‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah,
+      for out of you will come a ruler who will be the shepherd of My people Israel.’”
+  - number: 7
+    text: Then Herod called the Magi secretly and learned from them the exact time the star had appeared.
+  - number: 8
+    text: "And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you
+      find Him, report to me, so that I too may go and worship Him.”"
+  - number: 9
+    text: After they had heard the king, they went on their way, and the star they had seen in the east
+      went ahead of them until it stood over the place where the Child was.
+  - number: 10
+    text: When they saw the star, they rejoiced with great delight.
+  - number: 11
+    text: On coming to the house, they saw the Child with His mother Mary, and they fell down and
+      worshiped Him. Then they opened their treasures and presented Him with gifts of gold and
+      frankincense and myrrh.
+  - number: 12
+    text: And having been warned in a dream not to return to Herod, they withdrew to their country by
+      another route.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 2
+    source_url: https://biblehub.com/commentaries/barnes/matthew/2.htm
+    text: Barnes describes the Magi as learned men, mostly from Persia and Arabia, who studied
+      astronomy, religion and medicine. He says we don't know what the star was. He thinks it was
+      probably a special light and not a star in the usual sense, since stars don't guide travelers.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 2
+    source_url: https://biblehub.com/commentaries/jfb/matthew/2.htm
+    text: The Jamieson-Fausset-Brown commentary says nothing definite is known about the Magi, though
+      Balaam's prophecy may have reached them. It notes that they came to a house, not the stable.
+      It calls the symbolic meanings often given to the three gifts uncertain, along with the
+      tradition of three kings.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

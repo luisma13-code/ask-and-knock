@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-9-1-7
+reference: Genesis 9:1–7
+book: genesis
+chapter: 9
+verse_start: 1
+verse_end: 7
+focus_verses:
+  - 6
+translation: BSB
+passage_verses:
+  - number: 1
+    text: And God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the
+      earth.
+  - number: 2
+    text: The fear and dread of you will fall on every living creature on the earth, every bird of the
+      air, every creature that crawls on the ground, and all the fish of the sea. They are delivered
+      into your hand.
+  - number: 3
+    text: Everything that lives and moves will be food for you; just as I gave you the green plants, I
+      now give you all things.
+  - number: 4
+    text: But you must not eat meat with its lifeblood still in it.
+  - number: 5
+    text: "And surely I will require the life of any man or beast by whose hand your lifeblood is shed.
+      I will demand an accounting from anyone who takes the life of his fellow man:"
+  - number: 6
+    text: Whoever sheds the blood of man, by man his blood will be shed; for in His own image God has
+      made mankind.
+  - number: 7
+    text: But as for you, be fruitful and multiply; spread out across the earth and multiply upon it.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 9
+    source_url: https://biblehub.com/commentaries/barnes/genesis/9.htm
+    text: Barnes sees two things in this verse. Being made in God's image is why murder is so serious.
+      It is also why people can be trusted to judge right and wrong, so he finds here the beginnings
+      of human government.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 9
+    source_url: https://biblehub.com/commentaries/mhc/genesis/9.htm
+    text: Matthew Henry believes deliberate murder should always be punished with death, and that those
+      who govern are responsible for protecting the innocent. The reason is that something of God's
+      image remains in every person, so an attack on a human life dishonors God.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

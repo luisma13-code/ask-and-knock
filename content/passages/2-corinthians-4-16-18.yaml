@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-corinthians-4-16-18
+reference: 2 Corinthians 4:16–18
+book: 2-corinthians
+chapter: 4
+verse_start: 16
+verse_end: 18
+focus_verses:
+  - 17
+translation: BSB
+passage_verses:
+  - number: 16
+    text: Therefore we do not lose heart. Though our outer self is wasting away, yet our inner self is
+      being renewed day by day.
+  - number: 17
+    text: For our light and momentary affliction is producing for us an eternal weight of glory that is
+      far beyond comparison.
+  - number: 18
+    text: So we fix our eyes not on what is seen, but on what is unseen. For what is seen is temporary,
+      but what is unseen is eternal.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Corinthians 4
+    source_url: https://biblehub.com/commentaries/barnes/2_corinthians/4.htm
+    text: "Barnes points out that Paul's \"light\" troubles were anything but light by ordinary
+      standards: hunger, danger, contempt, stoning, shipwreck and constant threat of death. Paul
+      calls them light and brief only by comparing them with the glory to come, which he describes
+      with piled-up, emphatic words."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Corinthians 4
+    source_url: https://biblehub.com/commentaries/mhc/2_corinthians/4.htm
+    text: Henry notes that the hope of resurrection kept Paul from losing heart. What our senses call
+      heavy and long, faith sees as light and brief, because the coming glory is weighty and
+      lasting. We are invited to look past the things we can see, which are temporary, to the unseen
+      things, which are eternal.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

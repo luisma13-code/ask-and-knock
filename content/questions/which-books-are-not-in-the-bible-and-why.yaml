@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: which-books-are-not-in-the-bible-and-why
+question: Which books are not in the Bible, and why?
+category: the-bible
+answer_summary: "Three groups come up most. First, the Apocrypha: Jewish books such as Tobit, Judith
+  and 1 and 2 Maccabees. Catholic Bibles include them. But the New Testament never cites them as
+  Scripture, and the Jewish people never received them as part of the Hebrew Bible. Got Questions
+  also points to errors, such as Judith calling Nebuchadnezzar king of Assyria. They are still
+  useful history. Second, later \"gospels\" such as the Gospel of Thomas. Michael Kruger explains
+  that these came in the second century or later, [too late to come from the
+  apostles](/questions/what-does-it-mean-for-a-book-to-be-canon), and that many teach a different
+  message. Third, books from newer religions, such as [the Book of
+  Mormon](/questions/how-are-latter-day-saint-beliefs-different-from-the-bible). The faith was
+  already \"once for all\" handed down, as Jude says, so **a later book can't add to it or correct
+  it**. These books weren't hidden. Anyone can read them and compare."
+sources:
+  - name: Got Questions Ministries
+    title: What are the Apocrypha / Deuterocanonical books?
+    url: https://www.gotquestions.org/apocrypha-deuterocanonical.html
+  - name: The Gospel Coalition (Michael J. Kruger)
+    title: The Apocrypha
+    url: https://www.thegospelcoalition.org/essay/the-apocrypha/
+  - name: Got Questions Ministries
+    title: "The closed canon: what are the implications?"
+    url: https://www.gotquestions.org/closed-canon.html
+verses:
+  - reference: Luke 24:27
+    translation: BSB
+    text: And beginning with Moses and all the Prophets, He explained to them what was written in all
+      the Scriptures about Himself.
+    context_page_slug: luke-24-25-32
+  - reference: Luke 1:1–4
+    translation: BSB
+    text: Many have undertaken to compose an account of the things that have been fulfilled among us,
+      just as they were handed down to us by the initial eyewitnesses and servants of the word.
+      Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+resources:
+  - slug: got-questions-apocrypha
+    title: What are the Apocrypha / Deuterocanonical books?
+    url: https://www.gotquestions.org/apocrypha-deuterocanonical.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Lists the extra books in Catholic Bibles and explains why other Bibles leave them out.
+  - slug: kruger-apocrypha-essay
+    title: The Apocrypha
+    url: https://www.thegospelcoalition.org/essay/the-apocrypha/
+    type: article
+    role: go_deeper
+    creator: Michael J. Kruger
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: An essay on the Old Testament Apocrypha and the later writings linked to the apostles.
+  - slug: got-questions-gospel-of-thomas
+    title: What is the Gospel of Thomas?
+    url: https://www.gotquestions.org/Gospel-of-Thomas.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Tells how the Gospel of Thomas was found in 1945 and why it fails the tests for Scripture.
+  - slug: kruger-lost-books-of-the-bible
+    title: What About the Lost Books of the Bible?
+    url: https://www.youtube.com/watch?v=g42ddzS8d44
+    type: video
+    role: objection
+    creator: Michael Kruger
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: 2
+    summary: Kruger responds to the claim that the church left out whole books, like the Gospel of Thomas.
+related:
+  - slug: what-does-it-mean-for-a-book-to-be-canon
+    title: What does it mean for a book to be canon?
+  - slug: who-decided-which-books-are-in-the-bible
+    title: Who decided which books are in the Bible?
+  - slug: how-are-latter-day-saint-beliefs-different-from-the-bible
+    title: How are Latter-day Saint beliefs different from what the Bible teaches?
+  - slug: what-is-the-ethiopian-bible
+    title: What is the Ethiopian Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

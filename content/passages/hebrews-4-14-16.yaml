@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: hebrews-4-14-16
+reference: Hebrews 4:14–16
+book: hebrews
+chapter: 4
+verse_start: 14
+verse_end: 16
+focus_verses:
+  - 15
+  - 16
+translation: BSB
+passage_verses:
+  - number: 14
+    text: Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son
+      of God, let us hold firmly to what we profess.
+  - number: 15
+    text: For we do not have a high priest who is unable to sympathize with our weaknesses, but we have
+      one who was tempted in every way that we are, yet was without sin.
+  - number: 16
+    text: Let us then approach the throne of grace with confidence, so that we may receive mercy and
+      find grace to help us in our time of need.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Hebrews 4
+    source_url: https://biblehub.com/commentaries/barnes/hebrews/4.htm
+    text: Barnes stresses that our High Priest is not cold or distant. Because Jesus experienced human
+      trials himself, he is fully able to sympathize with us in suffering. A remote, unfeeling
+      helper would push us away; Jesus' tenderness draws weak and struggling people to him.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Hebrews 4
+    source_url: https://biblehub.com/commentaries/mhc/hebrews/4.htm
+    text: Henry encourages readers to come boldly to God's throne of grace because of who our High
+      Priest is. We need mercy for our sins and grace for our weakness, especially in times of
+      trial. We come with reverence, not as people dragged into court, but as people warmly invited
+      to a place of mercy.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

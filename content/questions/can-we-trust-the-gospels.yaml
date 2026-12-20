@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: can-we-trust-the-gospels
+question: Can we trust the Gospels?
+category: the-bible
+answer_summary: There are good reasons to treat the Gospels as reliable history. They were written
+  within living memory of Jesus, probably within a few decades, when **eyewitnesses could still
+  confirm or correct them**, in a culture used to memorizing teaching. Luke says he [carefully
+  investigated eyewitness accounts](/passages/luke-1-1-4). [The four Gospels differ in
+  details](/questions/doesnt-the-bible-contradict-itself), as independent witnesses usually do.
+  Peter Williams points to "undesigned coincidences," where one Gospel quietly explains a detail in
+  another. John says Jesus asked Philip where to buy bread for the crowd, and Luke places the
+  feeding near Bethsaida, Philip's hometown. Fits like that are hard to invent. Scholars still
+  debate dates and authorship, but the Gospels hold up well by the standards used for other ancient
+  history. So we have good reason to trust what they tell us about who Jesus is and [what he
+  did](/questions/is-the-resurrection-historical).
+sources:
+  - name: Got Questions Ministries
+    title: When were the Gospels written?
+    url: https://www.gotquestions.org/when-Gospels-written.html
+  - name: Crossway (Peter J. Williams)
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+verses:
+  - reference: Luke 1:1–4
+    translation: BSB
+    text: Many have undertaken to compose an account of the things that have been fulfilled among us,
+      just as they were handed down to us by the initial eyewitnesses and servants of the word.
+      Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+  - reference: John 20:30–31
+    translation: BSB
+    text: Jesus performed many other signs in the presence of His disciples, which are not written in
+      this book. But these are written so that you may believe that Jesus is the Christ, the Son of
+      God, and that by believing you may have life in His name.
+    context_page_slug: john-20-24-31
+evidence:
+  - pilate-stone
+  - rylands-fragment-of-john
+resources:
+  - slug: crossway-how-did-jesus-stories-get-passed-on
+    title: How Did Jesus's Stories Get Passed On?
+    url: https://www.crossway.org/articles/how-did-jesuss-stories-get-passed-on/
+    type: article
+    role: start_here
+    creator: null
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Explains how the accounts of Jesus' life were remembered and handed on before and as the
+      Gospels were written.
+  - slug: can-we-trust-the-gospels-book
+    title: Can We Trust the Gospels?
+    url: https://www.crossway.org/books/can-we-trust-the-gospels-tpb-2/
+    type: book
+    role: go_deeper
+    creator: Peter J. Williams
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A short book by a New Testament scholar weighing non-Christian sources, how well the
+      Gospels fit their setting, and how the texts were passed down.
+  - slug: got-questions-when-were-gospels-written
+    title: When were the Gospels written?
+    url: https://www.gotquestions.org/when-Gospels-written.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at the evidence for when each Gospel was written and why the timing matters for
+      questions about reliability.
+  - slug: turek-tomb-of-priest-from-jesus-trial
+    title: We Found the Tomb of the Priest from Jesus' Trial
+    url: https://www.youtube.com/watch?v=stKcjzfwmak
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 15
+    summary: On location in Jerusalem with an Israeli archaeologist, visiting a tomb believed to belong
+      to Annas, the high priest named in the Gospel accounts of Jesus' trial.
+related:
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+  - slug: did-jesus-really-exist
+    title: Did Jesus really exist?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-did-life-begin
+question: How did life begin?
+category: science-and-faith
+answer_summary: "The Bible says **life comes from God**, who \"[gives everyone life and breath and
+  everything else](/passages/acts-17-22-31).\" Science hasn't shown how the first living cell could
+  have come from non-living chemicals. Researchers have made some of life's building blocks in the
+  lab, but Reasons to Believe points out that this takes purified ingredients and careful control,
+  which the early earth didn't have. Even the simplest cell is full of information. The argument for
+  intelligent design says that structures this rich in information point to an intelligent cause.
+  Isn't that just using God to fill a gap in our knowledge? Got Questions says no: the case rests on
+  what we have learned about the cell, not only on what we don't know. It also warns against
+  treating God as a backup explanation. He isn't only behind the things science can't explain. He
+  made all of it."
+sources:
+  - name: Reasons to Believe
+    title: How Did Life Begin on Earth?
+    url: https://reasons.org/creation/life/how-did-life-begin
+  - name: Got Questions Ministries
+    title: What is the Intelligent Design Theory?
+    url: https://www.gotquestions.org/intelligent-design.html
+  - name: Got Questions Ministries
+    title: What is the God of the gaps argument?
+    url: https://www.gotquestions.org/God-of-the-gaps.html
+verses:
+  - reference: Genesis 2:7
+    translation: BSB
+    text: Then the LORD God formed man from the dust of the ground and breathed the breath of life into
+      his nostrils, and the man became a living being.
+    context_page_slug: genesis-2-4-9
+  - reference: Acts 17:25
+    translation: BSB
+    text: Nor is He served by human hands, as if He needed anything, because He Himself gives everyone
+      life and breath and everything else.
+    context_page_slug: acts-17-22-31
+resources:
+  - slug: rtb-how-did-life-begin
+    title: How Did Life Begin on Earth?
+    url: https://reasons.org/creation/life/how-did-life-begin
+    type: article
+    role: start_here
+    creator: null
+    organization: Reasons to Believe
+    audience: intermediate
+    duration_minutes: null
+    summary: Surveys the main scientific theories and their problems from an old-earth creation view.
+  - slug: turek-where-did-we-come-from
+    title: Where Did We Come From? 5 Lines of Scientific Evidence
+    url: https://www.youtube.com/watch?v=XLnSM0PtVTM
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 50
+    summary: Turek revisits the scientific case from his book about where the universe and life came from.
+  - slug: got-questions-intelligent-design
+    title: What is the Intelligent Design Theory?
+    url: https://www.gotquestions.org/intelligent-design.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains three arguments that living things and the universe show signs of design.
+  - slug: got-questions-god-of-the-gaps
+    title: What is the God of the gaps argument?
+    url: https://www.gotquestions.org/God-of-the-gaps.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the charge that Christians only use God to explain what science has not explained yet.
+related:
+  - slug: does-evolution-disprove-god
+    title: Does evolution disprove God?
+  - slug: is-the-universe-fine-tuned-for-life
+    title: Is the universe fine-tuned for life?
+  - slug: does-god-exist
+    title: Does God exist?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

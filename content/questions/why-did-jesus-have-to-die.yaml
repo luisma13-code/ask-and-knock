@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-did-jesus-have-to-die
+question: Why did Jesus have to die?
+also_asked:
+  - Why did Jesus die on the cross?
+  - What does it mean that Jesus died for our sins?
+  - Why did God need a sacrifice?
+category: character-of-god
+answer_summary: "Historically, Jesus died because religious leaders opposed him and the Romans
+  crucified him. But the Bible says his death was also God's plan. Sin is serious: it separates us
+  from a holy God, and a judge who simply ignored wrongdoing wouldn't be just. God didn't overlook
+  our sin, and he didn't leave us to pay for it. **Jesus, who had no sin, took our place**. Brian
+  Rosner points to two reasons in the New Testament: Jesus died to bring us near to God, and to show
+  God's character. At the cross [God proves both his justice](/passages/romans-3-21-26), because sin
+  is paid for, and his love, because he paid it himself. Isaiah wrote centuries earlier of a servant
+  \"[pierced for our transgressions](/passages/isaiah-53-1-6).\" Forgiveness is free to us because
+  it was costly to him."
+sources:
+  - name: Got Questions Ministries
+    title: Why did Jesus have to die?
+    url: https://www.gotquestions.org/why-Jesus-die.html
+  - name: The Gospel Coalition (Brian Rosner)
+    title: 2 Reasons Jesus Died on the Cross
+    url: https://www.thegospelcoalition.org/article/jesus-died-cross/
+verses:
+  - reference: Romans 3:25–26
+    translation: BSB
+    text: God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate
+      His righteousness, because in His forbearance He had passed over the sins committed
+      beforehand. He did this to demonstrate His righteousness at the present time, so as to be just
+      and to justify the one who has faith in Jesus.
+    context_page_slug: romans-3-21-26
+  - reference: Isaiah 53:5
+    translation: BSB
+    text: But He was pierced for our transgressions, He was crushed for our iniquities; the punishment
+      that brought us peace was upon Him, and by His stripes we are healed.
+    context_page_slug: isaiah-53-1-6
+language_notes:
+  - word: ἱλαστήριον
+    transliteration: hilasterion
+    language: greek
+    reference: Romans 3:25
+    text: Translated "atoning sacrifice" here, and "propitiation" in some Bibles. It's also the word for
+      the cover of the ark of the covenant, where blood was sprinkled on the Day of Atonement
+      (Hebrews 9:5). Some scholars think Paul had that picture in mind.
+    source:
+      name: Got Questions Ministries
+      title: What is the mercy seat?
+      url: https://www.gotquestions.org/mercy-seat.html
+resources:
+  - slug: tgc-2-reasons-jesus-died
+    title: 2 Reasons Jesus Died on the Cross
+    url: https://www.thegospelcoalition.org/article/jesus-died-cross/
+    type: article
+    role: start_here
+    creator: Brian Rosner
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Explains that Jesus died to bring us near to God and to reveal God's love and justice.
+  - slug: turek-wood-why-jesus-die-for-sins
+    title: Why Did Jesus Have to Die for Our Sins?
+    url: https://www.youtube.com/watch?v=9cnWlROMwho
+    type: video
+    role: go_deeper
+    creator: Frank Turek and David Wood
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 5
+    summary: How a three-day death can pay for sin forever, and other tough questions about the cross.
+  - slug: knechtle-why-jesus
+    title: Why Jesus?
+    url: https://www.youtube.com/watch?v=J6evC6tNGdU
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 28
+    summary: Cliffe talks with college students about who Jesus is and why his death matters.
+  - slug: got-questions-why-jesus-die
+    title: Why did Jesus have to die?
+    url: https://www.gotquestions.org/why-Jesus-die.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains sin, justice and substitution with the key Bible passages.
+related:
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

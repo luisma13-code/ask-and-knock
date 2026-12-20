@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: where-does-morality-come-from
+question: Where does morality come from?
+also_asked:
+  - Can you be good without God?
+  - Do we need God to be moral?
+  - Who decides what is right and wrong?
+category: gods-existence
+answer_summary: "Almost everyone believes some things are really wrong, like torturing a child for
+  fun, and not just distasteful. What makes that true? The Bible's answer is God, who \"[has shown
+  you, O man, what is good](/passages/micah-6-6-8).\" If there were no God, nothing beyond human
+  opinion would make cruelty wrong. Morality would be a useful feeling, not a fact. **Moral laws
+  point to a moral lawgiver**. This doesn't mean atheists can't be good. Greg Koukl compares it to
+  reading: an atheist can read as well as anyone, but there would be nothing to read unless someone
+  wrote it. In the same way, anyone can do good, but there is only \"good\" to do if a real standard
+  exists. Cultures everywhere share core moral values too, which is what we'd expect if God's law is
+  [written on human hearts](/passages/romans-2-12-16), as Paul says."
+sources:
+  - name: Stand to Reason (Greg Koukl)
+    title: Where Do Moral Laws Come From?
+    url: https://www.str.org/w/where-do-moral-laws-come-from-
+  - name: Got Questions Ministries
+    title: What is the moral argument for the existence of God?
+    url: https://www.gotquestions.org/moral-argument.html
+verses:
+  - reference: Romans 2:14–15
+    translation: BSB
+    text: Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a
+      law to themselves, even though they do not have the law. So they show that the work of the law
+      is written on their hearts, their consciences also bearing witness, and their thoughts either
+      accusing or defending them
+    context_page_slug: romans-2-12-16
+  - reference: Micah 6:8
+    translation: BSB
+    text: He has shown you, O man, what is good. And what does the LORD require of you but to act
+      justly, to love mercy, and to walk humbly with your God?
+    context_page_slug: micah-6-6-8
+resources:
+  - slug: str-where-do-moral-laws-come-from
+    title: Where Do Moral Laws Come From?
+    url: https://www.str.org/w/where-do-moral-laws-come-from-
+    type: article
+    role: start_here
+    creator: null
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: 'Introduces the "grounding problem": if moral rules are real, what makes them binding, and
+      does that point to a moral lawgiver?'
+  - slug: moral-argument-animated
+    title: The Moral Argument
+    url: https://www.youtube.com/watch?v=OxiAikEk2vU
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    duration_minutes: null
+    summary: An animated video explaining the argument that objective moral values and duties are best
+      explained by God.
+  - slug: turek-atheists-have-no-basis-for-morality
+    title: Atheists Have No Basis for Morality
+    url: https://crossexamined.org/atheists-have-no-basis-for-morality/
+    type: article
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: null
+    summary: "A short post from a campus event: when asked, students struggled to name an objective
+      basis for morality without God, and Turek explains why he thinks there isn't one."
+  - slug: bethinking-did-morals-evolve
+    title: Did Morals Evolve?
+    url: https://www.bethinking.org/morality/did-morals-evolve
+    type: article
+    role: objection
+    creator: null
+    organization: bethinking.org (UCCF)
+    audience: intermediate
+    duration_minutes: null
+    summary: Considers the claim that evolution explains morality, and asks whether that explains where
+      morals came from or whether they are actually binding.
+  - slug: craig-taylor-debate-basis-of-morality
+    title: Is the Basis of Morality Natural or Supernatural? The Craig–Taylor Debate
+    url: https://www.reasonablefaith.org/media/debates/is-the-basis-of-morality-natural-or-supernatural-the-craig-taylor-debate
+    type: article
+    role: other_view
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: advanced
+    duration_minutes: null
+    summary: A debate transcript between a Christian philosopher and a secular philosopher who argues
+      that moral rules are human conventions.
+related:
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: is-there-such-a-thing-as-absolute-truth
+    title: Is there such a thing as absolute truth?
+  - slug: what-does-the-bible-say-about-abortion
+    title: What does the Bible say about abortion?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

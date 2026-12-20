@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-is-the-ethiopian-bible
+question: What is the Ethiopian Bible?
+category: the-bible
+answer_summary: It is the Bible of the Ethiopian and Eritrean Orthodox churches, one of the oldest
+  Christian traditions. It has more books than the 66 in Protestant Bibles, usually counted as 81,
+  including 1 Enoch and Jubilees. It isn't a secret or banned Bible. So why aren't the extra books
+  canon? Canon means [the books God gave and his people
+  recognized](/questions/what-does-it-mean-for-a-book-to-be-canon). Matthew Harmon finds no evidence
+  from Jewish sources that 1 Enoch was received as Scripture. Tertullian, an early Christian writer,
+  did call it Scripture, but the wider church didn't accept it. [Jude uses
+  words](/passages/jude-1-12-16) also found in 1 Enoch. But Paul quotes Greek poets, and that
+  doesn't make their poems Scripture. Jude also says the faith was "[entrusted once for
+  all](/passages/jude-1-1-4)." So these books can teach us about the ancient world, but **they don't
+  carry God's authority**. Test them by Scripture. In Acts 8, [an Ethiopian
+  official](/passages/acts-8-26-35) reads Isaiah, and Philip shows him that it points to Jesus.
+sources:
+  - name: Got Questions Ministries
+    title: What is the Ethiopian Bible, and how does it differ from the Protestant Bible?
+    url: https://www.gotquestions.org/Ethiopian-Bible.html
+  - name: The Gospel Coalition (Matthew Harmon)
+    title: What Is 1 Enoch and Why Does Jude Quote It?
+    url: https://www.thegospelcoalition.org/article/enoch-why-jude-quote/
+  - name: Biola University (Sean McDowell and Joel Muddamalle)
+    title: The Truth Behind 1 Enoch
+    url: https://www.biola.edu/blogs/think-biblically/2026/the-truth-behind-1-enoch
+verses:
+  - reference: Jude 1:3
+    translation: BSB
+    text: Beloved, although I made every effort to write to you about the salvation we share, I felt it
+      necessary to write and urge you to contend earnestly for the faith entrusted once for all to
+      the saints.
+    context_page_slug: jude-1-1-4
+  - reference: Jude 1:14–15
+    translation: BSB
+    text: "Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with
+      myriads of His holy ones to execute judgment on everyone, and to convict all the ungodly of
+      every ungodly act of wickedness and every harsh word spoken against Him by ungodly sinners.”"
+    context_page_slug: jude-1-12-16
+  - reference: Acts 8:35
+    translation: BSB
+    text: Then Philip began with this very Scripture and told him the good news about Jesus.
+    context_page_slug: acts-8-26-35
+resources:
+  - slug: got-questions-ethiopian-bible-video
+    title: What Is the Ethiopian Bible? (81 vs 66 Books)
+    url: https://www.youtube.com/watch?v=mVtujIHgA4w
+    type: video
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 4
+    summary: A short introduction to the Ethiopian Bible and why its list of books is longer.
+  - slug: got-questions-ethiopian-bible
+    title: What is the Ethiopian Bible, and how does it differ from the Protestant Bible?
+    url: https://www.gotquestions.org/Ethiopian-Bible.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Compares the two lists of books, and how each church sees Scripture and tradition.
+  - slug: got-questions-book-of-jubilees
+    title: What is the Book of Jubilees and should it be in the Bible?
+    url: https://www.gotquestions.org/book-of-Jubilees.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at another book that is in the Ethiopian Bible, and why other churches don't receive
+      it as Scripture.
+  - slug: tgc-ethiopian-christianity-review
+    title: "Ethiopian Christianity: History, Theology, Practice"
+    url: https://www.thegospelcoalition.org/themelios/review/ethiopian-christianity-history-theology-practice/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Themelios (The Gospel Coalition)
+    audience: advanced
+    duration_minutes: null
+    summary: A review of Philip Esler's book on the history and worship of Ethiopia's churches, from the
+      300s to today.
+  - slug: tgc-harmon-why-jude-quotes-enoch
+    title: What Is 1 Enoch and Why Does Jude Quote It?
+    url: https://www.thegospelcoalition.org/article/enoch-why-jude-quote/
+    type: article
+    role: objection
+    creator: Matthew Harmon
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: "Answers the question many people ask: if Jude quotes 1 Enoch, shouldn't it be in the Bible?"
+  - slug: biola-truth-behind-1-enoch
+    title: The Truth Behind 1 Enoch
+    url: https://www.biola.edu/blogs/think-biblically/2026/the-truth-behind-1-enoch
+    type: podcast
+    role: objection
+    creator: Sean McDowell and Joel Muddamalle
+    organization: Biola University
+    audience: intermediate
+    duration_minutes: null
+    summary: A conversation about what 1 Enoch says, which early Christian writers valued it, and how to
+      read it without treating it as Scripture.
+related:
+  - slug: which-books-are-not-in-the-bible-and-why
+    title: Which books are not in the Bible, and why?
+  - slug: what-does-it-mean-for-a-book-to-be-canon
+    title: What does it mean for a book to be canon?
+  - slug: who-decided-which-books-are-in-the-bible
+    title: Who decided which books are in the Bible?
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-god-care-about-justice
+question: Does God care about justice?
+category: character-of-god
+seasons:
+  - martin-luther-king-jr-day
+answer_summary: Yes. The Bible teaches that **God is just, and that he wants justice from us**.
+  Through the prophet Amos, he told Israel that he despised their religious feasts and songs. They
+  were trampling the poor and taking bribes in court. What he wanted was for justice to ["roll on
+  like a river."](/passages/amos-5-21-24) Kevin DeYoung says this shows plainly that God cares about
+  justice and the poor. He adds that we should let the Bible tell us what injustice is. In Amos it
+  means corrupt courts, unfair rules and cruelty to people in need. God's justice reaches us too,
+  because all of us have done wrong. Got Questions explains that **God's justice and mercy meet at
+  the cross**. [Jesus took the penalty for our sin](/questions/why-did-jesus-have-to-die), so God
+  can forgive us without ignoring evil. The Bible also promises a day when his justice will be seen
+  in full.
+sources:
+  - name: The Gospel Coalition (Kevin DeYoung)
+    title: Seven Passages on Social Justice (5)
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/seven-passages-on-social-justice-5/
+  - name: Got Questions Ministries
+    title: What does the Bible say about justice?
+    url: https://www.gotquestions.org/Bible-justice.html
+  - name: Got Questions Ministries
+    title: What does it mean that God is a God of justice?
+    url: https://www.gotquestions.org/God-of-justice.html
+verses:
+  - reference: Amos 5:24
+    translation: BSB
+    text: But let justice roll on like a river, and righteousness like an ever-flowing stream.
+    context_page_slug: amos-5-21-24
+  - reference: Micah 6:8
+    translation: BSB
+    text: He has shown you, O man, what is good. And what does the LORD require of you but to act
+      justly, to love mercy, and to walk humbly with your God?
+    context_page_slug: micah-6-6-8
+  - reference: Romans 3:26
+    translation: BSB
+    text: He did this to demonstrate His righteousness at the present time, so as to be just and to
+      justify the one who has faith in Jesus.
+    context_page_slug: romans-3-21-26
+resources:
+  - slug: bibleproject-justice
+    title: Justice
+    url: https://bibleproject.com/videos/justice/
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    duration_minutes: 6
+    summary: An animated video that follows justice through the whole Bible, from people made in God's
+      image to Jesus and the way he calls us to live.
+  - slug: gotquestions-justice
+    title: What does the Bible say about justice?
+    url: https://www.gotquestions.org/Bible-justice.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Gathers the main verses on God's own justice, his commands to defend the weak, and how
+      justice and mercy meet at the cross.
+  - slug: deyoung-amos-5-justice
+    title: Seven Passages on Social Justice (5)
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/seven-passages-on-social-justice-5/
+    type: article
+    role: go_deeper
+    creator: Kevin DeYoung
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: A pastor looks closely at Amos 5 and lists the specific wrongs the prophet condemned, so
+      that we define injustice the way the Bible does.
+related:
+  - slug: what-does-the-bible-say-about-racism
+    title: What does the Bible say about racism?
+  - slug: is-it-ever-right-to-break-an-unjust-law
+    title: Is it ever right to break an unjust law?
+  - slug: where-does-morality-come-from
+    title: Where does morality come from?
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

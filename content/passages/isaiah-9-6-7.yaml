@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-9-6-7
+reference: Isaiah 9:6–7
+book: isaiah
+chapter: 9
+verse_start: 6
+verse_end: 7
+focus_verses:
+  - 6
+translation: BSB
+passage_verses:
+  - number: 6
+    text: For unto us a child is born, unto us a son is given, and the government will be upon His
+      shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince
+      of Peace.
+  - number: 7
+    text: Of the increase of His government and peace there will be no end. He will reign on the throne
+      of David and over his kingdom, to establish and sustain it with justice and righteousness from
+      that time and forevermore. The zeal of the LORD of Hosts will accomplish this.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Isaiah 9
+    source_url: https://biblehub.com/commentaries/barnes/isaiah/9.htm
+    text: Barnes explains that "Prince of Peace" is a Hebrew way of saying a peaceful prince. Most kings
+      of the time were proud of their wars. This one would be different, and the effect of his rule
+      would be to end war and bring back harmony.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Isaiah 9
+    source_url: https://biblehub.com/commentaries/mhc/isaiah/9.htm
+    text: Matthew Henry says the Prince of Peace brings people back to God and gives peace to the heart
+      and conscience. When his kingdom is complete, people will stop learning war.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

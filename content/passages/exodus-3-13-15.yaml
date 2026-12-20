@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: exodus-3-13-15
+reference: Exodus 3:13–15
+book: exodus
+chapter: 3
+verse_start: 13
+verse_end: 15
+focus_verses:
+  - 14
+translation: BSB
+passage_verses:
+  - number: 13
+    text: Then Moses asked God, “Suppose I go to the Israelites and say to them, ‘The God of your
+      fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”
+  - number: 14
+    text: "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has
+      sent me to you.’”"
+  - number: 15
+    text: God also told Moses, “Say to the Israelites, ‘The LORD, the God of your fathers—the God of
+      Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever,
+      and this is how I am to be remembered in every generation.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Exodus 3
+    source_url: https://biblehub.com/commentaries/barnes/exodus/3.htm
+    text: Barnes says "I AM WHO I AM" expresses absolute being, and so being that is unchanging and
+      eternal. The name was old, tied to God's earlier dealings with Abraham, Isaac and Jacob, yet
+      newly explained to Moses. He notes that "I AM" and the divine name usually written LORD
+      (Yahweh) are closely related.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Exodus 3
+    source_url: https://biblehub.com/commentaries/mhc/exodus/3.htm
+    text: "Henry draws four ideas from the name: God is self-existent, having his being from himself; he
+      is eternal and unchanging; he is beyond our full understanding; and he is faithful to his
+      promises. Everything else has its being from God and depends on him, while God depends on
+      nothing."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

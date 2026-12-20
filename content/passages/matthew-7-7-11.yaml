@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-7-7-11
+reference: Matthew 7:7–11
+book: matthew
+chapter: 7
+verse_start: 7
+verse_end: 11
+focus_verses:
+  - 7
+translation: BSB
+passage_verses:
+  - number: 7
+    text: Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened
+      to you.
+  - number: 8
+    text: For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be
+      opened.
+  - number: 9
+    text: Which of you, if his son asks for bread, will give him a stone?
+  - number: 10
+    text: Or if he asks for a fish, will give him a snake?
+  - number: 11
+    text: So if you who are evil know how to give good gifts to your children, how much more will your
+      Father in heaven give good things to those who ask Him!
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 7
+    source_url: https://biblehub.com/commentaries/barnes/matthew/7.htm
+    text: "Barnes says asking, seeking and knocking are three ways of describing the same thing: coming
+      to God for what we need, earnestly and without giving up. The promise assumes we come humbly
+      and sincerely, and that we ask for what is good for us, which God is best placed to judge. God
+      is kinder than the best of human parents, so people can come to him with confidence."
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Matthew 7
+    source_url: https://biblehub.com/commentaries/jfb/matthew/7.htm
+    text: The Jamieson-Fausset-Brown commentary hears growing urgency in the three words, and says each
+      one shows our need from a different angle. We ask for what we want, we seek what we are
+      missing, and we knock when we feel shut out. Jesus then repeats the promise, for anyone who
+      finds it hard to believe that it includes them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

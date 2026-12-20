@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-kings-18-13-16
+reference: 2 Kings 18:13–16
+book: 2-kings
+chapter: 18
+verse_start: 13
+verse_end: 16
+focus_verses:
+  - 13
+  - 14
+translation: BSB
+passage_verses:
+  - number: 13
+    text: In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured
+      all the fortified cities of Judah.
+  - number: 14
+    text: So Hezekiah king of Judah sent word to the king of Assyria at Lachish, saying, “I have done
+      wrong; withdraw from me, and I will pay whatever you demand from me.” And the king of Assyria
+      exacted from Hezekiah king of Judah three hundred talents of silver and thirty talents of
+      gold.
+  - number: 15
+    text: Hezekiah gave him all the silver that was found in the house of the LORD and in the treasuries
+      of the royal palace.
+  - number: 16
+    text: At that time Hezekiah stripped the gold with which he had plated the doors and doorposts of
+      the temple of the LORD, and he gave it to the king of Assyria.
+evidence:
+  - sennacheribs-prism
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on 2 Kings 18
+    source_url: https://biblehub.com/commentaries/jfb/2_kings/18.htm
+    text: The Jamieson-Fausset-Brown commentary notes that Sennacherib took many, but not all, of
+      Judah's fortified cities; Jerusalem and some fortresses held out. The same events are told in
+      2 Chronicles 32 and Isaiah 36–37. The campaign was likely aimed ultimately at Egypt, and Judah
+      stood in the way.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Kings 18
+    source_url: https://biblehub.com/commentaries/mhc/2_kings/18.htm
+    text: Henry treats Sennacherib's invasion as a great disaster for Judah that God used to test
+      Hezekiah's faith and correct the people. Hezekiah's attempt to buy peace with silver and gold
+      did not end the threat, and the story goes on to show that trust in God, not tribute, would
+      save Jerusalem.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

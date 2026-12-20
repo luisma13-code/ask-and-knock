@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-are-latter-day-saint-beliefs-different-from-the-bible
+question: How are Latter-day Saint beliefs different from what the Bible teaches?
+category: other-religions
+answer_summary: Latter-day Saints, often called Mormons, honor Jesus as Lord and Redeemer, and many
+  are kind and devoted neighbors. Their church says they are Christians. But it teaches different
+  things on questions that matter most. On God, it teaches that the Father has a body, and it
+  doesn't accept the creeds that confess one God in three persons. The Bible teaches that **there is
+  one God, who is spirit and has always been God**. On Scripture, it adds the Book of Mormon and two
+  other books, and looks to living prophets. [The Bible is complete without
+  them](/questions/which-books-are-not-in-the-bible-and-why). On salvation, its Articles of Faith
+  say people may be saved through Christ's atonement "by obedience to the laws and ordinances of the
+  Gospel." Paul says we are saved by grace through faith, "[not by
+  works](/passages/ephesians-2-4-10)." The kindest thing is to listen well, be honest about the
+  differences and read the Bible together.
+sources:
+  - name: Got Questions Ministries
+    title: What is Mormonism? What do Mormons believe?
+    url: https://www.gotquestions.org/Mormons.html
+  - name: The Church of Jesus Christ of Latter-day Saints
+    title: Are “Mormons” Christian?
+    url: https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/christians?lang=eng
+  - name: The Church of Jesus Christ of Latter-day Saints
+    title: Articles of Faith 1
+    url: https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng
+verses:
+  - reference: Deuteronomy 6:4
+    translation: BSB
+    text: "Hear, O Israel: The LORD our God, the LORD is One."
+    context_page_slug: deuteronomy-6-4-9
+  - reference: Psalm 90:2
+    translation: BSB
+    text: Before the mountains were born or You brought forth the earth and the world, from everlasting
+      to everlasting You are God.
+    context_page_slug: psalm-90-1-4
+  - reference: Ephesians 2:8–9
+    translation: BSB
+    text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God, not by works, so that no one can boast.
+    context_page_slug: ephesians-2-4-10
+resources:
+  - slug: got-questions-mormonism
+    title: What is Mormonism? What do Mormons believe?
+    url: https://www.gotquestions.org/Mormons.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Compares Latter-day Saint teaching with the Bible on God, Scripture, Jesus and salvation.
+  - slug: taylor-mormonism-faq
+    title: An FAQ on the Difference between Mormonism and Biblical Christianity
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/an-faq-on-the-difference-between-mormonism-and-biblical-christianity/
+    type: article
+    role: go_deeper
+    creator: Justin Taylor
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Short questions and answers, adapted from the ESV Study Bible, with Bible references for each.
+  - slug: koukl-trinity-latter-day-saints
+    title: How to Explain the Trinity to Latter-day Saints
+    url: https://www.str.org/w/how-to-explain-the-trinity-to-latter-day-saints
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Koukl helps a caller explain the Trinity to missionaries who came to the door.
+related:
+  - slug: how-are-jehovahs-witness-beliefs-different-from-the-bible
+    title: How are Jehovah's Witness beliefs different from what the Bible teaches?
+  - slug: which-books-are-not-in-the-bible-and-why
+    title: Which books are not in the Bible, and why?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-science-and-faith-conflict
+question: Do science and faith conflict?
+also_asked:
+  - Is science against religion?
+  - Can a scientist believe in God?
+  - Does science disprove God?
+category: science-and-faith
+answer_summary: "Not in the way people often assume. The idea of a long war between science and
+  religion was popularized in the 1800s, and the history doesn't support it. Even the Galileo affair
+  was more about competing scientific theories and church politics than about Bible versus science,
+  and Galileo himself quoted Scripture to defend his views. The Bible opens by saying that [God made
+  the heavens and the earth](/passages/genesis-1-1-5). Derek Rishmawy points out that science
+  depends on what Genesis 1 describes: an orderly world, made by a wise God, that people can study
+  and understand. It is no accident that many leaders of early modern science, such as Robert Boyle,
+  were Christians. Real questions remain, [especially about
+  origins](/questions/does-evolution-disprove-god). But most of the tension comes from how
+  particular findings or passages are interpreted, not from science and faith as such. **The God who
+  speaks in Scripture also made the world that science studies**."
+sources:
+  - name: Crossway (Hans Madueme)
+    title: Debunking the War Between Science and Faith
+    url: https://www.crossway.org/articles/debunking-the-war-between-science-and-faith/
+  - name: The Gospel Coalition (Derek Rishmawy)
+    title: Is Science Incompatible with Christianity?
+    url: https://www.thegospelcoalition.org/article/science-incompatible-christianity/
+verses:
+  - reference: Genesis 1:1
+    translation: BSB
+    text: In the beginning God created the heavens and the earth.
+    context_page_slug: genesis-1-1-5
+  - reference: Psalm 19:1
+    translation: BSB
+    text: For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
+      proclaim the work of His hands.
+    context_page_slug: psalm-19-1-6
+  - reference: Colossians 1:16–17
+    translation: BSB
+    text: For in Him all things were created, things in heaven and on earth, visible and invisible,
+      whether thrones or dominions or rulers or authorities. All things were created through Him and
+      for Him. He is before all things, and in Him all things hold together.
+    context_page_slug: colossians-1-15-20
+resources:
+  - slug: crossway-debunking-war-science-faith
+    title: Debunking the War Between Science and Faith
+    url: https://www.crossway.org/articles/debunking-the-war-between-science-and-faith/
+    type: article
+    role: start_here
+    creator: Hans Madueme
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at what really happened to Galileo and at the Scopes trial, and why the "war" story
+      is mostly a myth.
+  - slug: fine-tuning-of-the-universe
+    title: The Fine-Tuning of the Universe
+    url: https://www.youtube.com/watch?v=EE76nwimuT0
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    duration_minutes: null
+    summary: An animated video on why the physical constants seem finely balanced for life, and what
+      explanations are on offer.
+  - slug: turek-how-to-answer-science-disproves-god
+    title: How to Answer "Science Disproves God"?
+    url: https://www.youtube.com/watch?v=7CzPPHUFTuU
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 6
+    summary: Practical ways to talk with skeptics who think science has ruled God out.
+  - slug: tgc-science-incompatible
+    title: Is Science Incompatible with Christianity?
+    url: https://www.thegospelcoalition.org/article/science-incompatible-christianity/
+    type: article
+    role: go_deeper
+    creator: Derek Rishmawy
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: "Argues that Genesis 1 gives science the foundation it needs: an orderly world that people
+      can understand."
+related:
+  - slug: does-evolution-disprove-god
+    title: Does evolution disprove God?
+  - slug: how-old-does-the-bible-say-the-earth-is
+    title: How old does the Bible say the earth is?
+  - slug: are-miracles-possible
+    title: Are miracles possible?
+  - slug: can-science-explain-everything
+    title: Can science explain everything?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-5-19-24
+reference: John 5:19–24
+book: john
+chapter: 5
+verse_start: 19
+verse_end: 24
+focus_verses:
+  - 23
+translation: BSB
+passage_verses:
+  - number: 19
+    text: So Jesus replied, “Truly, truly, I tell you, the Son can do nothing by Himself, unless He sees
+      the Father doing it. For whatever the Father does, the Son also does.
+  - number: 20
+    text: The Father loves the Son and shows Him all He does. And to your amazement, He will show Him
+      even greater works than these.
+  - number: 21
+    text: For just as the Father raises the dead and gives them life, so also the Son gives life to whom
+      He wishes.
+  - number: 22
+    text: Furthermore, the Father judges no one, but has assigned all judgment to the Son,
+  - number: 23
+    text: so that all may honor the Son just as they honor the Father. Whoever does not honor the Son
+      does not honor the Father who sent Him.
+  - number: 24
+    text: Truly, truly, I tell you, whoever hears My word and believes Him who sent Me has eternal life
+      and will not come under judgment. Indeed, he has crossed over from death to life.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 5
+    source_url: https://biblehub.com/commentaries/barnes/john/5.htm
+    text: Barnes explains that to honor someone means to esteem, reverence and worship them as they
+      deserve. Since John presents the Son as God, with authority equal to the Father's, honoring
+      the Son means regarding him that way. He adds that the Roman writer Pliny reported early
+      Christians singing hymns to Christ as to a god.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 5
+    source_url: https://biblehub.com/commentaries/mhc/john/5.htm
+    text: "Henry notes that Jesus' opponents understood him: they accused him of blasphemy for making
+      himself equal with God. All judgment is given to the Son so that all will honor him as they
+      honor the Father, and whoever does not honor the Son, whatever they claim, does not honor the
+      Father."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

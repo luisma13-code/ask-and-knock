@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-it-ever-right-to-break-an-unjust-law
+question: Is it ever right to break an unjust law?
+category: society-and-politics
+seasons:
+  - martin-luther-king-jr-day
+answer_summary: Sometimes. The Bible's normal rule is to [obey the
+  government](/passages/romans-13-1-7), because God gives rulers their authority. Paul wrote that
+  when Nero, a cruel emperor, ruled Rome. But God's authority is higher. Hebrew midwives refused to
+  kill baby boys, three men [refused to worship a king's statue](/passages/daniel-3-13-18), and the
+  apostles kept preaching after they were told to stop. They said, ["We must obey God rather than
+  men."](/passages/acts-5-27-32) So **when a law orders what God forbids, or forbids what God
+  commands, we must obey God**. Paul Carter points out that the apostles stayed respectful, used no
+  violence and accepted their punishment. What if a law is unfair but doesn't make us sin? Ligonier
+  says this is hard to judge and that believers have disagreed about how far we may go. Its own view
+  is that we should still obey. Got Questions says to work peacefully, within the law, to change it.
+sources:
+  - name: Got Questions Ministries
+    title: When is civil disobedience allowed for a Christian?
+    url: https://www.gotquestions.org/civil-disobedience.html
+  - name: Ligonier Ministries
+    title: Civil Disobedience
+    url: https://learn.ligonier.org/devotionals/civil-disobedience-2
+  - name: The Gospel Coalition Canada (Paul Carter)
+    title: A Few Principles on Civil Disobedience
+    url: https://ca.thegospelcoalition.org/columns/ad-fontes/a-few-principles-on-civil-disobedience/
+verses:
+  - reference: Romans 13:1
+    translation: BSB
+    text: Everyone must submit himself to the governing authorities, for there is no authority except
+      that which is from God. The authorities that exist have been appointed by God.
+    context_page_slug: romans-13-1-7
+  - reference: Acts 5:29
+    translation: BSB
+    text: But Peter and the other apostles replied, “We must obey God rather than men.
+    context_page_slug: acts-5-27-32
+  - reference: Daniel 3:17–18
+    translation: BSB
+    text: If the God whom we serve exists, then He is able to deliver us from the blazing fiery furnace
+      and from your hand, O king. But even if He does not, let it be known to you, O king, that we
+      will not serve your gods or worship the golden statue you have set up.”
+    context_page_slug: daniel-3-13-18
+resources:
+  - slug: gotquestions-civil-disobedience
+    title: When is civil disobedience allowed for a Christian?
+    url: https://www.gotquestions.org/civil-disobedience.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Compares three views of obeying the government, walks through the Bible's examples of
+      people who refused, and ends with clear guidelines.
+  - slug: tgc-canada-principles-civil-disobedience
+    title: A Few Principles on Civil Disobedience
+    url: https://ca.thegospelcoalition.org/columns/ad-fontes/a-few-principles-on-civil-disobedience/
+    type: article
+    role: go_deeper
+    creator: Paul Carter
+    organization: The Gospel Coalition Canada
+    audience: beginner
+    duration_minutes: null
+    summary: A pastor draws five principles from Acts 5, including respect for leaders, no violence and
+      accepting the punishment.
+  - slug: ligonier-civil-disobedience
+    title: Civil Disobedience
+    url: https://learn.ligonier.org/devotionals/civil-disobedience-2
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: A short study of Acts 4 on when we must disobey a ruler to obey God, and why that should be
+      rare.
+related:
+  - slug: should-christians-be-involved-in-politics
+    title: Should Christians be involved in politics?
+  - slug: does-god-care-about-justice
+    title: Does God care about justice?
+  - slug: what-does-the-bible-mean-by-freedom
+    title: What does the Bible mean by freedom?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

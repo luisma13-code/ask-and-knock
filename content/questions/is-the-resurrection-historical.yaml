@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-the-resurrection-historical
+question: Is the resurrection historical?
+also_asked:
+  - Did Jesus rise from the dead?
+  - Is there evidence Jesus rose from the dead?
+  - Did Jesus really come back to life?
+  - Is the empty tomb true?
+category: jesus-and-the-resurrection
+answer_summary: "Yes. The Bible presents the resurrection as an event that happened, with named
+  witnesses, and the evidence supports it. Jesus died by crucifixion. His followers sincerely
+  believed they saw him alive, and they were changed from frightened deserters into bold preachers.
+  [Paul quotes a creed](/passages/1-corinthians-15-1-11) listing the witnesses, and Amy K. Hall
+  explains that it can be traced to within a few years of the crucifixion. The Gospels say [women
+  found the tomb empty](/passages/matthew-28-1-10), an odd detail to invent when women's testimony
+  was given little weight. Other explanations, like a stolen body or hallucinations, struggle to
+  account for all of this together. History can't prove a miracle like a lab result, but **the
+  resurrection explains these facts best**. Paul said everything rests on it: [if Christ has not
+  been raised, our faith is futile](/passages/1-corinthians-15-12-20)."
+sources:
+  - name: Stand to Reason (Amy K. Hall)
+    title: The Resurrection Was a Real Event in History
+    url: https://www.str.org/w/the-resurrection-was-a-real-event-in-history
+  - name: Crossway (Neil Shenvi)
+    title: 4 Points of Evidence for the Resurrection
+    url: https://www.crossway.org/articles/4-points-of-evidence-for-the-resurrection/
+verses:
+  - reference: 1 Corinthians 15:3–8
+    translation: BSB
+    text: "For what I received I passed on to you as of first importance: that Christ died for our sins
+      according to the Scriptures, that He was buried, that He was raised on the third day according
+      to the Scriptures, and that He appeared to Cephas and then to the Twelve. After that, He
+      appeared to more than five hundred brothers at once, most of whom are still living, though
+      some have fallen asleep. Then He appeared to James, then to all the apostles. And last of all
+      He appeared to me also, as to one of untimely birth."
+    context_page_slug: 1-corinthians-15-1-11
+  - reference: Matthew 28:5–6
+    translation: BSB
+    text: But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus,
+      who was crucified. He is not here; He has risen, just as He said! Come, see the place where He
+      lay.
+    context_page_slug: matthew-28-1-10
+  - reference: 1 Corinthians 15:17
+    translation: BSB
+    text: And if Christ has not been raised, your faith is futile; you are still in your sins.
+    context_page_slug: 1-corinthians-15-12-20
+resources:
+  - slug: str-resurrection-real-event
+    title: The Resurrection Was a Real Event in History
+    url: https://www.str.org/w/the-resurrection-was-a-real-event-in-history
+    type: article
+    role: start_here
+    creator: Amy K. Hall
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Shows that the earliest Christians believed in a bodily resurrection, using an early creed
+      in 1 Corinthians 15, and looks at why alternative theories fall short.
+  - slug: case-for-resurrection-2-minutes
+    title: Case for the Resurrection in 2 Minutes
+    url: https://www.reasonablefaith.org/videos/short-videos/case-for-the-resurrection-in-2-minutes
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    duration_minutes: null
+    summary: A two-minute summary of the historical facts most scholars accept about Jesus' death and
+      the events that followed, and the question of how best to explain them.
+  - slug: str-the-eyewitnesses
+    title: The Eyewitnesses
+    url: https://www.str.org/w/the-eyewitnesses
+    type: article
+    role: go_deeper
+    creator: Brett Kunkle
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Walks through each group of witnesses Paul lists in 1 Corinthians 15 and asks how well each
+      fits with a real resurrection.
+  - slug: the-case-for-christ
+    title: The Case for Christ
+    url: https://leestrobel.com/books
+    type: book
+    role: go_deeper
+    creator: Lee Strobel
+    organization: Lee Strobel
+    audience: beginner
+    duration_minutes: null
+    summary: A former legal journalist and atheist interviews scholars about the evidence for Jesus,
+      written like an investigation. A popular first book for skeptics.
+  - slug: turek-prove-resurrection-2-minutes
+    title: How to Prove the Resurrection in Less Than 2 Minutes
+    url: https://www.youtube.com/watch?v=tqeQpQdfnfc
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 2
+    summary: A quick summary of the historical case for the resurrection and why it matters so much if
+      it happened, or didn't.
+  - slug: knechtle-resurrection-and-historical-jesus
+    title: Is Faith Just Blind Foolishness? (University of Texas)
+    url: https://www.youtube.com/watch?v=MG4BgCDFKlc
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 39
+    summary: Students ask about the resurrection and the historical evidence for Jesus, and whether
+      believing is reasonable or just blind faith.
+  - slug: str-jesus-recycled-redeemer
+    title: Jesus, Recycled Redeemer?
+    url: https://www.str.org/w/jesus-recycled-redeemer-
+    type: article
+    role: objection
+    creator: null
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Responds to the claim that the resurrection story was borrowed from ancient
+      dying-and-rising god myths.
+  - slug: habermas-minimal-facts-summary
+    title: Gary Habermas's Summary of the Minimal Facts
+    url: https://www.youtube.com/watch?v=XO-hq4r_jR0
+    type: video
+    role: go_deeper
+    creator: Gary Habermas
+    organization: Gary Habermas
+    audience: beginner
+    duration_minutes: 4
+    summary: Habermas summarizes the historical facts he uses to argue for the resurrection, ones that
+      most scholars accept.
+  - slug: knechtle-could-eyewitnesses-see-jesus-risen
+    title: Could Eyewitnesses See Jesus Risen From the Dead?
+    url: https://www.youtube.com/watch?v=uBKdck_0lGU
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 46
+    summary: Cliffe talks with students at VCU about the evidence that Jesus rose from the dead.
+  - slug: turek-skeptic-resurrection
+    title: Thoughtful Skeptic Challenges Frank on the Resurrection
+    url: https://www.youtube.com/watch?v=WawbcezJ1Rc
+    type: video
+    role: objection
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 7
+    summary: A skeptic asks whether the apostles' martyrdom is well attested and whether the
+      eyewitnesses could have been mistaken.
+related:
+  - slug: did-jesus-really-exist
+    title: Did Jesus really exist?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: was-jesus-copied-from-pagan-myths
+    title: Was Jesus copied from pagan myths?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

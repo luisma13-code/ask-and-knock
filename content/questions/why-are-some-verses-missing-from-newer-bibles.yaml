@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-are-some-verses-missing-from-newer-bibles
+question: Why are some verses missing from newer Bibles?
+category: the-bible
+answer_summary: "Nobody is taking verses out of God's word. [Newer
+  Bibles](/questions/why-do-bible-translations-differ) try to print what the biblical writers first
+  wrote. The King James Version of 1611 relied on the Greek copies known then. Since that time, much
+  older copies have been found, and a few verses, such as John 5:4 and Acts 8:37, aren't in some of
+  the oldest. Got Questions suggests that a copyist's note in the margin could later have been
+  copied into the text. Two longer passages are also questioned: Mark 16:9–20 and John 7:53–8:11.
+  Elijah Hixson notes that nearly all Greek copies of Mark have the longer ending, but two important
+  ones from the 300s don't, and the question has been known for centuries. Good Bibles mark these
+  places openly. Tim Barnett adds that **no major teaching depends on a disputed verse**. [Jesus'
+  resurrection](/questions/is-the-resurrection-historical), for example, is taught throughout the
+  New Testament."
+sources:
+  - name: Got Questions Ministries
+    title: Why are the newer translations of the Bible missing verses?
+    url: https://www.gotquestions.org/missing-verses.html
+  - name: The Gospel Coalition (Elijah Hixson)
+    title: Was Mark 16:9–20 Originally Part of Mark’s Gospel?
+    url: https://www.thegospelcoalition.org/article/was-mark-16-9-20-originally-mark-gospel/
+  - name: Stand to Reason (Tim Barnett)
+    title: "Textual Variants: It’s the Nature, Not the Number, That Matters"
+    url: https://www.str.org/w/textual-variants-it-s-the-nature-not-the-number-that-matters
+verses:
+  - reference: Isaiah 40:8
+    translation: BSB
+    text: The grass withers and the flowers fall, but the word of our God stands forever.”
+    context_page_slug: isaiah-40-6-8
+  - reference: Matthew 24:35
+    translation: BSB
+    text: Heaven and earth will pass away, but My words will never pass away.
+    context_page_slug: matthew-24-32-35
+resources:
+  - slug: got-questions-missing-verses
+    title: Why are the newer translations of the Bible missing verses?
+    url: https://www.gotquestions.org/missing-verses.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Uses John 5:4 to show how a note in the margin could have ended up in the text.
+  - slug: hixson-mark-16-ending
+    title: Was Mark 16:9–20 Originally Part of Mark’s Gospel?
+    url: https://www.thegospelcoalition.org/article/was-mark-16-9-20-originally-mark-gospel/
+    type: article
+    role: go_deeper
+    creator: Elijah Hixson
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Weighs the evidence for and against the longer ending of Mark.
+  - slug: got-questions-john-7-53-8-11
+    title: Does John 7:53—8:11 belong in the Bible?
+    url: https://www.gotquestions.org/John-7-53-8-11.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at the story of the woman caught in adultery and why many Bibles put it in brackets.
+  - slug: barnett-textual-variants
+    title: "Textual Variants: It’s the Nature, Not the Number, That Matters"
+    url: https://www.str.org/w/textual-variants-it-s-the-nature-not-the-number-that-matters
+    type: article
+    role: objection
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the point that the copies have hundreds of thousands of differences.
+related:
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: why-do-bible-translations-differ
+    title: Why do Bible translations differ?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

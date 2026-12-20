@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-are-jehovahs-witness-beliefs-different-from-the-bible
+question: How are Jehovah's Witness beliefs different from what the Bible teaches?
+category: other-religions
+answer_summary: Jehovah's Witnesses take the Bible seriously. They accept all 66 books, honor Jesus
+  as Savior and work hard to share what they believe. **The main difference is who Jesus is**. Their
+  website says that Jesus is not Almighty God and that the Trinity has no basis in Scripture. The
+  Bible says, "[the Word was God](/passages/john-1-1-14)," and Thomas called the risen Jesus "[My
+  Lord and my God!](/passages/john-20-24-31)" Jesus didn't correct him. Their own translation says
+  "the Word was a god" in John 1:1. Got Questions explains that the Greek doesn't support this. They
+  also teach that Jesus began ruling in heaven in 1914 and that only 144,000 people will go to
+  heaven. On salvation, they say it can't be earned, but Got Questions says their teaching still
+  joins works to faith. These are sincere people, so listen first. Then open John's Gospel together
+  and ask who Jesus is.
+sources:
+  - name: Got Questions Ministries
+    title: Who are the Jehovah's Witnesses and what are their beliefs?
+    url: https://www.gotquestions.org/Jehovahs-Witnesses.html
+  - name: Jehovah's Witnesses
+    title: What Do Jehovah's Witnesses Believe?
+    url: https://www.jw.org/en/jehovahs-witnesses/faq/jehovah-witness-beliefs/
+  - name: Got Questions Ministries
+    title: Is the New World Translation a valid version of the Bible?
+    url: https://www.gotquestions.org/New-World-Translation.html
+verses:
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
+  - reference: John 20:28–29
+    translation: BSB
+    text: Thomas replied, “My Lord and my God!” Jesus said to him, “Because you have seen Me, you have
+      believed; blessed are those who have not seen and yet have believed.”
+    context_page_slug: john-20-24-31
+  - reference: Ephesians 2:8–9
+    translation: BSB
+    text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God, not by works, so that no one can boast.
+    context_page_slug: ephesians-2-4-10
+resources:
+  - slug: got-questions-jehovahs-witnesses
+    title: Who are the Jehovah's Witnesses and what are their beliefs?
+    url: https://www.gotquestions.org/Jehovahs-Witnesses.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Gives the history of the group and compares its teaching with the Bible.
+  - slug: carter-9-things-jehovahs-witnesses
+    title: 9 Things You Should Know About Jehovah’s Witnesses
+    url: https://www.thegospelcoalition.org/article/9-things-you-should-know-about-jehovahs-witnesses/
+    type: article
+    role: go_deeper
+    creator: Joe Carter
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Nine facts about their history, beliefs, Bible translation and daily life.
+  - slug: got-questions-new-world-translation
+    title: Is the New World Translation a valid version of the Bible?
+    url: https://www.gotquestions.org/New-World-Translation.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks at places where their translation differs from others, especially John 1:1.
+related:
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: how-are-latter-day-saint-beliefs-different-from-the-bible
+    title: How are Latter-day Saint beliefs different from what the Bible teaches?
+  - slug: why-do-bible-translations-differ
+    title: Why do Bible translations differ?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

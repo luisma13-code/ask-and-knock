@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-the-bible-support-slavery
+question: Does the Bible support slavery?
+also_asked:
+  - Why does the Bible allow slavery?
+  - Does God approve of slavery?
+category: character-of-god
+seasons:
+  - martin-luther-king-jr-day
+answer_summary: "The Bible mentions slavery often, and some passages are hard. But the slavery it
+  regulates was mostly different from the race-based slavery of the Americas. In Israel, much of it
+  was debt servitude: poor people could sell their labor, and Hebrew servants went free in the
+  seventh year. Kidnapping someone to sell them was punishable by death, and slaves had rights to
+  food, marriage and freedom if badly injured. The law does also allow Israelites to keep foreign
+  slaves permanently, which is harder to explain. Gavin Ortlund argues that regulating a practice in
+  a fallen world isn't the same as approving it. The Bible also teaches that **every person bears
+  God's image**, that [in Christ there is no slave or free](/passages/galatians-3-26-29), and Paul
+  asked Philemon to [welcome his runaway slave as a brother](/passages/philemon-1-8-17). To go
+  further, the Start here article below takes on the harder passages, including Leviticus 25."
+sources:
+  - name: Stand to Reason (Jonathan Noyes)
+    title: Is the Bible Pro-Slavery?
+    url: https://www.str.org/w/is-the-bible-pro-slavery
+  - name: The Gospel Coalition (Gavin Ortlund)
+    title: Why It's Wrong to Say the Bible Is Pro-Slavery
+    url: https://www.thegospelcoalition.org/article/why-wrong-say-bible-pro-slavery/
+verses:
+  - reference: Galatians 3:28
+    translation: BSB
+    text: There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ
+      Jesus.
+    context_page_slug: galatians-3-26-29
+  - reference: Philemon 1:15–16
+    translation: BSB
+    text: For perhaps this is why he was separated from you for a while, so that you might have him back
+      for good— no longer as a slave, but better than a slave, as a beloved brother. He is
+      especially beloved to me, but even more so to you, both in person and in the Lord.
+    context_page_slug: philemon-1-8-17
+language_notes:
+  - word: עֶבֶד
+    transliteration: ebed
+    language: hebrew
+    reference: Exodus 21:2
+    text: One Hebrew word covers both "slave" and "servant." It's used for household slaves, and also
+      for a king's officials and people who serve God. English Bibles have to choose, so check the
+      context. The wide meaning doesn't make the hard passages go away.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: ebed (Strong's Hebrew 5650)
+      url: https://biblehub.com/hebrew/5650.htm
+  - word: δοῦλος
+    transliteration: doulos
+    language: greek
+    reference: Galatians 3:28
+    text: The Greek word for a slave, the opposite of a free person. Some Bibles soften it to "servant."
+      It's also used for people who belong to God and serve him.
+    source:
+      name: Thayer's Greek Lexicon
+      title: doulos (Strong's Greek 1401)
+      url: https://biblehub.com/greek/1401.htm
+resources:
+  - slug: str-is-the-bible-pro-slavery
+    title: Is the Bible Pro-Slavery?
+    url: https://www.str.org/w/is-the-bible-pro-slavery
+    type: article
+    role: start_here
+    creator: Jonathan Noyes
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Three reasons the Bible doesn't condone slavery in the way critics claim, including the
+      harder Leviticus 25 passage.
+  - slug: tgc-wrong-to-say-bible-pro-slavery
+    title: Why It's Wrong to Say the Bible Is Pro-Slavery
+    url: https://www.thegospelcoalition.org/article/why-wrong-say-bible-pro-slavery/
+    type: article
+    role: go_deeper
+    creator: Gavin Ortlund
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Defines biblical slavery, reads it in the whole story of Scripture and looks closely at
+      Philemon.
+  - slug: copan-ot-slavery-fact-vs-fiction
+    title: "Old Testament Slavery: Fact vs. Fiction"
+    url: https://www.youtube.com/watch?v=9dc5zbm1jtc
+    type: video
+    role: go_deeper
+    creator: Paul Copan and Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 50
+    summary: An Old Testament scholar explains what passages like Leviticus 25 actually teach.
+  - slug: knechtle-bible-racism-slavery
+    title: Does the Bible Promote Racism and Slavery?
+    url: https://www.youtube.com/watch?v=UOe9AHFlmWs
+    type: video
+    role: go_deeper
+    creator: Stuart & Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 5
+    summary: A short campus exchange on race, slavery and the Bible.
+  - slug: oconnor-pressing-knechtles-slavery
+    title: Pressing the Knechtles on Slavery in the Bible
+    url: https://www.youtube.com/watch?v=DhroNQ-1_bM
+    type: video
+    role: other_view
+    creator: Alex O'Connor
+    organization: Alex O'Connor
+    audience: intermediate
+    duration_minutes: 14
+    summary: A skeptic presses the Knechtles on the hardest slavery passages; useful for hearing the
+      objection at full strength.
+related:
+  - slug: what-does-the-bible-say-about-racism
+    title: What does the Bible say about racism?
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

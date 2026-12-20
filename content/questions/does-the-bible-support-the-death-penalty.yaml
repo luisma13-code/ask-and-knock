@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-the-bible-support-the-death-penalty
+question: Does the Bible support the death penalty?
+category: society-and-politics
+answer_summary: "The Bible allows governments to punish murder with death. Christians who trust it
+  differ on whether they should do so today. Those who support the death penalty start with [Genesis
+  9:6](/passages/genesis-9-1-7): because people are made in God's image, murder deserves the most
+  serious punishment. Greg Koukl notes that this came before the law of Moses, and that Paul later
+  says rulers do not \"bear the sword\" in vain. Charles Colson, who worked with prisoners, came to
+  support it in principle, but only in extreme cases, and he had serious doubts about how fairly it
+  is carried out. Others oppose it. Matthew Arbo argues that [Romans 13](/passages/romans-13-1-7)
+  allows governments to use this punishment but doesn't require it, that even the worst offender
+  keeps their human dignity, and that execution ends a person's chance to turn to Christ. Both sides
+  believe that murder is a terrible evil, that justice matters and that God can forgive anyone who
+  repents. **Their disagreement is about what justice requires of governments today**."
+sources:
+  - name: Stand to Reason (Greg Koukl)
+    title: The Bible and Capital Punishment
+    url: https://www.str.org/w/the-bible-and-capital-punishment
+  - name: The Gospel Coalition (Charles W. Colson)
+    title: Why I Support Capital Punishment
+    url: https://www.thegospelcoalition.org/article/why-i-support-capital-punishment/
+  - name: The Gospel Coalition (Matthew Arbo)
+    title: Why I Oppose Capital Punishment
+    url: https://www.thegospelcoalition.org/article/why-i-oppose-capital-punishment/
+verses:
+  - reference: Genesis 9:6
+    translation: BSB
+    text: Whoever sheds the blood of man, by man his blood will be shed; for in His own image God has
+      made mankind.
+    context_page_slug: genesis-9-1-7
+  - reference: Romans 13:4
+    translation: BSB
+    text: For he is God’s servant for your good. But if you do wrong, be afraid, for he does not carry
+      the sword in vain. He is God’s servant, an agent of retribution to the wrongdoer.
+    context_page_slug: romans-13-1-7
+language_notes:
+  - word: רָצַח
+    transliteration: ratsach
+    language: hebrew
+    reference: Exodus 20:13
+    text: "Older Bibles say \"You shall not kill,\" but the word here means murder. It isn't a perfect
+      match: the same verb is used for killing someone by accident (Deuteronomy 4:42) and once for
+      putting a murderer to death (Numbers 35:30). Context matters."
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: ratsach (Strong's Hebrew 7523)
+      url: https://biblehub.com/hebrew/7523.htm
+resources:
+  - slug: turek-death-penalty
+    title: What does the Bible say about the Death Penalty?
+    url: https://www.youtube.com/watch?v=GWwlNU_a2mk
+    type: video
+    role: start_here
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 2
+    summary: A short answer that also takes up the problem of wrongful convictions.
+  - slug: colson-support-capital-punishment
+    title: Why I Support Capital Punishment
+    url: https://www.thegospelcoalition.org/article/why-i-support-capital-punishment/
+    type: article
+    role: go_deeper
+    creator: Charles W. Colson
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: The founder of Prison Fellowship explains why he changed his mind.
+  - slug: koukl-bible-capital-punishment
+    title: The Bible and Capital Punishment
+    url: https://www.str.org/w/the-bible-and-capital-punishment
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: An outline of the main Bible passages, with replies to common objections.
+  - slug: got-questions-death-penalty-video
+    title: What does the Bible say about the death penalty or capital punishment?
+    url: https://www.youtube.com/watch?v=XeGKurUdb1Y
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 3
+    summary: Covers the Old Testament law, the mercy God showed, and the woman brought to Jesus.
+  - slug: arbo-oppose-capital-punishment
+    title: Why I Oppose Capital Punishment
+    url: https://www.thegospelcoalition.org/article/why-i-oppose-capital-punishment/
+    type: article
+    role: other_view
+    creator: Matthew Arbo
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: A Christian ethicist gives philosophical and biblical reasons against the death penalty.
+related:
+  - slug: what-does-the-bible-say-about-abortion
+    title: What does the Bible say about abortion?
+  - slug: should-christians-own-guns
+    title: What does the Bible say about guns and self-defense?
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

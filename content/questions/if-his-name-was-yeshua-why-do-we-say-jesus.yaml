@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: if-his-name-was-yeshua-why-do-we-say-jesus
+question: If his name was Yeshua, why do we say Jesus?
+category: hebrew-and-greek-words
+answer_summary: "**They are the same name in different languages**. In Hebrew he was most likely
+  called Yeshua, a shorter form of Yehoshua, or Joshua. It means \"the LORD saves,\" which is why
+  [the angel tells Joseph](/passages/matthew-1-18-25) to choose it. About 200 years before the New
+  Testament, Jewish translators were already writing Joshua as Iesous, which spells the sound of the
+  name in Greek letters. They weren't translating it or giving him a new name. The New Testament
+  writers used the same spelling. Latin made it Iesus, early English Bibles kept it, and the letter
+  J came later. Some groups say only the Hebrew name is right, or that \"Jesus\" comes from Zeus.
+  Got Questions rejects both claims: the Bible never asks for one pronunciation, and the Zeus idea
+  has no basis in the history of the name. What matters is the person the name points to."
+sources:
+  - name: Got Questions Ministries
+    title: If His name was Yeshua, why do we call Him Jesus?
+    url: https://www.gotquestions.org/Yeshua-Jesus.html
+  - name: The Gospel Coalition (Benjamin L. Gladd)
+    title: Wait, His Name Isn't Jesus?
+    url: https://www.thegospelcoalition.org/article/name-isnt-jesus/
+  - name: Got Questions Ministries
+    title: Does the name "Jesus" actually mean "Hail, Zeus"?
+    url: https://www.gotquestions.org/Jesus-Hail-Zeus.html
+verses:
+  - reference: Matthew 1:21
+    translation: BSB
+    text: She will give birth to a Son, and you are to give Him the name Jesus, because He will save His
+      people from their sins.”
+    context_page_slug: matthew-1-18-25
+  - reference: Acts 4:12
+    translation: BSB
+    text: Salvation exists in no one else, for there is no other name under heaven given to men by which
+      we must be saved.”
+    context_page_slug: acts-4-8-12
+language_notes:
+  - word: יֵשׁוּעַ
+    transliteration: Yeshua
+    language: hebrew
+    reference: Ezra 3:2
+    text: The later, shorter spelling of Yehoshua, "Joshua." Several men in the Old Testament have this
+      name, and English Bibles usually spell it "Jeshua." The name was linked with the Hebrew word
+      for saving.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: Yeshua (Strong's Hebrew 3442)
+      url: https://biblehub.com/hebrew/3442.htm
+  - word: Ἰησοῦς
+    transliteration: Iesous
+    language: greek
+    reference: Hebrews 4:8
+    text: The Greek spelling of both Joshua and Jesus. In Hebrews 4:8 and Acts 7:45 it means Joshua, the
+      leader who followed Moses. It was a common Jewish name, and the New Testament uses it for
+      several other people too.
+    source:
+      name: Thayer's Greek Lexicon
+      title: Iesous (Strong's Greek 2424)
+      url: https://biblehub.com/greek/2424.htm
+resources:
+  - slug: gotquestions-video-yeshua-jesus
+    title: If His name was Yeshua, why do we call Him Jesus?
+    url: https://www.youtube.com/watch?v=J4T_q5NwfSA
+    type: video
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 4
+    summary: A short answer to whether it matters which form of the name we use.
+  - slug: tgc-name-isnt-jesus
+    title: Wait, His Name Isn't Jesus?
+    url: https://www.thegospelcoalition.org/article/name-isnt-jesus/
+    type: article
+    role: go_deeper
+    creator: Benjamin L. Gladd
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Follows the name from Hebrew to Greek, Latin and English, with the spellings in early
+      English Bibles.
+  - slug: gotquestions-podcast-does-pronunciation-matter
+    title: "Yahweh - Yeshua: Does Pronunciation Matter? - Podcast Episode 289"
+    url: https://www.youtube.com/watch?v=XfwaexNfgqc
+    type: video
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: 30
+    summary: A longer conversation about the claim that God's names must be said in Hebrew.
+  - slug: gotquestions-jesus-hail-zeus
+    title: Does the name "Jesus" actually mean "Hail, Zeus"?
+    url: https://www.gotquestions.org/Jesus-Hail-Zeus.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the online claim that the name Jesus comes from Zeus.
+related:
+  - slug: why-does-the-bible-say-lord-in-capital-letters
+    title: Why does the Bible say "LORD" in capital letters?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+  - slug: did-jesus-really-exist
+    title: Did Jesus really exist?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

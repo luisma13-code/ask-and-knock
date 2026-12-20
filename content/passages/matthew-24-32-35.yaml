@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-24-32-35
+reference: Matthew 24:32–35
+book: matthew
+chapter: 24
+verse_start: 32
+verse_end: 35
+focus_verses:
+  - 35
+translation: BSB
+passage_verses:
+  - number: 32
+    text: "Now learn this lesson from the fig tree: As soon as its branches become tender and sprout
+      leaves, you know that summer is near."
+  - number: 33
+    text: So also, when you see all these things, you will know that He is near, right at the door.
+  - number: 34
+    text: Truly I tell you, this generation will not pass away until all these things have happened.
+  - number: 35
+    text: Heaven and earth will pass away, but My words will never pass away.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 24
+    source_url: https://biblehub.com/commentaries/barnes/matthew/24.htm
+    text: "Barnes paraphrases Jesus' point this way: you could sooner expect heaven and earth to vanish
+      than expect his words to fail. Jesus gives signs that the events he foretold are near, like
+      the fig tree's leaves announcing summer, but he says the exact day and hour are known only to
+      the Father."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 24
+    source_url: https://biblehub.com/commentaries/mhc/matthew/24.htm
+    text: Henry notes that prophets often speak of future events as near to stress how certain and
+      important they are. Jesus' words about his return will surely come to pass, so his followers
+      should live ready, watching and faithful rather than careless.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

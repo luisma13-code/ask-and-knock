@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-18-12-17
+reference: Acts 18:12–17
+book: acts
+chapter: 18
+verse_start: 12
+verse_end: 17
+focus_verses:
+  - 12
+translation: BSB
+passage_verses:
+  - number: 12
+    text: While Gallio was proconsul of Achaia, the Jews coordinated an attack on Paul and brought him
+      before the judgment seat.
+  - number: 13
+    text: “This man is persuading the people to worship God in ways contrary to the law,” they said.
+  - number: 14
+    text: But just as Paul was about to speak, Gallio told the Jews, “If this matter involved a
+      wrongdoing or vicious crime, O Jews, it would be reasonable for me to hear your complaint.
+  - number: 15
+    text: But since it is a dispute about words and names and your own law, settle it yourselves. I
+      refuse to be a judge of such things.”
+  - number: 16
+    text: And he drove them away from the judgment seat.
+  - number: 17
+    text: At this, the crowd seized Sosthenes the synagogue leader and beat him in front of the judgment
+      seat. But none of this was of concern to Gallio.
+evidence:
+  - gallio-inscription
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 18
+    source_url: https://biblehub.com/commentaries/barnes/acts/18.htm
+    text: "Barnes explains that Rome governed Greece as two provinces, Macedonia and Achaia, each under
+      a proconsul. Gallio was the brother of the philosopher Seneca, who praised his gentle
+      character. Barnes reads Gallio's refusal as a judge keeping to his office: a dispute about
+      Jewish law wasn't a case for a Roman court."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry on Acts 18
+    source_url: https://biblehub.com/commentaries/mhc/acts/18.htm
+    text: Henry says Gallio was right not to let Paul's accusers use his court to punish him over their
+      own religious law. But Gallio was wrong to wave the matter away as words and names. Whether
+      Jesus is the Messiah, and whether the gospel comes from God, are questions of the greatest
+      importance.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

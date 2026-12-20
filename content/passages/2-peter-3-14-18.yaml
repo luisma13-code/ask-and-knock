@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-peter-3-14-18
+reference: 2 Peter 3:14–18
+book: 2-peter
+chapter: 3
+verse_start: 14
+verse_end: 18
+focus_verses:
+  - 15
+  - 16
+translation: BSB
+passage_verses:
+  - number: 14
+    text: Therefore, beloved, as you anticipate these things, make every effort to be found at
+      peace—spotless and blameless in His sight.
+  - number: 15
+    text: Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also
+      wrote you with the wisdom God gave him.
+  - number: 16
+    text: He writes this way in all his letters, speaking in them about such matters. Some parts of his
+      letters are hard to understand, which ignorant and unstable people distort, as they do the
+      rest of the Scriptures, to their own destruction.
+  - number: 17
+    text: Therefore, beloved, since you already know these things, be on your guard so that you will not
+      be carried away by the error of the lawless and fall from your secure standing.
+  - number: 18
+    text: But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To Him be the glory
+      both now and to the day of eternity. Amen.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Peter 3
+    source_url: https://biblehub.com/commentaries/barnes/2_peter/3.htm
+    text: Barnes calls verse 16 a clear statement that Peter counted Paul's letters as part of
+      Scripture. For a Jewish writer, "Scriptures" meant the inspired writings of the Old Testament,
+      so Peter places Paul's letters on the same level. Barnes adds that Peter seems to assume his
+      readers already held them in that regard.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Peter 3
+    source_url: https://biblehub.com/commentaries/mhc/2_peter/3.htm
+    text: "Henry notes that Peter draws practical lessons from the promise of Christ's return: live in
+      holiness and peace, and guard against being led astray. Some parts of Paul's letters are hard
+      to understand, and unstable people twist them, as they twist the rest of Scripture."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

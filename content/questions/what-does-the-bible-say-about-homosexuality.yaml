@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-homosexuality
+question: What does the Bible say about homosexuality?
+also_asked:
+  - Is being gay a sin?
+  - Is it a sin to be gay?
+  - Does God hate gay people?
+  - Does the Bible condemn same-sex relationships?
+  - Can a Christian be gay?
+category: society-and-politics
+answer_summary: "The Bible teaches that **sex belongs in marriage between one man and one woman**.
+  When Jesus was asked about marriage, [he went back to creation](/passages/matthew-19-3-9): God
+  made them male and female. Paul also lists same-sex sexual activity among many sins, next to
+  greed, theft and drunkenness. Got Questions makes an important distinction: the Bible never says
+  it is a sin to be tempted. And [Paul's list ends with hope](/passages/1-corinthians-6-9-11),
+  because some of his readers had been washed and made new. Some people argue that these passages
+  only had abusive relationships in view. Kevin DeYoung answers that they point back to God's design
+  in creation, and that the ancient world knew of lasting same-sex relationships too. Whatever
+  someone's attractions, they are made in God's image and loved by him. All of us need [the
+  forgiveness that Christ offers](/questions/why-did-jesus-have-to-die), and **it is open to
+  everyone**."
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about homosexuality?
+    url: https://www.gotquestions.org/homosexuality-Bible.html
+  - name: Got Questions Ministries
+    title: Why are Christians opposed to marriage equality?
+    url: https://www.gotquestions.org/marriage-equality.html
+  - name: Crossway (Kevin DeYoung)
+    title: What about Scholars Who Deny that the Bible Condemns Homosexual Practice?
+    url: https://www.crossway.org/articles/what-about-scholars-who-deny-that-the-bible-condemns-homosexual-practice/
+verses:
+  - reference: Matthew 19:4–6
+    translation: BSB
+    text: Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and
+      female,’ and said, ‘For this reason a man will leave his father and mother and be united to
+      his wife, and the two will become one flesh’? So they are no longer two, but one flesh.
+      Therefore what God has joined together, let man not separate.”
+    context_page_slug: matthew-19-3-9
+  - reference: 1 Corinthians 6:11
+    translation: BSB
+    text: And that is what some of you were. But you were washed, you were sanctified, you were
+      justified, in the name of the Lord Jesus Christ and by the Spirit of our God.
+    context_page_slug: 1-corinthians-6-9-11
+  - reference: John 3:16
+    translation: BSB
+    text: For God so loved the world that He gave His one and only Son, that everyone who believes in
+      Him shall not perish but have eternal life.
+    context_page_slug: john-3-16-21
+resources:
+  - slug: got-questions-homosexuality
+    title: What does the Bible say about homosexuality?
+    url: https://www.gotquestions.org/homosexuality-Bible.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Goes through the main passages, separates temptation from action, and points to the hope in
+      Paul's letter.
+  - slug: turek-question-for-lgbtq-friends
+    title: "The #1 Question to Ask Your LGBTQ Friends"
+    url: https://www.youtube.com/watch?v=_Lfpo9wN4_M
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 6
+    summary: Turek talks about sharing the gospel with LGBTQ friends in a way that is both loving and
+      truthful.
+  - slug: turek-queer-behavior-question
+    title: Why is "Queer" Behavior Considered Wrong?
+    url: https://www.youtube.com/watch?v=x2Gx5NqeMxw
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 5
+    summary: A student asks Turek directly, and he separates feelings from moral standards.
+  - slug: mclaughlin-marriage-and-slavery
+    title: Is Opposing Gay Marriage Just as Bad as Supporting Slavery?
+    url: https://www.youtube.com/watch?v=qAtjcFNLXxc
+    type: video
+    role: go_deeper
+    creator: Rebecca McLaughlin and Taylor Turkington
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: 7
+    summary: Two authors discuss a common comparison, and how the Bible has been used in both debates.
+  - slug: allberry-is-god-anti-gay
+    title: Is God Anti-gay?
+    url: https://www.thegoodbook.com/is-god-anti-gay
+    type: book
+    role: go_deeper
+    creator: Sam Allberry
+    organization: The Good Book Company
+    audience: beginner
+    duration_minutes: null
+    summary: A short book on what the Bible says about same-sex attraction and how churches can respond.
+  - slug: deyoung-scholars-who-deny
+    title: What about Scholars Who Deny that the Bible Condemns Homosexual Practice?
+    url: https://www.crossway.org/articles/what-about-scholars-who-deny-that-the-bible-condemns-homosexual-practice/
+    type: article
+    role: objection
+    creator: Kevin DeYoung
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Answers the claim that the Bible only had abusive relationships in view.
+  - slug: mcdowell-vines-conversation
+    title: What Does the Bible Say About Homosexuality? Sean McDowell and Matthew Vines in Conversation
+    url: https://www.youtube.com/watch?v=yFY4VtCWgyI
+    type: video
+    role: other_view
+    creator: Sean McDowell and Matthew Vines
+    organization: Sean McDowell
+    audience: advanced
+    duration_minutes: 131
+    summary: A long, friendly debate. Vines argues that the Bible allows committed same-sex
+      relationships; McDowell disagrees.
+related:
+  - slug: where-does-morality-come-from
+    title: Where does morality come from?
+  - slug: how-should-christians-think-about-gender-identity
+    title: How should Christians think about gender identity?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

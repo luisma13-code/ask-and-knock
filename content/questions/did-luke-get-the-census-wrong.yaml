@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-luke-get-the-census-wrong
+question: Did Luke get the census wrong?
+category: the-bible
+seasons:
+  - christmas
+answer_summary: This is one of the harder questions about the Christmas story. [Luke links Jesus'
+  birth to a census](/passages/luke-2-1-14) under Quirinius. Jesus was born before Herod died,
+  usually dated to 4 BC, but the historian Josephus puts Quirinius in charge of Syria in AD 6.
+  Critics say Luke made a mistake, but there are several possible explanations. Luke's Greek might
+  mean the census before Quirinius was governor. Quirinius may have served in the region twice.
+  Darrell Bock suggests the census began earlier and Quirinius finished it. Michael Kruger thinks
+  Quirinius may have run the first census in a lower office, and points to a papyrus that tells
+  people away from home to return there to register. We have few records from that time, so we can't
+  be sure which is right. But **an unsolved puzzle isn't a proven error**, and Luke's [care with
+  rulers and dates](/passages/luke-3-1-6) has held up well where we can check it.
+sources:
+  - name: The Gospel Coalition (Michael J. Kruger)
+    title: Does the Census Account in Luke 2 Contain Errors?
+    url: https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/
+  - name: Biola Magazine (Mikel Del Rosario)
+    title: Did Luke Mess Up on the Timing of the Christmas Story?
+    url: https://www.biola.edu/blogs/biola-magazine/2014/did-luke-mess-up-on-the-timing-of-the-christmas-st
+  - name: Got Questions Ministries
+    title: Does Luke's claim that Jesus was born in Bethlehem at the time of Quirinius' census match the
+      historical record?
+    url: https://www.gotquestions.org/Quirinius-census.html
+verses:
+  - reference: Luke 2:1–2
+    translation: BSB
+    text: Now in those days a decree went out from Caesar Augustus that a census should be taken of the
+      whole empire. This was the first census to take place while Quirinius was governor of Syria.
+    context_page_slug: luke-2-1-14
+  - reference: Luke 1:3–4
+    translation: BSB
+    text: Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+resources:
+  - slug: biola-luke-census-timing
+    title: Did Luke Mess Up on the Timing of the Christmas Story?
+    url: https://www.biola.edu/blogs/biola-magazine/2014/did-luke-mess-up-on-the-timing-of-the-christmas-st
+    type: article
+    role: start_here
+    creator: Mikel Del Rosario
+    organization: Biola Magazine
+    audience: beginner
+    duration_minutes: null
+    summary: Explains the problem simply, then Darrell Bock's suggestion that the census took years to
+      finish.
+  - slug: tgc-census-luke-2
+    title: Does the Census Account in Luke 2 Contain Errors?
+    url: https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/
+    type: article
+    role: go_deeper
+    creator: Michael J. Kruger
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Admits the difficulty, compares the proposed solutions, and looks at papyrus and early
+      Christian evidence.
+  - slug: cargill-problem-with-the-census
+    title: "FAQ: Can You Explain the Problem with the Census in the Gospel of Luke?"
+    url: https://www.youtube.com/watch?v=CydzpLhGtJ8
+    type: video
+    role: other_view
+    creator: Bob Cargill
+    organization: Bible & Archaeology
+    audience: intermediate
+    duration_minutes: 11
+    summary: "A scholar explains why he thinks Luke's census doesn't fit the history: the dates don't
+      match, and Romans didn't send people to ancestral towns."
+related:
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+  - slug: does-archaeology-support-the-bible
+    title: Does archaeology support the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

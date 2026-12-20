@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-the-bible-reliable
+question: Is the Bible reliable?
+also_asked:
+  - Can I trust the Bible?
+  - Is the Bible true?
+  - Is the Bible accurate?
+  - Is the Bible just written by men?
+category: the-bible
+answer_summary: "Reliability comes down to two questions: [has the text been copied
+  faithfully](/questions/hasnt-the-bible-been-changed), and is it **accurate where we can check
+  it**? On the first, scholars have thousands of ancient manuscripts to compare, far more than for
+  other ancient books, and Peter Williams notes that ancient copying was usually careful, not a game
+  of telephone. On the second, [archaeology has
+  confirmed](/questions/does-archaeology-support-the-bible) many people, places and events once
+  doubted, such as the Hittites and King David. Not every detail can be checked, which is true of
+  any ancient history. The fair test is whether a book is accurate where it can be tested.
+  [Believing the Bible is God's word](/questions/why-trust-the-bible-as-the-final-authority) goes
+  beyond history. Its track record gives good reason to trust it, and the deepest reason is that
+  Jesus, who [rose from the dead](/questions/is-the-resurrection-historical), treated Scripture as
+  God's own word."
+sources:
+  - name: Got Questions Ministries
+    title: Is the Bible reliable?
+    url: https://www.gotquestions.org/Bible-reliable.html
+  - name: Crossway (Peter J. Williams)
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+verses:
+  - reference: 2 Timothy 3:16–17
+    translation: BSB
+    text: All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+  - reference: 2 Peter 1:16
+    translation: BSB
+    text: For we did not follow cleverly devised fables when we made known to you the power and coming
+      of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
+    context_page_slug: 2-peter-1-16-21
+language_notes:
+  - word: θεόπνευστος
+    transliteration: theopneustos
+    language: greek
+    reference: 2 Timothy 3:16
+    text: 'Built from the Greek words for "God" and "breathe." Many Bibles say "inspired," which in
+      everyday English can just mean creative. The Greek points to where Scripture comes from: God
+      himself.'
+    source:
+      name: Thayer's Greek Lexicon
+      title: theopneustos (Strong's Greek 2315)
+      url: https://biblehub.com/greek/2315.htm
+resources:
+  - slug: got-questions-is-the-bible-reliable
+    title: Is the Bible reliable?
+    url: https://www.gotquestions.org/Bible-reliable.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short overview of manuscript evidence, archaeology and the dating of the New Testament,
+      arguing the Bible holds up when judged like other ancient texts.
+  - slug: crossway-podcast-how-reliable-is-the-new-testament
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+    type: podcast
+    role: go_deeper
+    creator: Peter J. Williams
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A Cambridge New Testament scholar discusses how the New Testament was copied and why
+      scholars can be confident about what it originally said.
+  - slug: can-we-trust-the-gospels-book
+    title: Can We Trust the Gospels?
+    url: https://www.crossway.org/books/can-we-trust-the-gospels-tpb-2/
+    type: book
+    role: go_deeper
+    creator: Peter J. Williams
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A short book by a New Testament scholar weighing non-Christian sources, how well the
+      Gospels fit their setting, and how the texts were passed down.
+  - slug: got-questions-bible-corrupted
+    title: Has the Bible been corrupted, altered, edited, revised, or tampered with?
+    url: https://www.gotquestions.org/Bible-corrupted.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Addresses the common claim that the Bible was changed over the centuries, looking at how
+      copies compare with one another.
+  - slug: turek-skeptic-bible-reliability
+    title: Skeptic Student Challenges Frank on Bible Reliability
+    url: https://www.youtube.com/watch?v=mOH2SOyfhJE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 10
+    summary: A friendly skeptic challenges Turek with claims about the Bible found in a quick internet
+      search.
+related:
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+  - slug: does-archaeology-support-the-bible
+    title: Does archaeology support the Bible?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

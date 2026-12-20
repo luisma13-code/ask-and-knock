@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: should-christians-be-involved-in-politics
+question: Should Christians be involved in politics?
+category: society-and-politics
+answer_summary: Yes, as one way to love our neighbors, but not as our greatest hope. Got Questions
+  says faith should shape our political views and encourages Christians to vote. It also says that
+  government can't save anyone; only Christ changes hearts. The Bible tells us to [respect those in
+  authority](/passages/romans-13-1-7) and pray for them. Jesus said to [give Caesar what is
+  Caesar's](/passages/matthew-22-15-22) and God what is God's, and Jeremiah told exiles to [seek the
+  good of the city](/passages/jeremiah-29-4-7) where they lived. Do Christians have to choose a
+  particular party? A writer at The Gospel Coalition argues that faithfulness to the Bible will
+  never match any party completely, so our faith should judge our politics and not the other way
+  around. People who share the same faith will sometimes vote differently. **Our first loyalty is to
+  Christ**, and our main work is to share the gospel.
+sources:
+  - name: Got Questions Ministries
+    title: How should a Christian view politics?
+    url: https://www.gotquestions.org/Christian-politics.html
+  - name: The Gospel Coalition
+    title: We Need Prophets, Not Partisans
+    url: https://www.thegospelcoalition.org/article/prophets-not-partisans/
+verses:
+  - reference: Matthew 22:21
+    translation: BSB
+    text: “Caesar’s,” they answered. So Jesus told them, “Give to Caesar what is Caesar’s, and to God
+      what is God’s.”
+    context_page_slug: matthew-22-15-22
+  - reference: Jeremiah 29:7
+    translation: BSB
+    text: Seek the prosperity of the city to which I have sent you as exiles. Pray to the LORD on its
+      behalf, for if it prospers, you too will prosper.”
+    context_page_slug: jeremiah-29-4-7
+resources:
+  - slug: turek-politics-and-faith
+    title: How do we balance our politics with our religious beliefs?
+    url: https://www.youtube.com/watch?v=5UhgIUzvEkg
+    type: video
+    role: start_here
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 3
+    summary: Turek responds to Christians who say the church should stay out of politics.
+  - slug: got-questions-politics
+    title: How should a Christian view politics?
+    url: https://www.gotquestions.org/Christian-politics.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains what government is for, and why it can't replace the gospel.
+  - slug: turek-legislate-morality
+    title: Should the government legislate our morality?
+    url: https://www.youtube.com/watch?v=J-v_oZpABE4
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 3
+    summary: How much should the law tell us what to do? Turek discusses the role of government.
+  - slug: got-questions-republican-or-democrat
+    title: Should a Christian be a Republican or a Democrat?
+    url: https://www.youtube.com/watch?v=WIwThzRny_4
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 6
+    summary: Looks at party loyalty in the light of Romans 13.
+  - slug: keller-arguing-about-politics
+    title: Arguing About Politics
+    url: https://www.youtube.com/watch?v=U79Eef6U9nw
+    type: video
+    role: go_deeper
+    creator: Timothy Keller
+    organization: Gospel in Life
+    audience: intermediate
+    duration_minutes: 46
+    summary: A sermon on the question about paying taxes to Caesar, and what Jesus' answer means for
+      politics.
+  - slug: tgc-prophets-not-partisans
+    title: We Need Prophets, Not Partisans
+    url: https://www.thegospelcoalition.org/article/prophets-not-partisans/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Warns Christians against letting a political tribe shape their faith.
+related:
+  - slug: does-the-bible-support-socialism-or-capitalism
+    title: Does the Bible support socialism or capitalism?
+  - slug: what-does-the-bible-say-about-immigration
+    title: What does the Bible say about immigration?
+  - slug: should-christians-own-guns
+    title: What does the Bible say about guns and self-defense?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: mark-14-55-64
+reference: Mark 14:55–64
+book: mark
+chapter: 14
+verse_start: 55
+verse_end: 64
+focus_verses:
+  - 61
+  - 62
+translation: BSB
+passage_verses:
+  - number: 55
+    text: Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him
+      to death, but they did not find any.
+  - number: 56
+    text: For many bore false witness against Jesus, but their testimony was inconsistent.
+  - number: 57
+    text: "Then some men stood up and testified falsely against Him:"
+  - number: 58
+    text: “We heard Him say, ‘I will destroy this man-made temple, and in three days I will build
+      another that is made without hands.’”
+  - number: 59
+    text: But even their testimony was inconsistent.
+  - number: 60
+    text: So the high priest stood up before them and questioned Jesus, “Have You no answer? What are
+      these men testifying against You?”
+  - number: 61
+    text: But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You
+      the Christ, the Son of the Blessed One?”
+  - number: 62
+    text: “I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and
+      coming with the clouds of heaven.”
+  - number: 63
+    text: At this, the high priest tore his clothes and declared, “Why do we need any more witnesses?
+  - number: 64
+    text: You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving
+      of death.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Mark 14
+    source_url: https://biblehub.com/commentaries/mhc/mark/14.htm
+    text: Henry notes that the council worked hard to find false witnesses, yet their testimony didn't
+      hold together enough to justify a death sentence. When the high priest asked Jesus directly
+      whether he was the Son of God, Jesus answered and pointed to his future coming as proof.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Mark 14
+    source_url: https://biblehub.com/commentaries/jfb/mark/14.htm
+    text: The Jamieson-Fausset-Brown commentary explains that Jesus stayed silent before the false
+      charges, but answered once the high priest put him under oath, which by law required an
+      answer. His reply, "I am," together with the Son of Man coming on the clouds, is what the
+      court called blasphemy.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

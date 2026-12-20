@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-should-christians-think-about-gender-identity
+question: How should Christians think about gender identity?
+also_asked:
+  - What does the Bible say about transgender people?
+  - Is being transgender a sin?
+category: society-and-politics
+answer_summary: "Some people feel a painful conflict between their body and their inner sense of
+  being a man or a woman. When the distress is serious, doctors may call it gender dysphoria. **This
+  pain is real**, and it should be met with compassion, never mockery. The Bible doesn't mention
+  transgender experience directly. It does teach that [God made people male and
+  female](/passages/genesis-1-26-31), in his own image. So our bodies are part of God's good design,
+  and our feelings don't change whether we are men or women. Andrew T. Walker says we should respond
+  with both grace and truth: take a person's distress seriously, without agreeing that a man can
+  become a woman or a woman a man. Got Questions adds that even if there were a biological cause,
+  acting on the feeling wouldn't follow, and that there is hope and forgiveness for everyone in
+  Christ. **Every person facing this bears God's image and has great worth**. God promises that [he
+  will one day make everything new](/passages/revelation-21-1-5)."
+sources:
+  - name: The Gospel Coalition (Andrew T. Walker)
+    title: The Christian Response to Gender Dysphoria
+    url: https://www.thegospelcoalition.org/article/the-christian-response-to-gender-dysphoria/
+  - name: Got Questions Ministries
+    title: What does the Bible say about transsexualism / transgenderism?
+    url: https://www.gotquestions.org/transsexualism-gender-identity-disorder.html
+verses:
+  - reference: Genesis 1:27
+    translation: BSB
+    text: So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+    context_page_slug: genesis-1-26-31
+  - reference: Psalm 139:14
+    translation: BSB
+    text: I praise You, for I am fearfully and wonderfully made. Marvelous are Your works, and I know
+      this very well.
+    context_page_slug: psalm-139-13-16
+  - reference: Romans 8:23
+    translation: BSB
+    text: Not only that, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we
+      wait eagerly for our adoption as sons, the redemption of our bodies.
+    context_page_slug: romans-8-18-25
+resources:
+  - slug: tgc-gender-dysphoria-response
+    title: The Christian Response to Gender Dysphoria
+    url: https://www.thegospelcoalition.org/article/the-christian-response-to-gender-dysphoria/
+    type: article
+    role: start_here
+    creator: Andrew T. Walker
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Argues for both compassion and honesty, starting from a story in Time magazine.
+  - slug: turek-bennett-transgenderism-logic
+    title: How to think logically about transgenderism
+    url: https://www.youtube.com/watch?v=zK3MMuYvS5A
+    type: video
+    role: go_deeper
+    creator: Frank Turek and Chip Bennett
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 4
+    summary: Turek gives reasons why he finds modern claims about gender inconsistent.
+  - slug: turek-biologist-gender
+    title: Biologist confronts Frank on gender theory
+    url: https://www.youtube.com/watch?v=cRPjY-YyHSE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 6
+    summary: A biologist at Louisiana State University challenges Turek on what makes someone a man or a
+      woman.
+  - slug: walker-god-and-transgender-debate
+    title: God and the Transgender Debate
+    url: https://www.thegoodbook.com/god-and-the-transgender-debate-second-edition
+    type: book
+    role: go_deeper
+    creator: Andrew T. Walker
+    organization: The Good Book Company
+    audience: intermediate
+    duration_minutes: null
+    summary: A book on what the Bible says about gender identity and how Christians can respond with love.
+related:
+  - slug: what-does-the-bible-say-about-homosexuality
+    title: What does the Bible say about homosexuality?
+  - slug: am-i-more-than-my-brain
+    title: Am I more than my brain?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

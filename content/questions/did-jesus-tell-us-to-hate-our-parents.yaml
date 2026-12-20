@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-jesus-tell-us-to-hate-our-parents
+question: Did Jesus tell us to hate our parents?
+category: hebrew-and-greek-words
+answer_summary: "Not in the sense we usually mean. [Luke 14:26](/passages/luke-14-25-33) does use
+  the normal Greek word for \"hate,\" so this isn't a translation mistake. But Jesus is using
+  deliberate exaggeration to make a comparison: **loyalty to him must come before every other
+  loyalty**, even to family and to our own life. Matthew records a similar saying in plainer words,
+  about [loving father or mother](/passages/matthew-10-34-39) \"more than Me.\" The rest of the
+  Bible rules out a literal reading. Jesus criticized people who used religion as an excuse not to
+  support their parents, he told his followers to love even their enemies, and Paul says someone who
+  won't provide for their family has denied the faith. The wider passage is about counting the cost.
+  For many first followers, choosing Jesus really did mean being rejected at home, and for some
+  people today it still does."
+sources:
+  - name: Got Questions Ministries
+    title: What did Jesus mean when He instructed us to hate our father and mother (Luke 14:26)?
+    url: https://www.gotquestions.org/hate-father-mother.html
+  - name: Crossway
+    title: Did Jesus Really Mean That We Should Hate Our Families? (Luke 14)
+    url: https://www.crossway.org/articles/did-jesus-really-mean-that-we-should-hate-our-families-luke-14/
+verses:
+  - reference: Luke 14:26
+    translation: BSB
+    text: “If anyone comes to Me and does not hate his father and mother and wife and children and
+      brothers and sisters—yes, even his own life—he cannot be My disciple.
+    context_page_slug: luke-14-25-33
+  - reference: Matthew 10:37
+    translation: BSB
+    text: Anyone who loves his father or mother more than Me is not worthy of Me; anyone who loves his
+      son or daughter more than Me is not worthy of Me;
+    context_page_slug: matthew-10-34-39
+language_notes:
+  - word: μισέω
+    transliteration: miseo
+    language: greek
+    reference: Luke 14:26
+    text: The ordinary Greek verb for "hate." Some interpreters say that here, and in Genesis 29:31, it
+      means "love less." Thayer's lexicon reports that view but is wary of softening the word.
+      Either way, the strong word is there to make us stop and think.
+    source:
+      name: Thayer's Greek Lexicon
+      title: miseo (Strong's Greek 3404)
+      url: https://biblehub.com/greek/3404.htm
+resources:
+  - slug: southern-seminary-hate-father-and-mother
+    title: Why does Jesus say to hate your father and mother in Luke 14:26?
+    url: https://www.youtube.com/watch?v=Uu_jKY6EmW0
+    type: video
+    role: start_here
+    creator: null
+    organization: Southern Seminary
+    audience: beginner
+    duration_minutes: 7
+    summary: A seminary video on what Jesus meant by this hard saying.
+  - slug: gotquestions-video-hate-father-mother
+    title: What did Jesus mean when He instructed us to hate our father and mother in Luke 14:26?
+    url: https://www.youtube.com/watch?v=Tm0BODuJ6Ys
+    type: video
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 6
+    summary: Explains the verse alongside what the Bible says about honoring parents.
+  - slug: crossway-should-we-hate-our-families
+    title: Did Jesus Really Mean That We Should Hate Our Families? (Luke 14)
+    url: https://www.crossway.org/articles/did-jesus-really-mean-that-we-should-hate-our-families-luke-14/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Walks through the whole passage, including the two stories about counting the cost.
+related:
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+  - slug: wasnt-jesus-just-a-good-moral-teacher
+    title: Wasn't Jesus just a good moral teacher?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

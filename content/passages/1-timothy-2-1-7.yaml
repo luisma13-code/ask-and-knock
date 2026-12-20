@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-timothy-2-1-7
+reference: 1 Timothy 2:1–7
+book: 1-timothy
+chapter: 2
+verse_start: 1
+verse_end: 7
+focus_verses:
+  - 5
+translation: BSB
+passage_verses:
+  - number: 1
+    text: First of all, then, I urge that petitions, prayers, intercessions, and thanksgiving be offered
+      for everyone—
+  - number: 2
+    text: for kings and all those in authority—so that we may lead tranquil and quiet lives in all
+      godliness and dignity.
+  - number: 3
+    text: This is good and pleasing in the sight of God our Savior,
+  - number: 4
+    text: who wants everyone to be saved and to come to the knowledge of the truth.
+  - number: 5
+    text: For there is one God, and there is one mediator between God and men, the man Christ Jesus,
+  - number: 6
+    text: who gave Himself as a ransom for all—the testimony that was given at just the right time.
+  - number: 7
+    text: For this reason I was appointed as a preacher, an apostle, and a faithful and true teacher of
+      the Gentiles. I am telling the truth; I am not lying about anything.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Timothy 2
+    source_url: https://biblehub.com/commentaries/barnes/1_timothy/2.htm
+    text: Barnes sees the one Mediator as a reason to pray for everyone. There isn't one mediator for
+      kings and another for their subjects, or one for the rich and another for the poor. All people
+      stand on the same level before God. He adds that because one Mediator is enough, the saints
+      and Mary don't share that role.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Timothy 2
+    source_url: https://biblehub.com/commentaries/mhc/1_timothy/2.htm
+    text: Henry says that followers of Christ must be people of prayer, and that they should pray for
+      everyone, whatever their nation or rank. Sin caused a quarrel between us and God, and Jesus is
+      the Mediator who makes peace. He gave himself as a ransom, so anyone willing may come to God
+      for mercy.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-20
+updated_at: 2026-12-20
+locale: en

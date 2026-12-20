@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-the-bible-support-socialism-or-capitalism
+question: Does the Bible support socialism or capitalism?
+category: society-and-politics
+answer_summary: "**The Bible doesn't name or command either system**. People often point to Acts,
+  where the first believers \"[had everything in common](/passages/acts-4-32-37).\" Kevin DeYoung
+  answers that this sharing was voluntary: people still owned their property, and no government was
+  involved. But he also says the Bible doesn't directly require free markets. Got Questions favors
+  capitalism because it protects freedom and private property, yet warns against greed and says
+  Christians shouldn't approve of everything about it. What Scripture does teach is clear. God cares
+  about the poor, stealing and greed are wrong, and **giving should be generous and willing**.
+  \"[God loves a cheerful giver](/passages/2-corinthians-9-6-9),\" Paul wrote, not one who gives
+  under pressure. How a whole country should put that into practice takes wisdom, and believers can
+  differ. No system can take the place of a generous heart."
+sources:
+  - name: The Gospel Coalition (Kevin DeYoung)
+    title: Were the First Christians Socialists?
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/first-christians-socialists/
+  - name: Got Questions Ministries
+    title: What does the Bible say about capitalism?
+    url: https://www.gotquestions.org/capitalism-Bible.html
+verses:
+  - reference: Acts 4:32
+    translation: BSB
+    text: The multitude of believers was one in heart and soul. No one claimed that any of his
+      possessions was his own, but they shared everything they owned.
+    context_page_slug: acts-4-32-37
+  - reference: 2 Corinthians 9:7
+    translation: BSB
+    text: Each one should give what he has decided in his heart to give, not out of regret or
+      compulsion. For God loves a cheerful giver.
+    context_page_slug: 2-corinthians-9-6-9
+resources:
+  - slug: turek-socialism-bible
+    title: "Socialism: What does the Bible really say?"
+    url: https://www.youtube.com/watch?v=s0SwmS-cb_o
+    type: video
+    role: start_here
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 5
+    summary: Turek explains why he thinks generous sharing in the Bible is different from socialism.
+  - slug: deyoung-first-christians-socialists
+    title: Were the First Christians Socialists?
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/first-christians-socialists/
+    type: article
+    role: go_deeper
+    creator: Kevin DeYoung
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: A careful look at Acts 2 and 4 that warns against making the Bible say more than it does.
+  - slug: richards-turek-socialism-capitalism
+    title: Is Socialism More Christian Than Capitalism?
+    url: https://www.youtube.com/watch?v=cz2c6hceXF4
+    type: video
+    role: go_deeper
+    creator: Jay Richards and Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 51
+    summary: The author of Money, Greed, and God makes a Christian case for free markets.
+related:
+  - slug: should-christians-be-involved-in-politics
+    title: Should Christians be involved in politics?
+  - slug: does-the-bible-support-slavery
+    title: Does the Bible support slavery?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

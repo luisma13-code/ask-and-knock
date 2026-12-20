@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-14-1-11
+reference: John 14:1–11
+book: john
+chapter: 14
+verse_start: 1
+verse_end: 11
+focus_verses:
+  - 6
+translation: BSB
+passage_verses:
+  - number: 1
+    text: “Do not let your hearts be troubled. You believe in God; believe in Me as well.
+  - number: 2
+    text: In My Father’s house are many rooms. If it were not so, would I have told you that I am going
+      there to prepare a place for you?
+  - number: 3
+    text: And if I go and prepare a place for you, I will come back and welcome you into My presence, so
+      that you also may be where I am.
+  - number: 4
+    text: You know the way to the place where I am going.”
+  - number: 5
+    text: “Lord,” said Thomas, “we do not know where You are going, so how can we know the way?”
+  - number: 6
+    text: Jesus answered, “I am the way and the truth and the life. No one comes to the Father except
+      through Me.
+  - number: 7
+    text: If you had known Me, you would know My Father as well. From now on you do know Him and have
+      seen Him.”
+  - number: 8
+    text: Philip said to Him, “Lord, show us the Father, and that will be enough for us.”
+  - number: 9
+    text: Jesus replied, “Philip, I have been with you all this time, and still you do not know Me?
+      Anyone who has seen Me has seen the Father. How can you say, ‘Show us the Father’?
+  - number: 10
+    text: Do you not believe that I am in the Father and the Father is in Me? The words I say to you, I
+      do not speak on My own. Instead, it is the Father dwelling in Me, performing His works.
+  - number: 11
+    text: Believe Me that I am in the Father and the Father is in Me—or at least believe on account of
+      the works themselves.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 14
+    source_url: https://biblehub.com/commentaries/barnes/john/14.htm
+    text: Barnes reads "the way" as Jesus being the only route by which anyone comes to God, through his
+      teaching, example and saving work. "The truth" means he is the source of saving truth, and
+      "the life" that he gives spiritual and eternal life.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 14
+    source_url: https://biblehub.com/commentaries/mhc/john/14.htm
+    text: "Henry notes that Jesus says this to comfort troubled disciples the night before his death. He
+      reads the verse this way: Jesus is the way to the Father through who he is and his sacrifice,
+      the truth because he fulfills the promises of a Savior, and the life because his Spirit gives
+      life to people dead in sin."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-christians-and-muslims-worship-the-same-god
+question: Do Christians and Muslims worship the same God?
+category: other-religions
+answer_summary: "Christians and Muslims share a lot: both believe in one eternal God who created
+  everything, knows everything and will judge the world. But **they don't say the same thing about
+  who he is**. The Bible teaches that the one God is Father, Son and Holy Spirit, and that Jesus is
+  God's Son who [died and rose again](/questions/is-the-resurrection-historical). It also says that
+  [no one who denies the Son has the Father](/passages/1-john-2-20-25). The Qur'an denies that God
+  has a son and that Jesus was crucified. Alan Shlemon puts it simply: Christians worship Jesus as
+  God, and for a Muslim that would be the gravest sin. Talking honestly about these differences
+  shows more respect for both faiths than pretending they aren't there."
+sources:
+  - name: Got Questions Ministries
+    title: Do Christians and Muslims worship the same God?
+    url: https://www.gotquestions.org/same-God.html
+  - name: Stand to Reason (Alan Shlemon)
+    title: Do Christians and Muslims Worship the Same God?
+    url: https://www.str.org/blog/do-christians-and-muslims-worship-same-god
+verses:
+  - reference: 1 John 2:23
+    translation: BSB
+    text: Whoever denies the Son does not have the Father, but whoever confesses the Son has the Father
+      as well.
+    context_page_slug: 1-john-2-20-25
+  - reference: John 5:23
+    translation: BSB
+    text: so that all may honor the Son just as they honor the Father. Whoever does not honor the Son
+      does not honor the Father who sent Him.
+    context_page_slug: john-5-19-24
+language_notes:
+  - word: μονογενής
+    transliteration: monogenes
+    language: greek
+    reference: John 3:16
+    text: Older Bibles say "only begotten Son," which can sound as if God had a child in a physical way.
+      The Greek word means the only one of its kind, and is also used of someone's only child.
+      That's why this site's Bible says "one and only Son."
+    source:
+      name: Got Questions Ministries
+      title: What does it mean that Jesus is God's only begotten son?
+      url: https://www.gotquestions.org/only-begotten-son.html
+resources:
+  - slug: str-christians-muslims-same-god
+    title: Do Christians and Muslims Worship the Same God?
+    url: https://www.str.org/blog/do-christians-and-muslims-worship-same-god
+    type: article
+    role: start_here
+    creator: Alan Shlemon
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Separates the role of God from the person who fills it, then asks a simple question about
+      worshiping Jesus.
+  - slug: got-questions-same-god-video
+    title: Do Christians and Muslims worship the same God?
+    url: https://www.youtube.com/watch?v=40FS9DBbG4k
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 3
+    summary: A three-minute summary of the similarities and the key differences.
+  - slug: craig-christians-muslims-same-god
+    title: Do Christians and Muslims Worship the Same God?
+    url: https://www.youtube.com/watch?v=bAvO_hH6OAY
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: intermediate
+    duration_minutes: 6
+    summary: A philosopher answers the question during a church Q&A.
+  - slug: wood-differences-islam-christianity
+    title: 3 Big Differences Between Islam and Christianity
+    url: https://www.youtube.com/watch?v=y3Dc399tKpU
+    type: video
+    role: go_deeper
+    creator: David Wood
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 4
+    summary: David Wood outlines what Islam and Christianity share and where their views of God sharply
+      differ.
+related:
+  - slug: do-all-religions-lead-to-the-same-god
+    title: Do all religions lead to the same God?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

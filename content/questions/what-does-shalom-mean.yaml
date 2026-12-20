@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-shalom-mean
+question: What does "shalom" mean in the Bible?
+category: hebrew-and-greek-words
+answer_summary: "Shalom is usually translated \"peace,\" but it covers more than the English word.
+  Peace often means that nobody is fighting. Shalom can also mean that **things are whole and
+  well**: health, safety, good relationships and a community that is doing well. In [Jeremiah
+  29:7](/passages/jeremiah-29-4-7), where this site's Bible says \"prosperity,\" the Hebrew word is
+  shalom. Isaiah promised a ruler called [the Prince of Shalom](/passages/isaiah-9-6-7), and
+  BibleProject explains how Jesus fulfills that promise: he makes peace between people and God and
+  between divided groups. Two cautions help. The word doesn't carry all of these meanings every
+  time, and it's also an everyday way to ask how someone is, so let the context decide. And David
+  Gillett points out that in the Old Testament shalom goes together with justice and being right
+  with God. It isn't just a general feeling of well-being."
+sources:
+  - name: BibleProject
+    title: Shalom / Peace
+    url: https://bibleproject.com/videos/shalom-peace/
+  - name: Themelios, The Gospel Coalition (David Gillett)
+    title: "Shalom: content for a slogan"
+    url: https://www.thegospelcoalition.org/themelios/article/shalom-content-for-a-slogan/
+verses:
+  - reference: Isaiah 9:6
+    translation: BSB
+    text: For unto us a child is born, unto us a son is given, and the government will be upon His
+      shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince
+      of Peace.
+    context_page_slug: isaiah-9-6-7
+  - reference: Jeremiah 29:7
+    translation: BSB
+    text: Seek the prosperity of the city to which I have sent you as exiles. Pray to the LORD on its
+      behalf, for if it prospers, you too will prosper.”
+    context_page_slug: jeremiah-29-4-7
+  - reference: John 14:27
+    translation: BSB
+    text: Peace I leave with you; My peace I give to you. I do not give to you as the world gives. Do
+      not let your hearts be troubled; do not be afraid.
+    context_page_slug: john-14-25-27
+language_notes:
+  - word: שָׁלוֹם
+    transliteration: shalom
+    language: hebrew
+    reference: Jeremiah 29:7
+    text: The lexicon's main meanings are completeness, soundness, welfare and peace. People in the Old
+      Testament ask about each other's shalom the way we ask, "How are you?" The New Testament was
+      written in Greek, so John 14:27 uses the Greek word for peace, eirene.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: shalom (Strong's Hebrew 7965)
+      url: https://biblehub.com/hebrew/7965.htm
+resources:
+  - slug: bibleproject-shalom-peace
+    title: Shalom - Peace
+    url: https://www.youtube.com/watch?v=oLYORLZOaZE
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    duration_minutes: 4
+    summary: An animated word study that follows peace through the Bible to Jesus.
+  - slug: themelios-shalom-content-for-a-slogan
+    title: "Shalom: content for a slogan"
+    url: https://www.thegospelcoalition.org/themelios/article/shalom-content-for-a-slogan/
+    type: article
+    role: go_deeper
+    creator: David Gillett
+    organization: Themelios (The Gospel Coalition)
+    audience: advanced
+    duration_minutes: null
+    summary: A journal article on how the Old Testament uses shalom and how the word gets misused.
+related:
+  - slug: what-does-hesed-mean
+    title: What does the Hebrew word "hesed" mean?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+  - slug: what-does-blessed-mean-in-the-beatitudes
+    title: What does "blessed" mean in the Beatitudes?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

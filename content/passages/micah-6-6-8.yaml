@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: micah-6-6-8
+reference: Micah 6:6–8
+book: micah
+chapter: 6
+verse_start: 6
+verse_end: 8
+focus_verses:
+  - 8
+translation: BSB
+passage_verses:
+  - number: 6
+    text: With what shall I come before the LORD when I bow before the God on high? Should I come to Him
+      with burnt offerings, with year-old calves?
+  - number: 7
+    text: Would the LORD be pleased with thousands of rams, with ten thousand rivers of oil? Shall I
+      present my firstborn for my transgression, the fruit of my body for the sin of my soul?
+  - number: 8
+    text: He has shown you, O man, what is good. And what does the LORD require of you but to act
+      justly, to love mercy, and to walk humbly with your God?
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Micah 6
+    source_url: https://biblehub.com/commentaries/jfb/micah/6.htm
+    text: The Jamieson-Fausset-Brown commentary notes that God had already shown his people what is
+      good, so they didn't need to ask as if they had never heard (compare Deuteronomy 10:12). Doing
+      justice and loving mercy matter more to God than sacrifices. The sacrifices only pointed ahead
+      to a greater one.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Micah 6
+    source_url: https://biblehub.com/commentaries/mhc/micah/6.htm
+    text: Henry hears in verses 6–7 a guilty conscience asking how to win God's favor with costly
+      offerings, even a firstborn child. The answer isn't a bigger gift. God wants a changed life
+      marked by justice, mercy and humble dependence on him, which only his grace can produce.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

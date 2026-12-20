@@ -1,0 +1,111 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-jesus-really-exist
+question: Did Jesus really exist?
+also_asked:
+  - Was Jesus a real person?
+  - Is there proof Jesus existed?
+  - Was Jesus a myth?
+category: jesus-and-the-resurrection
+answer_summary: Yes, and **the evidence comes from his followers and from people who weren't**. Our
+  earliest sources are the letters of Paul, written within about 20 to 30 years of Jesus' death, and
+  Paul says [he met Peter and James](/passages/galatians-1-11-24), Jesus' brother. Outside the New
+  Testament, the Roman historian Tacitus mentions Christ being executed under Pontius Pilate, and
+  the Jewish historian Josephus refers to James as "the brother of Jesus, who was called Christ."
+  Bart Ehrman, a skeptical scholar, wrote a whole book arguing that Jesus existed, and says he knows
+  of no scholar teaching early Christianity at a university who doubts it. For an ancient figure
+  from a small corner of the Roman Empire, that is good evidence. The real debate is not whether
+  Jesus lived, but [who he was](/questions/is-jesus-really-god).
+sources:
+  - name: Got Questions Ministries
+    title: Did Jesus really exist? Is there any historical evidence of Jesus Christ?
+    url: https://www.gotquestions.org/did-Jesus-exist.html
+  - name: The Gospel Coalition (Justin Taylor)
+    title: Why a Skeptical Historian Was Shocked to Discover Some People Don't Believe That Jesus Ever
+      Existed
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/the-historical-evidence-of-the-existence-of-jesus-of-nazareth/
+verses:
+  - reference: Galatians 1:18–19
+    translation: BSB
+    text: Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him
+      fifteen days. But I saw none of the other apostles except James, the Lord’s brother.
+    context_page_slug: galatians-1-11-24
+  - reference: 1 Corinthians 15:3–6
+    translation: BSB
+    text: "For what I received I passed on to you as of first importance: that Christ died for our sins
+      according to the Scriptures, that He was buried, that He was raised on the third day according
+      to the Scriptures, and that He appeared to Cephas and then to the Twelve. After that, He
+      appeared to more than five hundred brothers at once, most of whom are still living, though
+      some have fallen asleep."
+    context_page_slug: 1-corinthians-15-1-11
+evidence:
+  - tacitus-on-christ
+resources:
+  - slug: tgc-historical-evidence-jesus-existed
+    title: Why a Skeptical Historian Was Shocked to Discover Some People Don't Believe That Jesus Ever
+      Existed
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/the-historical-evidence-of-the-existence-of-jesus-of-nazareth/
+    type: article
+    role: start_here
+    creator: Justin Taylor
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Explains why nearly all historians, including skeptical ones, agree that Jesus of Nazareth
+      was a real person, and points to the sources they rely on.
+  - slug: the-case-for-christ
+    title: The Case for Christ
+    url: https://leestrobel.com/books
+    type: book
+    role: go_deeper
+    creator: Lee Strobel
+    organization: Lee Strobel
+    audience: beginner
+    duration_minutes: null
+    summary: A former legal journalist and atheist interviews scholars about the evidence for Jesus,
+      written like an investigation. A popular first book for skeptics.
+  - slug: knechtle-resurrection-and-historical-jesus
+    title: Is Faith Just Blind Foolishness? (University of Texas)
+    url: https://www.youtube.com/watch?v=MG4BgCDFKlc
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 39
+    summary: Students ask about the resurrection and the historical evidence for Jesus, and whether
+      believing is reasonable or just blind faith.
+  - slug: ehrman-did-jesus-exist
+    title: My Book "Did Jesus Exist?" (an answer to the mythicists)
+    url: https://ehrmanblog.org/my-book-did-jesus-exist-an-answer-to-the-mythicists/
+    type: article
+    role: other_view
+    creator: Bart D. Ehrman
+    organization: The Bart Ehrman Blog
+    audience: intermediate
+    duration_minutes: null
+    summary: A well-known agnostic New Testament scholar explains why he wrote a book defending the
+      historical existence of Jesus against those who deny it.
+  - slug: got-questions-did-jesus-exist-video
+    title: Did Jesus really exist?
+    url: https://www.youtube.com/watch?v=A6uWSoxG_Fs
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 4
+    summary: A short video on the historical evidence for Jesus, inside and outside the Bible.
+related:
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: was-jesus-copied-from-pagan-myths
+    title: Was Jesus copied from pagan myths?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

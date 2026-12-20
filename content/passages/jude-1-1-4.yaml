@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: jude-1-1-4
+reference: Jude 1:1–4
+book: jude
+chapter: 1
+verse_start: 1
+verse_end: 4
+focus_verses:
+  - 3
+translation: BSB
+passage_verses:
+  - number: 1
+    text: "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God
+      the Father, and kept in Jesus Christ:"
+  - number: 2
+    text: Mercy, peace, and love be multiplied to you.
+  - number: 3
+    text: Beloved, although I made every effort to write to you about the salvation we share, I felt it
+      necessary to write and urge you to contend earnestly for the faith entrusted once for all to
+      the saints.
+  - number: 4
+    text: For certain men have crept in among you unnoticed—ungodly ones who were designated long ago
+      for condemnation. They turn the grace of our God into a license for immorality, and they deny
+      our only Master and Lord, Jesus Christ.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Jude 1
+    source_url: https://biblehub.com/commentaries/barnes/jude/1.htm
+    text: Barnes explains that "once for all" most likely means the faith was complete when it was
+      given, so nothing was to be added to it. By "the faith" he understands the truth God has made
+      known in his word. He says we should learn what it is by studying the Bible carefully, and
+      give up no part of it.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Jude 1
+    source_url: https://biblehub.com/commentaries/jfb/jude/1.htm
+    text: The Jamieson-Fausset-Brown commentary translates the phrase as "once for all delivered" and
+      says that no other faith or revelation is to replace it. It sees this as a strong reason to
+      resist teachers who bring in something new.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-do-bible-translations-differ
+question: Why do Bible translations differ?
+category: the-bible
+answer_summary: 'The Bible was written in Hebrew, Aramaic and Greek, and no two languages match word
+  for word. Got Questions gives two main reasons for the many English versions. English changes, so
+  wording that was clear in 1611 can be hard to read now. And translators work in different ways:
+  some stay close to the form of the original words, while others put the meaning into natural
+  English. Greg Gilbert compares Mark 10:50 in five Bibles. One says a man "sprang up," another that
+  he "jumped up," another that he "rose." **The words differ, but the event is the same**. Where a
+  phrase is truly hard to translate, good Bibles say so in a footnote, and [no major teaching of the
+  Bible rests](/questions/why-are-some-verses-missing-from-newer-bibles) on one of those places.
+  Reading two or three translations side by side can help. The aim is the one Nehemiah describes:
+  that [people understand what God has said](/passages/nehemiah-8-1-8).'
+sources:
+  - name: Got Questions Ministries
+    title: What are the different English Bible versions?
+    url: https://www.gotquestions.org/Bible-versions.html
+  - name: Crossway (Greg Gilbert)
+    title: Why Are There So Many Versions of the Bible?
+    url: https://www.crossway.org/articles/why-are-there-so-many-versions-of-the-bible/
+verses:
+  - reference: Nehemiah 8:8
+    translation: BSB
+    text: So they read from the Book of the Law of God, explaining it and giving insight, so that the
+      people could understand what was being read.
+    context_page_slug: nehemiah-8-1-8
+  - reference: 2 Timothy 2:15
+    translation: BSB
+    text: Make every effort to present yourself approved to God, an unashamed workman who accurately
+      handles the word of truth.
+    context_page_slug: 2-timothy-2-14-19
+resources:
+  - slug: crossway-so-many-versions
+    title: Why Are There So Many Versions of the Bible?
+    url: https://www.crossway.org/articles/why-are-there-so-many-versions-of-the-bible/
+    type: article
+    role: start_here
+    creator: Greg Gilbert
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Compares one verse in five translations to show how much they agree.
+  - slug: got-questions-bible-versions
+    title: What are the different English Bible versions?
+    url: https://www.gotquestions.org/Bible-versions.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains the two main approaches to translation, with a list of common English versions.
+  - slug: naselli-which-translation-is-best
+    title: How Not to Argue About Which Bible Translation Is Best
+    url: https://www.thegospelcoalition.org/article/how-not-to-argue-about-which-bible-translation-is-best/
+    type: article
+    role: go_deeper
+    creator: Andrew David Naselli
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Suggests learning from several good translations instead of treating them as rivals.
+related:
+  - slug: why-are-some-verses-missing-from-newer-bibles
+    title: Why are some verses missing from newer Bibles?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

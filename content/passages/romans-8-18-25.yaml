@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-8-18-25
+reference: Romans 8:18–25
+book: romans
+chapter: 8
+verse_start: 18
+verse_end: 25
+focus_verses:
+  - 18
+translation: BSB
+passage_verses:
+  - number: 18
+    text: I consider that our present sufferings are not comparable to the glory that will be revealed
+      in us.
+  - number: 19
+    text: The creation waits in eager expectation for the revelation of the sons of God.
+  - number: 20
+    text: For the creation was subjected to futility, not by its own will, but because of the One who
+      subjected it, in hope
+  - number: 21
+    text: that the creation itself will be set free from its bondage to decay and brought into the
+      glorious freedom of the children of God.
+  - number: 22
+    text: We know that the whole creation has been groaning together in the pains of childbirth until
+      the present time.
+  - number: 23
+    text: Not only that, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we
+      wait eagerly for our adoption as sons, the redemption of our bodies.
+  - number: 24
+    text: For in this hope we were saved; but hope that is seen is no hope at all. Who hopes for what he
+      can already see?
+  - number: 25
+    text: But if we hope for what we do not yet see, we wait for it patiently.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 8
+    source_url: https://biblehub.com/commentaries/barnes/romans/8.htm
+    text: "Barnes says verse 18 begins a new section, running to verse 25, about how the gospel sustains
+      people in suffering. Having just said believers are God's adopted children, Paul turns to what
+      that means in hard times: present sufferings are real, but small next to the coming glory."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 8
+    source_url: https://biblehub.com/commentaries/mhc/romans/8.htm
+    text: Henry points out that believers' sufferings belong to this present time and are brief by
+      comparison with eternity. He reads verses 19–22 as all of creation, damaged by human sin,
+      waiting in hope for the day God sets it free along with his children.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

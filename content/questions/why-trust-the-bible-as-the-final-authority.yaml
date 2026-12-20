@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-trust-the-bible-as-the-final-authority
+question: Why trust the Bible as the final authority?
+also_asked:
+  - Why should I believe the Bible?
+  - Why is the Bible the word of God?
+category: the-bible
+answer_summary: "**Because Jesus did, and he rose from the dead**. Isn't it circular to trust the
+  Bible because the Bible says so? Tim Barnett of Stand to Reason outlines a case, learned from
+  Norman Geisler, that goes step by step. Truth can be known, so claims about God are either true or
+  false. There is [good reason to believe God exists](/questions/does-god-exist), so miracles are
+  possible. [The New Testament is reliable history](/questions/can-we-trust-the-gospels), and it
+  reports that [Jesus claimed to be God](/questions/is-jesus-really-god) and that miracles, above
+  all his resurrection, confirmed it. If Jesus is God, what he teaches is true. And he taught that
+  Scripture is God's word. He told his Father, \"[Your word is truth](/passages/john-17-14-19).\"
+  Geisler and Frank Turek point out that he answered temptation with Scripture and said it \"cannot
+  be broken.\" Ryan Leasure shows that he treated the Old Testament as inspired, accurate and
+  binding. So Scripture is the standard that tests every other claim, including the answers on this
+  site."
+sources:
+  - name: Stand to Reason (Tim Barnett)
+    title: Twelve Points That Show Christianity Is True
+    url: https://www.str.org/w/twelve-points-that-show-christianity-is-true
+  - name: CrossExamined (Ryan Leasure)
+    title: What did Jesus think about the Old Testament?
+    url: https://crossexamined.org/what-did-jesus-think-about-the-old-testament/
+  - name: Crossway (Norman L. Geisler and Frank Turek)
+    title: What Did Jesus Teach about the Bible?
+    url: https://www.crossway.org/articles/what-did-jesus-teach-about-the-bible/
+verses:
+  - reference: John 17:17
+    translation: BSB
+    text: Sanctify them by the truth; Your word is truth.
+    context_page_slug: john-17-14-19
+  - reference: 2 Timothy 3:16–17
+    translation: BSB
+    text: All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+  - reference: Matthew 24:35
+    translation: BSB
+    text: Heaven and earth will pass away, but My words will never pass away.
+    context_page_slug: matthew-24-32-35
+resources:
+  - slug: barnett-twelve-points
+    title: Twelve Points That Show Christianity Is True
+    url: https://www.str.org/w/twelve-points-that-show-christianity-is-true
+    type: article
+    role: start_here
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: A short list of steps from "truth can be known" to "the Bible is the word of God."
+  - slug: geisler-turek-jesus-teach-bible
+    title: What Did Jesus Teach about the Bible?
+    url: https://www.crossway.org/articles/what-did-jesus-teach-about-the-bible/
+    type: article
+    role: go_deeper
+    creator: Norman L. Geisler and Frank Turek
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Seven ways Jesus treated Scripture as the word of God, from a book on the case for
+      Christianity.
+  - slug: leasure-jesus-old-testament
+    title: What did Jesus think about the Old Testament?
+    url: https://crossexamined.org/what-did-jesus-think-about-the-old-testament/
+    type: article
+    role: go_deeper
+    creator: Ryan Leasure
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: null
+    summary: "Goes through what Jesus said about Scripture: inspired, accurate and authoritative."
+  - slug: turek-geisler-not-enough-faith-book
+    title: I Don't Have Enough Faith to Be an Atheist
+    url: https://www.crossway.org/books/i-dont-have-enough-faith-to-be-an-atheist-tpb-3/
+    type: book
+    role: go_deeper
+    creator: Norman L. Geisler and Frank Turek
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A book-length case for Christianity that starts with whether truth exists and moves on to
+      the beginning of the universe, design and the life of Jesus.
+  - slug: got-questions-sola-scriptura
+    title: What is sola scriptura?
+    url: https://www.gotquestions.org/sola-scriptura.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the objection that the Bible never claims to be the only final authority.
+related:
+  - slug: is-there-such-a-thing-as-absolute-truth
+    title: Is there such a thing as absolute truth?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: what-does-it-mean-for-a-book-to-be-canon
+    title: What does it mean for a book to be canon?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

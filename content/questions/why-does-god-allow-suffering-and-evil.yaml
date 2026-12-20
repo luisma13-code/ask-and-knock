@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-does-god-allow-suffering-and-evil
+question: Why does God allow suffering and evil?
+also_asked:
+  - Why do bad things happen to good people?
+  - Why does a good God let bad things happen?
+  - Why is there evil in the world?
+  - Why is there pain in the world?
+category: suffering-and-evil
+answer_summary: "The Bible doesn't tell us every reason, but there are good ones we can see. First,
+  love requires real freedom: God made people able to choose good or evil, and much suffering
+  follows from human choices whose effects spread to others. Second, a God who stopped every wrong
+  would have to stop all of us, since everyone does wrong. Third, our view is limited. A God who
+  sees all of history could have good reasons for permitting evils that look pointless to us. The
+  Bible also teaches that the purpose of life isn't comfort but knowing God, and that this life
+  isn't all there is. Above all, **God didn't stay distant from suffering**. [In Jesus he endured
+  it](/questions/where-is-god-when-i-am-suffering), and he promises [a day when every wrong is put
+  right](/passages/revelation-21-1-5)."
+sources:
+  - name: Got Questions Ministries
+    title: Why does God allow evil?
+    url: https://www.gotquestions.org/God-allow-evil.html
+  - name: Reasonable Faith (William Lane Craig)
+    title: The Problem of Evil
+    url: https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-problem-of-evil
+verses:
+  - reference: Romans 8:18
+    translation: BSB
+    text: I consider that our present sufferings are not comparable to the glory that will be revealed
+      in us.
+    context_page_slug: romans-8-18-25
+  - reference: John 16:33
+    translation: BSB
+    text: I have told you these things so that in Me you may have peace. In the world you will have
+      tribulation. But take courage; I have overcome the world!”
+    context_page_slug: john-16-25-33
+  - reference: Revelation 21:4
+    translation: BSB
+    text: ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
+      crying or pain, for the former things have passed away.”
+    context_page_slug: revelation-21-1-5
+resources:
+  - slug: got-questions-why-does-god-allow-evil
+    title: Why does God allow evil?
+    url: https://www.gotquestions.org/God-allow-evil.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short answer centered on human free will, the consequences of sin, and the hope that God
+      can bring good out of suffering, while admitting we don't always know why.
+  - slug: suffering-and-evil-logical-problem
+    title: "Suffering and Evil: The Logical Problem"
+    url: https://www.reasonablefaith.org/media/other-videos/suffering-and-evil-the-logical-problem
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: intermediate
+    duration_minutes: null
+    summary: An animated video that asks whether God and evil are logically incompatible, and explains
+      why many philosophers today think they are not.
+  - slug: walking-with-god-through-pain-and-suffering
+    title: Walking with God through Pain and Suffering
+    url: https://www.penguinrandomhouse.com/books/305141/walking-with-god-through-pain-and-suffering-by-timothy-keller/9781594634406/
+    type: book
+    role: go_deeper
+    creator: Timothy Keller
+    organization: Penguin Random House
+    audience: intermediate
+    duration_minutes: null
+    summary: Combines the intellectual problem of evil with pastoral help for people who are hurting,
+      and includes stories from people walking through loss.
+  - slug: turek-if-god-why-evil
+    title: If God, Why Evil?
+    url: https://crossexamined.org/if-god-why-evil-honoring-the-life-legacy-of-my-friend-charlie-kirk/
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: null
+    summary: A recorded campus talk asking whether evil disproves God, why God would allow evil that
+      seems pointless, and what God's final answer to evil is.
+  - slug: turek-good-god-allow-evil-and-suffering
+    title: If There Is a Good God, Why Does He Allow Evil and Suffering?
+    url: https://www.youtube.com/watch?v=HN53uHzOoXs
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 5
+    summary: A short clip in which Turek separates the logical problem of evil from the emotional one, a
+      good first video before his longer talk.
+  - slug: knechtle-harvard-we-will-face-suffering
+    title: In This Life We Will Face Suffering (Harvard)
+    url: https://www.youtube.com/watch?v=wkbZ3v3fgqE
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 33
+    summary: Harvard students press on why so many people suffer and on whether Jesus really claimed to
+      be God; the answers come in real time, not from a script.
+  - slug: got-questions-bad-things-good-people
+    title: Why does God allow bad things to happen to good people?
+    url: https://www.gotquestions.org/bad-things-good-people.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Takes on the common objection that suffering seems unfair to innocent people, and questions
+      the assumption behind the phrase "good people."
+related:
+  - slug: why-does-god-allow-natural-disasters
+    title: Why does God allow natural disasters?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-it-biblical-to-pray-to-mary-or-the-saints
+question: Is it biblical to pray to Mary or the saints?
+also_asked:
+  - Should Christians pray to Mary?
+  - Can I ask the saints to pray for me?
+  - Why do Catholics pray to Mary and the saints?
+  - Is the Hail Mary in the Bible?
+  - Can saints in heaven hear our prayers?
+  - What does the Bible say about the intercession of the saints?
+category: the-bible
+answer_summary: "No. The Bible never tells us to pray to Mary or the saints, and it never shows
+  anyone doing it. It teaches us to pray to God, and it says there is [one mediator between God and
+  men](/passages/1-timothy-2-1-7): Jesus. The Catholic Church sees this differently. Gregg Allison
+  explains that it keeps worship for God alone, but gives Mary a special devotion that includes
+  asking her to intercede. Many Catholics describe it as asking a friend to pray for you. The Bible
+  does encourage us to ask one another for prayer. But Got Questions points out that those requests
+  are always to people on earth, and that Scripture never says Mary or the saints can hear us. Mary
+  still deserves honor. Michael Brown of Ligonier notes that Scripture calls her blessed and
+  [favored by God](/passages/luke-1-26-38), and that her humble faith points us to Christ. Through
+  him, **you can come straight to God** [with confidence](/passages/hebrews-4-14-16)."
+sources:
+  - name: Got Questions Ministries
+    title: Is prayer to saints / Mary biblical?
+    url: https://www.gotquestions.org/prayer-saints-Mary.html
+  - name: The Gospel Coalition (Gregg R. Allison)
+    title: Roman Catholic Theology
+    url: https://www.thegospelcoalition.org/essay/roman-catholic-theology/
+  - name: Ligonier Ministries (Michael G. Brown)
+    title: Who Was Mary?
+    url: https://learn.ligonier.org/articles/who-was-mary
+verses:
+  - reference: 1 Timothy 2:5
+    translation: BSB
+    text: For there is one God, and there is one mediator between God and men, the man Christ Jesus,
+    context_page_slug: 1-timothy-2-1-7
+  - reference: Hebrews 4:16
+    translation: BSB
+    text: Let us then approach the throne of grace with confidence, so that we may receive mercy and
+      find grace to help us in our time of need.
+    context_page_slug: hebrews-4-14-16
+  - reference: Matthew 7:11
+    translation: BSB
+    text: So if you who are evil know how to give good gifts to your children, how much more will your
+      Father in heaven give good things to those who ask Him!
+    context_page_slug: matthew-7-7-11
+resources:
+  - slug: got-questions-prayer-saints-mary
+    title: Is prayer to saints / Mary biblical?
+    url: https://www.gotquestions.org/prayer-saints-Mary.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Quotes the Catholic Catechism and two traditional prayers to Mary, then compares them with
+      what the Bible says about prayer.
+  - slug: brown-who-was-mary
+    title: Who Was Mary?
+    url: https://learn.ligonier.org/articles/who-was-mary
+    type: article
+    role: go_deeper
+    creator: Michael G. Brown
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A pastor serving in Italy looks at Mary in Scripture. He warns against exalting her too
+      much and against ignoring her.
+  - slug: allison-roman-catholic-theology
+    title: Roman Catholic Theology
+    url: https://www.thegospelcoalition.org/essay/roman-catholic-theology/
+    type: article
+    role: go_deeper
+    creator: Gregg R. Allison
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains what the Catholic Church teaches, including about Mary, and where Protestant
+      teaching agrees and differs.
+  - slug: got-questions-intercession-of-the-saints
+    title: Is the Catholic doctrine of intercession of the saints biblical?
+    url: https://www.gotquestions.org/intercession-of-the-saints.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: "Responds to the verses most often given in support of asking the saints to pray: Hebrews
+      12:1, Revelation 5:8 and James 5:16."
+related:
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
+  - slug: which-books-are-not-in-the-bible-and-why
+    title: Which books are not in the Bible, and why?
+  - slug: was-jesus-really-born-of-a-virgin
+    title: Was Jesus really born of a virgin?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-20
+updated_at: 2026-12-20
+locale: en

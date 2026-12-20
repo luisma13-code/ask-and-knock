@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: hasnt-the-bible-been-changed
+question: Hasn't the Bible been changed over time?
+also_asked:
+  - Was the Bible changed?
+  - Has the Bible been corrupted?
+  - Is the Bible we have the original?
+category: the-bible
+answer_summary: "We don't have the original documents, but that's true of every ancient book. What
+  we do have are thousands of handwritten copies from different times and places, which scholars
+  compare to recover the original wording. [Most differences between
+  copies](/questions/why-are-some-verses-missing-from-newer-bibles) are spelling changes, word order
+  or obvious slips, and **none affects a core teaching of the Bible**. When the Dead Sea Scrolls
+  were found, their Old Testament texts, around a thousand years older than the copies known before,
+  proved remarkably close to them. Peter Williams points out that the game of telephone is designed
+  to garble a message, while scribes copied openly, could check other copies, and treated accuracy
+  as their job. [Modern translations](/questions/why-do-bible-translations-differ) work directly
+  from these ancient manuscripts, not from translations of translations. The evidence fits what
+  Isaiah wrote: \"[the word of our God stands forever](/passages/isaiah-40-6-8).\""
+sources:
+  - name: Got Questions Ministries
+    title: Has the Bible been corrupted, altered, edited, revised, or tampered with?
+    url: https://www.gotquestions.org/Bible-corrupted.html
+  - name: Crossway (Peter J. Williams)
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+verses:
+  - reference: Isaiah 40:8
+    translation: BSB
+    text: The grass withers and the flowers fall, but the word of our God stands forever.”
+    context_page_slug: isaiah-40-6-8
+  - reference: Matthew 24:35
+    translation: BSB
+    text: Heaven and earth will pass away, but My words will never pass away.
+    context_page_slug: matthew-24-32-35
+evidence:
+  - great-isaiah-scroll
+  - rylands-fragment-of-john
+resources:
+  - slug: got-questions-bible-corrupted
+    title: Has the Bible been corrupted, altered, edited, revised, or tampered with?
+    url: https://www.gotquestions.org/Bible-corrupted.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Addresses the common claim that the Bible was changed over the centuries, looking at how
+      copies compare with one another.
+  - slug: turek-nt-copied-too-many-times
+    title: Has the New Testament Been Copied Too Many Times?
+    url: https://www.youtube.com/watch?v=UogkhJRi9gY
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 1
+    summary: A one-minute answer to whether so many generations of copies mean we can't know what the
+      originals said.
+  - slug: crossway-podcast-how-reliable-is-the-new-testament
+    title: "Podcast: How Reliable Is the New Testament?"
+    url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+    type: podcast
+    role: go_deeper
+    creator: Peter J. Williams
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A Cambridge New Testament scholar discusses how the New Testament was copied and why
+      scholars can be confident about what it originally said.
+related:
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: who-decided-which-books-are-in-the-bible
+    title: Who decided which books are in the Bible?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+  - slug: why-are-some-verses-missing-from-newer-bibles
+    title: Why are some verses missing from newer Bibles?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

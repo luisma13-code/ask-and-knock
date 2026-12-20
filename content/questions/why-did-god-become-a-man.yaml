@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-did-god-become-a-man
+question: Why did God become a man?
+category: jesus-and-the-resurrection
+seasons:
+  - christmas
+answer_summary: "The Bible teaches that in Jesus, God the Son took on a real human life without
+  ceasing to be God. This is called the incarnation, which means [becoming
+  flesh](/passages/john-1-1-14). Why would he do it? **The Bible's main answer is to save us**. R.C.
+  Sproul says people were separated from God and needed a mediator, someone who could stand for both
+  sides. As a man, Jesus could obey God where we have failed, and he could [die in our
+  place](/questions/why-did-jesus-have-to-die). But it wasn't only about the cross. Darryl Dash says
+  Jesus came to unite himself with us, and that his whole life matters, not just his death. Hebrews
+  adds a personal reason: because he suffered and was tempted as we are, [he can help
+  us](/passages/hebrews-2-14-18). At Christmas, we celebrate that God didn't stay far away. He came
+  to us himself."
+sources:
+  - name: Got Questions Ministries
+    title: What is the meaning of the Incarnation of Christ?
+    url: https://www.gotquestions.org/incarnation-of-Christ.html
+  - name: Ligonier Ministries (R.C. Sproul)
+    title: Born of the Virgin Mary
+    url: https://learn.ligonier.org/articles/foundation-joy-christmas
+  - name: The Gospel Coalition Canada (Darryl Dash)
+    title: Why the Incarnation?
+    url: https://ca.thegospelcoalition.org/columns/straight-paths/why-the-incarnation/
+verses:
+  - reference: John 1:14
+    translation: BSB
+    text: The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the
+      one and only Son from the Father, full of grace and truth.
+    context_page_slug: john-1-1-14
+  - reference: Hebrews 2:14–15
+    translation: BSB
+    text: Now since the children have flesh and blood, He too shared in their humanity, so that by His
+      death He might destroy him who holds the power of death, that is, the devil, and free those
+      who all their lives were held in slavery by their fear of death.
+    context_page_slug: hebrews-2-14-18
+  - reference: Hebrews 2:17–18
+    translation: BSB
+    text: For this reason He had to be made like His brothers in every way, so that He might become a
+      merciful and faithful high priest in service to God, in order to make atonement for the sins
+      of the people. Because He Himself suffered when He was tempted, He is able to help those who
+      are being tempted.
+    context_page_slug: hebrews-2-14-18
+resources:
+  - slug: tgc-canada-why-the-incarnation
+    title: Why the Incarnation?
+    url: https://ca.thegospelcoalition.org/columns/straight-paths/why-the-incarnation/
+    type: article
+    role: start_here
+    creator: Darryl Dash
+    organization: The Gospel Coalition Canada
+    audience: beginner
+    duration_minutes: null
+    summary: A short reflection on why Jesus' whole life matters, and not only his death.
+  - slug: ligonier-born-of-the-virgin-mary
+    title: Born of the Virgin Mary
+    url: https://learn.ligonier.org/articles/foundation-joy-christmas
+    type: article
+    role: go_deeper
+    creator: R.C. Sproul
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains why our mediator had to be truly God and truly human.
+  - slug: knechtle-god-man-jesus
+    title: The One True God Revealed Himself As The God-Man Jesus
+    url: https://www.youtube.com/watch?v=6rbcSPYyr-w
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 32
+    summary: Cliffe talks with students in Texas about Jesus as God in the flesh, then asks what they
+      are living for.
+  - slug: got-questions-incarnation
+    title: What is the meaning of the Incarnation of Christ?
+    url: https://www.gotquestions.org/incarnation-of-Christ.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains the word incarnation, the evidence that Jesus was human, and why he came.
+related:
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: was-jesus-really-born-of-a-virgin
+    title: Was Jesus really born of a virgin?
+  - slug: what-does-the-bible-mean-by-the-word
+    title: What does the Bible mean by "the Word"?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

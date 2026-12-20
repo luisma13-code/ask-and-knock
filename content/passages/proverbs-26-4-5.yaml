@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: proverbs-26-4-5
+reference: Proverbs 26:4–5
+book: proverbs
+chapter: 26
+verse_start: 4
+verse_end: 5
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 4
+    text: Do not answer a fool according to his folly, or you yourself will be like him.
+  - number: 5
+    text: Answer a fool according to his folly, lest he become wise in his own eyes.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Proverbs 26
+    source_url: https://biblehub.com/commentaries/barnes/proverbs/26.htm
+    text: Barnes calls these verses "two sides of a truth." In verse 4, answering a fool means trading
+      insults and sinking to his level. In verse 5, it means saying the right word at the right time
+      to expose his folly. He notes that the apparent contradiction once led some rabbis to question
+      the book, but the pairing is deliberate.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Proverbs 26
+    source_url: https://biblehub.com/commentaries/mhc/proverbs/26.htm
+    text: Henry says the two proverbs teach us to fit our response to the person, speaking to their
+      conscience in the way most likely to do good. Sometimes silence is wiser than a reply, and
+      sometimes a reply is needed so the fool doesn't think himself wise.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

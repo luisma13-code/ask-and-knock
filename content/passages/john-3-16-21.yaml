@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-3-16-21
+reference: John 3:16–21
+book: john
+chapter: 3
+verse_start: 16
+verse_end: 21
+focus_verses:
+  - 17
+  - 18
+  - 19
+translation: BSB
+passage_verses:
+  - number: 16
+    text: For God so loved the world that He gave His one and only Son, that everyone who believes in
+      Him shall not perish but have eternal life.
+  - number: 17
+    text: For God did not send His Son into the world to condemn the world, but to save the world
+      through Him.
+  - number: 18
+    text: Whoever believes in Him is not condemned, but whoever does not believe has already been
+      condemned, because he has not believed in the name of God’s one and only Son.
+  - number: 19
+    text: "And this is the verdict: The Light has come into the world, but men loved the darkness rather
+      than the Light because their deeds were evil."
+  - number: 20
+    text: Everyone who does evil hates the Light, and does not come into the Light for fear that his
+      deeds will be exposed.
+  - number: 21
+    text: But whoever practices the truth comes into the Light, so that it may be seen clearly that what
+      he has done has been accomplished in God.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 3
+    source_url: https://biblehub.com/commentaries/barnes/john/3.htm
+    text: "Barnes compares Jesus to the bronze serpent Moses lifted up in the wilderness: anyone who
+      looked at it lived. Salvation in Christ is full, free and offered to all who come. Nothing is
+      more foolish, Barnes says, than for a dying person to refuse such an easy and effective
+      remedy."
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on John 3
+    source_url: https://biblehub.com/commentaries/jfb/john/3.htm
+    text: The Jamieson-Fausset-Brown commentary explains that the "verdict" in verse 19 is not a new
+      sentence but the revealing of a condemnation that already exists. People who deliberately
+      reject Christ, the light, show that they love darkness, and their refusal seals them in it.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

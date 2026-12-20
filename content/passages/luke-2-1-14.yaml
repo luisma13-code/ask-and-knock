@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-2-1-14
+reference: Luke 2:1–14
+book: luke
+chapter: 2
+verse_start: 1
+verse_end: 14
+focus_verses:
+  - 1
+  - 2
+  - 10
+  - 11
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Now in those days a decree went out from Caesar Augustus that a census should be taken of the
+      whole empire.
+  - number: 2
+    text: This was the first census to take place while Quirinius was governor of Syria.
+  - number: 3
+    text: And everyone went to his own town to register.
+  - number: 4
+    text: So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called
+      Bethlehem, since he was from the house and line of David.
+  - number: 5
+    text: He went there to register with Mary, who was pledged to him in marriage and was expecting a
+      child.
+  - number: 6
+    text: While they were there, the time came for her Child to be born.
+  - number: 7
+    text: And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him
+      in a manger, because there was no room for them in the inn.
+  - number: 8
+    text: And there were shepherds residing in the fields nearby, keeping watch over their flocks by
+      night.
+  - number: 9
+    text: Just then an angel of the Lord stood before them, and the glory of the Lord shone around them,
+      and they were terrified.
+  - number: 10
+    text: "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy
+      that will be for all the people:"
+  - number: 11
+    text: Today in the city of David a Savior has been born to you. He is Christ the Lord!
+  - number: 12
+    text: "And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in
+      a manger.”"
+  - number: 13
+    text: "And suddenly there appeared with the angel a great multitude of the heavenly host, praising
+      God and saying:"
+  - number: 14
+    text: “Glory to God in the highest, and on earth peace to men on whom His favor rests!”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 2
+    source_url: https://biblehub.com/commentaries/barnes/luke/2.htm
+    text: Barnes says verse 2 has puzzled readers more than almost any other in the New Testament,
+      because Quirinius became governor of Syria years after Jesus was born. The view he prefers is
+      that this was the first census linked to Quirinius, as distinct from a later one. He also
+      notes that Jesus was born into an ordinary family without wealth.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Luke 2
+    source_url: https://biblehub.com/commentaries/jfb/luke/2.htm
+    text: "The Jamieson-Fausset-Brown commentary also calls verse 2 very perplexing. It mentions the
+      reading that the census came before Quirinius was governor, but leans toward another: the
+      registration was ordered around the time of Jesus' birth, and the tax itself came later. It
+      points to the contrast between the angel's great titles for Jesus and the manger where he
+      lay."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: who-were-the-wise-men
+question: Who were the wise men?
+category: jesus-and-the-resurrection
+seasons:
+  - christmas
+answer_summary: "Matthew calls them Magi, learned men from the east. The word was used for priests,
+  interpreters of dreams and people who studied the stars. Matthew doesn't say they were kings, and
+  he doesn't say how many came. The number three comes from their three gifts, and the names
+  tradition gives them aren't in the Bible. Their home isn't certain either: Persia, Babylonia and
+  Arabia have all been suggested. They probably weren't at the manger. Matthew says [they found the
+  child in a house](/passages/matthew-2-1-12), perhaps weeks or months after the birth, and possibly
+  longer. They may have known Jewish writings about a coming king, such as [the star in Balaam's
+  prophecy](/passages/numbers-24-15-19). Greg Lanier points out how surprising they are. Israel's
+  leaders knew the Scriptures but showed no interest, while foreigners who studied the stars
+  traveled to honor Jesus. From the start, Matthew shows that **he came for all nations**."
+sources:
+  - name: The Gospel Coalition (Greg Lanier)
+    title: We Three Kings of Orient Aren't
+    url: https://www.thegospelcoalition.org/article/three-kings-orient-arent/
+  - name: Got Questions Ministries
+    title: What does the Bible say about the three wise men (Magi)?
+    url: https://www.gotquestions.org/three-wise-men.html
+verses:
+  - reference: Matthew 2:1–2
+    translation: BSB
+    text: After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east
+      arrived in Jerusalem, asking, “Where is the One who has been born King of the Jews? We saw His
+      star in the east and have come to worship Him.”
+    context_page_slug: matthew-2-1-12
+  - reference: Matthew 2:11
+    translation: BSB
+    text: On coming to the house, they saw the Child with His mother Mary, and they fell down and
+      worshiped Him. Then they opened their treasures and presented Him with gifts of gold and
+      frankincense and myrrh.
+    context_page_slug: matthew-2-1-12
+resources:
+  - slug: got-questions-three-wise-men-video
+    title: What does the Bible say about the Three Wise Men?
+    url: https://www.youtube.com/watch?v=riMEBFafR98
+    type: video
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 3
+    summary: A quick look at what the Bible says about the wise men.
+  - slug: tgc-three-kings-orient-arent
+    title: We Three Kings of Orient Aren't
+    url: https://www.thegospelcoalition.org/article/three-kings-orient-arent/
+    type: article
+    role: go_deeper
+    creator: Greg Lanier
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Asks six questions about the Magi, including how many there were, where they came from and
+      why they went to Jerusalem.
+  - slug: abr-who-were-the-magi
+    title: Who Were The Magi?
+    url: https://www.youtube.com/watch?v=alZEsBtNexs
+    type: video
+    role: go_deeper
+    creator: Bryan Windle
+    organization: Associates for Biblical Research
+    audience: intermediate
+    duration_minutes: 28
+    summary: An archaeologist discusses the history of the Magi, later traditions about them, and where
+      they might have come from.
+related:
+  - slug: what-was-the-star-of-bethlehem
+    title: What was the star of Bethlehem?
+  - slug: did-jesus-fulfill-old-testament-prophecy
+    title: Did Jesus fulfill Old Testament prophecy?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

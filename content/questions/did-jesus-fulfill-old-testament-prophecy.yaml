@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-jesus-fulfill-old-testament-prophecy
+question: Did Jesus fulfill Old Testament prophecy?
+category: jesus-and-the-resurrection
+seasons:
+  - christmas
+answer_summary: "Yes. After his resurrection, Jesus taught that [the Old Testament Scriptures were
+  about him](/passages/luke-24-25-32), and **the texts themselves point to him**. Some prophecies
+  are specific: [Micah names Bethlehem](/passages/micah-5-1-5) as the Messiah's birthplace, and
+  [Isaiah 53](/passages/isaiah-53-1-6), written centuries earlier, describes a servant rejected and
+  wounded for others' sins. Other links are patterns and themes rather than predictions. Some people
+  object that Jesus or his followers arranged the fulfillments. But no one chooses their birthplace
+  or the way they're executed. Jewish readers often understand Isaiah's servant as the people of
+  Israel, and that view deserves a fair hearing. Still, the passage describes an innocent individual
+  who suffers silently in others' place, a remarkable fit for Jesus."
+sources:
+  - name: Got Questions Ministries
+    title: How many prophecies did Jesus fulfill?
+    url: https://www.gotquestions.org/prophecies-of-Jesus.html
+  - name: Reasons to Believe (Hugh Ross)
+    title: "Fulfilled Prophecy: Evidence for the Reliability of the Bible"
+    url: https://reasons.org/christianity/bible/fulfilled-prophecy-evidence-for-the-reliability-of-the-bible
+verses:
+  - reference: Isaiah 53:5
+    translation: BSB
+    text: But He was pierced for our transgressions, He was crushed for our iniquities; the punishment
+      that brought us peace was upon Him, and by His stripes we are healed.
+    context_page_slug: isaiah-53-1-6
+  - reference: Micah 5:2
+    translation: BSB
+    text: But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come
+      forth for Me One to be ruler over Israel—One whose origins are of old, from the days of
+      eternity.
+    context_page_slug: micah-5-1-5
+  - reference: Luke 24:27
+    translation: BSB
+    text: And beginning with Moses and all the Prophets, He explained to them what was written in all
+      the Scriptures about Himself.
+    context_page_slug: luke-24-25-32
+resources:
+  - slug: got-questions-prophecies-of-jesus
+    title: How many prophecies did Jesus fulfill?
+    url: https://www.gotquestions.org/prophecies-of-Jesus.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains the difference between direct prophecies and "types," with a long table of
+      passages and their fulfillment.
+  - slug: got-questions-how-many-prophecies-video
+    title: How many prophecies did Jesus fulfill?
+    url: https://www.youtube.com/watch?v=8Mv4Hc4rsVI
+    type: video
+    role: go_deeper
+    creator: Got Questions Ministries
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: 3
+    summary: A three-minute video version of the article.
+  - slug: rtb-fulfilled-prophecy
+    title: "Fulfilled Prophecy: Evidence for the Reliability of the Bible"
+    url: https://reasons.org/christianity/bible/fulfilled-prophecy-evidence-for-the-reliability-of-the-bible
+    type: article
+    role: go_deeper
+    creator: Hugh Ross
+    organization: Reasons to Believe
+    audience: intermediate
+    duration_minutes: null
+    summary: An astronomer explains why biblical prophecy convinced him the Bible is inspired.
+related:
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: does-isaiah-7-14-say-virgin-or-young-woman
+    title: Does Isaiah 7:14 say "virgin" or "young woman"?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

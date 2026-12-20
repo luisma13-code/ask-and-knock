@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-mean-by-the-word
+question: What does the Bible mean by "the Word"?
+category: hebrew-and-greek-words
+answer_summary: "Usually God's \"word\" is his message: what he says, commands and promises. But
+  John opens his Gospel by using \"the Word\" as a name: \"the Word was with God, and [the Word was
+  God](/passages/john-1-1-14).\" Then he says that the Word became flesh. So **the Word is Jesus**.
+  He is a person, not a force or an idea, and he is [fully God](/questions/is-jesus-really-god). Why
+  use that name? John's first words, \"In the beginning,\" echo [Genesis
+  1](/passages/genesis-1-1-5), where God speaks and creation comes to be. Psalm 33 says [the heavens
+  were made](/passages/psalm-33-4-9) by the word of the LORD. Greek thinkers also used logos, John's
+  term for \"word,\" for the reason behind the universe. James Hamilton says the Old Testament and
+  John's own Gospel are the better guide to what John means. BibleProject adds that words reveal who
+  a person is. In Jesus, **God makes himself known to us in person**."
+sources:
+  - name: Crossway (James M. Hamilton Jr.)
+    title: What Did John Mean When He Called Jesus the “Word”? (John 1)
+    url: https://www.crossway.org/articles/what-did-john-mean-when-he-called-jesus-the-word-john-1/
+  - name: BibleProject
+    title: John 1
+    url: https://bibleproject.com/articles/john-1/
+  - name: Got Questions Ministries
+    title: What is the Logos?
+    url: https://www.gotquestions.org/what-is-the-Logos.html
+verses:
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
+  - reference: John 1:14
+    translation: BSB
+    text: The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the
+      one and only Son from the Father, full of grace and truth.
+    context_page_slug: john-1-1-14
+  - reference: Psalm 33:6
+    translation: BSB
+    text: By the word of the LORD the heavens were made, and all the stars by the breath of His mouth.
+    context_page_slug: psalm-33-4-9
+language_notes:
+  - word: λόγος
+    transliteration: logos
+    language: greek
+    reference: John 1:1
+    text: Logos is a common Greek word. In the New Testament it can mean a saying, a message, a report
+      or an account someone has to give. The ancient Greek translation of the Old Testament often
+      uses it for the Hebrew dabar. So the word alone doesn't tell us who "the Word" is. John does
+      that in the verses that follow.
+    source:
+      name: Thayer's Greek Lexicon
+      title: logos (Strong's Greek 3056)
+      url: https://biblehub.com/greek/3056.htm
+  - word: דָּבָר
+    transliteration: dabar
+    language: hebrew
+    reference: Psalm 33:6
+    text: Dabar can mean a word, a message, a command or a promise, and also a matter someone is talking
+      about. The lexicon counts 394 places where it is used for the word of God, as when the
+      prophets say "the word of the LORD came to me." In this psalm, God's word is what made the
+      heavens.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: dabar (Strong's Hebrew 1697)
+      url: https://biblehub.com/hebrew/1697.htm
+  - word: ἐσκήνωσεν
+    transliteration: eskenosen
+    language: greek
+    reference: John 1:14
+    text: '"Made His dwelling" could also be translated "tabernacled." The verb is related to the noun
+      the Greek Old Testament uses for the tabernacle, the tent where God lived among Israel. John
+      is saying that God now lives among his people in Jesus.'
+    source:
+      name: Crossway (James M. Hamilton Jr.)
+      title: What Did John Mean When He Called Jesus the “Word”? (John 1)
+      url: https://www.crossway.org/articles/what-did-john-mean-when-he-called-jesus-the-word-john-1/
+resources:
+  - slug: bibleproject-jesus-word-of-god
+    title: What It Means for Jesus to Be the "Word of God"
+    url: https://www.youtube.com/watch?v=XgslCbXOOIE
+    type: video
+    role: start_here
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    duration_minutes: 7
+    summary: A visual commentary on John 1 that connects the Word to God speaking in Genesis 1.
+  - slug: crossway-what-did-john-mean-word
+    title: What Did John Mean When He Called Jesus the “Word”? (John 1)
+    url: https://www.crossway.org/articles/what-did-john-mean-when-he-called-jesus-the-word-john-1/
+    type: article
+    role: go_deeper
+    creator: James M. Hamilton Jr.
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A New Testament commentary excerpt that walks through John 1:1–5 and 1:14 and explains
+      where the title comes from.
+  - slug: bibleproject-john-1-article
+    title: John 1
+    url: https://bibleproject.com/articles/john-1/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: BibleProject
+    audience: intermediate
+    duration_minutes: null
+    summary: Traces the Word through Genesis, Psalms and Proverbs, and looks at Jewish and Greek writing
+      from around John's time.
+  - slug: ligonier-godfrey-logos-greek-philosophy
+    title: When John calls Jesus "the Logos," is he referring to Greek philosophy?
+    url: https://www.youtube.com/watch?v=Zu_RXW1vNGE
+    type: video
+    role: objection
+    creator: W. Robert Godfrey
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: 2
+    summary: "A short answer to a common question: did John borrow the idea from Greek philosophy?"
+  - slug: tgc-canada-where-did-john-learn-that
+    title: "In the Beginning Was the Word: Where Did John Learn That?"
+    url: https://ca.thegospelcoalition.org/columns/detrinitate/in-the-beginning-was-the-word-where-did-john-learn-that/
+    type: article
+    role: go_deeper
+    creator: Wyatt Graham
+    organization: The Gospel Coalition Canada
+    audience: advanced
+    duration_minutes: null
+    summary: An Old Testament professor follows the link between God's Word and God's Wisdom from
+      Proverbs 8 through Jewish writings to John 1.
+related:
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: why-did-god-become-a-man
+    title: Why did God become a man?
+  - slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+    title: Do I need Hebrew and Greek to understand the Bible?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

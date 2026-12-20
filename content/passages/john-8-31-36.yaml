@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-8-31-36
+reference: John 8:31–36
+book: john
+chapter: 8
+verse_start: 31
+verse_end: 36
+focus_verses:
+  - 34
+  - 36
+translation: BSB
+passage_verses:
+  - number: 31
+    text: So He said to the Jews who had believed Him, “If you continue in My word, you are truly My
+      disciples.
+  - number: 32
+    text: Then you will know the truth, and the truth will set you free.”
+  - number: 33
+    text: “We are Abraham’s descendants,” they answered. “We have never been slaves to anyone. How can
+      You say we will be set free?”
+  - number: 34
+    text: Jesus replied, “Truly, truly, I tell you, everyone who sins is a slave to sin.
+  - number: 35
+    text: A slave does not remain in the house forever, but a son remains forever.
+  - number: 36
+    text: So if the Son sets you free, you will be free indeed.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 8
+    source_url: https://biblehub.com/commentaries/barnes/john/8.htm
+    text: Barnes says Jesus isn't talking about political slavery here, but about a soul held captive by
+      wrong desires. Because he is God's Son and the heir of all things, he has the right and the
+      power to set people free. Barnes calls this the most valuable freedom there is.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 8
+    source_url: https://biblehub.com/commentaries/mhc/john/8.htm
+    text: Matthew Henry notices that we quickly feel a loss of property or liberty, yet we may not
+      notice that sin has made us its slaves. People can argue about every kind of freedom while
+      some sin still rules them. Jesus offers freedom in the gospel, and those he sets free are
+      truly free.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

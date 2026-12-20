@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: philemon-1-8-17
+reference: Philemon 1:8–17
+book: philemon
+chapter: 1
+verse_start: 8
+verse_end: 17
+focus_verses:
+  - 15
+  - 16
+translation: BSB
+passage_verses:
+  - number: 8
+    text: So although in Christ I am bold enough to order you to do what is proper,
+  - number: 9
+    text: I prefer to appeal on the basis of love. For I, Paul, am now aged, and a prisoner of Christ
+      Jesus as well.
+  - number: 10
+    text: I appeal to you for my child Onesimus, whose father I became while I was in chains.
+  - number: 11
+    text: Formerly he was useless to you, but now he has become useful both to you and to me.
+  - number: 12
+    text: I am sending back to you him who is my very heart.
+  - number: 13
+    text: I would have liked to keep him with me, so that on your behalf he could minister to me in my
+      chains for the gospel.
+  - number: 14
+    text: But I did not want to do anything without your consent, so that your goodness will not be out
+      of compulsion, but by your own free will.
+  - number: 15
+    text: For perhaps this is why he was separated from you for a while, so that you might have him back
+      for good—
+  - number: 16
+    text: no longer as a slave, but better than a slave, as a beloved brother. He is especially beloved
+      to me, but even more so to you, both in person and in the Lord.
+  - number: 17
+    text: So if you consider me a partner, receive him as you would receive me.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Philemon 1
+    source_url: https://biblehub.com/commentaries/mhc/philemon/1.htm
+    text: "Henry notes that Paul could have commanded Philemon but chose to appeal to him in love on
+      behalf of Onesimus, Philemon's runaway slave who had become a Christian. Paul plays on the
+      name Onesimus, which means \"useful\": once useless to Philemon, he is now useful to both of
+      them."
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Philemon 1
+    source_url: https://biblehub.com/commentaries/barnes/philemon/1.htm
+    text: 'Barnes explains that "no longer as a slave" uses a Greek word meaning no more or no longer:
+      Onesimus had been in that condition but should not be regarded that way now. Paul asks
+      Philemon to receive him as a dearly loved brother, both as a person and in the Lord.'
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

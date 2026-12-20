@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-about-people-who-never-hear-about-jesus
+question: What about people who never hear about Jesus?
+also_asked:
+  - What happens to people who never heard of Jesus?
+  - Do people who never heard the gospel go to hell?
+category: other-religions
+answer_summary: This is one of the hardest questions people ask. The Bible is clear on a few things.
+  **God is perfectly just and loving**, and he will not treat anyone unfairly. Paul says everyone
+  has some [knowledge of God through creation](/passages/romans-1-18-23) and conscience, and is
+  responsible for how they respond to that light. And [salvation comes only through
+  Jesus](/questions/isnt-it-arrogant-to-say-jesus-is-the-only-way). Got Questions concludes that
+  people must hear and believe the gospel, which is why the church sends missionaries. Others,
+  called inclusivists, think God may save some who never heard of Jesus, through Jesus' work, if
+  they respond in faith to what they do know. Either way, the question for each of us is how we
+  respond to what we now know, and those of us who have heard about Jesus must decide what we will
+  do with him.
+sources:
+  - name: Got Questions Ministries
+    title: What happens to those who have never heard about Jesus?
+    url: https://www.gotquestions.org/never-heard.html
+  - name: The Gospel Coalition (Matt Smethurst)
+    title: What Happens to Those Who Never Hear the Gospel?
+    url: https://www.thegospelcoalition.org/article/what-happens-to-those-who-never-hear-gospel/
+verses:
+  - reference: Genesis 18:25
+    translation: BSB
+    text: Far be it from You to do such a thing—to kill the righteous with the wicked, so that the
+      righteous and the wicked are treated alike. Far be it from You! Will not the Judge of all the
+      earth do what is right?”
+    context_page_slug: genesis-18-22-33
+  - reference: Acts 17:26–27
+    translation: BSB
+    text: From one man He made every nation of men, that they should inhabit the whole earth; and He
+      determined their appointed times and the boundaries of their lands. God intended that they
+      would seek Him and perhaps reach out for Him and find Him, though He is not far from each one
+      of us.
+    context_page_slug: acts-17-22-31
+  - reference: Romans 1:20
+    translation: BSB
+    text: For since the creation of the world God’s invisible qualities, His eternal power and divine
+      nature, have been clearly seen, being understood from His workmanship, so that men are without
+      excuse.
+    context_page_slug: romans-1-18-23
+resources:
+  - slug: tgc-those-who-never-hear
+    title: What Happens to Those Who Never Hear the Gospel?
+    url: https://www.thegospelcoalition.org/article/what-happens-to-those-who-never-hear-gospel/
+    type: article
+    role: start_here
+    creator: Matt Smethurst
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains the inclusivist and exclusivist views in fair terms before arguing for the
+      exclusivist one.
+  - slug: turek-never-hear-about-jesus
+    title: What about those who never hear about Jesus?
+    url: https://www.youtube.com/watch?v=Lc7nec1JOkE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 7
+    summary: Turek answers what happens to people who never hear the gospel.
+  - slug: knechtle-people-who-never-hear-gospel
+    title: Can God Know Everything & What About People Who Never Hear the Gospel?
+    url: https://www.youtube.com/watch?v=wMpPDWHhY5I
+    type: video
+    role: go_deeper
+    creator: Stuart & Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 9
+    summary: Texas A&M students ask the Knechtles about God's knowledge and about people who never hear
+      the gospel.
+  - slug: got-questions-never-heard
+    title: What happens to those who have never heard about Jesus?
+    url: https://www.gotquestions.org/never-heard.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Argues that people need to hear the gospel, using the story of Cornelius in Acts 10.
+  - slug: ligonier-never-hear-the-gospel
+    title: What happens to people who never hear the gospel? If they go to hell, is God unfair?
+    url: https://learn.ligonier.org/qas/what-happens-to-people-who-never-hear-the-gospel
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Teachers wrestle honestly with whether God is unfair to those who never hear, and why this
+      drives missions.
+related:
+  - slug: do-all-religions-lead-to-the-same-god
+    title: Do all religions lead to the same God?
+  - slug: isnt-it-arrogant-to-say-jesus-is-the-only-way
+    title: Isn't it arrogant to say Jesus is the only way?
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

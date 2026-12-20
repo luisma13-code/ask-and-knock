@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-8-48-59
+reference: John 8:48–59
+book: john
+chapter: 8
+verse_start: 48
+verse_end: 59
+focus_verses:
+  - 58
+translation: BSB
+passage_verses:
+  - number: 48
+    text: The Jews answered Him, “Are we not right to say that You are a Samaritan and You have a demon?”
+  - number: 49
+    text: “I do not have a demon,” Jesus replied, “but I honor My Father, and you dishonor Me.
+  - number: 50
+    text: I do not seek My own glory. There is One who seeks it, and He is the Judge.
+  - number: 51
+    text: Truly, truly, I tell you, if anyone keeps My word, he will never see death.”
+  - number: 52
+    text: “Now we know that You have a demon!” declared the Jews. “Abraham died, and so did the
+      prophets, yet You say that anyone who keeps Your word will never taste death.
+  - number: 53
+    text: Are You greater than our father Abraham? He died, as did the prophets. Who do You claim to be?”
+  - number: 54
+    text: Jesus answered, “If I glorify Myself, My glory means nothing. The One who glorifies Me is My
+      Father, of whom you say, ‘He is our God.’
+  - number: 55
+    text: You do not know Him, but I know Him. If I said I did not know Him, I would be a liar like you.
+      But I do know Him, and I keep His word.
+  - number: 56
+    text: Your father Abraham rejoiced that he would see My day. He saw it and was glad.”
+  - number: 57
+    text: Then the Jews said to Him, “You are not yet fifty years old, and You have seen Abraham?”
+  - number: 58
+    text: “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”
+  - number: 59
+    text: At this, they picked up stones to throw at Him. But Jesus was hidden and went out of the
+      temple area.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 8
+    source_url: https://biblehub.com/commentaries/barnes/john/8.htm
+    text: Barnes notes that Jesus doesn't say "before Abraham was, I was" but "I am." Like Psalm 90:2,
+      the present tense expresses continuous, timeless existence, the kind that belongs to God. The
+      crowd's attempt to stone Jesus shows they understood him to be claiming divinity.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 8
+    source_url: https://biblehub.com/commentaries/mhc/john/8.htm
+    text: Henry connects "I am" to God's name revealed to Moses (Exodus 3:14), which speaks of God's
+      self-existence. Jesus is claiming not just to be older than Abraham but to be eternal, the
+      Creator rather than a creature like Abraham.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: if-god-exists-why-does-he-seem-hidden
+question: If God exists, why does he seem hidden?
+also_asked:
+  - Why doesn't God show himself?
+  - Why is God silent?
+  - Why can't I feel God?
+category: character-of-god
+answer_summary: "Many honest people wish God would make himself obvious. The philosopher J. L.
+  Schellenberg argues that a loving God would make sure anyone open to him could believe. J. Warner
+  Wallace, a former atheist, argues that love needs freedom: if God were overwhelmingly visible,
+  people might obey out of fear rather than love. God hasn't left himself without evidence, though.
+  The Bible says [he can be known through creation](/passages/romans-1-18-23), and [Paul told the
+  Athenians](/passages/acts-17-22-31) God placed people where they would seek him and find him. The
+  Bible also says people tend to suppress what they know of God. Above all, **God showed himself in
+  Jesus**. Feeling that God is far away is common, even for people who trust him. But Paul says he
+  is not far from any one of us."
+sources:
+  - name: Got Questions Ministries
+    title: What is divine hiddenness / the hiddenness of God?
+    url: https://www.gotquestions.org/divine-hiddenness.html
+  - name: CrossExamined (J. Warner Wallace)
+    title: Why Is God So Hidden?
+    url: https://crossexamined.org/why-is-god-so-hidden/
+verses:
+  - reference: Acts 17:26–27
+    translation: BSB
+    text: From one man He made every nation of men, that they should inhabit the whole earth; and He
+      determined their appointed times and the boundaries of their lands. God intended that they
+      would seek Him and perhaps reach out for Him and find Him, though He is not far from each one
+      of us.
+    context_page_slug: acts-17-22-31
+  - reference: John 20:29
+    translation: BSB
+    text: Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have
+      not seen and yet have believed.”
+    context_page_slug: john-20-24-31
+resources:
+  - slug: ce-why-is-god-so-hidden
+    title: Why Is God So Hidden?
+    url: https://crossexamined.org/why-is-god-so-hidden/
+    type: article
+    role: start_here
+    creator: J. Warner Wallace
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: null
+    summary: A former atheist explains why a world where love is possible might be one where God is
+      partly hidden.
+  - slug: turek-agnostic-hiddenness
+    title: Frank Encourages Agnostic Who Struggles with the Hiddenness of God
+    url: https://www.youtube.com/watch?v=-8S7LlY3PUM
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 9
+    summary: A conversation with a self-described open-minded agnostic who can't find clear evidence for
+      God.
+  - slug: got-questions-divine-hiddenness
+    title: What is divine hiddenness?
+    url: https://www.gotquestions.org/divine-hiddenness.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains Schellenberg's argument from hiddenness and how it can be answered.
+  - slug: turek-why-is-god-so-mysterious
+    title: If God Wants to Be Known, Why Is He So Mysterious?
+    url: https://www.youtube.com/watch?v=GSWUUn6HDW4
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 3
+    summary: A short reflection on why God is hard to understand fully.
+  - slug: tgc-lewis-why-god-seems-silent
+    title: C. S. Lewis on Why God Seems Silent
+    url: https://www.thegospelcoalition.org/article/lewis-till-we-have-faces/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: How C. S. Lewis's novel Till We Have Faces answers the feeling that God is silent.
+related:
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: isnt-faith-just-believing-without-evidence
+    title: Isn't faith just believing without evidence?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

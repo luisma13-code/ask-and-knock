@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-15-12-20
+reference: 1 Corinthians 15:12–20
+book: 1-corinthians
+chapter: 15
+verse_start: 12
+verse_end: 20
+focus_verses:
+  - 17
+translation: BSB
+passage_verses:
+  - number: 12
+    text: But if it is preached that Christ has been raised from the dead, how can some of you say that
+      there is no resurrection of the dead?
+  - number: 13
+    text: If there is no resurrection of the dead, then not even Christ has been raised.
+  - number: 14
+    text: And if Christ has not been raised, our preaching is worthless, and so is your faith.
+  - number: 15
+    text: In that case, we are also exposed as false witnesses about God. For we have testified about
+      God that He raised Christ from the dead, but He did not raise Him if in fact the dead are not
+      raised.
+  - number: 16
+    text: For if the dead are not raised, then not even Christ has been raised.
+  - number: 17
+    text: And if Christ has not been raised, your faith is futile; you are still in your sins.
+  - number: 18
+    text: Then those also who have fallen asleep in Christ have perished.
+  - number: 19
+    text: If our hope in Christ is for this life alone, we are to be pitied more than all men.
+  - number: 20
+    text: But Christ has indeed been raised from the dead, the firstfruits of those who have fallen
+      asleep.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 15
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/15.htm
+    text: "Barnes explains Paul's reasoning: forgiveness depends on Jesus' death and resurrection. If
+      Jesus wasn't raised, he was not who he claimed to be, and believers' hope of being forgiven
+      through him would be empty. Christianity stakes everything on a historical event."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 15
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/15.htm
+    text: Henry notes that Paul answers people who denied any resurrection by tying it to Christ's. If
+      Christ isn't risen, there is no salvation, and Christians, who were persecuted for their
+      faith, would be worse off than anyone. But Christ has been raised, as verse 20 declares.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

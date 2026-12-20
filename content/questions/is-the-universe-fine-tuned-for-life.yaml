@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-the-universe-fine-tuned-for-life
+question: Is the universe fine-tuned for life?
+category: gods-existence
+answer_summary: "\"Fine-tuning\" describes a fact, not a conclusion: the basic constants and
+  quantities of physics fall within extremely narrow ranges that allow life. If the balance of
+  matter and antimatter, the universe's rate of expansion or its early low disorder were slightly
+  different, there would be no stars, planets or people. There are three possible explanations:
+  physical necessity, chance or design. Necessity would mean a lifeless universe is impossible, but
+  nothing in physics requires these values. Chance usually appeals to countless other universes,
+  which no one has observed. William Lane Craig argues that **design is the best explanation**.
+  Skeptics disagree, and fine-tuning alone can't tell us [who the designer
+  is](/questions/does-god-exist). But it fits the Bible's picture of a Creator who [made the world
+  to be lived in](/passages/isaiah-45-18-19)."
+sources:
+  - name: Reasonable Faith (William Lane Craig)
+    title: Design from Fine-Tuning
+    url: https://www.reasonablefaith.org/design-from-fine-tuning
+  - name: Got Questions Ministries
+    title: What is the teleological argument for the existence of God?
+    url: https://www.gotquestions.org/teleological-argument.html
+verses:
+  - reference: Isaiah 45:18
+    translation: BSB
+    text: "For thus says the LORD, who created the heavens—He is God; He formed the earth and fashioned
+      it; He established it; He did not create it to be empty, but formed it to be inhabited: “I am
+      the LORD, and there is no other."
+    context_page_slug: isaiah-45-18-19
+  - reference: Psalm 19:1
+    translation: BSB
+    text: For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies
+      proclaim the work of His hands.
+    context_page_slug: psalm-19-1-6
+resources:
+  - slug: fine-tuning-of-the-universe
+    title: The Fine-Tuning of the Universe
+    url: https://www.youtube.com/watch?v=EE76nwimuT0
+    type: video
+    role: start_here
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    duration_minutes: null
+    summary: An animated video on why the physical constants seem finely balanced for life, and what
+      explanations are on offer.
+  - slug: craig-multiverse-and-fine-tuning
+    title: William Lane Craig Talks Multiverse & Fine-Tuning
+    url: https://www.youtube.com/watch?v=7c9jXv-kYcM
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 6
+    summary: Craig explains the multiverse hypothesis and why he thinks it fails to explain away a
+      cosmic designer.
+  - slug: got-questions-teleological-argument
+    title: What is the teleological argument for the existence of God?
+    url: https://www.gotquestions.org/teleological-argument.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains arguments from design, including fine-tuning, along with their strengths and the
+      common objections to them.
+  - slug: turek-fine-tuning-survival-bias
+    title: Is the fine-tuning argument a survival bias?
+    url: https://www.youtube.com/watch?v=Nwu-OcgHk9g
+    type: video
+    role: objection
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 4
+    summary: A student argues that we only notice fine-tuning because we're here to observe it. Turek
+      answers with a firing-squad illustration.
+related:
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: who-created-god
+    title: If everything needs a cause, who created God?
+  - slug: do-science-and-faith-conflict
+    title: Do science and faith conflict?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

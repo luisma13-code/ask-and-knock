@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-jesus-really-god
+question: Is Jesus really God?
+also_asked:
+  - Did Jesus claim to be God?
+  - Is Jesus the Son of God?
+  - Did Jesus ever say he was God?
+category: jesus-and-the-resurrection
+answer_summary: "Yes. John opens his Gospel by saying that \"[the Word was
+  God](/passages/john-1-1-14).\" Jesus never said the exact words \"I am God,\" but **he claimed it
+  in ways his Jewish listeners understood**. He said \"[before Abraham was born, I
+  am](/passages/john-8-48-59),\" using the name God gave himself to Moses, and \"[I and the Father
+  are one](/passages/john-10-22-33).\" Both times the crowd tried to stone him for blasphemy. [He
+  forgave sins](/passages/mark-2-1-12), which only God can do, and accepted worship, as when Thomas
+  called him \"[my Lord and my God](/passages/john-20-24-31).\" His followers, Jews who believed in
+  one God, worshiped him within a few years of his death. Muslims and Jehovah's Witnesses deny that
+  Jesus is God, so read these passages in context for yourself. The Bible's answer is clear: **Jesus
+  is God the Son**, who became one of us, and he doesn't leave room to be just a good teacher."
+sources:
+  - name: Got Questions Ministries
+    title: Is Jesus God? Why should I believe that Jesus is God?
+    url: https://www.gotquestions.org/is-Jesus-God.html
+  - name: Stand to Reason (Melinda Penner)
+    title: Where Did Jesus Claim to Be God?
+    url: https://www.str.org/w/where-did-jesus-claim-to-be-god-
+verses:
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
+  - reference: John 8:58
+    translation: BSB
+    text: “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”
+    context_page_slug: john-8-48-59
+  - reference: Mark 2:5–7
+    translation: BSB
+    text: When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some
+      of the scribes were sitting there and thinking in their hearts, “Why does this man speak like
+      this? He is blaspheming! Who can forgive sins but God alone?”
+    context_page_slug: mark-2-1-12
+resources:
+  - slug: str-where-did-jesus-claim-to-be-god
+    title: Where Did Jesus Claim to Be God?
+    url: https://www.str.org/w/where-did-jesus-claim-to-be-god-
+    type: article
+    role: start_here
+    creator: Melinda Penner
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Explains that Jesus usually claimed divinity through actions and titles his Jewish audience
+      understood, such as forgiving sins and using "I am."
+  - slug: str-jesus-unique-claims
+    title: Jesus' Unique Claims About Himself
+    url: https://www.str.org/w/jesus-unique-claims-about-himself
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: A compact list of what Jesus said about himself in the Gospels, with the verses for each.
+  - slug: knechtle-harvard-we-will-face-suffering
+    title: In This Life We Will Face Suffering (Harvard)
+    url: https://www.youtube.com/watch?v=wkbZ3v3fgqE
+    type: video
+    role: go_deeper
+    creator: Cliffe & Stuart Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 33
+    summary: Harvard students press on why so many people suffer and on whether Jesus really claimed to
+      be God; the answers come in real time, not from a script.
+  - slug: str-response-alex-oconnor-jesus-deity
+    title: A Response to Alex O'Connor on Jesus' Deity
+    url: https://www.str.org/w/a-response-to-alex-o-connor-on-jesus-deity
+    type: article
+    role: objection
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Takes up a popular skeptic's argument that Jesus denies being God in John 10, and offers a
+      different reading of the passage.
+  - slug: str-can-god-have-a-god
+    title: Can God Have a God?
+    url: https://www.str.org/w/can-god-have-a-god-
+    type: article
+    role: objection
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Answers the objection that Jesus calls the Father "my God," explaining it in light of Jesus
+      being both human and divine.
+related:
+  - slug: wasnt-jesus-just-a-good-moral-teacher
+    title: Wasn't Jesus just a good moral teacher?
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: did-jesus-fulfill-old-testament-prophecy
+    title: Did Jesus fulfill Old Testament prophecy?
+  - slug: why-does-the-bible-say-lord-in-capital-letters
+    title: Why does the Bible say "LORD" in capital letters?
+  - slug: how-are-jehovahs-witness-beliefs-different-from-the-bible
+    title: How are Jehovah's Witness beliefs different from what the Bible teaches?
+  - slug: what-does-the-bible-mean-by-the-word
+    title: What does the Bible mean by "the Word"?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-11-25
+updated_at: 2026-12-13
+locale: en

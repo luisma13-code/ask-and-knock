@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-i-need-hebrew-and-greek-to-understand-the-bible
+question: Do I need Hebrew and Greek to understand the Bible?
+category: hebrew-and-greek-words
+answer_summary: "No. **The Bible's main message is clear in any good translation**, and Got
+  Questions calls the major English ones excellent. They are translated from the Hebrew, Aramaic and
+  Greek, not from older English Bibles. Some things do get lost, though. One word rarely matches
+  another exactly, so wordplay, repeated words and shades of meaning can disappear. The same article
+  compares it to watching the same program on a basic TV and a large, sharp one: the story is the
+  same, but you see more detail. Comparing [two or three
+  translations](/questions/why-do-bible-translations-differ) shows many of these places. Be careful,
+  too, with claims about what a word \"really\" means. Justin Dillehay warns that a word's meaning
+  comes from how people used it, not from its root, and that a popular idea, that agape and philos
+  are two different kinds of love, doesn't hold up. The Bible itself shows [people being helped to
+  understand it](/passages/nehemiah-8-1-8)."
+sources:
+  - name: Got Questions Ministries
+    title: Is it important to know Greek and Hebrew when studying the Bible?
+    url: https://www.gotquestions.org/Greek-Hebrew-Bible.html
+  - name: The Gospel Coalition (Justin Dillehay)
+    title: 3 Ways Not to Use Greek in Bible Study
+    url: https://www.thegospelcoalition.org/article/3-ways-not-to-use-greek-in-bible-study/
+verses:
+  - reference: Nehemiah 8:8
+    translation: BSB
+    text: So they read from the Book of the Law of God, explaining it and giving insight, so that the
+      people could understand what was being read.
+    context_page_slug: nehemiah-8-1-8
+  - reference: 2 Timothy 3:16–17
+    translation: BSB
+    text: All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+resources:
+  - slug: str-so-many-translations-reliable
+    title: With So Many Bible Translations, Is the Bible Still Reliable?
+    url: https://www.youtube.com/watch?v=HS3lw68Qcik
+    type: video
+    role: start_here
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: 3
+    summary: Answers the claim that the Bible has been translated too many times to trust.
+  - slug: knechtle-only-original-greek
+    title: Student Says Only Original Greek Texts Are Legitimate ?
+    url: https://www.youtube.com/watch?v=7hajlP_K8js
+    type: video
+    role: objection
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: intermediate
+    duration_minutes: 36
+    summary: Cliffe Knechtle talks with a student who trusts only the original Greek.
+  - slug: mcdowell-ward-why-so-many-translations
+    title: Why So Many Bible Translations/Which One is Best? (ft. Mark Ward)
+    url: https://www.youtube.com/watch?v=13gzStbU9qs
+    type: video
+    role: go_deeper
+    creator: Sean McDowell
+    organization: Sean McDowell
+    audience: intermediate
+    duration_minutes: 46
+    summary: An interview with Mark Ward about why translations differ and how to choose one.
+  - slug: tgc-three-ways-not-to-use-greek
+    title: 3 Ways Not to Use Greek in Bible Study
+    url: https://www.thegospelcoalition.org/article/3-ways-not-to-use-greek-in-bible-study/
+    type: article
+    role: go_deeper
+    creator: Justin Dillehay
+    organization: The Gospel Coalition
+    audience: beginner
+    duration_minutes: null
+    summary: Three common mistakes with Greek words, with everyday English examples.
+related:
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: if-his-name-was-yeshua-why-do-we-say-jesus
+    title: If his name was Yeshua, why do we say Jesus?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

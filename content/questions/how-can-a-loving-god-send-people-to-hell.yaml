@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-can-a-loving-god-send-people-to-hell
+question: How can a loving God send people to hell?
+also_asked:
+  - Is hell real?
+  - Why would God send people to hell?
+  - Is hell forever?
+  - Do good people go to hell?
+category: character-of-god
+answer_summary: "The question often assumes love means approving of whatever people do. But in the
+  Bible, love seeks someone's real good and doesn't ignore evil. A judge who let every criminal go
+  free would not be good. Tim Barnett notes that people choose sin, not hell, but hell is the just
+  penalty for sin, as prison is for a crime. God is the one who judges, yet people are not passive
+  victims. Jesus said God sent his Son [not to condemn the world but to save
+  it](/passages/john-3-16-21), and the verdict falls on those who prefer darkness to light. God is
+  patient and [doesn't want anyone to perish](/passages/2-peter-3-8-10). The cross is where his love
+  and justice meet: [Jesus took the penalty](/questions/why-did-jesus-have-to-die) so that **anyone
+  who trusts him can be forgiven**."
+sources:
+  - name: Got Questions Ministries
+    title: How can a loving God send someone to hell?
+    url: https://www.gotquestions.org/loving-God-send-someone-hell.html
+  - name: Stand to Reason (Tim Barnett)
+    title: Why Do People Go to Hell?
+    url: https://www.str.org/w/why-do-people-go-to-hell-
+verses:
+  - reference: John 3:17–19
+    translation: BSB
+    text: "For God did not send His Son into the world to condemn the world, but to save the world
+      through Him. Whoever believes in Him is not condemned, but whoever does not believe has
+      already been condemned, because he has not believed in the name of God’s one and only Son. And
+      this is the verdict: The Light has come into the world, but men loved the darkness rather than
+      the Light because their deeds were evil."
+    context_page_slug: john-3-16-21
+  - reference: 2 Peter 3:9
+    translation: BSB
+    text: The Lord is not slow in keeping His promise as some understand slowness, but is patient with
+      you, not wanting anyone to perish but everyone to come to repentance.
+    context_page_slug: 2-peter-3-8-10
+language_notes:
+  - word: γέεννα
+    transliteration: geenna
+    language: greek
+    reference: Matthew 5:22
+    text: Often translated "hell." The word comes from the Valley of Hinnom, just outside Jerusalem,
+      where some people had once sacrificed children to the god Molech. By Jesus' time the name of
+      that terrible place was used for God's final judgment.
+    source:
+      name: Thayer's Greek Lexicon
+      title: geenna (Strong's Greek 1067)
+      url: https://biblehub.com/greek/1067.htm
+resources:
+  - slug: got-questions-loving-god-hell
+    title: How can a loving God send someone to hell?
+    url: https://www.gotquestions.org/loving-God-send-someone-hell.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Defines love and justice from the Bible and shows how both meet at the cross.
+  - slug: mcdowell-loving-god-hell
+    title: How Can a Loving God Send Someone to Hell?
+    url: https://www.youtube.com/watch?v=DCIagUoqMvE
+    type: video
+    role: go_deeper
+    creator: Sean McDowell
+    organization: Sean McDowell
+    audience: beginner
+    duration_minutes: 8
+    summary: A short teaching video on hell, justice and human choice.
+  - slug: str-why-do-people-go-to-hell
+    title: Why Do People Go to Hell?
+    url: https://www.str.org/w/why-do-people-go-to-hell-
+    type: article
+    role: go_deeper
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Uses the picture of a just judge to explain whether God sends people to hell or people
+      choose it.
+  - slug: crossway-is-hell-real
+    title: Is Hell Real?
+    url: https://www.crossway.org/articles/is-hell-real/
+    type: article
+    role: go_deeper
+    creator: Dane Ortlund
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Walks through what Scripture teaches about hell, alongside the grace offered in the gospel.
+  - slug: turek-why-create-people-hell
+    title: Why did God create people He knew would go to Hell?
+    url: https://www.youtube.com/watch?v=DGh8C4fC9XA
+    type: video
+    role: objection
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 2
+    summary: A short answer to one of the sharpest follow-up questions about hell.
+related:
+  - slug: what-about-people-who-never-hear-about-jesus
+    title: What about people who never hear about Jesus?
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

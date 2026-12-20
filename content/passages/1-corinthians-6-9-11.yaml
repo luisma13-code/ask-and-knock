@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-6-9-11
+reference: 1 Corinthians 6:9–11
+book: 1-corinthians
+chapter: 6
+verse_start: 9
+verse_end: 11
+focus_verses:
+  - 11
+translation: BSB
+passage_verses:
+  - number: 9
+    text: "Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived:
+      Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform
+      homosexual acts,"
+  - number: 10
+    text: nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor swindlers, will inherit
+      the kingdom of God.
+  - number: 11
+    text: And that is what some of you were. But you were washed, you were sanctified, you were
+      justified, in the name of the Lord Jesus Christ and by the Spirit of our God.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 6
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/6.htm
+    text: Barnes draws hope from the words about what some of the Corinthians used to be. They show how
+      far God's grace can reach, and that no one should be given up as beyond help. Remembering
+      their own past should also make Christians humble and thankful.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 6
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/6.htm
+    text: "Matthew Henry stresses that Paul's list covers every kind of wrongdoing, and warns readers
+      not to assume they can hold on to sin and still belong to God. He then points to the change
+      grace makes: Christ's death removes guilt, and the Holy Spirit makes people holy. The two
+      always go together."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: daniel-3-13-18
+reference: Daniel 3:13–18
+book: daniel
+chapter: 3
+verse_start: 13
+verse_end: 18
+focus_verses:
+  - 17
+  - 18
+translation: BSB
+passage_verses:
+  - number: 13
+    text: Then Nebuchadnezzar, furious with rage, summoned Shadrach, Meshach, and Abednego. So these men
+      were brought before the king,
+  - number: 14
+    text: and Nebuchadnezzar said to them, “Shadrach, Meshach, and Abednego, is it true that you do not
+      serve my gods or worship the golden statue I have set up?
+  - number: 15
+    text: Now when you hear the sound of the horn, flute, zither, lyre, harp, pipes, and all kinds of
+      music, if you are ready to fall down and worship the statue I have made, very good. But if you
+      refuse to worship, you will be thrown at once into the blazing fiery furnace. Then what god
+      will be able to deliver you from my hands?”
+  - number: 16
+    text: Shadrach, Meshach, and Abednego replied to the king, “O Nebuchadnezzar, we have no need to
+      answer you in this matter.
+  - number: 17
+    text: If the God whom we serve exists, then He is able to deliver us from the blazing fiery furnace
+      and from your hand, O king.
+  - number: 18
+    text: But even if He does not, let it be known to you, O king, that we will not serve your gods or
+      worship the golden statue you have set up.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Daniel 3
+    source_url: https://biblehub.com/commentaries/barnes/daniel/3.htm
+    text: "Barnes says the three men had no doubt that God could save them, and they left the result to
+      him. They asked only one question: what is right? They were captives, far from home, with no
+      powerful friends and a horrible death in front of them, and their minds were made up."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Daniel 3
+    source_url: https://biblehub.com/commentaries/mhc/daniel/3.htm
+    text: Matthew Henry points out that they didn't stop to weigh life against death, or look for a
+      clever way around the question. They would rather suffer than sin. He calls it as great a
+      miracle that God kept them from giving in as that he kept them from the fire.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

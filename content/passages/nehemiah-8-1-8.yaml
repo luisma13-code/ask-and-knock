@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: nehemiah-8-1-8
+reference: Nehemiah 8:1–8
+book: nehemiah
+chapter: 8
+verse_start: 1
+verse_end: 8
+focus_verses:
+  - 8
+translation: BSB
+passage_verses:
+  - number: 1
+    text: At that time all the people gathered together in the square before the Water Gate, and they
+      asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded
+      for Israel.
+  - number: 2
+    text: On the first day of the seventh month, Ezra the priest brought the Law before the assembly of
+      men and women and all who could listen and understand.
+  - number: 3
+    text: So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate,
+      in front of the men and women and those who could understand. And all the people listened
+      attentively to the Book of the Law.
+  - number: 4
+    text: Ezra the scribe stood on a high wooden platform built for this occasion. At his right side
+      stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah, and at his left were Pedaiah,
+      Mishael, Malchijah, Hashum, Hash-baddanah, Zechariah, and Meshullam.
+  - number: 5
+    text: Ezra opened the book in full view of all the people, since he was standing above them all, and
+      as he opened it, all the people stood up.
+  - number: 6
+    text: Then Ezra blessed the LORD, the great God, and with their hands uplifted, all the people said,
+      “Amen, Amen!” Then they bowed down and worshiped the LORD with their faces to the ground.
+  - number: 7
+    text: The Levites—Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita,
+      Azariah, Jozabad, Hanan, and Pelaiah—instructed the people in the Law as they stood in their
+      places.
+  - number: 8
+    text: So they read from the Book of the Law of God, explaining it and giving insight, so that the
+      people could understand what was being read.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Nehemiah 8
+    source_url: https://biblehub.com/commentaries/barnes/nehemiah/8.htm
+    text: Barnes gives two possible meanings for how the Levites helped. They may have put the Hebrew
+      into Aramaic for the listeners, or they may simply have explained the parts that were hard to
+      follow.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Nehemiah 8
+    source_url: https://biblehub.com/commentaries/mhc/nehemiah/8.htm
+    text: Matthew Henry says that people who hear God's word need to understand it, or it is only sound
+      to them. That is why teachers should explain the Bible and not just read it aloud.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

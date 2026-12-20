@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-3-1-6
+reference: Luke 3:1–6
+book: luke
+chapter: 3
+verse_start: 1
+verse_end: 6
+focus_verses:
+  - 1
+translation: BSB
+passage_verses:
+  - number: 1
+    text: In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of
+      Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and
+      Lysanias tetrarch of Abilene,
+  - number: 2
+    text: during the high priesthood of Annas and Caiaphas, the word of God came to John son of
+      Zechariah in the wilderness.
+  - number: 3
+    text: He went into all the region around the Jordan, preaching a baptism of repentance for the
+      forgiveness of sins,
+  - number: 4
+    text: "as it is written in the book of the words of Isaiah the prophet: “A voice of one calling in
+      the wilderness, ‘Prepare the way for the Lord, make straight paths for Him."
+  - number: 5
+    text: Every valley shall be filled in, and every mountain and hill made low. The crooked ways shall
+      be made straight, and the rough ways smooth.
+  - number: 6
+    text: And all humanity will see God’s salvation.’”
+evidence:
+  - pilate-stone
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 3
+    source_url: https://biblehub.com/commentaries/barnes/luke/3.htm
+    text: Barnes explains the rulers Luke lists. Herod the Great's kingdom had been split among his
+      sons. When Archelaus was banished, Judea became a Roman province run by governors, and Pontius
+      Pilate was the fifth of them. Herod Antipas ruled Galilee. Luke's dating fixes the start of
+      John the Baptist's ministry in real history.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Luke 3
+    source_url: https://biblehub.com/commentaries/jfb/luke/3.htm
+    text: The Jamieson-Fausset-Brown commentary notes that no other passage in the New Testament dates
+      an event this precisely. It fits Luke's stated aim of writing an orderly, carefully
+      investigated account, and it marks the opening of a new era in God's dealings with his people.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

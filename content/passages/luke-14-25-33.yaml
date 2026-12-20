@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-14-25-33
+reference: Luke 14:25–33
+book: luke
+chapter: 14
+verse_start: 25
+verse_end: 33
+focus_verses:
+  - 26
+  - 27
+translation: BSB
+passage_verses:
+  - number: 25
+    text: Now large crowds were traveling with Jesus, and He turned and said to them,
+  - number: 26
+    text: “If anyone comes to Me and does not hate his father and mother and wife and children and
+      brothers and sisters—yes, even his own life—he cannot be My disciple.
+  - number: 27
+    text: And whoever does not carry his cross and follow Me cannot be My disciple.
+  - number: 28
+    text: Which of you, wishing to build a tower, does not first sit down and count the cost to see if
+      he has the resources to complete it?
+  - number: 29
+    text: Otherwise, if he lays the foundation and is unable to finish the work, everyone who sees it
+      will ridicule him,
+  - number: 30
+    text: saying, ‘This man could not finish what he started to build.’
+  - number: 31
+    text: Or what king on his way to war with another king will not first sit down and consider whether
+      he can engage with ten thousand men the one coming against him with twenty thousand?
+  - number: 32
+    text: And if he is unable, he will send a delegation while the other king is still far off, to ask
+      for terms of peace.
+  - number: 33
+    text: In the same way, any one of you who does not give up everything he has cannot be My disciple.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 14
+    source_url: https://biblehub.com/commentaries/mhc/luke/14.htm
+    text: "Matthew Henry says Jesus wants people to think before they follow him. The two short stories
+      make the point: one is about what it costs to be a disciple, and the other about the dangers.
+      The cost includes giving up even the sins we love most."
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Luke 14
+    source_url: https://biblehub.com/commentaries/jfb/luke/14.htm
+    text: The Jamieson-Fausset-Brown commentary says both pictures appeal to common sense. Nobody starts
+      an expensive building without checking that they can finish it, and no wise ruler goes to war
+      against a stronger army without thinking it through.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

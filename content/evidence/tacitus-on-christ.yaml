@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: tacitus-on-christ
+name: Tacitus on the death of Christ
+kind: ancient_writing
+date: about AD 116–117
+shows: In his Annals (15.44), the Roman historian Tacitus says that Christ, from whom Christians got
+  their name, was executed under Pontius Pilate while Tiberius was emperor. He despised Christians,
+  so he had no reason to help their case, and his account fits the Gospels.
+does_not_show: He wrote more than 80 years after the event and doesn't say where he got his
+  information. He doesn't report the resurrection, and his words can't tell us who Jesus is.
+sources:
+  - name: Biblical Archaeology Society (Lawrence Mykytiuk)
+    title: Did Jesus Exist? Searching for Evidence Beyond the Bible
+    url: https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/did-jesus-exist/
+  - name: bethinking.org (UCCF)
+    title: Ancient Evidence for Jesus from Non-Christian Sources
+    url: https://www.bethinking.org/jesus/ancient-evidence-for-jesus-from-non-christian-sources
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-13
+updated_at: 2026-12-13
+locale: en

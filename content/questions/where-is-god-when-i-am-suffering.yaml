@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: where-is-god-when-i-am-suffering
+question: Where is God when I'm suffering?
+also_asked:
+  - Why is God letting me go through this?
+  - Does God care when I hurt?
+  - Where is God in my pain?
+category: suffering-and-evil
+answer_summary: When you're hurting, arguments often aren't what you need first. The Bible says God
+  is [close to the brokenhearted](/passages/psalm-34-15-22), and that he is present everywhere, so
+  no one suffers out of his sight. If you trust Jesus, God is with you in the pain, and if you don't
+  yet, he is inviting you to come to him. Jesus himself cried out on the cross, "My God, My God, why
+  have You forsaken Me?" [He knows suffering from the inside](/passages/hebrews-4-14-16), so when we
+  pray, **we pray to a God who understands**. The cross and the empty tomb also show that God can
+  bring life out of the worst loss. Paul, who suffered a great deal, called his troubles [light and
+  brief](/passages/2-corinthians-4-16-18) compared with the glory to come.
+sources:
+  - name: Got Questions Ministries
+    title: Where is God now? Where is God when it hurts?
+    url: https://www.gotquestions.org/where-is-God.html
+  - name: Reasonable Faith (William Lane Craig)
+    title: The Problem of Evil
+    url: https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-problem-of-evil
+verses:
+  - reference: Psalm 34:18
+    translation: BSB
+    text: The LORD is near to the brokenhearted; He saves the contrite in spirit.
+    context_page_slug: psalm-34-15-22
+  - reference: Hebrews 4:15
+    translation: BSB
+    text: For we do not have a high priest who is unable to sympathize with our weaknesses, but we have
+      one who was tempted in every way that we are, yet was without sin.
+    context_page_slug: hebrews-4-14-16
+  - reference: 2 Corinthians 4:17
+    translation: BSB
+    text: For our light and momentary affliction is producing for us an eternal weight of glory that is
+      far beyond comparison.
+    context_page_slug: 2-corinthians-4-16-18
+resources:
+  - slug: got-questions-where-is-god
+    title: Where is God now? Where is God when it hurts?
+    url: https://www.gotquestions.org/where-is-God.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: "A short, pastoral answer: God is everywhere and near to those who trust him, Jesus also
+      cried out in pain, and God works even through what we can't understand yet."
+  - slug: koukl-does-god-care-about-our-pain
+    title: Does God Care About Our Pain and Suffering?
+    url: https://www.youtube.com/watch?v=aYp3DoKckOk
+    type: video
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: 1
+    summary: A one-minute answer from Greg Koukl to the question of whether God cares when we hurt.
+  - slug: turek-why-did-god-let-my-family-suffer
+    title: "Sincere Student Asks: Why Did God Let My Family Suffer?"
+    url: https://www.youtube.com/watch?v=eEqGUhVSQl0
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 7
+    summary: Turek responds to a student's questions about suffering in their family and explains why he
+      thinks only the gospel makes sense of suffering.
+  - slug: songs-of-suffering-joni-eareckson-tada
+    title: "Songs of Suffering: Joni Eareckson Tada"
+    url: https://www.youtube.com/watch?v=gG0xdP576cc
+    type: video
+    role: go_deeper
+    creator: Joni Eareckson Tada
+    organization: Crossway
+    audience: beginner
+    duration_minutes: 13
+    summary: Joni Eareckson Tada, paralyzed since a diving accident as a teenager, reflects on decades
+      of hardship and chronic pain and how she has found God in it.
+related:
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: why-does-god-allow-natural-disasters
+    title: Why does God allow natural disasters?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-13
+locale: en

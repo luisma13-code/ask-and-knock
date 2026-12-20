@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: micah-5-1-5
+reference: Micah 5:1–5
+book: micah
+chapter: 5
+verse_start: 1
+verse_end: 5
+focus_verses:
+  - 2
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Now, O daughter of troops, mobilize your troops; for a siege is laid against us! With a rod
+      they will strike the cheek of the judge of Israel.
+  - number: 2
+    text: But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come
+      forth for Me One to be ruler over Israel—One whose origins are of old, from the days of
+      eternity.
+  - number: 3
+    text: Therefore Israel will be abandoned until she who is in labor has given birth; then the rest of
+      His brothers will return to the children of Israel.
+  - number: 4
+    text: He will stand and shepherd His flock in the strength of the LORD, in the majestic name of the
+      LORD His God. And they will dwell securely, for then His greatness will extend to the ends of
+      the earth.
+  - number: 5
+    text: And He will be our peace when Assyria invades our land and tramples our citadels. We will
+      raise against it seven shepherds, even eight leaders of men.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Micah 5
+    source_url: https://biblehub.com/commentaries/mhc/micah/5.htm
+    text: Henry notes that after showing how low David's royal line would fall, Micah promises the
+      Messiah to strengthen the people's faith. The prophecy names Bethlehem as his birthplace,
+      which was commonly known among the Jews in Jesus' day (Matthew 2:5), and speaks of origins
+      "from of old," pointing to more than an ordinary king.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Micah 5
+    source_url: https://biblehub.com/commentaries/jfb/micah/5.htm
+    text: The Jamieson-Fausset-Brown commentary explains that this Bethlehem, a few miles southwest of
+      Jerusalem, was so small it was left out of some lists of Judah's towns. That a ruler of Israel
+      would come from such an unimportant village is part of what makes the prophecy striking.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-abortion
+question: What does the Bible say about abortion?
+also_asked:
+  - Is abortion a sin?
+  - Is abortion murder?
+  - When does life begin according to the Bible?
+category: society-and-politics
+answer_summary: "The Bible never mentions abortion by name, but it teaches that human life belongs
+  to God, including life in the womb. People are [made in God's image](/passages/genesis-1-26-31),
+  so **every human life has great worth**, and taking an innocent life is wrong. [Psalm
+  139](/passages/psalm-139-13-16) describes God at work in the womb, and Luke tells of John the
+  Baptist leaping for joy before he was born. Scott Klusendorf adds an argument from science: from
+  the start, an embryo is a living, whole human being, and size, stage of development, environment
+  or dependence don't change its worth. Hard cases are truly hard. Got Questions says a child
+  conceived through rape still bears God's image, and calls a real danger to the mother's life the
+  most difficult question of all. The Bible also has a word for anyone carrying regret: abortion is
+  no less forgivable than any other sin, and **forgiveness is offered in Christ**."
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about abortion?
+    url: https://www.gotquestions.org/abortion-Bible.html
+  - name: Stand to Reason (Amy Hall)
+    title: What Does the Bible Have to Say about Abortion?
+    url: https://www.str.org/w/what-does-bible-have-say-about-abortion
+  - name: Crossway (Scott Klusendorf)
+    title: 10 Things You Should Know about Abortion
+    url: https://www.crossway.org/articles/10-things-you-should-know-about-abortion/
+verses:
+  - reference: Psalm 139:13
+    translation: BSB
+    text: For You formed my inmost being; You knit me together in my mother’s womb.
+    context_page_slug: psalm-139-13-16
+  - reference: Genesis 1:27
+    translation: BSB
+    text: So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+    context_page_slug: genesis-1-26-31
+resources:
+  - slug: str-bible-and-abortion
+    title: What Does the Bible Have to Say about Abortion?
+    url: https://www.str.org/w/what-does-bible-have-say-about-abortion
+    type: article
+    role: start_here
+    creator: Amy Hall
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: A short, gentle explanation that also speaks to women facing an unplanned pregnancy.
+  - slug: adams-turek-emotional-about-abortion
+    title: How do I respond to someone emotional about abortion?
+    url: https://www.youtube.com/watch?v=AgY20HC2OdA
+    type: video
+    role: go_deeper
+    creator: Mike Adams
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 4
+    summary: Advice on talking with someone for whom abortion is an emotional subject, not only an argument.
+  - slug: koukl-human-but-not-a-person
+    title: It May Be Human, but It's Not a Person?
+    url: https://www.youtube.com/watch?v=vf_1wwAX8Mc
+    type: video
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: 3
+    summary: Koukl asks whether there is a real dividing line between a human being and a person.
+  - slug: turek-compromise-on-abortion
+    title: Should Christians EVER Compromise on Abortion?
+    url: https://www.youtube.com/watch?v=0eQ1WxV4mms
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: 5
+    summary: Pro-life Christians disagree about strategy. Turek argues for changing laws step by step.
+  - slug: crossway-ten-things-abortion
+    title: 10 Things You Should Know about Abortion
+    url: https://www.crossway.org/articles/10-things-you-should-know-about-abortion/
+    type: article
+    role: go_deeper
+    creator: Scott Klusendorf
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Sets out the pro-life case in a few numbered points, with answers to common objections.
+  - slug: klusendorf-the-case-for-life
+    title: The Case for Life
+    url: https://www.crossway.org/books/the-case-for-life-tpb-2/
+    type: book
+    role: go_deeper
+    creator: Scott Klusendorf
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: A book that helps Christians explain the pro-life view clearly and respectfully.
+related:
+  - slug: where-does-morality-come-from
+    title: Where does morality come from?
+  - slug: am-i-more-than-my-brain
+    title: Am I more than my brain?
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

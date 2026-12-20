@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: deuteronomy-9-1-6
+reference: Deuteronomy 9:1–6
+book: deuteronomy
+chapter: 9
+verse_start: 1
+verse_end: 6
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 1
+    text: "Hear, O Israel: Today you are about to cross the Jordan to go in and dispossess nations
+      greater and stronger than you, with large cities fortified to the heavens."
+  - number: 2
+    text: The people are strong and tall, the descendants of the Anakim. You know about them, and you
+      have heard it said, “Who can stand up to the sons of Anak?”
+  - number: 3
+    text: But understand that today the LORD your God goes across ahead of you as a consuming fire; He
+      will destroy them and subdue them before you. And you will drive them out and annihilate them
+      swiftly, as the LORD has promised you.
+  - number: 4
+    text: When the LORD your God has driven them out before you, do not say in your heart, “Because of
+      my righteousness the LORD has brought me in to possess this land.” Rather, the LORD is driving
+      out these nations before you because of their wickedness.
+  - number: 5
+    text: It is not because of your righteousness or uprightness of heart that you are going in to
+      possess their land, but it is because of their wickedness that the LORD your God is driving
+      out these nations before you, to keep the promise He swore to your fathers, to Abraham, Isaac,
+      and Jacob.
+  - number: 6
+    text: Understand, then, that it is not because of your righteousness that the LORD your God is
+      giving you this good land to possess, for you are a stiff-necked people.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Deuteronomy 9
+    source_url: https://biblehub.com/commentaries/mhc/deuteronomy/9.htm
+    text: "Henry points out the balance in Moses' words: God drives out the nations because of their
+      wickedness, but he gives Israel the land not because of Israel's righteousness. Those God
+      rejects are rejected for their own sin, but no one God accepts is accepted for their own
+      goodness, so there is no room for boasting."
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Deuteronomy 9
+    source_url: https://biblehub.com/commentaries/jfb/deuteronomy/9.htm
+    text: The Jamieson-Fausset-Brown commentary notes Moses' special care to keep Israel from thinking
+      they had earned the land. Moses reminds them they were a stubborn people. The conquest was
+      God's judgment on the Canaanites' sin and the keeping of his promise to Abraham, Isaac and
+      Jacob.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-peter-1-16-21
+reference: 2 Peter 1:16–21
+book: 2-peter
+chapter: 1
+verse_start: 16
+verse_end: 21
+focus_verses:
+  - 16
+translation: BSB
+passage_verses:
+  - number: 16
+    text: For we did not follow cleverly devised fables when we made known to you the power and coming
+      of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
+  - number: 17
+    text: For He received honor and glory from God the Father when the voice came to Him from the
+      Majestic Glory, saying, “This is My beloved Son, in whom I am well pleased.”
+  - number: 18
+    text: And we ourselves heard this voice from heaven when we were with Him on the holy mountain.
+  - number: 19
+    text: We also have the word of the prophets as confirmed beyond doubt. And you will do well to pay
+      attention to it, as to a lamp shining in a dark place, until the day dawns and the morning
+      star rises in your hearts.
+  - number: 20
+    text: Above all, you must understand that no prophecy of Scripture comes from one’s own
+      interpretation.
+  - number: 21
+    text: For no such prophecy was ever brought forth by the will of man, but men spoke from God as they
+      were carried along by the Holy Spirit.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Peter 1
+    source_url: https://biblehub.com/commentaries/barnes/2_peter/1.htm
+    text: Barnes explains that "cleverly devised stories" means fictions invented by skilled
+      storytellers with no solid basis. Peter insists the apostles' message rested instead on what
+      competent witnesses saw for themselves. Here he has in mind seeing Jesus' glory on the
+      mountain of the transfiguration.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Peter 1
+    source_url: https://biblehub.com/commentaries/mhc/2_peter/1.htm
+    text: "Henry emphasizes that the gospel comes with real power: arguments alone rarely change a
+      heart, but the message of Jesus crucified does. He adds that the Old Testament prophets,
+      speaking as the Holy Spirit moved them, foretold the same truth, and he sees fulfilled
+      prophecy as strong evidence for the faith."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

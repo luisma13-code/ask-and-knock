@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-10-22-33
+reference: John 10:22–33
+book: john
+chapter: 10
+verse_start: 22
+verse_end: 33
+focus_verses:
+  - 30
+  - 33
+translation: BSB
+passage_verses:
+  - number: 22
+    text: At that time the Feast of Dedication took place in Jerusalem. It was winter,
+  - number: 23
+    text: and Jesus was walking in the temple courts in Solomon’s Colonnade.
+  - number: 24
+    text: So the Jews gathered around Him and demanded, “How long will You keep us in suspense? If You
+      are the Christ, tell us plainly.”
+  - number: 25
+    text: “I already told you,” Jesus replied, “but you did not believe. The works I do in My Father’s
+      name testify on My behalf.
+  - number: 26
+    text: But because you are not My sheep, you refuse to believe.
+  - number: 27
+    text: My sheep listen to My voice; I know them, and they follow Me.
+  - number: 28
+    text: I give them eternal life, and they will never perish. No one can snatch them out of My hand.
+  - number: 29
+    text: My Father who has given them to Me is greater than all. No one can snatch them out of My
+      Father’s hand.
+  - number: 30
+    text: I and the Father are one.”
+  - number: 31
+    text: At this, the Jews again picked up stones to stone Him.
+  - number: 32
+    text: But Jesus responded, “I have shown you many good works from the Father. For which of these do
+      you stone Me?”
+  - number: 33
+    text: “We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You,
+      who are a man, make Yourself out to be God.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 10
+    source_url: https://biblehub.com/commentaries/barnes/john/10.htm
+    text: Barnes notes that stoning was the penalty for blasphemy in the law of Moses. The crowd took up
+      stones because they believed Jesus made himself equal with God, and it was not the first time
+      they had tried. Jesus asked which of his many good works, his miracles of healing and
+      kindness, they were stoning him for.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on John 10
+    source_url: https://biblehub.com/commentaries/jfb/john/10.htm
+    text: "The Jamieson-Fausset-Brown commentary points out a detail English can't show: in \"I and the
+      Father are one,\" the word \"are\" is plural, two persons, while \"one\" is neuter, one thing.
+      Jesus and the Father are distinct, yet one in a way that goes beyond agreement, which is why
+      the crowd heard it as a claim to deity."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

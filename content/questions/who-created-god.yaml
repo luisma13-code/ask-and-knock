@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: who-created-god
+question: If everything needs a cause, who created God?
+also_asked:
+  - Who made God?
+  - Where did God come from?
+  - What created God?
+category: gods-existence
+answer_summary: "The question assumes God is the kind of thing that needs a maker. But the argument
+  for a creator doesn't claim that everything has a cause. It claims that **whatever begins to exist
+  has a cause**. [The universe had a beginning](/questions/does-the-big-bang-fit-with-the-bible), so
+  it needs a cause. God, by definition, never began, so asking who made the uncreated Creator is
+  like asking what silence sounds like. Something must always have existed, because if there had
+  ever been absolutely nothing, nothing could ever have come to be. The real question is which thing
+  is eternal: the universe or God. If the universe began, its cause must be outside space and time,
+  immaterial, enormously powerful and personal, since it chose to create. That is how the Bible
+  describes God, who is \"[from everlasting to everlasting](/passages/psalm-90-1-4).\""
+sources:
+  - name: Got Questions Ministries
+    title: Who created God? Who made God? Where did God come from?
+    url: https://www.gotquestions.org/who-created-God.html
+  - name: CrossExamined (J. Warner Wallace)
+    title: Who Created God?
+    url: https://crossexamined.org/who-created-god/
+verses:
+  - reference: Psalm 90:2
+    translation: BSB
+    text: Before the mountains were born or You brought forth the earth and the world, from everlasting
+      to everlasting You are God.
+    context_page_slug: psalm-90-1-4
+  - reference: Exodus 3:14
+    translation: BSB
+    text: "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has
+      sent me to you.’”"
+    context_page_slug: exodus-3-13-15
+resources:
+  - slug: got-questions-who-created-god
+    title: Who created God?
+    url: https://www.gotquestions.org/who-created-God.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: "A short answer explaining why the question is a category mistake: God is uncaused and
+      uncreated, and something must always have existed."
+  - slug: turek-who-created-god
+    title: Who Created God?
+    url: https://www.youtube.com/watch?v=x_3uRZa_fVE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 1
+    summary: A one-minute answer to one of the most common objections to God's existence.
+  - slug: wallace-who-created-god
+    title: Who Created God?
+    url: https://crossexamined.org/who-created-god/
+    type: article
+    role: go_deeper
+    creator: J. Warner Wallace
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: null
+    summary: A former cold-case detective responds to Richard Dawkins' "who designed the designer?" and
+      explains why the cause of the universe must itself be uncaused.
+  - slug: knechtle-did-creation-have-no-beginning
+    title: Did Creation Have No Beginning and No Creator?
+    url: https://www.youtube.com/watch?v=C17AzqY6L20
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 32
+    summary: A campus conversation in which Stuart and Cliffe Knechtle explain to students why a
+      universe with a beginning needs a creator.
+  - slug: kalam-cosmological-argument-part-1
+    title: "The Kalam Cosmological Argument, Part 1: Scientific"
+    url: https://www.youtube.com/watch?v=6CulBuMCLg0
+    type: video
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Reasonable Faith
+    audience: beginner
+    duration_minutes: null
+    summary: A short animated video explaining the argument that the universe had a beginning and
+      therefore a cause, focusing on the scientific evidence for a beginning.
+related:
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: is-the-universe-fine-tuned-for-life
+    title: Is the universe fine-tuned for life?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

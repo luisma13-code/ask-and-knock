@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: am-i-more-than-my-brain
+question: Am I more than my brain?
+category: science-and-faith
+answer_summary: The brain clearly affects how we think and feel; an injury or a drink can change
+  both. Does that mean we are only brains? The Bible says no. Jesus spoke of people who can [kill
+  the body but not the soul](/passages/matthew-10-26-31). Philosopher J. P. Moreland argues that
+  brain science shows the mind and brain are closely connected, not that they are the same thing. A
+  full description of your brain would still leave out what it is like to be you. And the matter in
+  your body keeps changing, yet you remain the same person. Skeptics reply that the mind may simply
+  be what a working brain does. Got Questions admits that consciousness is hard to explain and that
+  the Bible leaves some details open. But Scripture does teach that people are [made in God's
+  image](/passages/genesis-1-26-31), that **the soul is more than the body**, and that death isn't
+  the end. It also values the body, which God will raise.
+sources:
+  - name: The Gospel Coalition (Justin Taylor, on J. P. Moreland)
+    title: An FAQ on Body and Soul
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/an-faq-from-j-p-moreland-on-the-human-soul/
+  - name: Got Questions Ministries
+    title: What is the human consciousness?
+    url: https://www.gotquestions.org/human-consciousness.html
+verses:
+  - reference: Matthew 10:28
+    translation: BSB
+    text: Do not be afraid of those who kill the body but cannot kill the soul. Instead, fear the One
+      who can destroy both soul and body in hell.
+    context_page_slug: matthew-10-26-31
+  - reference: 2 Corinthians 4:16
+    translation: BSB
+    text: Therefore we do not lose heart. Though our outer self is wasting away, yet our inner self is
+      being renewed day by day.
+    context_page_slug: 2-corinthians-4-16-18
+language_notes:
+  - word: נֶפֶשׁ
+    transliteration: nephesh
+    language: hebrew
+    reference: Genesis 2:7
+    text: Older Bibles say man became "a living soul"; this site's Bible says "a living being." Both
+      translate nephesh, which can mean soul, life, self or a whole living person. Genesis 1 uses it
+      for animals too, so this verse alone doesn't prove that people have a separate soul.
+    source:
+      name: Brown-Driver-Briggs Hebrew Lexicon
+      title: nephesh (Strong's Hebrew 5315)
+      url: https://biblehub.com/hebrew/5315.htm
+resources:
+  - slug: moreland-neuroscience-and-the-soul
+    title: Neuroscience and the Soul
+    url: https://www.youtube.com/watch?v=JxlYKqmE7o0
+    type: video
+    role: start_here
+    creator: J. P. Moreland
+    organization: Biola University
+    audience: intermediate
+    duration_minutes: 13
+    summary: Moreland explains what brain science can and can't tell us about the soul.
+  - slug: turek-soul-and-consciousness
+    title: Is our soul attached to our consciousness?
+    url: https://www.youtube.com/watch?v=kuxVEcC0ASE
+    type: video
+    role: go_deeper
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: 4
+    summary: Does someone who is unconscious stop being a person? Turek connects the soul to human worth.
+  - slug: tgc-moreland-faq-body-and-soul
+    title: An FAQ on Body and Soul
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/an-faq-from-j-p-moreland-on-the-human-soul/
+    type: article
+    role: go_deeper
+    creator: Justin Taylor
+    organization: The Gospel Coalition
+    audience: advanced
+    duration_minutes: null
+    summary: Short definitions and four arguments for the soul, drawn from Moreland's book.
+  - slug: got-questions-human-consciousness
+    title: What is the human consciousness?
+    url: https://www.gotquestions.org/human-consciousness.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Sets out what the Bible says about the mind, and what it leaves open.
+  - slug: bibleproject-soul-nephesh
+    title: When the Bible Says "Soul," What Is It Talking About?
+    url: https://www.youtube.com/watch?v=g_igCcWAMAM
+    type: video
+    role: go_deeper
+    creator: null
+    organization: BibleProject
+    audience: beginner
+    duration_minutes: 4
+    summary: An animated word study of nephesh, the Hebrew word often translated "soul."
+related:
+  - slug: can-science-explain-everything
+    title: Can science explain everything?
+  - slug: does-god-exist
+    title: Does God exist?
+  - slug: where-does-morality-come-from
+    title: Where does morality come from?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-13
+locale: en

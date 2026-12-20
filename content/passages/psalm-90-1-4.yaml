@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-90-1-4
+reference: Psalm 90:1–4
+book: psalms
+chapter: 90
+verse_start: 1
+verse_end: 4
+focus_verses:
+  - 2
+translation: BSB
+passage_verses:
+  - number: 1
+    text: A prayer of Moses the man of God. Lord, You have been our dwelling place through all
+      generations.
+  - number: 2
+    text: Before the mountains were born or You brought forth the earth and the world, from everlasting
+      to everlasting You are God.
+  - number: 3
+    text: You return man to dust, saying, “Return, O sons of mortals.”
+  - number: 4
+    text: For in Your sight a thousand years are but a day that passes, or a watch of the night.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 90
+    source_url: https://biblehub.com/commentaries/barnes/psalms/90.htm
+    text: Barnes explains that "before the mountains were born" is a way of saying before the earth was
+      created, since mountains were pictured as the oldest things in creation. "From everlasting to
+      everlasting" means duration stretching back and forward without limit. At every point in the
+      past, before anything was made, God already existed with everything that makes him God.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Psalm 90
+    source_url: https://biblehub.com/commentaries/mhc/psalms/90.htm
+    text: "Henry contrasts human life, which is short and fragile, with God, who lives forever. A
+      thousand years are nothing compared with God's eternity: there is some ratio between a minute
+      and a million years, but none between time and eternity. That is why God, not anything in this
+      passing world, is the only secure home for the soul."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en

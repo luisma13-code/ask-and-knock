@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-34-15-22
+reference: Psalm 34:15–22
+book: psalms
+chapter: 34
+verse_start: 15
+verse_end: 22
+focus_verses:
+  - 18
+translation: BSB
+passage_verses:
+  - number: 15
+    text: The eyes of the LORD are on the righteous, and His ears are inclined to their cry.
+  - number: 16
+    text: But the face of the LORD is against those who do evil, to wipe out all memory of them from the
+      earth.
+  - number: 17
+    text: The righteous cry out, and the LORD hears; He delivers them from all their troubles.
+  - number: 18
+    text: The LORD is near to the brokenhearted; He saves the contrite in spirit.
+  - number: 19
+    text: Many are the afflictions of the righteous, but the LORD delivers him from them all.
+  - number: 20
+    text: He protects all his bones; not one of them will be broken.
+  - number: 21
+    text: Evil will slay the wicked, and the haters of the righteous will be condemned.
+  - number: 22
+    text: The LORD redeems His servants, and none who take refuge in Him will be condemned.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 34
+    source_url: https://biblehub.com/commentaries/barnes/psalms/34.htm
+    text: 'Barnes explains that "the LORD is near" means God is ready to hear and help. Since God is
+      everywhere, the phrase is a picture fitted to how we feel: someone close can help us. The
+      "brokenhearted" are people crushed by guilt or by the heaviest kinds of sorrow and trouble.'
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Psalm 34
+    source_url: https://biblehub.com/commentaries/mhc/psalms/34.htm
+    text: Henry observes that believers in distress keep crying out to God, and their comfort is that he
+      hears them. A heart humbled and broken of self-confidence is where God's grace does its work.
+      The psalm doesn't promise that the righteous avoid trouble, but that God will deliver them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

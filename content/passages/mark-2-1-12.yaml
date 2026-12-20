@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: mark-2-1-12
+reference: Mark 2:1–12
+book: mark
+chapter: 2
+verse_start: 1
+verse_end: 12
+focus_verses:
+  - 5
+  - 6
+  - 7
+translation: BSB
+passage_verses:
+  - number: 1
+    text: A few days later Jesus went back to Capernaum. And when the people heard that He was home,
+  - number: 2
+    text: they gathered in such large numbers that there was no more room, not even outside the door, as
+      Jesus spoke the word to them.
+  - number: 3
+    text: Then a paralytic was brought to Him, carried by four men.
+  - number: 4
+    text: Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him,
+      made an opening, and lowered the paralytic on his mat.
+  - number: 5
+    text: When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.”
+  - number: 6
+    text: But some of the scribes were sitting there and thinking in their hearts,
+  - number: 7
+    text: “Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?”
+  - number: 8
+    text: At once Jesus knew in His spirit that they were thinking this way within themselves. “Why are
+      you thinking these things in your hearts?” He asked.
+  - number: 9
+    text: "“Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick
+      up your mat, and walk’?"
+  - number: 10
+    text: But so that you may know that the Son of Man has authority on earth to forgive sins...” He
+      said to the paralytic,
+  - number: 11
+    text: “I tell you, get up, pick up your mat, and go home.”
+  - number: 12
+    text: And immediately the man got up, picked up his mat, and walked out in front of them all. As a
+      result, they were all astounded and glorified God, saying, “We have never seen anything like
+      this!”
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Mark 2
+    source_url: https://biblehub.com/commentaries/jfb/mark/2.htm
+    text: The Jamieson-Fausset-Brown commentary points out that the scribes' question, "Who can forgive
+      sins but God alone?", states a real truth (compare Isaiah 43:25). A man claiming to forgive
+      sins would understandably shock them. So Jesus gives visible evidence for an invisible claim
+      by healing the paralyzed man.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Mark 2
+    source_url: https://biblehub.com/commentaries/mhc/mark/2.htm
+    text: Henry notes that the friends' persistence showed real faith, which Jesus honored. By healing
+      the man, Jesus proved he also had authority to forgive sins, dealing with the deeper problem
+      behind human suffering. The crowd's reaction was simply that they had never seen anything like
+      it.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-10
+updated_at: 2026-12-10
+locale: en

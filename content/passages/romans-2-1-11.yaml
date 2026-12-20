@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-2-1-11
+reference: Romans 2:1–11
+book: romans
+chapter: 2
+verse_start: 1
+verse_end: 11
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 1
+    text: You, therefore, have no excuse, you who pass judgment on another. For on whatever grounds you
+      judge the other, you are condemning yourself, because you who pass judgment do the same
+      things.
+  - number: 2
+    text: And we know that God’s judgment against those who do such things is based on truth.
+  - number: 3
+    text: So when you, O man, pass judgment on others, yet do the same things, do you think you will
+      escape God’s judgment?
+  - number: 4
+    text: Or do you disregard the riches of His kindness, tolerance, and patience, not realizing that
+      God’s kindness leads you to repentance?
+  - number: 5
+    text: But because of your hard and unrepentant heart, you are storing up wrath against yourself for
+      the day of wrath, when God’s righteous judgment will be revealed.
+  - number: 6
+    text: God “will repay each one according to his deeds.”
+  - number: 7
+    text: To those who by perseverance in doing good seek glory, honor, and immortality, He will give
+      eternal life.
+  - number: 8
+    text: But for those who are self-seeking and who reject the truth and follow wickedness, there will
+      be wrath and anger.
+  - number: 9
+    text: There will be trouble and distress for every human being who does evil, first for the Jew,
+      then for the Greek;
+  - number: 10
+    text: but glory, honor, and peace for everyone who does good, first for the Jew, then for the Greek.
+  - number: 11
+    text: For God does not show favoritism.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 2
+    source_url: https://biblehub.com/commentaries/barnes/romans/2.htm
+    text: Barnes explains that to "show contempt" for God's kindness here means to misuse it. Because
+      God had not yet judged them and kept blessing them, people concluded he didn't see them as
+      sinners. But God's patience is meant to lead people to repentance, not to make them
+      comfortable in sin.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 2
+    source_url: https://biblehub.com/commentaries/mhc/romans/2.htm
+    text: "Henry notes that Paul's Jewish readers felt secure in their privileges while living
+      ungratefully. Paul's warning applies to everyone: God judges people by what they truly are.
+      Every deliberate sin shows contempt for God's goodness, and real repentance means turning from
+      it."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-11
+updated_at: 2026-12-11
+locale: en
