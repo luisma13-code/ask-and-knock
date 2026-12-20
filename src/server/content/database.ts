@@ -25,12 +25,7 @@ type Entry<K extends EntryKind> = z.infer<(typeof schemas)[K]>;
 
 /** The database's address and public key, or null when they aren't set. */
 export function databaseConfig(env: Record<string, string | undefined> = process.env) {
-  const url = env.SUPABASE_URL || env.NEXT_PUBLIC_SUPABASE_URL;
-  const key =
-    env.SUPABASE_PUBLISHABLE_KEY ||
-    env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
-    env.SUPABASE_ANON_KEY ||
-    env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const { SUPABASE_URL: url, SUPABASE_PUBLISHABLE_KEY: key } = env;
   return url && key ? { url, key } : null;
 }
 
@@ -48,7 +43,13 @@ async function fetchRows(kind: EntryKind): Promise<string> {
   if (!config) throw new Error("The database settings are missing.");
   const res = await fetch(
     `${config.url}/rest/v1/content_entry?select=data&kind=eq.${kind}&status=eq.published&order=slug`,
-    { headers: { apikey: config.key }, signal: AbortSignal.timeout(TIMEOUT_MS) },
+    {
+      headers: { apikey: config.key },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+      // "use cache" above does the caching. Without this, Next.js also saves the response
+      // between builds, and a redeploy could publish the content from the build before.
+      cache: "no-store",
+    },
   );
   if (!res.ok) throw new Error(`The database answered ${res.status} for "${kind}" entries.`);
   const rows = await res.text();

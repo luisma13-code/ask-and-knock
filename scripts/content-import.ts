@@ -1,9 +1,10 @@
 /**
- * npm run content:import [-- --write]
+ * npm run content:import [-- --write [--overwrite]]
  *
  * Compares the questions, passages and finds in /content with the database and
- * lists what differs. With --write it copies the files in, all or nothing.
- * It never deletes: an entry that is only in the database is reported and kept.
+ * lists what differs. With --write it adds the missing entries, all or nothing.
+ * Entries that differ are left alone unless --overwrite is given too, because the
+ * database may hold the newer text. It never deletes: an entry that is only in the database is reported and kept.
  *
  * Needs SUPABASE_URL and SUPABASE_SECRET_KEY, the owner's key, in
  * .env.database.local (see "The database" in docs/DEVELOPMENT.md).
@@ -23,6 +24,7 @@ import {
 config({ path: ".env.database.local", quiet: true });
 
 const write = process.argv.includes("--write");
+const overwrite = process.argv.includes("--overwrite");
 const { SUPABASE_URL: url, SUPABASE_SECRET_KEY: key } = process.env;
 if (!url || !key) {
   throw new Error("SUPABASE_URL or SUPABASE_SECRET_KEY is not set (see docs/DEVELOPMENT.md).");
@@ -80,14 +82,17 @@ async function main() {
     if (!fileIds.has(key)) console.log(`only in the database: ${key}`);
   }
 
-  if (write && changed.length > 0) {
+  const toCopy = changed.filter((f) => overwrite || !inDatabase.has(id(f.kind, f.data.slug)));
+  const keptBack = changed.length - toCopy.length;
+
+  if (write && toCopy.length > 0) {
     // One request is one transaction, so either every row is saved or none is.
     const now = new Date().toISOString();
     await table("on_conflict=kind,slug", {
       method: "POST",
       headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
       body: JSON.stringify(
-        changed.map((f) => ({ kind: f.kind, slug: f.data.slug, data: f.data, updated_at: now })),
+        toCopy.map((f) => ({ kind: f.kind, slug: f.data.slug, data: f.data, updated_at: now })),
       ),
     });
   }
@@ -95,9 +100,12 @@ async function main() {
     `\n${files.length} entries in the files, ${rows.length} in the database on ${hostname}. ` +
       (changed.length === 0
         ? "Every file matches."
-        : write
-          ? `Copied ${changed.length}.`
-          : `${changed.length} to copy. Run again with -- --write to copy them.`),
+        : (write
+            ? `Copied ${toCopy.length}.`
+            : `${toCopy.length} to copy: run again with -- --write.`) +
+          (keptBack > 0
+            ? ` ${keptBack} differ and were left alone: add --overwrite to replace the database's text with the files'.`
+            : "")),
   );
 }
 

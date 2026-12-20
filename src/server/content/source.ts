@@ -57,16 +57,44 @@ export const fileContentSource: ContentSource = {
 /** The source the site uses: the database when its settings are there, otherwise the files. */
 export const content: ContentSource = databaseConfig() ? databaseContentSource : fileContentSource;
 
+const SEARCH_WAIT_MS = 3_000;
+const RETRY_AFTER_MS = 30_000;
+let retryAt = 0;
+
 /**
- * Published questions for search, which runs on each visit instead of being
- * prebuilt. If the database can't be reached, it searches the copy in the files
- * rather than showing an error.
+ * The database's answer, or the files' if it fails or takes too long. Only for
+ * reads that run on each visit, such as search: they should work, if a little
+ * out of date, while the database is down. After a failure, the next reads go
+ * straight to the files for a while instead of waiting again.
  */
-export async function listSearchableQuestions(): Promise<QuestionFile[]> {
+async function orFromFiles<T>(read: (source: ContentSource) => Promise<T>): Promise<T> {
+  // A build must fail instead, so it can't publish old content.
+  if (content === fileContentSource || process.env.NEXT_PHASE === "phase-production-build") {
+    return read(content);
+  }
+  if (performance.now() < retryAt) return read(fileContentSource);
+
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const tooSlow = new Promise<never>((_, reject) => {
+    timer = setTimeout(
+      () => reject(new Error("The database took too long to answer.")),
+      SEARCH_WAIT_MS,
+    );
+  });
   try {
-    return await content.listQuestions();
+    return await Promise.race([read(content), tooSlow]);
   } catch (err) {
-    console.error("Search is using the content files:", err);
-    return fileContentSource.listQuestions();
+    console.error("Using the content files instead of the database:", err);
+    retryAt = performance.now() + RETRY_AFTER_MS;
+    return read(fileContentSource);
+  } finally {
+    clearTimeout(timer);
   }
 }
+
+/** Published questions for search. */
+export const listSearchableQuestions = () => orFromFiles((source) => source.listQuestions());
+
+/** One passage, for the translations a visitor asks for. */
+export const getPassageOnRequest = (slug: string) =>
+  orFromFiles((source) => source.getPassage(slug));

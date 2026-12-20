@@ -80,10 +80,7 @@ describe("databaseConfig", () => {
     expect(databaseConfig({})).toBeNull();
     expect(databaseConfig({ SUPABASE_URL: "https://db.example" })).toBeNull();
     expect(
-      databaseConfig({
-        NEXT_PUBLIC_SUPABASE_URL: "https://db.example",
-        NEXT_PUBLIC_SUPABASE_ANON_KEY: "k",
-      }),
+      databaseConfig({ SUPABASE_URL: "https://db.example", SUPABASE_PUBLISHABLE_KEY: "k" }),
     ).toEqual({ url: "https://db.example", key: "k" });
   });
 
@@ -91,5 +88,40 @@ describe("databaseConfig", () => {
     expect(
       databaseConfig({ SUPABASE_URL: "https://db.example", SUPABASE_SECRET_KEY: "secret" }),
     ).toBeNull();
+  });
+});
+
+describe("search while the database is down", () => {
+  /** A fresh copy of the module, which picks its source when it loads. */
+  async function freshSource() {
+    vi.resetModules();
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    return import("@/server/content/source");
+  }
+
+  it("uses the files, then doesn't wait for the database again right away", async () => {
+    fetchMock.mockRejectedValue(new Error("down"));
+    const source = await freshSource();
+    expect(source.content).not.toBe(source.fileContentSource);
+    expect((await source.listSearchableQuestions()).length).toBeGreaterThan(50);
+    await source.listSearchableQuestions();
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("stops waiting when the database hangs", async () => {
+    vi.useFakeTimers();
+    fetchMock.mockReturnValue(new Promise(() => {}));
+    const source = await freshSource();
+    const questions = source.listSearchableQuestions();
+    await vi.advanceTimersByTimeAsync(3_000);
+    expect((await questions).length).toBeGreaterThan(50);
+    vi.useRealTimers();
+  });
+
+  it("fails a build instead, so old content isn't published", async () => {
+    vi.stubEnv("NEXT_PHASE", "phase-production-build");
+    fetchMock.mockRejectedValue(new Error("down"));
+    const source = await freshSource();
+    await expect(source.listSearchableQuestions()).rejects.toThrow("down");
   });
 });
