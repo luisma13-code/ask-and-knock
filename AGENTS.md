@@ -49,7 +49,7 @@ tests/             unit and e2e
 ## Rules
 
 - Pages call functions in src/server/services; never read content files or the DB from components.
-- Content changes go in /content. Change the shape only in src/content/schema.ts, then run `npm run content:schema`.
+- Published questions, passages and finds live in the database; the owner publishes and edits them at /admin. Their files in /content are a copy that can be out of date (content/README.md): start from the `content-backup` branch when changing an existing one. Bible book notes live only in /content. Change the shape only in src/content/schema.ts, then run `npm run content:schema`.
 - Keep files self-contained and flat (one entity per file, simple typed fields) so they map 1:1 to CMS fields in v2.
 - `npm run content:check` must pass. Every question needs 2–3 cited sources (name, title, URL) and 2–4 verses with a context page.
 - Link only to publishers on the approved list (database table `publisher`; content/sources.yaml is its copy; the standard is in docs/SOURCES.md). Adding one is Luis's decision, not yours: he does it at /admin/sources.

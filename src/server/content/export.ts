@@ -3,6 +3,7 @@ import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
 import { evidenceSchema, passageSchema, type Publisher, questionSchema } from "@/content/schema";
+import { databaseConfig } from "./database-config";
 import { fetchPublisherRows, parsePublisherRows } from "./publisher-list";
 
 const FOLDERS = {
@@ -83,4 +84,17 @@ export function writeBackup(folder: string, rows: Row[], publishers: Publisher[]
       );
     }
   }
+}
+
+/**
+ * Where a build should copy the database into content/ first (scripts/content-snapshot.ts):
+ * the database's settings, or why not. Only on Vercel, unless CONTENT_SNAPSHOT=1, so a
+ * build on your computer or in CI never overwrites your files.
+ */
+export function snapshotTarget(
+  env: Record<string, string | undefined>,
+): { database: { url: string; key: string } } | { skipped: string } {
+  if (!env.VERCEL && env.CONTENT_SNAPSHOT !== "1") return { skipped: "not on Vercel" };
+  const database = databaseConfig(env);
+  return database ? { database } : { skipped: "no database settings" };
 }
