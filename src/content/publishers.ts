@@ -1,6 +1,6 @@
 /**
- * Rules for which publishers the site may link to. The list itself is
- * content/sources.yaml. Pure module: no file system access here.
+ * Rules for which publishers the site may link to. The list itself is in the
+ * database (content/sources.yaml holds a copy). Pure module: no file system access here.
  */
 import type { EvidenceFile, Publisher, QuestionFile } from "./schema";
 
@@ -43,11 +43,24 @@ export function checkPublishers(
   const problems: string[] = [];
 
   // Sources under the answer are matched by web address, since their names also credit an author.
+  // A video's address doesn't say whose it is, so it must also be a resource, whose
+  // organization names the publisher (and `npm run content:links` checks the channel).
   let approved = 0;
   for (const s of q.sources) {
-    const [publisher] = bySite(publishers, s.url);
-    if (!publisher)
-      problems.push(`source ${s.url} isn't from a publisher in content/sources.yaml.`);
+    let publisher: Publisher | undefined;
+    if (isYouTube(s.url)) {
+      const resource = q.resources.find((r) => r.url === s.url);
+      if (!resource) {
+        problems.push(`source ${s.url} is a video, so list it as a resource too.`);
+        continue;
+      }
+      // An unknown organization is reported with the resource below.
+      publisher = publishers.find((p) => p.name === resource.organization);
+      if (!publisher) continue;
+    } else {
+      [publisher] = bySite(publishers, s.url);
+    }
+    if (!publisher) problems.push(`source ${s.url} isn't from a publisher on the approved list.`);
     else if (publisher.kind === "other_view")
       problems.push(`${publisher.name} is an other_view publisher, so it can't support an answer.`);
     else if (publisher.kind === "museum")
@@ -67,7 +80,7 @@ export function checkPublishers(
     const at = `resource "${r.slug}"`;
     const publisher = publishers.find((p) => p.name === r.organization);
     if (!publisher) {
-      problems.push(`${at}: "${r.organization}" isn't in content/sources.yaml.`);
+      problems.push(`${at}: "${r.organization}" isn't on the approved list.`);
       continue;
     }
     if (publisher.kind === "museum") {

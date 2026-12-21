@@ -4,14 +4,15 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { parse } from "yaml";
-import { readPublished, writeBackup } from "@/server/content/export";
-import { readEvidence, readPassages, readQuestions } from "@/server/content/files";
+import { readPublished, readPublisherList, writeBackup } from "@/server/content/export";
+import { readEvidence, readPassages, readPublishers, readQuestions } from "@/server/content/files";
 
 const rows = [
   ...readQuestions().map((data) => ({ kind: "question" as const, slug: data.slug, data })),
   ...readPassages().map((data) => ({ kind: "passage" as const, slug: data.slug, data })),
   ...readEvidence().map((data) => ({ kind: "evidence" as const, slug: data.slug, data })),
 ];
+const publishers = readPublishers();
 const database = { url: "https://db.example", key: "public-key" };
 const fetchMock = vi.fn<typeof fetch>();
 let dir: string;
@@ -30,7 +31,7 @@ const answer = (page: object[], total: number) =>
 
 describe("the backup", () => {
   it("saves every entry so that it reads back the same", () => {
-    writeBackup(dir, rows);
+    writeBackup(dir, rows, publishers);
     for (const { kind, slug, data } of rows) {
       const folder = kind === "evidence" ? kind : `${kind}s`;
       const file = readFileSync(join(dir, "content", folder, `${slug}.yaml`), "utf8");
@@ -39,9 +40,26 @@ describe("the backup", () => {
   });
 
   it("drops an entry that is no longer published", () => {
-    writeBackup(dir, rows);
-    writeBackup(dir, rows.slice(1));
+    writeBackup(dir, rows, publishers);
+    writeBackup(dir, rows.slice(1), publishers);
     expect(readdirSync(join(dir, "content/questions"))).not.toContain(`${rows[0].slug}.yaml`);
+  });
+
+  it("saves the publisher list so that it reads back the same", () => {
+    writeBackup(dir, rows, publishers);
+    const file = readFileSync(join(dir, "content", "sources.yaml"), "utf8");
+    expect(file).toMatch(/^# yaml-language-server: \$schema=_schema.yaml#\/definitions\/Sources\n/);
+    expect(parse(file)).toEqual({ publishers: JSON.parse(JSON.stringify(publishers)) });
+  });
+
+  it("reads the publishers and refuses an empty list", async () => {
+    fetchMock.mockResolvedValueOnce(Response.json(publishers.map((data) => ({ data }))));
+    expect(await readPublisherList(database)).toEqual(publishers);
+    expect(String(fetchMock.mock.calls[0][0])).toContain("/rest/v1/publisher?");
+    fetchMock.mockResolvedValueOnce(Response.json([]));
+    await expect(readPublisherList(database)).rejects.toThrow("no publishers");
+    fetchMock.mockResolvedValueOnce(Response.json([{ data: { name: "Nobody" } }]));
+    await expect(readPublisherList(database)).rejects.toThrow();
   });
 
   it("keeps asking until it has every row", async () => {

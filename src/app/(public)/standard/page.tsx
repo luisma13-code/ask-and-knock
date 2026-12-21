@@ -32,7 +32,7 @@ const BELIEFS = [
   },
 ];
 
-/** What the site believes and which publishers it uses. The list comes from content/sources.yaml. */
+/** What the site believes and which publishers it uses. The list comes from the database (or content/sources.yaml without one). */
 export default async function StandardPage() {
   const { approved, reference, museum, otherView, ownTeaching } = await listPublishersByKind();
 

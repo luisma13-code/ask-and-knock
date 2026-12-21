@@ -1,6 +1,5 @@
 import "server-only";
-import { readPublishers } from "@/server/content/files";
-import { content } from "@/server/content/source";
+import { content, listPublishers } from "@/server/content/source";
 import { getEvidence } from "./evidence";
 
 /**
@@ -11,9 +10,7 @@ import { getEvidence } from "./evidence";
 export async function getLibraryOverview() {
   const questions = await content.listQuestions();
   const approved = new Set(
-    readPublishers()
-      .filter((p) => p.kind === "approved")
-      .map((p) => p.name),
+    (await listPublishers()).filter((p) => p.kind === "approved").map((p) => p.name),
   );
 
   // Resources from approved ministries only ("Other perspectives" are left out), each counted once.

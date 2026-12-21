@@ -1,6 +1,6 @@
 # Sources
 
-Who we may link to, and how we decide. The list is [`content/sources.yaml`](../content/sources.yaml), and the public version is the site's [What we believe](https://askandknock.com/standard) page.
+Who we may link to, and how we decide. The list is in the database, where Luis changes it on the private page (`/admin/sources`); [`content/sources.yaml`](../content/sources.yaml) is a copy that the nightly backup keeps. The public version is the site's [What we believe](https://askandknock.com/standard) page.
 
 ## The standard
 
@@ -44,7 +44,7 @@ Some answers and passages show a find, such as an inscription or a manuscript, o
 1. Find its statement of faith on its own website. If it has none, stop and ask Luis.
 2. Read the whole statement and check all four points. Silence on a point is a question for Luis, not a yes.
 3. Look for anything in its recent work that contradicts the statement.
-4. Add it to `content/sources.yaml` with the statement link and today's date in `checked_at`. Explain your check in the pull request. Luis decides.
+4. Send Luis the statement link and what you checked. Luis decides, and adds it on the private page (`/admin/sources`) with today's date as "Last checked".
 
 For a general publisher, such as a large book company, list the approved `authors`.
 

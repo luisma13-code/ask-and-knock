@@ -216,7 +216,7 @@ definitions:
             organization:
               type: string
               minLength: 1
-              description: Ministry or publisher credited on the card. Must be a name in content/sources.yaml.
+              description: Ministry or publisher credited on the card. Must be a name on the approved list.
             audience:
               type: string
               enum:
