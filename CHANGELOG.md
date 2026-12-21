@@ -6,6 +6,8 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Added
 
+- A page for each of the nine topics, such as [Science and faith](https://askandknock.com/topics/science-and-faith), with a short introduction and the opening of every answer. A question's breadcrumb and the Questions page's topic headings now link to it.
+
 - A private page where the owner reads, corrects and publishes draft answers. They go live in seconds, without a release.
 - A nightly backup of every published answer, kept on the `content-backup` branch.
 - A small home page section for the week of Martin Luther King Jr. Day, with five new questions on racism, justice, human rights, freedom and unjust laws.

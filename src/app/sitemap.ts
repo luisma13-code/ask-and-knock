@@ -28,7 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/terms"), changeFrequency: "yearly", priority: 0.2 },
   ];
 
-  const { questions, seasons, passages } = await getSitemapEntries();
+  const { questions, topics, seasons, passages } = await getSitemapEntries();
   for (const q of questions) {
     pages.push({
       url: url(`/questions/${q.slug}`),
@@ -36,6 +36,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.8,
     });
+  }
+  for (const slug of topics) {
+    pages.push({ url: url(`/topics/${slug}`), changeFrequency: "weekly", priority: 0.8 });
   }
   for (const slug of seasons) {
     pages.push({ url: url(`/seasons/${slug}`), changeFrequency: "monthly", priority: 0.7 });

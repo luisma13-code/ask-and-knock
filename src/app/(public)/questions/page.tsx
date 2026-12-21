@@ -74,7 +74,9 @@ export default async function QuestionsPage() {
               <span className="bg-primary/10 text-primary arch grid size-10 place-items-center">
                 <CategoryIcon slug={g.slug} className="size-5" />
               </span>
-              {g.name}
+              <Link href={`/topics/${g.slug}`} className="hover:text-primary hover:underline">
+                {g.name}
+              </Link>
             </h2>
             <ul className="bg-card divide-y rounded-2xl border">
               {g.items.map((q) => (
