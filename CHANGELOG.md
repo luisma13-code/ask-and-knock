@@ -18,12 +18,11 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Changed
 
-- If the database is down, search and the sitemap now fall back to the answers as of the last deploy instead of an older copy, and the nightly backup also runs the content checks on what is published.
-
 - The live site now reads its questions, passages and finds from history from a database, the first step toward editing answers without a new release. The pages look the same, and a copy of the site still runs from the files alone.
 - A shorter home page that follows Ask, Seek, Knock. Ask has a box with the search, how many questions and topics we've answered and six questions people often start with, then the season's panel. Seek has three short cards: Scripture (go to any verse), the trusted ministries behind the resources, and the finds from history.
 - The Questions page has the search box at the top.
 - Search now says what it is: the box reads "Search answered questions" with a short line under it that links to the suggestion form. When no answer closely matches, the results say "We haven't answered that exact question yet", show a few related answers and offer to suggest the question. Questions can list other phrasings (`also_asked`) so "Is God real?" finds "Does God exist?".
+- If the database is down, search and the sitemap now fall back to the answers as of the last deploy instead of an older copy, and the nightly backup also runs the content checks on what is published.
 - Answers now say what the Bible teaches and what the evidence shows, instead of "Christians believe" or "For Christians."
 - Every answer now takes a clear stand on what Scripture teaches, and points to Jesus where it fits. "Do all religions lead to the same God?" ends by affirming that Jesus is the way, the truth and the life.
 - Review labels and wording about ministers reviewing answers now show only in the minister demo (`SHOW_SAMPLE_PAGES`), and only once per question, under its title. The About page says every answer is checked against Scripture and the sources listed with it.
