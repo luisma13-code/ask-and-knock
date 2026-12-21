@@ -15,6 +15,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 - A passage page for Acts 18:12–17, Paul before Gallio.
 - A "Suggest it" link under search results and at the end of the Questions page, for when your exact question isn't there.
 - Structured data that tells search engines and AI assistants what the site is, how to contact it and which sources each answer cites.
+- A friendly "We couldn’t find that page" page with links back to the questions, the Bible and the home page, in place of the plain default.
 
 ### Changed
 
