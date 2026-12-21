@@ -32,7 +32,7 @@ Questions, corrections and better sources are all welcome. Start with [CONTRIBUT
 | ---------------------------------------- | ---------------------------------------------------------- |
 | [Content guide](docs/CONTENT.md)         | The content files, and how to add a question step by step  |
 | [Development guide](docs/DEVELOPMENT.md) | Project layout, commands, settings and how each part works |
-| [Plan and roadmap](docs/V1-PLAN.md)      | What version 1 includes and what comes next                |
+| [Changelog](CHANGELOG.md)                | What changed, release by release                           |
 | [AGENTS.md](AGENTS.md)                   | Rules for AI assistants working in this repo               |
 
 ## License

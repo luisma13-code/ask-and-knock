@@ -1,1 +1,0 @@
-ALTER TABLE "question" ADD COLUMN "answer_reviewed_at" timestamp with time zone;

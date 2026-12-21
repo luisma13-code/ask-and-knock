@@ -19,15 +19,15 @@ context" pages, a Read the Bible page, and a contact form that emails the owner
 (src/server/services/contact.ts; nothing is stored). The live site reads questions,
 passages and finds from a Supabase table, and everything else from files; without database
 settings it reads them from /content too ("The database" in docs/DEVELOPMENT.md). The
-owner publishes drafts on the private page /admin. Logins and roles for others are v2. The v1 plan and phase status are in
-docs/V1-PLAN.md. New ideas go in docs/ideas.md, not in code.
+owner publishes drafts on the private page /admin. Logins and roles for others are v2. Past plans are in docs/archive/.
+New ideas go in docs/ideas.md, not in code.
 
 ## Stack
 
 Next.js 16 (App Router, Cache Components on) + TypeScript strict, Tailwind 4,
-shadcn/ui, Zod 4, YAML content files, MiniSearch, Vitest, Playwright, Vercel.
-Parked for v2: Supabase Postgres + Auth and Drizzle ORM (src/server/db,
-drizzle/, supabase/; git tag v0-db-prototype).
+shadcn/ui, Zod 4, Supabase (Postgres, row-level security, Google sign-in for the
+owner), YAML content files, MiniSearch, Vitest, Playwright, Vercel. The first
+database prototype (Drizzle ORM) was removed; git tag v0-db-prototype keeps it.
 
 ## Structure
 
@@ -38,8 +38,9 @@ content/_schema.yaml  generated from src/content/schema.ts; never edit by hand
 src/app            routes
 src/content        Zod schemas, categories, cross-file content rules
 src/server/content reads and validates content (the ContentSource: database or files)
+src/server/admin   the private page's reads, checks and writes
+supabase/          database migrations (tables, access rules, functions)
 src/server/services what pages call
-src/server/db      v2 only: database schema and seed (imports /content)
 src/components     shared UI
 src/lib            pure helpers
 tests/             unit and e2e
