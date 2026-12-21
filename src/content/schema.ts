@@ -125,9 +125,7 @@ export const resourceSchema = z.object({
   organization: z
     .string()
     .min(1)
-    .describe(
-      "Ministry or publisher credited on the card. Must be a name in content/sources.yaml.",
-    ),
+    .describe("Ministry or publisher credited on the card. Must be a name on the approved list."),
   audience: z.enum(AUDIENCES),
   duration_minutes: z.number().int().positive().nullable(),
   summary: z.string().min(1).max(600).describe("40–80 words, in our words, never copied."),
@@ -221,7 +219,7 @@ export const PUBLISHER_KINDS = [
   "own_teaching",
 ] as const;
 
-/** One publisher in content/sources.yaml. docs/SOURCES.md explains the standard. */
+/** One approved publisher (database table `publisher`, copied to content/sources.yaml). docs/SOURCES.md explains the standard. */
 export const publisherSchema = z
   .object({
     name: z.string().min(1).describe("Exactly as used in a resource's organization field."),

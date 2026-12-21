@@ -5,6 +5,8 @@ import { headers } from "next/headers";
 import { redirect, unstable_rethrow } from "next/navigation";
 import { after } from "next/server";
 import { publishQuestions, saveWording, sendBack } from "@/server/admin/drafts";
+import { type PublisherFields, publisherFromForm } from "@/server/admin/publisher-changes";
+import { changePublisher } from "@/server/admin/publishers";
 import { adminEnabled, ownerClient, type UserClient, userClient } from "@/server/admin/supabase";
 import { CONTENT_TAG } from "@/server/content/database";
 import { SITE } from "@/lib/site";
@@ -106,5 +108,54 @@ export async function returnDraft(_: FormState, form: FormData): Promise<FormSta
     const sent = await sendBack(client, text(form, "slug", 120), text(form, "version", 60), note);
     if (!sent) return { message: "Not sent: the draft changed. Reload the page and try again." };
     redirect("/admin");
+  });
+}
+
+const PUBLISHER_FIELDS: (keyof PublisherFields)[] = [
+  "name",
+  "kind",
+  "sites",
+  "channels",
+  "authors",
+  "statement",
+  "statement_from",
+  "note",
+  "checked_at",
+];
+
+/** Refreshes the pages that show the list, and opens the main ones so the next visitor gets them. */
+async function afterListChange(done: string) {
+  updateTag(CONTENT_TAG);
+  const site = await siteAddress();
+  after(() =>
+    Promise.allSettled(["/standard", "/"].map((page) => fetch(site + page, { cache: "no-store" }))),
+  );
+  redirect(`/admin/sources?done=${done}`);
+}
+
+/** Adds a publisher, or changes the one named in `original`. */
+export async function savePublisher(_: FormState, form: FormData): Promise<FormState> {
+  return asOwner(async (client) => {
+    const fields = Object.fromEntries(
+      PUBLISHER_FIELDS.map((f) => [f, text(form, f, 2000)]),
+    ) as PublisherFields;
+    const { publisher, problems } = publisherFromForm(fields);
+    if (problems) return { message: "Not saved.", problems };
+    const original = text(form, "original", 200) || null;
+    const stopped = await changePublisher(client, original, text(form, "version", 60), publisher);
+    if (stopped.length > 0) return { message: "Not saved.", problems: stopped };
+    await afterListChange(original ? "saved" : "added");
+    return null;
+  });
+}
+
+/** Takes a publisher off the list, unless a live answer or find still uses it. */
+export async function removePublisher(_: FormState, form: FormData): Promise<FormState> {
+  return asOwner(async (client) => {
+    const name = text(form, "original", 200);
+    const stopped = await changePublisher(client, name, text(form, "version", 60), null);
+    if (stopped.length > 0) return { message: "Not removed.", problems: stopped };
+    await afterListChange("removed");
+    return null;
   });
 }

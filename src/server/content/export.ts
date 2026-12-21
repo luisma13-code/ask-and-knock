@@ -2,7 +2,8 @@
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
-import { evidenceSchema, passageSchema, questionSchema } from "@/content/schema";
+import { evidenceSchema, passageSchema, type Publisher, questionSchema } from "@/content/schema";
+import { fetchPublisherRows, parsePublisherRows } from "./publisher-list";
 
 const FOLDERS = {
   question: { name: "questions", definition: "Question", schema: questionSchema },
@@ -35,8 +36,38 @@ export async function readPublished({ url, key }: { url: string; key: string }):
   return rows;
 }
 
-/** Replaces the three content folders in `folder`, so an unpublished entry leaves the backup too. */
-export function writeBackup(folder: string, rows: Row[]) {
+/** Every publisher. Throws if the database can't send them, like readPublished. */
+export async function readPublisherList(database: { url: string; key: string }) {
+  return parsePublisherRows(await fetchPublisherRows(database, 30_000));
+}
+
+// The top of content/sources.yaml, which explains the fields.
+const SOURCES_HEADER = `# yaml-language-server: $schema=_schema.yaml#/definitions/Sources
+# The publishers Ask & Knock may link to, and what each one may be used for.
+# The live list is in the database, where the owner changes it at /admin/sources.
+# This file is a copy: the nightly backup writes it, and CI and fresh clones read it.
+# The four-point standard and how to check a new source: docs/SOURCES.md.
+#
+# kind:
+#   approved       affirms the standard; may support an answer and appear as a resource
+#   reference      supports facts about history, manuscripts or word meanings, never a doctrine
+#   museum         holds a find; may be cited on an evidence card for that object, nowhere else
+#   other_view     appears only under "Other perspectives"
+#   own_teaching   a group's own site, cited only to show what that group teaches
+`;
+
+/** The publisher list as content/sources.yaml, sorted by name like the database sends it. */
+export function sourcesFile(publishers: Publisher[]) {
+  return SOURCES_HEADER + stringify({ publishers }, { lineWidth: 100 });
+}
+
+/**
+ * Replaces the three content folders in `folder`, so an unpublished entry leaves the backup too,
+ * and writes the publisher list as content/sources.yaml.
+ */
+export function writeBackup(folder: string, rows: Row[], publishers: Publisher[]) {
+  mkdirSync(join(folder, "content"), { recursive: true });
+  writeFileSync(join(folder, "content", "sources.yaml"), sourcesFile(publishers));
   for (const [kind, { name, definition, schema }] of Object.entries(FOLDERS)) {
     const dir = join(folder, "content", name);
     rmSync(dir, { recursive: true, force: true });

@@ -7,8 +7,9 @@
  */
 import { cacheLife, cacheTag } from "next/cache";
 import type { z } from "zod";
-import { evidenceSchema, passageSchema, questionSchema } from "@/content/schema";
+import { evidenceSchema, passageSchema, type Publisher, questionSchema } from "@/content/schema";
 import { databaseConfig } from "./database-config";
+import { fetchPublisherRows, parsePublisherRows } from "./publisher-list";
 import type { ContentSource } from "./source";
 
 /** Every cached read carries this tag, so publishing can refresh them all at once. */
@@ -82,3 +83,23 @@ export const databaseContentSource: ContentSource = {
   getPassage: async (slug) => (await entries("passage")).find((p) => p.slug === slug) ?? null,
   listEvidence: () => entries("evidence"),
 };
+
+/** The publishers' rows, kept like the entries and refreshed with them. */
+async function fetchPublishers(): Promise<string> {
+  "use cache";
+  cacheLife("max");
+  cacheTag(CONTENT_TAG);
+
+  const config = databaseConfig();
+  if (!config) throw new Error("The database settings are missing.");
+  return fetchPublisherRows(config, timeoutMs());
+}
+
+let parsedPublishers: { rows: string; list: Publisher[] } | null = null;
+
+/** Every publisher, validated. The same array comes back until the list changes. */
+export async function listDatabasePublishers(): Promise<Publisher[]> {
+  const rows = await fetchPublishers();
+  if (parsedPublishers?.rows !== rows) parsedPublishers = { rows, list: parsePublisherRows(rows) };
+  return parsedPublishers.list;
+}

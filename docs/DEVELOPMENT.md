@@ -103,9 +103,9 @@ The home page can show one seasonal panel between the search box and "Explore by
 
 ## The database
 
-The live site reads questions, passages and finds from one Supabase table, `content_entry`: one row per entry, with the same fields as its YAML file. Bible text, book notes and `content/sources.yaml` stay in files. Without the database settings, as in CI or a fresh clone, all content comes from `content/`.
+The live site reads questions, passages and finds from one Supabase table, `content_entry`: one row per entry, with the same fields as its YAML file. The approved publishers are in a second table, `publisher`, which the owner changes on [the private page](#the-private-page). Bible text and book notes stay in files. Without the database settings, as in CI or a fresh clone, all content comes from `content/`, and the publishers from `content/sources.yaml`, a copy the backup keeps up to date. `npm run content:check` and `content:links` read the database's list when `.env.database.local` has its settings.
 
-- **Access rules** are in `supabase/migrations/`. The public key can read published entries and nothing else. The site uses only that key.
+- **Access rules** are in `supabase/migrations/`. The public key can read published entries and the publisher list, and nothing else. The site uses only that key.
 - **Caching:** pages are prebuilt, so they don't wait for the database. Search runs on each visit and may read it. If the database is down or slow, search uses the files. A build stops instead, which leaves the last good version live.
 - **Content changes:** editing a file in `content/` doesn't change the live site by itself. After the pull request is merged, the owner runs `npm run content:import` to see what differs, then `npm run content:import -- --write`, and redeploys. That adds new entries. Answers published on [the private page](#the-private-page) are newer than their files, so entries that differ are left alone. To replace one anyway, name it: `--overwrite=does-god-exist`. It needs `SUPABASE_URL` and the owner's `SUPABASE_SECRET_KEY` in `.env.database.local`, which Git ignores. That key can change anything in the database, so the site never uses it.
 - **Removing or renaming an entry:** the import never deletes, so deleting a file leaves its page live. First set `status: draft` in the file, import it with `--overwrite=its-slug` and redeploy. Then delete or rename the file.
@@ -118,6 +118,7 @@ To try it locally, start Docker Desktop, run `npm run db:start` and `supabase mi
 
 - **Drafts** are in the table `content_draft`, apart from published entries. Publishing calls the database function `publish_drafts`, which moves drafts into `content_entry`, all of them or none.
 - **Who may use it:** one account, listed in `private.site_owner`. The database checks it on every read, edit and publish. The page checks too, but only for a clearer message.
+- **Approved sources** are at `/admin/sources`, where the owner adds, changes and removes publishers (`src/server/admin/publishers.ts`). A change that would make a live answer or find fail the checks is refused, with the answers it would break. The database lets only the owner's account change the list.
 - **Checks:** a draft has to pass the same rules as `npm run content:check -- --strict` (`src/server/admin/check-drafts.ts`). A draft that changed after the owner opened it is refused.
 - **Where it's on:** the live site, and your own computer with a local database. Previews share the live database, so there it's off (`adminEnabled()`).
 - **Sign-in** is with Google, through Supabase Auth, using `@supabase/supabase-js` and `@supabase/ssr`. `src/proxy.ts` keeps it fresh. Any other Google account is turned away.
@@ -135,8 +136,8 @@ To set it up:
 
 Answers published on the private page exist only in the database, so every night `.github/workflows/backup.yml` saves all published entries to the [`content-backup`](../../tree/content-backup) branch. Each night with changes is one commit, so older versions stay available.
 
-- **What's in it:** published questions, passages and finds. Drafts aren't, because this repository is public.
-- **Settings:** the workflow needs two repository variables, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`. The public key can only read published entries.
+- **What's in it:** published questions, passages and finds, and the publisher list as `content/sources.yaml`. Drafts aren't, because this repository is public.
+- **Settings:** the workflow needs two repository variables, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`. The public key can only read published entries and the publisher list.
 - **Run it now:** on GitHub, open Actions > Backup > Run workflow.
 - **If it fails,** GitHub emails the owner and the last backup stays as it was. GitHub also pauses scheduled jobs after 60 days without activity in the repository. To restart it, open Actions > Backup and enable it.
 
@@ -144,7 +145,7 @@ To restore, copy the backup over `content/` and import it:
 
 ```bash
 git fetch origin content-backup
-git restore --source origin/content-backup -- content/questions content/passages content/evidence
+git restore --source origin/content-backup -- content/questions content/passages content/evidence content/sources.yaml
 npm run content:import -- --restore
 ```
 

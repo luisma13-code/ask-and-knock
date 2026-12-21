@@ -6,10 +6,10 @@
  * Without database settings, as in CI or a fresh clone, the same content comes
  * from the YAML files in /content.
  */
-import type { EvidenceFile, PassageFile, QuestionFile } from "@/content/schema";
-import { databaseContentSource } from "./database";
+import type { EvidenceFile, PassageFile, Publisher, QuestionFile } from "@/content/schema";
+import { databaseContentSource, listDatabasePublishers } from "./database";
 import { databaseConfig } from "./database-config";
-import { readEvidence, readPassages, readQuestions } from "./files";
+import { readEvidence, readPassages, readPublishers, readQuestions } from "./files";
 
 export interface ContentSource {
   /** Every published question. */
@@ -57,6 +57,10 @@ export const fileContentSource: ContentSource = {
 
 /** The source the site uses: the database when its settings are there, otherwise the files. */
 export const content: ContentSource = databaseConfig() ? databaseContentSource : fileContentSource;
+
+/** The publishers the site may link to, from the same place as the content. */
+export const listPublishers = (): Promise<Publisher[]> =>
+  content === databaseContentSource ? listDatabasePublishers() : Promise.resolve(readPublishers());
 
 const RETRY_AFTER_MS = 30_000;
 let retryAt = 0;

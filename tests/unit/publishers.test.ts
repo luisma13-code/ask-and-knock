@@ -47,10 +47,10 @@ describe("checkPublishers", () => {
 
   it("rejects publishers that aren't listed, including look-alike addresses", () => {
     expect(check({ sources: [source("https://notgood.org/a")] })[0]).toContain(
-      "content/sources.yaml",
+      "isn't from a publisher on the approved list",
     );
     expect(check({ resources: [resource("Unknown", "https://unknown.org")] })[0]).toContain(
-      '"Unknown" isn\'t in content/sources.yaml',
+      '"Unknown" isn\'t on the approved list',
     );
   });
 
@@ -100,6 +100,21 @@ describe("checkPublishers", () => {
     const video = "https://www.youtube.com/watch?v=abc";
     expect(check({ resources: [resource("Good", video)] })).toEqual([]);
     expect(check({ resources: [resource("Lexicon", video)] })[0]).toContain("no YouTube channel");
+  });
+
+  it("lets a video from an approved channel support an answer when it is also a resource", () => {
+    const video = "https://www.youtube.com/watch?v=abcdefghijk";
+    expect(check({ sources: [source(video)], resources: [resource("Good", video)] })).toEqual([]);
+    expect(check({ sources: [source(video)] })).toContain(
+      `source ${video} is a video, so list it as a resource too.`,
+    );
+    // The video's publisher decides, as a web address would.
+    expect(
+      check({ sources: [source(video)], resources: [resource("Skeptic", video, "other_view")] }),
+    ).toContain("Skeptic is an other_view publisher, so it can't support an answer.");
+    expect(check({ sources: [source(video)], resources: [resource("Unknown", video)] })).toContain(
+      'resource "r": "Unknown" isn\'t on the approved list.',
+    );
   });
 
   it("limits a general publisher to its approved authors", () => {

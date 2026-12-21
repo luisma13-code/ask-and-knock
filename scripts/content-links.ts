@@ -9,20 +9,19 @@
  *   open in a browser, but doesn't fail the run.
  *
  * Each video must also be on its publisher's official channel, as listed in
- * content/sources.yaml.
+ * the publisher list (the database's when .env.database.local has its settings,
+ * otherwise content/sources.yaml).
  *
  * Requests to the same site run one at a time with a short pause, because some
  * sites (Got Questions, for example) refuse bursts of requests.
  */
+import { config } from "dotenv";
 import { isYouTube } from "../src/content/publishers";
 import { checkTarget, classifyStatus, collectLinks, type LinkStatus } from "../src/content/links";
-import {
-  readBooks,
-  readEvidence,
-  readPassages,
-  readPublishers,
-  readQuestions,
-} from "../src/server/content/files";
+import { readBooks, readEvidence, readPassages, readQuestions } from "../src/server/content/files";
+import { loadPublishers } from "../src/server/content/publisher-list";
+
+config({ path: ".env.database.local", quiet: true });
 
 const TIMEOUT_MS = 15_000;
 const PAUSE_MS = 400;
@@ -51,7 +50,7 @@ async function fetchStatus(url: string): Promise<number | null> {
 
 /** Videos whose YouTube channel isn't one the publisher has listed. */
 async function findWrongChannels(): Promise<string[]> {
-  const channels = new Map(readPublishers().map((p) => [p.name, p.channels ?? []]));
+  const channels = new Map((await loadPublishers()).map((p) => [p.name, p.channels ?? []]));
   const videos = new Map<string, { organization: string; usedIn: string }>();
   for (const q of readQuestions()) {
     for (const r of q.resources) {

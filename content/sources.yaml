@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=_schema.yaml#/definitions/Sources
 # The publishers Ask & Knock may link to, and what each one may be used for.
-# `npm run content:check` fails when a question uses a publisher that isn't here.
+# The live list is in the database, where the owner changes it at /admin/sources.
+# This file is a copy: the nightly backup writes it, and CI and fresh clones read it.
 # The four-point standard and how to check a new source: docs/SOURCES.md.
 #
 # kind:

@@ -1,6 +1,7 @@
 /** The database reader, against a stand-in for Supabase's REST API. */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { databaseContentSource } from "@/server/content/database";
+import { databaseContentSource, listDatabasePublishers } from "@/server/content/database";
+import { readPublishers } from "@/server/content/files";
 import { databaseConfig } from "@/server/content/database-config";
 import { fileContentSource } from "@/server/content/source";
 
@@ -123,5 +124,23 @@ describe("search while the database is down", () => {
     fetchMock.mockRejectedValue(new Error("down"));
     const source = await freshSource();
     await expect(source.listSearchableQuestions()).rejects.toThrow("down");
+  });
+});
+
+describe("database publishers", () => {
+  it("reads the publisher table with the public key and validates each one", async () => {
+    const publishers = readPublishers();
+    fetchMock.mockResolvedValueOnce(Response.json(publishers.map((data) => ({ data }))));
+    expect(await listDatabasePublishers()).toEqual(publishers);
+    const [url, init] = fetchMock.mock.calls[0];
+    expect(String(url)).toBe("https://db.example/rest/v1/publisher?select=data&order=name");
+    expect(init?.headers).toEqual({ apikey: "public-key" });
+  });
+
+  it("fails rather than turn every source away", async () => {
+    fetchMock.mockResolvedValueOnce(Response.json([]));
+    await expect(listDatabasePublishers()).rejects.toThrow("no publishers");
+    fetchMock.mockResolvedValueOnce(new Response("no", { status: 404 }));
+    await expect(listDatabasePublishers()).rejects.toThrow("404");
   });
 });

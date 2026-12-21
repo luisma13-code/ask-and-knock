@@ -22,11 +22,19 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-4xl font-semibold">Drafts</h1>
-        <form action={signOut}>
-          <button className="text-muted-foreground hover:text-foreground text-sm underline">
-            Sign out
-          </button>
-        </form>
+        <div className="flex items-center gap-4 text-sm">
+          <Link
+            href="/admin/sources"
+            className="text-muted-foreground hover:text-foreground underline"
+          >
+            Approved sources
+          </Link>
+          <form action={signOut}>
+            <button className="text-muted-foreground hover:text-foreground underline">
+              Sign out
+            </button>
+          </form>
+        </div>
       </div>
       {published > 0 && (
         <p role="status" className="bg-highlight-soft mt-6 rounded-xl p-4 font-medium">

@@ -6,6 +6,10 @@
  * Entries that differ are left alone unless --overwrite names them, because the
  * database usually holds the newer text: the owner edits it on the private page. It never deletes: an entry that is only in the database is reported and kept.
  *
+ * Publishers in content/sources.yaml are compared the same way: missing ones are
+ * added, and ones that differ are only listed, since the owner changes them at
+ * /admin/sources.
+ *
  * With --restore, problems in the files are listed instead of stopping it. Only
  * for putting back a backup.
  *
@@ -41,9 +45,9 @@ const { hostname } = new URL(url);
 
 type Row = { kind: string; slug: string; data: unknown };
 
-/** One request to the content table; throws with the database's own message if it's refused. */
-async function table(query: string, init: RequestInit = {}) {
-  const res = await fetch(`${url}/rest/v1/content_entry?${query}`, {
+/** One request to a table; throws with the database's own message if it's refused. */
+async function table(query: string, init: RequestInit = {}, name = "content_entry") {
+  const res = await fetch(`${url}/rest/v1/${name}?${query}`, {
     ...init,
     headers: { apikey: key!, "Content-Type": "application/json", ...init.headers },
   });
@@ -54,10 +58,11 @@ async function table(query: string, init: RequestInit = {}) {
 const questions = readQuestions();
 const passages = readPassages();
 const evidence = readEvidence();
+const publishers = readPublishers();
 const { errors } = checkContent(
   { questions, passages, books: readBooks(), evidence },
   getVerseText,
-  readPublishers(),
+  publishers,
 );
 if (errors.length > 0) {
   // A backup leaves out unpublished entries, so others may link to one that isn't there.
@@ -110,6 +115,7 @@ async function main() {
       ),
     });
   }
+  await importPublishers();
   console.log(
     `\n${files.length} entries in the files, ${rows.length} in the database on ${hostname}. ` +
       (changed.length === 0
@@ -120,6 +126,40 @@ async function main() {
           (keptBack > 0
             ? ` ${keptBack} differ and were left alone: name one with --overwrite=its-slug to replace the database's text.`
             : "")),
+  );
+}
+
+/** Adds the publishers that are only in the file. Lists the ones that differ. */
+async function importPublishers() {
+  const rows: { name: string; data: unknown }[] = await (
+    await table("select=name,data", {}, "publisher")
+  ).json();
+  const inDatabase = new Map(rows.map((r) => [r.name, r.data]));
+  const missing = publishers.filter((p) => !inDatabase.has(p.name));
+  for (const p of publishers) {
+    const stored = inDatabase.get(p.name);
+    if (!stored) console.log(`missing: publisher/${p.name}`);
+    else if (!isDeepStrictEqual(JSON.parse(JSON.stringify(p)), stored))
+      console.log(`differs, left alone: publisher/${p.name}`);
+  }
+  if (write && missing.length > 0) {
+    await table(
+      "",
+      {
+        method: "POST",
+        headers: { Prefer: "return=minimal" },
+        body: JSON.stringify(missing.map((p) => ({ name: p.name, data: p }))),
+      },
+      "publisher",
+    );
+  }
+  console.log(
+    `${publishers.length} publishers in the file, ${rows.length} in the database. ` +
+      (missing.length === 0
+        ? "None missing."
+        : write
+          ? `Added ${missing.length}.`
+          : `${missing.length} to add: run again with -- --write.`),
   );
 }
 

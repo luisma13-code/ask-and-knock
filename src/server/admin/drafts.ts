@@ -1,7 +1,7 @@
 import "server-only";
 import { questionSchema } from "@/content/schema";
-import { readBooks, readPublishers } from "@/server/content/files";
-import { content } from "@/server/content/source";
+import { readBooks } from "@/server/content/files";
+import { content, listPublishers } from "@/server/content/source";
 import {
   attachedTo,
   type Draft,
@@ -34,7 +34,7 @@ async function publishedContent() {
 export async function listDraftSets(client: UserClient) {
   const drafts = await listDrafts(client);
   const published = await publishedContent();
-  const publishers = readPublishers();
+  const publishers = await listPublishers();
   // What would still be wrong if everything waiting were published together. A problem that
   // goes away then is only a link to another draft, so the two can be ticked together.
   const waiting = drafts.filter((d) => !d.note);
@@ -87,7 +87,7 @@ export async function publishQuestions(
     return refuse("A draft changed since you opened this page. Reload and read it again.");
   }
   // Checked together, so two new questions may link to each other.
-  const problems = problemsWith(list, await publishedContent(), readPublishers());
+  const problems = problemsWith(list, await publishedContent(), await listPublishers());
   if (problems.length > 0) return refuse(...problems);
 
   const { error } = await client.rpc("publish_drafts", {

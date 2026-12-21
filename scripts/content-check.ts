@@ -4,7 +4,11 @@
  * Validates every file in /content against the schema and the cross-file
  * rules in src/content/check.ts. Exits with an error code if anything is
  * wrong, so CI stops a bad file from shipping.
+ *
+ * Publishers come from the database when .env.database.local has its settings,
+ * and otherwise from content/sources.yaml (as in CI).
  */
+import { config } from "dotenv";
 import { checkContent } from "../src/content/check";
 import { getVerseText } from "../src/server/content/bible";
 import {
@@ -12,20 +16,22 @@ import {
   readBooks,
   readEvidence,
   readPassages,
-  readPublishers,
   readQuestions,
 } from "../src/server/content/files";
+import { loadPublishers } from "../src/server/content/publisher-list";
+
+config({ path: ".env.database.local", quiet: true });
 
 const strict = process.argv.includes("--strict");
 
-try {
+async function main() {
   const set = {
     questions: readQuestions(),
     passages: readPassages(),
     books: readBooks(),
     evidence: readEvidence(),
   };
-  const { errors, warnings } = checkContent(set, getVerseText, readPublishers());
+  const { errors, warnings } = checkContent(set, getVerseText, await loadPublishers());
 
   for (const w of warnings) console.warn(`${strict ? "error" : "warning"}: ${w}`);
   for (const e of errors) console.error(`error: ${e}`);
@@ -36,9 +42,11 @@ try {
       `${errors.length} errors, ${warnings.length} warnings.`,
   );
   if (failed > 0) process.exitCode = 1;
-} catch (err) {
+}
+
+main().catch((err) => {
   if (err instanceof ContentError) {
     console.error(`error: ${err.message}`);
-    process.exitCode = 1;
-  } else throw err;
-}
+  } else console.error(err);
+  process.exitCode = 1;
+});
