@@ -1,4 +1,4 @@
-# Saves the published answers to the content-backup branch every night.
+# Saves the published answers to the content-backup branch every night, and checks them.
 # How to set it up and restore from it: "The backup" in docs/DEVELOPMENT.md.
 name: Backup
 
@@ -36,6 +36,31 @@ jobs:
           path: backup/content
           if-no-files-found: error
           retention-days: 7
+
+  # The same checks as CI, run on what visitors see. Answers published on the private page
+  # never pass through a pull request, so this is where a problem in one would show up.
+  # A failure emails the owner but doesn't stop the backup.
+  check:
+    needs: copy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: published-answers
+          path: backup/content
+      - name: Check the published answers instead of the files in the repository
+        run: |
+          rm -rf content/questions content/passages content/evidence
+          cp -R backup/content/questions backup/content/passages backup/content/evidence content/
+          cp backup/content/sources.yaml content/sources.yaml
+      - run: npm run content:check -- --strict
 
   save:
     needs: copy

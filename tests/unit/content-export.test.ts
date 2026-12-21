@@ -4,7 +4,12 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { parse } from "yaml";
-import { readPublished, readPublisherList, writeBackup } from "@/server/content/export";
+import {
+  readPublished,
+  readPublisherList,
+  snapshotTarget,
+  writeBackup,
+} from "@/server/content/export";
 import { readEvidence, readPassages, readPublishers, readQuestions } from "@/server/content/files";
 
 const rows = [
@@ -77,5 +82,25 @@ describe("the backup", () => {
     await expect(readPublished(database)).rejects.toThrow('No published "passage"');
     fetchMock.mockResolvedValueOnce(new Response("down", { status: 503 }));
     await expect(readPublished(database)).rejects.toThrow("503");
+  });
+});
+
+describe("snapshotTarget", () => {
+  const settings = { SUPABASE_URL: "https://db.example", SUPABASE_PUBLISHABLE_KEY: "public-key" };
+
+  it("copies the database on Vercel", () => {
+    expect(snapshotTarget({ ...settings, VERCEL: "1" })).toEqual({ database });
+  });
+
+  it("leaves the files alone on a computer or in CI, even with database settings", () => {
+    expect(snapshotTarget({ ...settings, CI: "true" })).toEqual({ skipped: "not on Vercel" });
+  });
+
+  it("can be asked for by hand", () => {
+    expect(snapshotTarget({ ...settings, CONTENT_SNAPSHOT: "1" })).toEqual({ database });
+  });
+
+  it("skips a Vercel build without database settings, such as a fork's", () => {
+    expect(snapshotTarget({ VERCEL: "1" })).toEqual({ skipped: "no database settings" });
   });
 });
