@@ -18,8 +18,8 @@ definitions:
         description: The question as a visitor would ask it.
       also_asked:
         description:
-          Optional. Other ways visitors word this question, such as "Is God real?". Used only by
-          search, never shown.
+          Optional. Other ways visitors word this question, such as "Is God real?". Search uses
+          them, and the page shows them under the title.
         maxItems: 12
         type: array
         items:

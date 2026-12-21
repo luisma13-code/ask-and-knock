@@ -14,7 +14,10 @@ const absolute = (path: string) => `${SITE.url}${path}`;
 const ORGANIZATION_ID = absolute("/#organization");
 const WEBSITE_ID = absolute("/#website");
 
-/** Who runs the site, and the site itself with its search. On every page. */
+/**
+ * Who runs the site, and the site itself. On every page. No SearchAction: Google
+ * retired the sitelinks search box in 2024, and robots.txt keeps crawlers off /search.
+ */
 export function siteStructuredData() {
   return {
     "@context": "https://schema.org",
@@ -40,14 +43,6 @@ export function siteStructuredData() {
         description: SITE.description,
         inLanguage: "en",
         publisher: { "@id": ORGANIZATION_ID },
-        potentialAction: {
-          "@type": "SearchAction",
-          target: {
-            "@type": "EntryPoint",
-            urlTemplate: absolute("/search?q={search_term_string}"),
-          },
-          "query-input": "required name=search_term_string",
-        },
       },
     ],
   };
@@ -93,6 +88,23 @@ export function answerStructuredData(q: Answer) {
       name: s.title,
       url: s.url,
       publisher: { "@type": "Organization", name: s.name },
+    })),
+  };
+}
+
+/**
+ * The trail of links above a page's title, so search results can show it
+ * (Ask & Knock › Bible › John) instead of the address. Pass what the page shows.
+ */
+export function breadcrumbStructuredData(trail: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map((crumb, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: crumb.name,
+      item: absolute(crumb.path),
     })),
   };
 }

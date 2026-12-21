@@ -6,6 +6,9 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Added
 
+- Each answer shows the other ways people ask its question ("Also asked") under the title.
+- Breadcrumb trails for search results on Bible and passage pages.
+
 - A private page where the owner reads, corrects and publishes draft answers. They go live in seconds, without a release.
 - A nightly backup of every published answer, kept on the `content-backup` branch.
 - A small home page section for the week of Martin Luther King Jr. Day, with five new questions on racism, justice, human rights, freedom and unjust laws.
