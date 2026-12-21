@@ -18,11 +18,15 @@ test("home lists questions and opens a question page", async ({ page }) => {
 });
 
 test("unknown question shows the not-found page", async ({ page }) => {
-  // The page streams, so the HTTP status is already 200 when the lookup fails.
-  // Next.js then renders the not-found UI and adds a noindex tag for search engines.
+  // The page streams, so the first visit to a made-up address gets status 200 and
+  // Next.js adds a noindex tag; it remembers the address, so later visits get 404.
   await page.goto("/questions/not-a-real-question");
-  await expect(page.getByText("This page could not be found.")).toBeVisible();
+  await expect(
+    page.getByRole("heading", { level: 1, name: "We couldn’t find that page" }),
+  ).toBeVisible();
   await expect(page.locator('meta[name="robots"][content*="noindex"]').first()).toBeAttached();
+  await page.getByRole("link", { name: "See all questions" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "All questions" })).toBeVisible();
 });
 
 test("a question explains a Hebrew word and links to the lexicon", async ({ page }) => {
