@@ -10,14 +10,13 @@ src/app/                   routes
 src/content/               Zod schemas, categories, content rules
 src/server/content/        reads and validates content, from the database or content/
 src/server/services/       what pages call; the only place that reads content
-src/server/db/             v2: database schema, client, seed
+src/server/admin/          the private page: drafts, checks, publishers
 src/components/            shared UI (shadcn components live in ui/)
 src/lib/                   pure helpers
 scripts/                   content:check, content:import, content:links, content:schema, bible:import
-supabase/                  the content table (migrations/) and local Supabase settings
-drizzle/                   v2: migrations
+supabase/                  the database's tables and access rules (migrations/), local settings
 tests/unit, tests/e2e      Vitest and Playwright tests
-docs/                      guides, plans, learning log, ideas
+docs/                      guides, learning log, ideas; old plans in archive/
 ```
 
 ## Commands
@@ -36,12 +35,9 @@ docs/                      guides, plans, learning log, ideas
 | `npm run content:import` | Compare `content/` with the database (`-- --write` copies it in) |
 | `npm run content:schema` | Regenerate `content/_schema.yaml` from the Zod schema            |
 | `npm run bible:import`   | Re-import the Berean Standard Bible into `data/bible/bsb/`       |
-| `npm run db:start`       | v2 only: start local Supabase in Docker                          |
+| `npm run db:start`       | Start a local Supabase database in Docker (ports 55321, 55322)   |
 | `npm run db:stop`        | Stop it                                                          |
-| `npm run db:generate`    | Create a new migration after editing `src/server/db/schema.ts`   |
-| `npm run db:migrate`     | Apply pending migrations                                         |
-| `npm run db:seed`        | v2 only: load `content/` into the local database                 |
-| `npm run db:reset`       | Wipe the local database, migrate, and seed                       |
+| `npm run db:reset`       | Wipe the local database and rerun `supabase/migrations/`         |
 
 The first time you run `npm run e2e`, download the test browser once:
 
@@ -150,9 +146,3 @@ npm run content:import -- --restore
 ```
 
 The last command lists what differs. Add `--write` to put back missing entries, and `--overwrite=its-slug` for one whose text is wrong. `--restore` also lists links to entries that were unpublished, instead of stopping. Then redeploy. For an older version, use a commit from that branch instead of `origin/content-backup`.
-
-## The parked database (v2)
-
-v2 adds logins and editor, reviewer and admin roles, which bring the database back. You don't need any of this for v1. To try it, you need Docker Desktop and the Supabase CLI (`brew install supabase/tap/supabase`); copy `.env.example` to `.env.local`, then run `npm run db:start` and `npm run db:reset`, which loads the `content/` files into the database. This project's local Supabase uses ports 55321 and 55322.
-
-To change the database schema: edit `src/server/db/schema.ts`, run `npm run db:generate`, read the SQL it writes in `drizzle/`, then `npm run db:migrate`. RLS policies and functions are hand-written migrations, like `drizzle/0002_rls.sql`.

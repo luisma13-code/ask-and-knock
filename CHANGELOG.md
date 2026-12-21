@@ -19,6 +19,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Changed
 
+- Contributors: the first database prototype (Drizzle ORM, `src/server/db`, `drizzle/`) and an unused schemas file are gone; the `v0-db-prototype` tag keeps them. The old plans moved to `docs/archive/`, and Dependabot now proposes package updates each week.
 - The live site now reads its questions, passages and finds from history from a database, the first step toward editing answers without a new release. The pages look the same, and a copy of the site still runs from the files alone.
 - A shorter home page that follows Ask, Seek, Knock. Ask has a box with the search, how many questions and topics we've answered and six questions people often start with, then the season's panel. Seek has three short cards: Scripture (go to any verse), the trusted ministries behind the resources, and the finds from history.
 - The Questions page has the search box at the top.
