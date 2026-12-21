@@ -1,6 +1,11 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { answerStructuredData, siteStructuredData, toJsonLd } from "@/lib/structured-data";
+import {
+  answerStructuredData,
+  breadcrumbStructuredData,
+  siteStructuredData,
+  toJsonLd,
+} from "@/lib/structured-data";
 import { getPublishedQuestionBySlug } from "@/server/services/questions";
 
 describe("siteStructuredData", () => {
@@ -18,14 +23,9 @@ describe("siteStructuredData", () => {
     expect(existsSync("src/app/apple-icon.png")).toBe(true);
   });
 
-  it("points searches at the search page", () => {
-    expect(website).toMatchObject({
-      "@type": "WebSite",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: { urlTemplate: "https://askandknock.com/search?q={search_term_string}" },
-      },
-    });
+  it("describes the site without a search box, which Google no longer shows", () => {
+    expect(website).toMatchObject({ "@type": "WebSite", url: "https://askandknock.com/" });
+    expect(website).not.toHaveProperty("potentialAction");
   });
 });
 
@@ -44,6 +44,29 @@ describe("answerStructuredData", () => {
       // Bold marks and link syntax belong to the page, not to the description.
       expect(data.description).not.toMatch(/\*\*|\]\(/);
     }
+  });
+});
+
+describe("breadcrumbStructuredData", () => {
+  it("lists the trail in order, with full addresses", () => {
+    expect(
+      breadcrumbStructuredData([
+        { name: "Bible", path: "/bible" },
+        { name: "John", path: "/bible/john" },
+      ]),
+    ).toEqual({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Bible", item: "https://askandknock.com/bible" },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "John",
+          item: "https://askandknock.com/bible/john",
+        },
+      ],
+    });
   });
 });
 

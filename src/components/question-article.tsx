@@ -48,6 +48,13 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
             </ol>
           </nav>
           <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">{q.title}</h1>
+          {/* Other ways people word it. Shown, not only searched, so search engines can
+              match those wordings to this page honestly: readers see the same text. */}
+          {q.alsoAsked.length > 0 && (
+            <p className="text-muted-foreground mt-3 text-sm">
+              <span className="font-medium">Also asked:</span> {q.alsoAsked.join(" · ")}
+            </p>
+          )}
           {/* The review label shows once per question, here, and only in the minister demo. */}
           {showSamplePages() && (
             <div className="mt-4">

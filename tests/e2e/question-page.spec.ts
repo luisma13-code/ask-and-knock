@@ -43,3 +43,9 @@ test("an answer shows its key idea in bold and links to a passage", async ({ pag
   await page.getByRole("link", { name: "pierced for our transgressions" }).click();
   await expect(page).toHaveURL(/\/passages\/isaiah-53-1-6/);
 });
+
+test("a question shows the other ways people ask it", async ({ page }) => {
+  await page.goto("/questions/does-god-exist");
+  await expect(page.getByText("Also asked:")).toBeVisible();
+  await expect(page.getByText(/Is God real\?/).first()).toBeVisible();
+});

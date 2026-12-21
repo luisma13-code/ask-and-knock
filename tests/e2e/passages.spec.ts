@@ -53,3 +53,14 @@ test("the translations route gives nothing for unknown passages", async ({ reque
   const res = await request.get("/api/translations/no-such-passage");
   expect(res.status()).toBe(404);
 });
+
+test("a passage tells search engines its breadcrumb trail", async ({ page }) => {
+  await page.goto("/passages/john-8-48-59");
+  const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+  const trail = blocks.map((b) => JSON.parse(b)).find((d) => d["@type"] === "BreadcrumbList");
+  expect(trail.itemListElement.map((i: { name: string }) => i.name)).toEqual([
+    "Bible",
+    "John",
+    "John 8:48–59",
+  ]);
+});

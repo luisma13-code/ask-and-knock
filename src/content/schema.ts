@@ -140,7 +140,7 @@ export const questionSchema = z
       .max(12)
       .optional()
       .describe(
-        'Optional. Other ways visitors word this question, such as "Is God real?". Used only by search, never shown.',
+        'Optional. Other ways visitors word this question, such as "Is God real?". Search uses them, and the page shows them under the title.',
       ),
     category: z.enum(CATEGORY_SLUGS),
     seasons: z

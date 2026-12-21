@@ -3,9 +3,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/json-ld";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { BIBLE_BOOKS } from "@/content/bible-books";
 import { StudyNotes } from "@/components/study-notes";
+import { breadcrumbStructuredData } from "@/lib/structured-data";
 import { getBookOverview } from "@/server/services/bible";
 
 export function generateStaticParams() {
@@ -40,6 +42,12 @@ async function BookContent({ params }: Pick<PageProps<"/bible/[book]">, "params"
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
+      <JsonLd
+        data={breadcrumbStructuredData([
+          { name: "Bible", path: "/bible" },
+          { name: book.name, path: `/bible/${book.slug}` },
+        ])}
+      />
       <nav aria-label="Breadcrumb" className="text-muted-foreground mb-6 text-sm">
         <ol className="flex items-center gap-1">
           <li>

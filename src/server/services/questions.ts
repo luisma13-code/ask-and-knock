@@ -99,6 +99,7 @@ export async function toQuestionPage(q: QuestionFile, draftEvidence: EvidenceFil
       text: v.text,
       contextPageSlug: v.context_page_slug,
     })),
+    alsoAsked: q.also_asked ?? [],
     languageNotes: q.language_notes ?? [],
     evidence: await getEvidence(q.evidence, draftEvidence),
     related: q.related,

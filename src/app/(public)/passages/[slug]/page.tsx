@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/json-ld";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { CompareTranslations } from "@/components/compare-translations";
 import { EvidenceCards } from "@/components/evidence-cards";
 import { StudyNotes } from "@/components/study-notes";
 import { verseHash } from "@/lib/bible-reference";
+import { breadcrumbStructuredData } from "@/lib/structured-data";
 import { cn } from "@/lib/utils";
 import { BSB_ID, readUrl } from "@/lib/youversion";
 import { getPublishedPassageBySlug, listPublishedPassageSlugs } from "@/server/services/passages";
@@ -45,6 +47,13 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
+      <JsonLd
+        data={breadcrumbStructuredData([
+          { name: "Bible", path: "/bible" },
+          { name: p.book.name, path: `/bible/${p.book.slug}` },
+          { name: p.reference, path: `/passages/${p.slug}` },
+        ])}
+      />
       <nav aria-label="Breadcrumb" className="text-muted-foreground mb-6 text-sm">
         <ol className="flex flex-wrap items-center gap-1">
           <li>
