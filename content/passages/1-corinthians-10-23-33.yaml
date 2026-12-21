@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-10-23-33
+reference: 1 Corinthians 10:23–33
+book: 1-corinthians
+chapter: 10
+verse_start: 23
+verse_end: 33
+focus_verses:
+  - 25
+  - 31
+translation: BSB
+passage_verses:
+  - number: 23
+    text: “Everything is permissible,” but not everything is beneficial. “Everything is permissible,”
+      but not everything is edifying.
+  - number: 24
+    text: No one should seek his own good, but the good of others.
+  - number: 25
+    text: Eat anything sold in the meat market without raising questions of conscience,
+  - number: 26
+    text: for, “The earth is the Lord’s, and the fullness thereof.”
+  - number: 27
+    text: If an unbeliever invites you to a meal and you want to go, eat anything set before you without
+      raising questions of conscience.
+  - number: 28
+    text: But if someone tells you, “This food was offered to idols,” then do not eat it, for the sake
+      of the one who told you and for the sake of conscience—
+  - number: 29
+    text: the other one’s conscience, I mean, not your own. For why should my freedom be determined by
+      someone else’s conscience?
+  - number: 30
+    text: If I partake in the meal with thankfulness, why am I denounced because of that for which I
+      give thanks?
+  - number: 31
+    text: So whether you eat or drink or whatever you do, do it all to the glory of God.
+  - number: 32
+    text: Do not become a stumbling block, whether to Jews or Greeks or the church of God—
+  - number: 33
+    text: as I also try to please everyone in all I do. For I am not seeking my own good, but the good
+      of many, that they may be saved.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 10
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/10.htm
+    text: "Barnes explains that meat from sacrifices was sold in the market with other meat. Having been
+      offered to an idol didn't change it, so it could be bought and eaten. What Paul ruled out was
+      joining in the idol's feasts. Barnes says verse 31 covers all of life: act so that God is
+      honored."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 10
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/10.htm
+    text: Henry says we should ask not only what is allowed but also what helps others. Faith in Christ
+      doesn't forbid ordinary kindness to people of another religion, such as sharing a meal. But
+      sharing a meal isn't the same as joining in their worship.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

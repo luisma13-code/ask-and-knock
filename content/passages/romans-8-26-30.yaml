@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-8-26-30
+reference: Romans 8:26–30
+book: romans
+chapter: 8
+verse_start: 26
+verse_end: 30
+focus_verses:
+  - 28
+translation: BSB
+passage_verses:
+  - number: 26
+    text: In the same way, the Spirit helps us in our weakness. For we do not know how we ought to pray,
+      but the Spirit Himself intercedes for us with groans too deep for words.
+  - number: 27
+    text: And He who searches our hearts knows the mind of the Spirit, because the Spirit intercedes for
+      the saints according to the will of God.
+  - number: 28
+    text: And we know that God works all things together for the good of those who love Him, who are
+      called according to His purpose.
+  - number: 29
+    text: For those God foreknew, He also predestined to be conformed to the image of His Son, so that
+      He would be the firstborn among many brothers.
+  - number: 30
+    text: And those He predestined, He also called; those He called, He also justified; those He
+      justified, He also glorified.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 8
+    source_url: https://biblehub.com/commentaries/barnes/romans/8.htm
+    text: Barnes says the "all things" of verse 28 include our troubles and losses. They can turn us to
+      God for support, teach us how short this life is, and make us patient and kind. He adds that
+      this is a promise to people who love God, who receive hardship differently from those who
+      resist him.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 8
+    source_url: https://biblehub.com/commentaries/mhc/romans/8.htm
+    text: "Henry says the good in view is the good of our souls: being freed from sin, brought nearer to
+      God and made ready for heaven. He also notes that when we are too weak to know what to pray,
+      the Holy Spirit helps us and prays for us."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

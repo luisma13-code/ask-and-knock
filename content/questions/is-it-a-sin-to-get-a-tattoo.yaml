@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-it-a-sin-to-get-a-tattoo
+question: Is it a sin to get a tattoo?
+also_asked:
+  - Can Christians get tattoos?
+  - What does the Bible say about tattoos?
+  - Is it a sin to get tattoos?
+  - What does Leviticus 19:28 mean?
+  - Are Christian tattoos okay?
+category: the-bible
+answer_summary: Not in itself, but what it honors matters. Leviticus 19:28 told Israel not to [cut
+  their bodies for the dead or put tattoo marks on themselves](/passages/leviticus-19-26-31). Got
+  Questions explains that this was one of the laws that set Israel apart from the nations around
+  them, whose tattoos were tied to pagan mourning rituals. Wayne Grudem, writing for Crossway,
+  thinks it probably refers to Canaanite religious practices. Either way, he explains, the rule
+  belonged to God's covenant with Israel, which we are no longer under. So a tattoo isn't wrong by
+  itself. But your body is [a temple of the Holy Spirit](/passages/1-corinthians-6-12-20), bought at
+  a price, and Paul says to glorify God with it. So **a tattoo that honors something other than God
+  isn't wise**. Got Questions suggests asking what it says and why you want it. Paul Carter of The
+  Gospel Coalition Canada adds that who we are inside matters more than how we look.
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about tattoos?
+    url: https://www.gotquestions.org/tattoos-sin.html
+  - name: Crossway (Wayne Grudem)
+    title: Are Christians Prohibited from Getting Tattoos? (Leviticus 19)
+    url: https://www.crossway.org/articles/are-christians-prohibited-from-getting-tattoos-leviticus-19/
+  - name: The Gospel Coalition Canada (Paul Carter)
+    title: Can a Christian Get a Tattoo?
+    url: https://ca.thegospelcoalition.org/columns/ad-fontes/can-a-christian-get-a-tattoo/
+verses:
+  - reference: Leviticus 19:28
+    translation: BSB
+    text: You must not make any cuts in your bodies for the dead or put tattoo marks on yourselves. I am
+      the LORD.
+    context_page_slug: leviticus-19-26-31
+  - reference: 1 Corinthians 6:19–20
+    translation: BSB
+    text: Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have
+      received from God? You are not your own; you were bought at a price. Therefore glorify God
+      with your body.
+    context_page_slug: 1-corinthians-6-12-20
+resources:
+  - slug: got-questions-tattoos
+    title: What does the Bible say about tattoos?
+    url: https://www.gotquestions.org/tattoos-sin.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains Leviticus 19:28 and gives questions to think through before getting a tattoo.
+  - slug: grudem-tattoos-leviticus-19
+    title: Are Christians Prohibited from Getting Tattoos? (Leviticus 19)
+    url: https://www.crossway.org/articles/are-christians-prohibited-from-getting-tattoos-leviticus-19/
+    type: article
+    role: go_deeper
+    creator: Wayne Grudem
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at what the law meant for Israel, whether it applies today, and whether a tattoo is wise.
+  - slug: carter-can-a-christian-get-a-tattoo
+    title: Can a Christian Get a Tattoo?
+    url: https://ca.thegospelcoalition.org/columns/ad-fontes/can-a-christian-get-a-tattoo/
+    type: article
+    role: go_deeper
+    creator: Paul Carter
+    organization: The Gospel Coalition Canada
+    audience: beginner
+    duration_minutes: null
+    summary: A pastor explains the link between this law and mourning for the dead, and what it can
+      still teach us.
+related:
+  - slug: what-does-the-bible-mean-by-freedom
+    title: What does the Bible mean by freedom?
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

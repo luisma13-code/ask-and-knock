@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-everything-happen-for-a-reason
+question: Does everything happen for a reason?
+also_asked:
+  - Do things happen for a reason?
+  - Is everything part of God's plan?
+  - Why did this happen to me?
+  - Are there coincidences?
+  - What does Romans 8:28 mean?
+category: suffering-and-evil
+answer_summary: The Bible teaches that God rules over everything, so nothing that happens is random
+  to him. But **that doesn't make everything good**, and he often doesn't tell us his reasons.
+  Joseph told the brothers who had sold him that they intended evil, but [God intended it for
+  good](/passages/genesis-50-15-21). Both were true at once. Paul writes that [God works all things
+  together for the good of those who love him](/passages/romans-8-26-30). Robert Rothwell of
+  Ligonier explains that this doesn't call evil good. It means God is at work even in suffering, for
+  our lasting good. Got Questions explains that much of our pain traces back to sin. When humanity
+  turned from God, the world fell under a curse that brought disease, disaster and death. This isn't
+  the world God first made, and creation itself is [waiting to be set
+  free](/passages/romans-8-18-25). If someone you love is grieving, Kenneth Berding cautions against
+  simply telling them "everything happens for a reason." Listen and stay with them, [as God does
+  with us](/questions/where-is-god-when-i-am-suffering).
+sources:
+  - name: Got Questions Ministries
+    title: Is it true that everything happens for a reason?
+    url: https://www.gotquestions.org/everything-happens-for-reason.html
+  - name: Ligonier Ministries (Robert Rothwell)
+    title: What Does Romans 8:28 Mean?
+    url: https://learn.ligonier.org/articles/what-does-romans-8-mean
+  - name: Crossway (Kenneth Berding)
+    title: Unpacking “Everything Happens for a Reason”
+    url: https://www.crossway.org/articles/unpacking-everything-happens-for-a-reason/
+verses:
+  - reference: Romans 8:28
+    translation: BSB
+    text: And we know that God works all things together for the good of those who love Him, who are
+      called according to His purpose.
+    context_page_slug: romans-8-26-30
+  - reference: Genesis 50:20
+    translation: BSB
+    text: As for you, what you intended against me for evil, God intended for good, in order to
+      accomplish a day like this—to preserve the lives of many people.
+    context_page_slug: genesis-50-15-21
+  - reference: Romans 8:20–21
+    translation: BSB
+    text: For the creation was subjected to futility, not by its own will, but because of the One who
+      subjected it, in hope that the creation itself will be set free from its bondage to decay and
+      brought into the glorious freedom of the children of God.
+    context_page_slug: romans-8-18-25
+show_crisis_line: true
+resources:
+  - slug: got-questions-everything-happens-for-reason
+    title: Is it true that everything happens for a reason?
+    url: https://www.gotquestions.org/everything-happens-for-reason.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at cause and effect, the fallen world and God's care, with examples from Joseph and
+      Esther.
+  - slug: rothwell-romans-8-28
+    title: What Does Romans 8:28 Mean?
+    url: https://learn.ligonier.org/articles/what-does-romans-8-mean
+    type: article
+    role: go_deeper
+    creator: Robert Rothwell
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains what the verse promises, what it doesn't, and who the promise is for.
+  - slug: berding-unpacking-everything-happens
+    title: Unpacking “Everything Happens for a Reason”
+    url: https://www.crossway.org/articles/unpacking-everything-happens-for-a-reason/
+    type: article
+    role: objection
+    creator: Kenneth Berding
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Why this saying often hurts people who are grieving, and what to say or do instead.
+  - slug: sproul-good-out-of-evil
+    title: How Can God Bring Good Out of Evil?
+    url: https://learn.ligonier.org/articles/how-can-god-bring-good-out-evil
+    type: article
+    role: go_deeper
+    creator: R.C. Sproul
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Uses the story of Joseph to show how God's intention and human choices can meet in one event.
+related:
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+  - slug: if-god-exists-why-does-he-seem-hidden
+    title: If God exists, why does he seem hidden?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

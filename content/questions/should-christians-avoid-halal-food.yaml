@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: should-christians-avoid-halal-food
+question: Should Christians avoid halal food?
+also_asked:
+  - Can Christians eat halal meat?
+  - Is it a sin to eat halal food?
+  - Is halal meat sacrificed to idols?
+  - What does the Bible say about food offered to idols?
+category: other-religions
+answer_summary: Christians may eat it in many settings, but with care. Halal is Arabic for
+  "permitted." The animal is killed by Islamic law, with Allah's name spoken over it. Got Questions
+  notes that many read this as offering the animal to a false god. Paul warned that pagan sacrifices
+  are offered to demons, and that [you can't share the Lord's table and the table of
+  demons](/passages/1-corinthians-10-14-22). So **never eat it as part of another religion's
+  worship**. If a Muslim host presents the meal as sharing in the worship of Allah, John Piper of
+  Desiring God says to decline. Got Questions gives two more times to say no. First, if someone
+  makes a point of saying the food is halal, politely decline, to show quietly that you don't honor
+  Allah as God. Second, if eating it would trouble a fellow Christian who thinks it's wrong, give it
+  up out of love. Otherwise, you may eat [what is sold in the
+  market](/passages/1-corinthians-10-23-33) and thank God.
+sources:
+  - name: Got Questions Ministries
+    title: Is it allowable for a Christian to eat halal food?
+    url: https://www.gotquestions.org/halal-food.html
+  - name: Desiring God (John Piper)
+    title: Should I Eat Halal Meat?
+    url: https://www.desiringgod.org/interviews/should-i-eat-halal-meat
+  - name: Got Questions Ministries
+    title: Did Paul contradict the Jerusalem Council by telling people that they can eat food sacrificed
+      to idols?
+    url: https://www.gotquestions.org/Paul-Jerusalem-Council-food-sacrificed-idols.html
+verses:
+  - reference: 1 Corinthians 10:20–21
+    translation: BSB
+    text: No, but the sacrifices of pagans are offered to demons, not to God. And I do not want you to
+      be participants with demons. You cannot drink the cup of the Lord and the cup of demons too;
+      you cannot partake in the table of the Lord and the table of demons too.
+    context_page_slug: 1-corinthians-10-14-22
+  - reference: 1 Corinthians 10:28
+    translation: BSB
+    text: But if someone tells you, “This food was offered to idols,” then do not eat it, for the sake
+      of the one who told you and for the sake of conscience—
+    context_page_slug: 1-corinthians-10-23-33
+  - reference: 1 Corinthians 8:9
+    translation: BSB
+    text: Be careful, however, that your freedom does not become a stumbling block to the weak.
+    context_page_slug: 1-corinthians-8-4-13
+resources:
+  - slug: got-questions-halal-food
+    title: Is it allowable for a Christian to eat halal food?
+    url: https://www.gotquestions.org/halal-food.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains what halal means and applies Paul's advice to homes, shops and restaurants.
+  - slug: piper-halal-meat
+    title: Should I Eat Halal Meat?
+    url: https://www.desiringgod.org/interviews/should-i-eat-halal-meat
+    type: article
+    role: go_deeper
+    creator: John Piper
+    organization: Desiring God
+    audience: beginner
+    duration_minutes: null
+    summary: Answers a Christian worker in North Africa, where all the meat for sale is halal.
+  - slug: got-questions-jerusalem-council-food
+    title: Did Paul contradict the Jerusalem Council by telling people that they can eat food sacrificed
+      to idols?
+    url: https://www.gotquestions.org/Paul-Jerusalem-Council-food-sacrificed-idols.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks at why Acts 15 asks believers to avoid this food while Paul allows it.
+related:
+  - slug: do-christians-and-muslims-worship-the-same-god
+    title: Do Christians and Muslims worship the same God?
+  - slug: do-all-religions-lead-to-the-same-god
+    title: Do all religions lead to the same God?
+  - slug: what-does-the-bible-mean-by-freedom
+    title: What does the Bible mean by freedom?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

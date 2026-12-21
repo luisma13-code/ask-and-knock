@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-8-4-13
+reference: 1 Corinthians 8:4–13
+book: 1-corinthians
+chapter: 8
+verse_start: 4
+verse_end: 13
+focus_verses:
+  - 8
+  - 9
+translation: BSB
+passage_verses:
+  - number: 4
+    text: "So about eating food sacrificed to idols: We know that an idol is nothing at all in the
+      world, and that there is no God but one."
+  - number: 5
+    text: For even if there are so-called gods, whether in heaven or on earth (as there are many
+      so-called gods and lords),
+  - number: 6
+    text: yet for us there is but one God, the Father, from whom all things came and for whom we exist.
+      And there is but one Lord, Jesus Christ, through whom all things came and through whom we
+      exist.
+  - number: 7
+    text: But not everyone has this knowledge. Some people are still so accustomed to idols that they
+      eat such food as if it were sacrificed to an idol. And since their conscience is weak, it is
+      defiled.
+  - number: 8
+    text: "But food does not bring us closer to God: We are no worse if we do not eat, and no better if
+      we do."
+  - number: 9
+    text: Be careful, however, that your freedom does not become a stumbling block to the weak.
+  - number: 10
+    text: For if someone with a weak conscience sees you who are well informed eating in an idol’s
+      temple, will he not be encouraged to eat food sacrificed to idols?
+  - number: 11
+    text: So this weak brother, for whom Christ died, is destroyed by your knowledge.
+  - number: 12
+    text: By sinning against your brothers in this way and wounding their weak conscience, you sin
+      against Christ.
+  - number: 13
+    text: Therefore, if what I eat causes my brother to stumble, I will never eat meat again, so that I
+      will not cause him to stumble.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 8
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/8.htm
+    text: Barnes explains that the Corinthians were right that an idol is nothing. But not everyone
+      understood this. Some new believers still half believed in the idol, and eating the meat could
+      pull them back toward it. For their sake, Paul says, others should be willing to go without.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 8
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/8.htm
+    text: Henry says that eating one food or avoiding another doesn't make anyone more acceptable to
+      God. But we should be careful not to lead others to act against their conscience, even by
+      doing something innocent in itself. Christ loved them enough to die for them.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

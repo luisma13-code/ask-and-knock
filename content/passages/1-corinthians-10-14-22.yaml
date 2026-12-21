@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-10-14-22
+reference: 1 Corinthians 10:14–22
+book: 1-corinthians
+chapter: 10
+verse_start: 14
+verse_end: 22
+focus_verses:
+  - 20
+  - 21
+translation: BSB
+passage_verses:
+  - number: 14
+    text: Therefore, my beloved, flee from idolatry.
+  - number: 15
+    text: I speak to reasonable people; judge for yourselves what I say.
+  - number: 16
+    text: Is not the cup of blessing that we bless a participation in the blood of Christ? And is not
+      the bread that we break a participation in the body of Christ?
+  - number: 17
+    text: Because there is one loaf, we who are many are one body; for we all partake of the one loaf.
+  - number: 18
+    text: "Consider the people of Israel: Are not those who eat the sacrifices fellow partakers in the
+      altar?"
+  - number: 19
+    text: Am I suggesting, then, that food sacrificed to an idol is anything, or that an idol is
+      anything?
+  - number: 20
+    text: No, but the sacrifices of pagans are offered to demons, not to God. And I do not want you to
+      be participants with demons.
+  - number: 21
+    text: You cannot drink the cup of the Lord and the cup of demons too; you cannot partake in the
+      table of the Lord and the table of demons too.
+  - number: 22
+    text: Are we trying to provoke the Lord to jealousy? Are we stronger than He?
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 10
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/10.htm
+    text: Barnes explains that "cannot" in verse 21 doesn't mean the Corinthians were unable to eat at
+      both tables. It means they couldn't do it and stay faithful. They had given themselves to
+      Christ, so joining in worship offered to demons would go against that commitment.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 10
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/10.htm
+    text: Henry compares eating at an idol's feast with the Lord's Supper. Just as eating the Lord's
+      Supper declares faith in Christ, eating food as part of a pagan sacrifice meant sharing in
+      worship of the idol. Fellowship with Christ and fellowship with demons can't be had at the
+      same time.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

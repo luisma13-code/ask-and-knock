@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: is-it-a-sin-to-eat-pork
+question: Is it a sin to eat pork?
+also_asked:
+  - Can Christians eat pork?
+  - Why does the Bible say not to eat pork?
+  - Do Christians have to follow the Old Testament food laws?
+  - Is bacon a sin?
+  - Can Christians eat shellfish?
+category: the-bible
+answer_summary: "No. God did tell Israel not to eat pork, in Leviticus 11. Christine Palmer, writing
+  for Crossway, explains that the food laws taught Israel to live as God's holy people, set apart
+  from the nations around them. But Jesus taught that food can't make us unclean, because [what
+  defiles us comes from the heart](/passages/mark-7-17-23). Mark adds the conclusion: all foods are
+  clean. Got Questions says the food laws were meant only for Israel and had served their purpose.
+  Peter Leithart of The Gospel Coalition points to Acts 10, where God told Peter in a vision to eat
+  animals he had always avoided. It showed that Jews and Gentiles are now welcome together in
+  Christ. So **you are free to eat pork, and free not to**. Paul later wrote to a church divided
+  over food that [nothing is unclean in itself](/passages/romans-14-13-23). He also told those who
+  eat freely not to let their eating trouble other believers."
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about what foods we should eat?
+    url: https://www.gotquestions.org/Bible-foods.html
+  - name: Crossway (Christine Palmer)
+    title: Why Were There Such Strict Dietary Laws in the Old Testament? (Leviticus 11)
+    url: https://www.crossway.org/articles/why-were-there-such-strict-dietary-laws-in-the-old-testament-leviticus-11/
+  - name: The Gospel Coalition (Peter J. Leithart)
+    title: "You Are What (Animal) You Eat: Making Sense of the Bible’s Dietary Laws"
+    url: https://www.thegospelcoalition.org/article/you-are-animal-eat-bible-dietary-laws/
+verses:
+  - reference: Mark 7:18–19
+    translation: BSB
+    text: “Are you still so dull?” He asked. “Do you not understand? Nothing that enters a man from the
+      outside can defile him, because it does not enter his heart, but it goes into the stomach and
+      then is eliminated.” (Thus all foods are clean.)
+    context_page_slug: mark-7-17-23
+  - reference: Romans 14:14
+    translation: BSB
+    text: I am convinced and fully persuaded in the Lord Jesus that nothing is unclean in itself. But if
+      anyone regards something as unclean, then for him it is unclean.
+    context_page_slug: romans-14-13-23
+resources:
+  - slug: got-questions-bible-foods
+    title: What does the Bible say about what foods we should eat?
+    url: https://www.gotquestions.org/Bible-foods.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short overview, from the food laws in Leviticus to the freedom described in Romans 14.
+  - slug: palmer-strict-dietary-laws
+    title: Why Were There Such Strict Dietary Laws in the Old Testament? (Leviticus 11)
+    url: https://www.crossway.org/articles/why-were-there-such-strict-dietary-laws-in-the-old-testament-leviticus-11/
+    type: article
+    role: go_deeper
+    creator: Christine Palmer
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Weighs the main explanations for the food laws, including health, and explains their
+      purpose for Israel.
+  - slug: leithart-bible-dietary-laws
+    title: "You Are What (Animal) You Eat: Making Sense of the Bible’s Dietary Laws"
+    url: https://www.thegospelcoalition.org/article/you-are-animal-eat-bible-dietary-laws/
+    type: article
+    role: go_deeper
+    creator: Peter J. Leithart
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Follows clean and unclean animals through the Bible, and explains why the rules ended with
+      Christ.
+  - slug: got-questions-eating-pork
+    title: Why did the Old Testament Law command against the eating of pork?
+    url: https://www.gotquestions.org/eating-pork.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Gives the background to the ban on pork in ancient Israel.
+related:
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: what-does-the-bible-mean-by-freedom
+    title: What does the Bible mean by freedom?
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

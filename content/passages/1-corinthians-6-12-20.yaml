@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-corinthians-6-12-20
+reference: 1 Corinthians 6:12–20
+book: 1-corinthians
+chapter: 6
+verse_start: 12
+verse_end: 20
+focus_verses:
+  - 19
+  - 20
+translation: BSB
+passage_verses:
+  - number: 12
+    text: “Everything is permissible for me,” but not everything is beneficial. “Everything is
+      permissible for me,” but I will not be mastered by anything.
+  - number: 13
+    text: “Food for the stomach and the stomach for food,” but God will destroy them both. The body is
+      not intended for sexual immorality, but for the Lord, and the Lord for the body.
+  - number: 14
+    text: By His power God raised the Lord from the dead, and He will raise us also.
+  - number: 15
+    text: Do you not know that your bodies are members of Christ? Shall I then take the members of
+      Christ and unite them with a prostitute? Never!
+  - number: 16
+    text: Or don’t you know that he who unites himself with a prostitute is one with her in body? For it
+      is said, “The two will become one flesh.”
+  - number: 17
+    text: But he who unites himself with the Lord is one with Him in spirit.
+  - number: 18
+    text: Flee from sexual immorality. Every other sin a man can commit is outside his body, but he who
+      sins sexually sins against his own body.
+  - number: 19
+    text: Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have
+      received from God? You are not your own;
+  - number: 20
+    text: you were bought at a price. Therefore glorify God with your body.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Corinthians 6
+    source_url: https://biblehub.com/commentaries/barnes/1_corinthians/6.htm
+    text: Barnes explains that the Holy Spirit lives in believers, so their bodies are his temple and
+      shouldn't be defiled by sin. He adds that believers aren't their own. Christ bought them at a
+      great price, so they belong to God and should use body and spirit for his glory, not for the
+      cravings of the flesh.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Corinthians 6
+    source_url: https://biblehub.com/commentaries/mhc/1_corinthians/6.htm
+    text: Henry notes that some in Corinth said all things were lawful for them. Paul answers that
+      Christian freedom never means being ruled by the body's appetites. The body is for the Lord
+      and will be raised like Christ's. Since Christ's sacrifice redeemed our bodies, we should keep
+      them clean, as vessels fit for the Master's use.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

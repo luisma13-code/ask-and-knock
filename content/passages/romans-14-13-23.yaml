@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-14-13-23
+reference: Romans 14:13–23
+book: romans
+chapter: 14
+verse_start: 13
+verse_end: 23
+focus_verses:
+  - 14
+  - 20
+translation: BSB
+passage_verses:
+  - number: 13
+    text: Therefore let us stop judging one another. Instead, make up your mind not to put any stumbling
+      block or obstacle in your brother’s way.
+  - number: 14
+    text: I am convinced and fully persuaded in the Lord Jesus that nothing is unclean in itself. But if
+      anyone regards something as unclean, then for him it is unclean.
+  - number: 15
+    text: If your brother is distressed by what you eat, you are no longer acting in love. Do not by
+      your eating destroy your brother, for whom Christ died.
+  - number: 16
+    text: Do not allow what you consider good, then, to be spoken of as evil.
+  - number: 17
+    text: For the kingdom of God is not a matter of eating and drinking, but of righteousness, peace,
+      and joy in the Holy Spirit.
+  - number: 18
+    text: For whoever serves Christ in this way is pleasing to God and approved by men.
+  - number: 19
+    text: So then, let us pursue what leads to peace and to mutual edification.
+  - number: 20
+    text: Do not destroy the work of God for the sake of food. All food is clean, but it is wrong for a
+      man to let his eating be a stumbling block.
+  - number: 21
+    text: It is better not to eat meat or drink wine or to do anything to cause your brother to stumble.
+  - number: 22
+    text: Keep your belief about such matters between yourself and God. Blessed is the one who does not
+      condemn himself by what he approves.
+  - number: 23
+    text: But the one who has doubts is condemned if he eats, because his eating is not from faith; and
+      everything that is not from faith is sin.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 14
+    source_url: https://biblehub.com/commentaries/barnes/romans/14.htm
+    text: Barnes explains that in verse 14 Paul agrees with the Gentile believers that every kind of
+      food may be eaten. The gospel had taught him that the Mosaic rules about clean and unclean
+      animals were done away with. Paul once had the same scruples himself. Even so, he asks
+      believers to respect the conscience of those who still hold back.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 14
+    source_url: https://biblehub.com/commentaries/mhc/romans/14.htm
+    text: Henry says a lawful thing can be done in a wrong way when it causes a brother to stumble.
+      Since Christ gave himself up for that brother, we should be willing to give up a freedom for
+      him. He adds that God's kingdom isn't about food and drink, but about righteousness, peace and
+      joy in the Holy Spirit.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

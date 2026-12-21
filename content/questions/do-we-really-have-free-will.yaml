@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-we-really-have-free-will
+question: Do we really have free will?
+also_asked:
+  - Is free will real?
+  - If God knows everything, do I have a choice?
+  - Does God control everything we do?
+  - What is the difference between predestination and free will?
+  - Is free will in the Bible?
+category: character-of-god
+answer_summary: "Yes. **Our choices are real, and we answer to God for them.** The Bible calls
+  people to [choose life](/passages/deuteronomy-30-15-20). Frank Turek of CrossExamined explains why
+  God made us this way: love requires the freedom to choose. A God who wants to be loved won't
+  create robots that can't do otherwise, so he doesn't use his power to force anyone to love him.
+  Cliffe Knechtle of Give Me An Answer applies this to hell. If you want to live your life separate
+  from God, he won't force you into heaven against your will. He respects your choice. Turek
+  likewise describes hell as separation from God ([more on
+  hell](/questions/how-can-a-loving-god-send-people-to-hell)). Christians who trust the Bible differ
+  on how our freedom fits with God's rule, seen when Jesus died by [God's set
+  plan](/passages/acts-2-22-24). In the Reformed view, explained by Scott Christensen of Ligonier,
+  God ordains all things and we still choose freely, because we do what our hearts want."
+sources:
+  - name: CrossExamined (Frank Turek)
+    title: Why Would a GOOD God Create People He Knew Would Go to Hell? Plus More Q&A
+    url: https://crossexamined.org/why-would-a-good-god-create-people-he-knew-would-go-to-hell-plus-more-qa/
+  - name: Ligonier Ministries (Scott Christensen)
+    title: Do We Have Free Will?
+    url: https://learn.ligonier.org/articles/do-we-have-free-will
+  - name: Got Questions Ministries
+    title: Do human beings truly have a free will?
+    url: https://www.gotquestions.org/free-will.html
+verses:
+  - reference: Deuteronomy 30:19
+    translation: BSB
+    text: I call heaven and earth as witnesses against you today that I have set before you life and
+      death, blessing and cursing. Therefore choose life, so that you and your descendants may live,
+    context_page_slug: deuteronomy-30-15-20
+  - reference: 2 Peter 3:9
+    translation: BSB
+    text: The Lord is not slow in keeping His promise as some understand slowness, but is patient with
+      you, not wanting anyone to perish but everyone to come to repentance.
+    context_page_slug: 2-peter-3-8-10
+  - reference: Acts 2:23
+    translation: BSB
+    text: He was delivered up by God’s set plan and foreknowledge, and you, by the hands of the lawless,
+      put Him to death by nailing Him to the cross.
+    context_page_slug: acts-2-22-24
+resources:
+  - slug: turek-good-god-create-people-hell
+    title: Why Would a GOOD God Create People He Knew Would Go to Hell? Plus More Q&A
+    url: https://crossexamined.org/why-would-a-good-god-create-people-he-knew-would-go-to-hell-plus-more-qa/
+    type: podcast
+    role: start_here
+    creator: Frank Turek
+    organization: CrossExamined
+    audience: beginner
+    duration_minutes: null
+    summary: Answers why God gave us free will, why he won't force anyone to love him, and what that
+      means for hell.
+  - slug: knechtle-does-god-respect-our-choices
+    title: Cliffe Knechtle | Do God Respect Our Choices? | Give Me an Answer
+    url: https://www.youtube.com/watch?v=ylfyIlsbZC8
+    type: video
+    role: go_deeper
+    creator: Cliffe Knechtle
+    organization: Give Me An Answer
+    audience: beginner
+    duration_minutes: 35
+    summary: Cliffe talks with students about whether our choices matter, and why God won't force anyone
+      into heaven.
+  - slug: christensen-do-we-have-free-will
+    title: Do We Have Free Will?
+    url: https://learn.ligonier.org/articles/do-we-have-free-will
+    type: article
+    role: other_view
+    creator: Scott Christensen
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Describes both main views, then makes the Reformed case that God's rule and our choices fit
+      together.
+  - slug: got-questions-free-will
+    title: Do human beings truly have a free will?
+    url: https://www.gotquestions.org/free-will.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: "A short answer: we make real choices, within the limits of our nature, and we need God's
+      grace."
+  - slug: minton-five-arguments-free-will
+    title: 5 Arguments For The Existence Of Free Will
+    url: https://crossexamined.org/5-arguments-existence-free-will/
+    type: article
+    role: go_deeper
+    creator: Evan Minton
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: null
+    summary: "Makes the other case: a choice is only free, and only fairly judged, if we could have
+      chosen differently."
+  - slug: naselli-what-does-free-will-mean
+    title: What Does Free Will Mean?
+    url: https://www.crossway.org/articles/what-does-free-will-mean/
+    type: article
+    role: go_deeper
+    creator: Andrew David Naselli
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Compares the two views side by side and gives the reasons for the Reformed one.
+related:
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+  - slug: what-does-the-bible-mean-by-freedom
+    title: What does the Bible mean by freedom?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

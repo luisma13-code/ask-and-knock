@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: deuteronomy-30-15-20
+reference: Deuteronomy 30:15–20
+book: deuteronomy
+chapter: 30
+verse_start: 15
+verse_end: 20
+focus_verses:
+  - 19
+translation: BSB
+passage_verses:
+  - number: 15
+    text: See, I have set before you today life and prosperity, as well as death and disaster.
+  - number: 16
+    text: For I am commanding you today to love the LORD your God, to walk in His ways, and to keep His
+      commandments, statutes, and ordinances, so that you may live and increase, and the LORD your
+      God may bless you in the land that you are entering to possess.
+  - number: 17
+    text: But if your heart turns away and you do not listen, but are drawn away to bow down to other
+      gods and worship them,
+  - number: 18
+    text: I declare to you today that you will surely perish; you shall not prolong your days in the
+      land that you are crossing the Jordan to possess.
+  - number: 19
+    text: I call heaven and earth as witnesses against you today that I have set before you life and
+      death, blessing and cursing. Therefore choose life, so that you and your descendants may live,
+  - number: 20
+    text: and that you may love the LORD your God, obey Him, and hold fast to Him. For He is your life,
+      and He will prolong your life in the land that the LORD swore to give to your fathers, to
+      Abraham, Isaac, and Jacob.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Deuteronomy 30
+    source_url: https://biblehub.com/commentaries/barnes/deuteronomy/30.htm
+    text: Barnes explains that Israel couldn't claim not to know what God asked. So Moses sets life and
+      death, good and evil, solemnly before the people for their own choice, and ends by urging them
+      to choose the better part.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Deuteronomy 30
+    source_url: https://biblehub.com/commentaries/mhc/deuteronomy/30.htm
+    text: Henry says everyone wants life and happiness, and God in his compassion has told us where they
+      are found. If the people loved and served God, they would live. If they turned to other gods,
+      it would ruin them. He adds that both Testaments show the same way to God.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en

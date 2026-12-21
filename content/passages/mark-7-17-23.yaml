@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: mark-7-17-23
+reference: Mark 7:17–23
+book: mark
+chapter: 7
+verse_start: 17
+verse_end: 23
+focus_verses:
+  - 19
+translation: BSB
+passage_verses:
+  - number: 17
+    text: After Jesus had left the crowd and gone into the house, His disciples inquired about the
+      parable.
+  - number: 18
+    text: “Are you still so dull?” He asked. “Do you not understand? Nothing that enters a man from the
+      outside can defile him,
+  - number: 19
+    text: because it does not enter his heart, but it goes into the stomach and then is eliminated.”
+      (Thus all foods are clean.)
+  - number: 20
+    text: "He continued: “What comes out of a man, that is what defiles him."
+  - number: 21
+    text: For from within the hearts of men come evil thoughts, sexual immorality, theft, murder,
+      adultery,
+  - number: 22
+    text: greed, wickedness, deceit, debauchery, envy, slander, arrogance, and foolishness.
+  - number: 23
+    text: All these evils come from within, and these are what defile a man.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Mark 7
+    source_url: https://biblehub.com/commentaries/barnes/mark/7.htm
+    text: Barnes explains that food goes into the body and not into the mind or soul, so it can't make a
+      person unclean before God. He says the Pharisees' ideas about being defiled by food had no
+      basis in reason.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Mark 7
+    source_url: https://biblehub.com/commentaries/mhc/mark/7.htm
+    text: Henry says only our own wicked thoughts, desires, words and actions defile us. A corrupt heart
+      sends out corruption the way a bad spring sends out bad water. Seeing this should lead us to
+      ask for the Holy Spirit's help with what goes on inside us.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-21
+updated_at: 2026-12-21
+locale: en
