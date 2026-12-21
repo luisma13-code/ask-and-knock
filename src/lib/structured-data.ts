@@ -53,6 +53,36 @@ export function siteStructuredData() {
   };
 }
 
+/** A topic page: a collection of answers, listed in the order the page shows them. */
+export function topicStructuredData(topic: {
+  slug: string;
+  name: string;
+  intro: string;
+  questions: { slug: string; title: string }[];
+}) {
+  const url = absolute(`/topics/${topic.slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${url}#page`,
+    name: topic.name,
+    description: topic.intro,
+    url,
+    inLanguage: "en",
+    isPartOf: { "@id": WEBSITE_ID },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: topic.questions.length,
+      itemListElement: topic.questions.map((q, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: q.title,
+        url: absolute(`/questions/${q.slug}`),
+      })),
+    },
+  };
+}
+
 type Answer = {
   slug: string;
   title: string;
@@ -94,36 +124,6 @@ export function answerStructuredData(q: Answer) {
       url: s.url,
       publisher: { "@type": "Organization", name: s.name },
     })),
-  };
-}
-
-/** A topic page: a collection of answers, listed in the order the page shows them. */
-export function topicStructuredData(topic: {
-  slug: string;
-  name: string;
-  intro: string;
-  questions: { slug: string; title: string }[];
-}) {
-  const url = absolute(`/topics/${topic.slug}`);
-  return {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": `${url}#page`,
-    name: topic.name,
-    description: topic.intro,
-    url,
-    inLanguage: "en",
-    isPartOf: { "@id": WEBSITE_ID },
-    mainEntity: {
-      "@type": "ItemList",
-      numberOfItems: topic.questions.length,
-      itemListElement: topic.questions.map((q, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: q.title,
-        url: absolute(`/questions/${q.slug}`),
-      })),
-    },
   };
 }
 
