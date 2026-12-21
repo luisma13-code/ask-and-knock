@@ -38,7 +38,7 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
               <ChevronRight className="size-4" aria-hidden />
               <li>
                 <Link
-                  href={`/questions#${q.categorySlug ?? ""}`}
+                  href={q.categorySlug ? `/topics/${q.categorySlug}` : "/questions"}
                   className="hover:text-foreground inline-flex items-center gap-1.5"
                 >
                   <CategoryIcon slug={q.categorySlug} className="size-4" />

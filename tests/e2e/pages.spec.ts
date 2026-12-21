@@ -17,7 +17,9 @@ test("a question's breadcrumb goes back to its topic", async ({ page }) => {
     .getByRole("navigation", { name: "Breadcrumb" })
     .getByRole("link", { name: /existence/ })
     .click();
-  await expect(page).toHaveURL(/\/questions#gods-existence$/);
+  await expect(page).toHaveURL(/\/topics\/gods-existence$/);
+  await expect(page.getByRole("heading", { level: 1, name: "God’s existence" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Does God exist\?/ })).toBeVisible();
 });
 
 test("the about page explains review and links from the footer", async ({ page }) => {

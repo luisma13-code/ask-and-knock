@@ -1,4 +1,5 @@
 import "server-only";
+import { CATEGORIES } from "@/content/categories";
 import { MIN_SEASON_QUESTIONS, SEASONS } from "@/content/seasons";
 import { listSitemapContent } from "@/server/content/source";
 
@@ -12,5 +13,7 @@ export async function getSitemapEntries() {
     // The same rule as the season pages: too few questions, no page.
     seasons: SEASONS.map((s) => s.slug).filter((s) => inSeason(s) >= MIN_SEASON_QUESTIONS),
     passages: passages.map((p) => p.slug),
+    // Like the topic pages themselves: a topic without questions has no page.
+    topics: CATEGORIES.map((c) => c.slug).filter((t) => questions.some((q) => q.category === t)),
   };
 }

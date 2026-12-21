@@ -13,6 +13,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 - A small home page section for the week of Martin Luther King Jr. Day, with five new questions on racism, justice, human rights, freedom and unjust laws.
 - Two word studies: what the Bible means by "the Word" and what "blessed" means in the Beatitudes, with Greek and Hebrew notes and three new passage pages.
 - "What is the Ethiopian Bible?", on its extra books, why they aren't canon and how to read them, with three new passage pages.
+- A page for each of the nine topics, such as [Science and faith](https://askandknock.com/topics/science-and-faith), with a short introduction and the opening of every answer. A question's breadcrumb and the Questions page's topic headings now link to it.
 - "Evidence from history" cards on four answers and five passages, each saying what a find shows and what it doesn't. The first six are the Pilate Stone, Tacitus, the Gallio inscription, Sennacherib's prism, the Great Isaiah Scroll and the Rylands fragment of John.
 - A passage page for Acts 18:12–17, Paul before Gallio.
 - A "Suggest it" link under search results and at the end of the Questions page, for when your exact question isn't there.
