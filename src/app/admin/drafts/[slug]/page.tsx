@@ -11,6 +11,7 @@ import { getEvidence } from "@/server/services/evidence";
 import { toQuestionPage } from "@/server/services/questions";
 import { ActionForm, fieldClass, ProblemList } from "../../action-form";
 import { publish, returnDraft, saveDraft } from "../../actions";
+import { LiveComparison } from "./live-comparison";
 
 /** One draft as visitors will see it, with the buttons to publish, fix or send it back. */
 export default async function DraftPage({ params }: PageProps<"/admin/drafts/[slug]">) {
@@ -20,7 +21,7 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
   const set = (await listDraftSets(client)).sets.find((s) => s.question.slug === slug);
   if (!set) notFound();
 
-  const { question, attached, problems, needsOthers, isUpdate } = set;
+  const { question, attached, problems, needsOthers, live } = set;
   const entry = question.kind === "question" ? question.entry : null;
   const passages = attached.flatMap((d) => (d.kind === "passage" && d.entry ? [d.entry] : []));
   const finds: EvidenceFile[] = attached.flatMap((d) =>
@@ -45,8 +46,8 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
             All drafts
           </Link>
           <p className="mt-2 text-lg font-semibold">
-            {isUpdate ? "Draft changes to a live answer" : "Draft of a new question"}. Only you can
-            see this.
+            {live ? "Draft changes to a live answer" : "Draft of a new question"}. Only you can see
+            this.
           </p>
           {question.note && <p className="mt-2">You sent this back: {question.note}</p>}
           {problems.length > 0 && (
@@ -147,6 +148,7 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
         </div>
       </section>
 
+      {live && entry && <LiveComparison live={live} draft={entry} />}
       {entry && <QuestionArticle q={await toQuestionPage(entry, finds)} />}
       {passages.map((p) => (
         <DraftPassage key={p.slug} p={p} finds={finds} />
