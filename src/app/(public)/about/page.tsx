@@ -64,7 +64,7 @@ export default function AboutPage() {
         <section aria-labelledby="answers">
           <h2 id="answers">How answers are written</h2>
           <p>
-            Each question has a short answer of about 150 words. It is a summary, in our own words,
+            Each question has a short answer of up to 200 words. It is a summary, in our own words,
             of two or three articles from named ministries and scholars, and each one is cited with
             a link so you can read the original. Where the Bible speaks plainly, the answer says so.
             Where Christians who trust the Bible differ, such as on the age of the earth, it names

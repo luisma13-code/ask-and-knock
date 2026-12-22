@@ -36,6 +36,11 @@ export function LiveComparison({ live, draft }: { live: QuestionFile; draft: Que
                   Removed: {x}
                 </dd>
               ))}
+              {l.changed.map((x) => (
+                <dd key={`changed-${x}`} className="mt-1">
+                  Changed: {x}
+                </dd>
+              ))}
             </div>
           ))}
         </dl>
