@@ -27,6 +27,10 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
   const finds: EvidenceFile[] = attached.flatMap((d) =>
     d.kind === "evidence" && d.entry ? [d.entry] : [],
   );
+  // A new passage has no page until it's published, so its links jump to it further down.
+  const passageId = (passage: string) => `${slug}-passage-${passage}`;
+  const passageHref = (passage: string) =>
+    passages.some((p) => p.slug === passage) ? `#${passageId(passage)}` : `/passages/${passage}`;
   // Next.js keeps recently visited pages in the document, so ids include the slug.
   const identity = (
     <>
@@ -149,20 +153,31 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
       </section>
 
       {live && entry && <LiveComparison live={live} draft={entry} />}
-      {entry && <QuestionArticle q={await toQuestionPage(entry, finds)} />}
+      {entry && (
+        <QuestionArticle q={await toQuestionPage(entry, finds)} passageHref={passageHref} />
+      )}
       {passages.map((p) => (
-        <DraftPassage key={p.slug} p={p} finds={finds} />
+        <DraftPassage key={p.slug} id={passageId(p.slug)} p={p} finds={finds} />
       ))}
     </>
   );
 }
 
 /** A passage page that will go live with the question. */
-async function DraftPassage({ p, finds }: { p: PassageFile; finds: EvidenceFile[] }) {
+async function DraftPassage({
+  id,
+  p,
+  finds,
+}: {
+  id: string;
+  p: PassageFile;
+  finds: EvidenceFile[];
+}) {
   return (
     <section
+      id={id}
       aria-label={`Passage page: ${p.reference}`}
-      className="mx-auto mt-14 max-w-3xl border-t px-4 pt-10 sm:px-6"
+      className="mx-auto mt-14 max-w-3xl scroll-mt-20 border-t px-4 pt-10 sm:px-6"
     >
       <p className="text-muted-foreground text-sm">Passage page published with this question</p>
       <h2 className="mt-1 text-3xl font-semibold">{p.reference}</h2>

@@ -1,0 +1,40 @@
+/** Where a question page's passage links go: the passage's page, or lower down a draft. */
+import { renderToStaticMarkup } from "react-dom/server";
+import { createElement } from "react";
+import { expect, it } from "vitest";
+import { QuestionArticle } from "@/components/question-article";
+import { fileContentSource } from "@/server/content/source";
+import { toQuestionPage } from "@/server/services/questions";
+
+const file = (await fileContentSource.getQuestion("does-god-exist"))!;
+const [verse] = file.verses;
+const q = await toQuestionPage({
+  ...file,
+  answer_summary:
+    "See [one](/passages/new-one), [two](/passages/old-one) and [three](/questions/a).",
+  verses: [{ ...verse, context_page_slug: "new-one" }],
+  related: [],
+});
+const hrefs = (props: Parameters<typeof QuestionArticle>[0]) =>
+  [...renderToStaticMarkup(createElement(QuestionArticle, props)).matchAll(/href="([^"]+)"/g)]
+    .map(([, href]) => href)
+    .filter((href) => /new-one|old-one|\/questions\/a$/.test(href));
+
+it("links to the passage pages", () => {
+  expect(hrefs({ q })).toEqual([
+    "/passages/new-one",
+    "/passages/old-one",
+    "/questions/a",
+    "/passages/new-one",
+  ]);
+});
+
+it("can send a draft's new passages elsewhere, from the answer and from the verses", () => {
+  const passageHref = (slug: string) => (slug === "new-one" ? "#new-one" : `/passages/${slug}`);
+  expect(hrefs({ q, passageHref })).toEqual([
+    "#new-one",
+    "/passages/old-one",
+    "/questions/a",
+    "#new-one",
+  ]);
+});

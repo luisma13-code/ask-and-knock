@@ -16,9 +16,24 @@ const SECTION_INTROS = {
   other_view: "Thoughtful voices from other points of view.",
 } as const;
 
-/** Everything on a question page. Shared by the real pages and the sample reviewed answer. */
-export function QuestionArticle({ q }: { q: QuestionPageData }) {
+const PASSAGE_PAGE = /^\/passages\/([a-z0-9-]+)$/;
+
+/**
+ * Everything on a question page. Shared by the real pages, the sample reviewed answer and
+ * drafts. A draft's new passages have no page yet, so `passageHref` can point elsewhere.
+ */
+export function QuestionArticle({
+  q,
+  passageHref = (slug) => `/passages/${slug}`,
+}: {
+  q: QuestionPageData;
+  passageHref?: (slug: string) => string;
+}) {
   const { startHere, goDeeper, objection, otherView } = q.resources;
+  const answerHref = (href: string) => {
+    const passage = PASSAGE_PAGE.exec(href)?.[1];
+    return passage ? passageHref(passage) : href;
+  };
 
   return (
     <article>
@@ -71,7 +86,7 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
                 part.kind === "link" ? (
                   <Link
                     key={i}
-                    href={part.href}
+                    href={answerHref(part.href)}
                     className="text-primary decoration-highlight underline underline-offset-4 hover:decoration-2"
                   >
                     {part.text}
@@ -130,7 +145,7 @@ export function QuestionArticle({ q }: { q: QuestionPageData }) {
                       <span className="text-muted-foreground font-normal">({v.translation})</span>
                     </p>
                     <Link
-                      href={`/passages/${v.contextPageSlug}`}
+                      href={passageHref(v.contextPageSlug)}
                       className="text-primary inline-flex items-center gap-1 font-medium hover:underline"
                     >
                       Read in context
