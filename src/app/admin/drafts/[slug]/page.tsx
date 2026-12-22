@@ -1,16 +1,15 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { EvidenceCards } from "@/components/evidence-cards";
 import { QuestionArticle } from "@/components/question-article";
-import type { EvidenceFile, PassageFile } from "@/content/schema";
+import type { EvidenceFile } from "@/content/schema";
 import { mentionsCrisis, showsCrisisLine } from "@/lib/legal";
 import { draftId } from "@/server/admin/check-drafts";
 import { listDraftSets } from "@/server/admin/drafts";
 import { ownerClient } from "@/server/admin/supabase";
-import { getEvidence } from "@/server/services/evidence";
 import { toQuestionPage } from "@/server/services/questions";
 import { ActionForm, fieldClass, ProblemList } from "../../action-form";
 import { publish, returnDraft, saveDraft } from "../../actions";
+import { DraftPassage } from "./draft-passage";
 import { LiveComparison } from "./live-comparison";
 
 /** One draft as visitors will see it, with the buttons to publish, fix or send it back. */
@@ -40,7 +39,7 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
   );
 
   return (
-    <>
+    <div className="[&_a:focus-visible]:outline-ring [&_a:focus-visible]:rounded-sm [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-2">
       <section
         aria-label="Draft"
         className="bg-highlight-soft border-b px-4 py-6 sm:px-6 print:hidden"
@@ -152,60 +151,13 @@ export default async function DraftPage({ params }: PageProps<"/admin/drafts/[sl
         </div>
       </section>
 
-      {live && entry && <LiveComparison live={live} draft={entry} />}
+      {live && entry && <LiveComparison live={live} draft={entry} passageHref={passageHref} />}
       {entry && (
         <QuestionArticle q={await toQuestionPage(entry, finds)} passageHref={passageHref} />
       )}
       {passages.map((p) => (
         <DraftPassage key={p.slug} id={passageId(p.slug)} p={p} finds={finds} />
       ))}
-    </>
-  );
-}
-
-/** A passage page that will go live with the question. */
-async function DraftPassage({
-  id,
-  p,
-  finds,
-}: {
-  id: string;
-  p: PassageFile;
-  finds: EvidenceFile[];
-}) {
-  return (
-    <section
-      id={id}
-      aria-label={`Passage page: ${p.reference}`}
-      className="mx-auto mt-14 max-w-3xl scroll-mt-20 border-t px-4 pt-10 sm:px-6"
-    >
-      <p className="text-muted-foreground text-sm">Passage page published with this question</p>
-      <h2 className="mt-1 text-3xl font-semibold">{p.reference}</h2>
-      <p className="mt-4 leading-relaxed">
-        {p.passage_verses.map((v) => (
-          <span key={v.number}>
-            <sup className="mr-1 text-xs">{v.number}</sup>
-            {p.focus_verses.includes(v.number) ? <strong>{v.text}</strong> : v.text}{" "}
-          </span>
-        ))}
-      </p>
-      <ul className="mt-6 space-y-4">
-        {p.study_notes.map((n) => (
-          <li key={n.source_url} className="bg-card rounded-xl border p-4">
-            <p className="leading-relaxed">{n.text}</p>
-            <a
-              href={n.source_url}
-              rel="noopener"
-              className="text-primary mt-2 inline-block text-sm underline"
-            >
-              {n.source_name}: {n.source_title}
-            </a>
-          </li>
-        ))}
-      </ul>
-      <div className="mt-8">
-        <EvidenceCards items={await getEvidence(p.evidence, finds)} />
-      </div>
-    </section>
+    </div>
   );
 }

@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, BookOpenText, ChevronRight, Sparkles } from "lucide-react";
 import Link from "next/link";
+import { AnswerText, type PassageHref } from "@/components/answer-text";
 import { CrisisLine } from "@/components/crisis-line";
 import { EvidenceCards } from "@/components/evidence-cards";
 import { CategoryIcon } from "@/components/icons";
@@ -16,8 +17,6 @@ const SECTION_INTROS = {
   other_view: "Thoughtful voices from other points of view.",
 } as const;
 
-const PASSAGE_PAGE = /^\/passages\/([a-z0-9-]+)$/;
-
 /**
  * Everything on a question page. Shared by the real pages, the sample reviewed answer and
  * drafts. A draft's new passages have no page yet, so `passageHref` can point elsewhere.
@@ -27,13 +26,9 @@ export function QuestionArticle({
   passageHref = (slug) => `/passages/${slug}`,
 }: {
   q: QuestionPageData;
-  passageHref?: (slug: string) => string;
+  passageHref?: PassageHref;
 }) {
   const { startHere, goDeeper, objection, otherView } = q.resources;
-  const answerHref = (href: string) => {
-    const passage = PASSAGE_PAGE.exec(href)?.[1];
-    return passage ? passageHref(passage) : href;
-  };
 
   return (
     <article>
@@ -82,23 +77,7 @@ export function QuestionArticle({
               The short answer
             </p>
             <p className="text-lg leading-relaxed">
-              {q.answerParts.map((part, i) =>
-                part.kind === "link" ? (
-                  <Link
-                    key={i}
-                    href={answerHref(part.href)}
-                    className="text-primary decoration-highlight underline underline-offset-4 hover:decoration-2"
-                  >
-                    {part.text}
-                  </Link>
-                ) : part.kind === "strong" ? (
-                  <strong key={i} className="font-semibold">
-                    {part.text}
-                  </strong>
-                ) : (
-                  part.text
-                ),
-              )}
+              <AnswerText parts={q.answerParts} passageHref={passageHref} />
             </p>
             {q.sources.length > 0 && (
               <div className="mt-5 border-t pt-4">

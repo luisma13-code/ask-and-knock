@@ -1,9 +1,20 @@
 /** The old-and-new comparison on the private page for a draft of a live answer. */
 import { describe, expect, it } from "vitest";
-import { compareAnswers, compareWords } from "@/lib/compare-answers";
+import { compareAnswers, compareWords, type ListedItem, withStyling } from "@/lib/compare-answers";
 import { fileContentSource } from "@/server/content/source";
 
 const live = (await fileContentSource.listQuestions()).find((q) => q.slug === "does-god-exist")!;
+
+/** The comparison's lists as the owner reads them, without how each line is styled. */
+const listLabels = (...versions: Parameters<typeof compareAnswers>) => {
+  const labels = (items: ListedItem[]) => items.map((x) => x.label);
+  return compareAnswers(...versions).lists.map((l) => ({
+    label: l.label,
+    added: labels(l.added),
+    removed: labels(l.removed),
+    changed: labels(l.changed),
+  }));
+};
 
 describe("comparing a draft with the live answer", () => {
   it("marks only the words that differ", () => {
@@ -32,10 +43,10 @@ describe("comparing a draft with the live answer", () => {
       answer_summary: `**New** ${live.answer_summary}`,
       verses: [...live.verses.slice(1), { ...live.verses[0], reference: "Romans 6:23" }],
     };
-    const { wording, lists } = compareAnswers(live, draft);
-    expect(wording.after[0]).toEqual({ text: "New", changed: true });
+    const { wording } = compareAnswers(live, draft);
+    expect(wording.after[0]).toEqual({ parts: [{ kind: "strong", text: "New" }], changed: true });
     expect(wording.before.every((p) => !p.changed)).toBe(true);
-    expect(lists).toEqual([
+    expect(listLabels(live, draft)).toEqual([
       { label: "Bold in the answer", added: ["“New”"], removed: [], changed: [] },
       {
         label: "Verses",
@@ -52,9 +63,9 @@ describe("comparing a draft with the live answer", () => {
       answer_summary: "He [rose](/questions/a) and [lives](/questions/b).",
     };
     const after = { ...live, answer_summary: "He [rose](/questions/c) and lives." };
-    const { wording, lists } = compareAnswers(before, after);
+    const { wording } = compareAnswers(before, after);
     expect([...wording.before, ...wording.after].some((p) => p.changed)).toBe(false);
-    expect(lists).toEqual([
+    expect(listLabels(before, after)).toEqual([
       {
         label: "Links in the answer",
         added: ["“rose” to /questions/c"],
@@ -64,11 +75,42 @@ describe("comparing a draft with the live answer", () => {
     ]);
   });
 
+  it("keeps bold and links on the compared words, even when a change cuts through them", () => {
+    const before = "God is **very  good**. [Read this](/questions/a) now.";
+    const after = "God is **always good**. [Read that](/questions/a) now.";
+    const words = compareWords(
+      "God is very good. Read this now.",
+      "God is always good. Read that now.",
+    );
+    expect(withStyling(words.before, before).map((r) => r.parts)).toEqual([
+      [{ kind: "text", text: "God is" }],
+      [{ kind: "strong", text: "very" }],
+      [
+        { kind: "strong", text: "good" },
+        { kind: "text", text: ". " },
+        { kind: "link", text: "Read", href: "/questions/a" },
+      ],
+      [{ kind: "link", text: "this", href: "/questions/a" }],
+      [{ kind: "text", text: "now." }],
+    ]);
+    expect(withStyling(words.after, after)[1]).toEqual({
+      parts: [{ kind: "strong", text: "always" }],
+      changed: true,
+    });
+  });
+
+  it("gives a verse's words along with its reference", () => {
+    const [verse, ...others] = live.verses;
+    const draft = { ...live, verses: [{ ...verse, text: "New words." }, ...others] };
+    expect(compareAnswers(live, draft).lists[0].changed).toEqual([
+      { label: `${verse.reference}: text`, show: { kind: "verse", text: "New words." } },
+    ]);
+  });
+
   it("puts a lost crisis line first", () => {
     const before = { ...live, show_crisis_line: true };
     const after = { ...live, show_crisis_line: false, question: "Is there a God?" };
-    const { lists } = compareAnswers(before, after);
-    expect(lists[0]).toEqual({
+    expect(listLabels(before, after)[0]).toEqual({
       label: "Crisis line",
       added: [],
       removed: ["Crisis line under the answer"],
@@ -87,7 +129,7 @@ describe("comparing a draft with the live answer", () => {
     };
     const before = { ...live, category: "gods-existence" as const, language_notes: undefined };
     const after = { ...before, category: "the-bible" as const, language_notes: [note] };
-    expect(compareAnswers(before, after).lists).toEqual([
+    expect(listLabels(before, after)).toEqual([
       { label: "Hebrew and Greek notes", added: ["logos, John 1:1"], removed: [], changed: [] },
       { label: "Topic", added: ["The Bible"], removed: ["God’s existence"], changed: [] },
     ]);
@@ -99,7 +141,7 @@ describe("comparing a draft with the live answer", () => {
     const label = `${first.title} (${first.type}, ${first.organization})`;
     const before = { ...live, resources: [first, video, ...rest] };
     const after = { ...live, resources: [{ ...first, summary: "New summary." }, ...rest] };
-    expect(compareAnswers(before, after).lists).toEqual([
+    expect(listLabels(before, after)).toEqual([
       {
         label: "Resources",
         added: [],
