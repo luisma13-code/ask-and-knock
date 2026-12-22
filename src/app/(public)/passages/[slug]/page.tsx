@@ -7,10 +7,10 @@ import { JsonLd } from "@/components/json-ld";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { CompareTranslations } from "@/components/compare-translations";
 import { EvidenceCards } from "@/components/evidence-cards";
+import { PassageVerses } from "@/components/passage-verses";
 import { StudyNotes } from "@/components/study-notes";
 import { verseHash } from "@/lib/bible-reference";
 import { breadcrumbStructuredData } from "@/lib/structured-data";
-import { cn } from "@/lib/utils";
 import { BSB_ID, readUrl } from "@/lib/youversion";
 import { getPublishedPassageBySlug, listPublishedPassageSlugs } from "@/server/services/passages";
 
@@ -78,25 +78,8 @@ async function PassageContent({ params }: Pick<PageProps<"/passages/[slug]">, "p
       <h1 className="mt-1 text-4xl font-semibold sm:text-5xl">{p.reference}</h1>
       <p className="text-muted-foreground mt-2 text-sm">Berean Standard Bible</p>
 
-      <div className="mt-8 space-y-1 text-lg leading-relaxed">
-        {p.verses.map((v) => {
-          const focus = p.focusVerses.includes(v.number);
-          return (
-            <p
-              key={v.number}
-              id={`v${v.number}`}
-              className={cn(
-                "rounded-lg px-2 py-1",
-                focus && "bg-highlight-soft ring-highlight/50 ring-1",
-              )}
-            >
-              <sup className="text-highlight-foreground mr-1.5 text-xs font-semibold">
-                {v.number}
-              </sup>
-              {focus ? <strong className="font-medium">{v.text}</strong> : v.text}
-            </p>
-          );
-        })}
+      <div className="mt-8">
+        <PassageVerses verses={p.verses} focusVerses={p.focusVerses} verseId={(n) => `v${n}`} />
       </div>
 
       <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">

@@ -1,6 +1,6 @@
 import { CATEGORIES } from "@/content/categories";
 import type { QuestionFile } from "@/content/schema";
-import { parseAnswer, plainAnswer } from "@/lib/answer-text";
+import { type AnswerPart, parseAnswer, plainAnswer } from "@/lib/answer-text";
 import { showsCrisisLine } from "@/lib/legal";
 
 /** A run of words, and whether the other version lacks it. */
@@ -40,11 +40,47 @@ export function compareWords(before: string, after: string) {
   return result;
 }
 
+/** A compared run with its bold and links put back. */
+export type StyledRun = { parts: AnswerPart[]; changed: boolean };
+
+/**
+ * Puts an answer's bold and links back on its compared runs. The words are compared without
+ * styling, so a word that only turned bold isn't marked as a new word.
+ */
+export function withStyling(runs: ComparedPart[], answer: string): StyledRun[] {
+  // Every character with the part it came from, spaced the way compareWords spaces words.
+  const chars: { char: string; part: AnswerPart }[] = [];
+  for (const part of parseAnswer(answer)) {
+    for (const char of part.text.split("")) {
+      if (!/\s/.test(char)) chars.push({ char, part });
+      else if (chars.length > 0 && chars.at(-1)?.char !== " ") chars.push({ char: " ", part });
+    }
+  }
+  let start = 0;
+  return runs.map(({ text, changed }) => {
+    const parts: AnswerPart[] = [];
+    let from: AnswerPart | undefined;
+    for (const { char, part } of chars.slice(start, start + text.length)) {
+      if (part === from) parts[parts.length - 1].text += char;
+      else parts.push({ ...part, text: char });
+      from = part;
+    }
+    start += text.length + 1; // the space between two runs
+    return { parts, changed };
+  });
+}
+
 /**
  * Something an answer has several of. `key` finds the same item in the other version,
  * `label` is what the owner reads, and `fields` are the details an edit can change.
  */
-type Item = { key: string; label: string; fields?: object };
+type Item = { key: string; label: string; fields?: object; show?: Shown };
+
+/** What to show in place of the label when it has a look of its own on the page. */
+export type Shown = AnswerPart | { kind: "verse"; text: string };
+
+/** One line of the comparison. */
+export type ListedItem = { label: string; show?: Shown };
 
 const plain = (text: string): Item => ({ key: text, label: text });
 
@@ -59,20 +95,26 @@ const LISTS: { label: string; items: (q: QuestionFile) => Item[] }[] = [
     label: "Links in the answer",
     items: (q) =>
       parseAnswer(q.answer_summary).flatMap((p) =>
-        p.kind === "link" ? [plain(`“${p.text}” to ${p.href}`)] : [],
+        p.kind === "link" ? [{ ...plain(`“${p.text}” to ${p.href}`), show: p }] : [],
       ),
   },
   {
     label: "Bold in the answer",
     items: (q) =>
       parseAnswer(q.answer_summary).flatMap((p) =>
-        p.kind === "strong" ? [plain(`“${p.text}”`)] : [],
+        p.kind === "strong" ? [{ ...plain(`“${p.text}”`), show: p }] : [],
       ),
   },
   { label: "Also asked", items: (q) => (q.also_asked ?? []).map(plain) },
   {
     label: "Verses",
-    items: (q) => q.verses.map((v) => ({ key: v.reference, label: v.reference, fields: v })),
+    items: (q) =>
+      q.verses.map((v) => ({
+        key: v.reference,
+        label: v.reference,
+        fields: v,
+        show: { kind: "verse", text: v.text },
+      })),
   },
   {
     label: "Hebrew and Greek notes",
@@ -118,21 +160,29 @@ function changedFields(before: object = {}, after: object = {}): string[] {
     .map((name) => name.replaceAll("_", " "));
 }
 
+const listed = ({ label, show }: Item): ListedItem => (show ? { label, show } : { label });
+
 /** What a draft changes on the live answer: its wording, then what it adds, removes and edits. */
 export function compareAnswers(live: QuestionFile, draft: QuestionFile) {
+  const wording = compareWords(plainAnswer(live.answer_summary), plainAnswer(draft.answer_summary));
   return {
-    wording: compareWords(plainAnswer(live.answer_summary), plainAnswer(draft.answer_summary)),
+    wording: {
+      before: withStyling(wording.before, live.answer_summary),
+      after: withStyling(wording.after, draft.answer_summary),
+    },
     lists: LISTS.map(({ label, items }) => {
       const before = new Map(items(live).map((x) => [x.key, x]));
       const after = new Map(items(draft).map((x) => [x.key, x]));
       return {
         label,
-        added: [...after.values()].filter((x) => !before.has(x.key)).map((x) => x.label),
-        removed: [...before.values()].filter((x) => !after.has(x.key)).map((x) => x.label),
+        added: [...after.values()].filter((x) => !before.has(x.key)).map(listed),
+        removed: [...before.values()].filter((x) => !after.has(x.key)).map(listed),
         changed: [...after.values()].flatMap((x) => {
           const old = before.get(x.key);
           const names = old ? changedFields(old.fields, x.fields) : [];
-          return names.length > 0 ? [`${x.label}: ${names.join(", ")}`] : [];
+          return names.length > 0
+            ? [{ ...listed(x), label: `${x.label}: ${names.join(", ")}` }]
+            : [];
         }),
       };
     }).filter((l) => l.added.length + l.removed.length + l.changed.length > 0),
