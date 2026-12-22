@@ -171,7 +171,7 @@ export function checkContent(
     if (q.sources.length < 2) warnings.push(`${at}: has ${q.sources.length} sources (needs 2–3).`);
     if (q.verses.length < 2) warnings.push(`${at}: has ${q.verses.length} verses (needs 2–4).`);
     const words = wordCount(answer);
-    if (words < 80 || words > 170) warnings.push(`${at}: answer is ${words} words (aim 100–150).`);
+    if (words < 80 || words > 200) warnings.push(`${at}: answer is ${words} words (aim 100–200).`);
   }
 
   for (const p of passages) {

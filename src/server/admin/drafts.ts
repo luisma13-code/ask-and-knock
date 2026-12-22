@@ -39,7 +39,7 @@ export async function listDraftSets(client: UserClient) {
   // goes away then is only a link to another draft, so the two can be ticked together.
   const waiting = drafts.filter((d) => !d.note);
   const always = new Set(problemsWith(waiting, published, publishers));
-  const live = new Set(published.questions.map((q) => q.slug));
+  const live = new Map(published.questions.map((q) => [q.slug, q]));
 
   const sets = drafts
     .filter((d) => d.kind === "question")
@@ -49,7 +49,8 @@ export async function listDraftSets(client: UserClient) {
       return {
         question,
         attached,
-        isUpdate: live.has(question.slug),
+        /** The published answer this draft would replace, if there is one. */
+        live: live.get(question.slug) ?? null,
         problems: alone.filter((p) => question.note || always.has(p)),
         needsOthers: question.note ? [] : alone.filter((p) => !always.has(p)),
       };

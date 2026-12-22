@@ -111,7 +111,7 @@ To try it locally, start Docker Desktop, run `npm run db:start` and `supabase mi
 
 ## The private page
 
-`/admin` is where the owner reads drafts, fixes their wording, sends them back with a note and publishes them. Publishing needs no release.
+`/admin` is where the owner reads drafts, fixes their wording, sends them back with a note and publishes them. Publishing needs no release. When a draft changes a live answer, its page shows both versions side by side (`src/lib/compare-answers.ts`).
 
 - **Drafts** are in the table `content_draft`, apart from published entries. Publishing calls the database function `publish_drafts`, which moves drafts into `content_entry`, all of them or none.
 - **Who may use it:** one account, listed in `private.site_owner`. The database checks it on every read, edit and publish. The page checks too, but only for a clearer message.

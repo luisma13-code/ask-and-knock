@@ -79,7 +79,7 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
 }
 
 function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: boolean }) {
-  const { question, attached, problems, needsOthers, isUpdate } = set;
+  const { question, attached, problems, needsOthers, live } = set;
   const title = question.kind === "question" ? question.entry?.question : undefined;
   const extras = attached.length;
   return (
@@ -112,7 +112,7 @@ function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: bo
           {title ?? question.slug}
         </Link>
         <p className="text-muted-foreground mt-1 text-sm">
-          {isUpdate ? "Changes a live answer" : "New question"}
+          {live ? "Changes a live answer" : "New question"}
           {extras > 0 && ` · with ${extras} new or changed page${extras === 1 ? "" : "s"}`}
         </p>
         {question.note && <p className="mt-2 text-sm">Your note: {question.note}</p>}
