@@ -4,6 +4,7 @@ import { readBooks } from "@/server/content/files";
 import { content, listPublishers } from "@/server/content/source";
 import {
   attachedTo,
+  capitalsOnlyGroup,
   type Draft,
   draftId,
   type DraftRow,
@@ -39,6 +40,7 @@ export async function listDraftSets(client: UserClient) {
   // goes away then is only a link to another draft, so the two can be ticked together.
   const waiting = drafts.filter((d) => !d.note);
   const always = new Set(problemsWith(waiting, published, publishers));
+  const capitalsOnly = capitalsOnlyGroup(drafts, published, publishers);
   const live = new Map(published.questions.map((q) => [q.slug, q]));
 
   const sets = drafts
@@ -49,6 +51,8 @@ export async function listDraftSets(client: UserClient) {
       return {
         question,
         attached,
+        /** Whether it, and all that goes live with it, only changes capitals. */
+        capitalsOnly: capitalsOnly.has(question.slug),
         /** The published answer this draft would replace, if there is one. */
         live: live.get(question.slug) ?? null,
         problems: alone.filter((p) => question.note || always.has(p)),
