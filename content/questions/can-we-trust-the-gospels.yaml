@@ -2,17 +2,20 @@
 slug: can-we-trust-the-gospels
 question: Can we trust the Gospels?
 category: the-bible
-answer_summary: There are good reasons to treat the Gospels as reliable history. They were written
-  within living memory of Jesus, probably within a few decades, when **eyewitnesses could still
-  confirm or correct them**, in a culture used to memorizing teaching. Luke says he [carefully
+answer_summary: "Yes, there are good reasons to treat the Gospels as reliable history. Greg Koukl
+  notes that only four names are linked to them: Matthew and John, who were eyewitnesses; Mark, a
+  companion of Peter; and Luke, a companion of Paul. They were written within living memory of
+  Jesus, when **eyewitnesses could still confirm or correct them**. Luke says he [carefully
   investigated eyewitness accounts](/passages/luke-1-1-4). [The four Gospels differ in
   details](/questions/doesnt-the-bible-contradict-itself), as independent witnesses usually do.
-  Peter Williams points to "undesigned coincidences," where one Gospel quietly explains a detail in
-  another. John says Jesus asked Philip where to buy bread for the crowd, and Luke places the
-  feeding near Bethsaida, Philip's hometown. Fits like that are hard to invent. Scholars still
-  debate dates and authorship, but the Gospels hold up well by the standards used for other ancient
-  history. So we have good reason to trust what they tell us about who Jesus is and [what he
-  did](/questions/is-the-resurrection-historical).
+  Peter Williams points to \"undesigned coincidences,\" where one Gospel quietly explains a detail
+  in another. John says Jesus asked Philip where to buy bread for the crowd, and Luke places the
+  feeding near Bethsaida, Philip's hometown. Norman Geisler and Frank Turek add that the writers
+  kept details that embarrassed them: Peter denies Jesus, the disciples run away, and women find the
+  empty tomb. They also held to their account under persecution. People don't do that for a story
+  they made up. Scholars still debate dates and authorship, but the Gospels hold up well by the
+  standards used for other ancient history. John tells us why he wrote: [so that we may believe that
+  Jesus is the Christ](/passages/john-20-24-31), and **by believing have life in His name**."
 sources:
   - name: Got Questions Ministries
     title: When were the Gospels written?
@@ -20,6 +23,12 @@ sources:
   - name: Crossway (Peter J. Williams)
     title: "Podcast: How Reliable Is the New Testament?"
     url: https://www.crossway.org/articles/podcast-how-reliable-is-the-new-testament-peter-williams/
+  - name: Stand to Reason (Greg Koukl)
+    title: Do We Really Know Who Wrote the New Testament?
+    url: https://www.str.org/w/do-we-really-know-who-wrote-the-new-testament-
+  - name: Crossway (Norman L. Geisler and Frank Turek)
+    title: 10 Things You Should Know about the Reliability of the New Testament Writers
+    url: https://www.crossway.org/articles/10-things-you-should-know-about-the-reliability-of-the-new-testament-writers/
 verses:
   - reference: Luke 1:1–4
     translation: BSB
@@ -95,5 +104,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

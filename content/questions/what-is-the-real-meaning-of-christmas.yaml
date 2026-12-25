@@ -4,16 +4,20 @@ question: What is the real meaning of Christmas?
 category: jesus-and-the-resurrection
 seasons:
   - christmas
-answer_summary: '**The meaning of Christmas is Jesus himself**. That is the point of the saying
-  "Jesus is the reason for the season." Christmas celebrates his birth in Bethlehem, when [God came
-  to us as a human being](/questions/why-did-god-become-a-man). Why did he come? Got Questions
-  answers with one word: love. We needed a Savior, and God [loved us enough to give his
-  Son](/passages/john-3-16-21). The angel called it [good news of great joy](/passages/luke-2-1-14)
-  for all the people. So what about family, gifts and goodwill? Greg Koukl of Stand to Reason says
-  the meaning of Christmas and the spirit of Christmas are two different things. The spirit is a
-  feeling, shaped by our memories. The meaning is Jesus. Traditions can still point to him: we give
-  gifts because God gave us one. Without the tree and the presents, the reason to celebrate would
-  still be there.'
+answer_summary: "**The meaning of Christmas is Jesus Himself**. Christmas celebrates His birth in
+  Bethlehem, when [God came to us as a human being](/questions/why-did-god-become-a-man). Why did He
+  come? Got Questions answers with one word: love. We had sinned against God and couldn't save
+  ourselves, and He [loved us enough to give His Son](/passages/john-3-16-21). Even the name Jesus
+  tells us why. The angel told Joseph to choose it \"[because He will save His people from their
+  sins](/passages/matthew-1-18-25).\" The baby in the manger grew up to [die for those
+  sins](/questions/why-did-jesus-have-to-die) and rise again, and that is why His birth is [good
+  news of great joy](/passages/luke-2-1-14) for all the people. The first believers remembered it
+  long before there was a holiday. By the 300s, churches were keeping December 25 as the Feast of
+  the Nativity ([more on the date and the customs](/questions/is-christmas-a-pagan-holiday)). So
+  what about family, gifts and goodwill? Greg Koukl says the spirit of Christmas is a feeling,
+  shaped by our memories. The meaning is Jesus. Traditions can still point to Him: we give gifts
+  because God gave us one. **His gift is received by trusting Jesus**. Without the tree and the
+  presents, the reason to celebrate would still be there."
 sources:
   - name: Got Questions Ministries
     title: What is the true meaning of Christmas?
@@ -42,6 +46,8 @@ verses:
     text: She will give birth to a Son, and you are to give Him the name Jesus, because He will save His
       people from their sins.”
     context_page_slug: matthew-1-18-25
+evidence:
+  - roman-calendar-of-354
 resources:
   - slug: got-questions-true-meaning-of-christmas
     title: What is the true meaning of Christmas?
@@ -52,7 +58,7 @@ resources:
     organization: Got Questions Ministries
     audience: beginner
     duration_minutes: null
-    summary: A one-minute read on why Christmas is about God's love in sending his Son.
+    summary: A one-minute read on why Christmas is about God's love in sending His Son.
   - slug: got-questions-why-celebrate-christmas
     title: Why do we celebrate Christmas?
     url: https://www.gotquestions.org/why-celebrate-Christmas.html
@@ -73,7 +79,7 @@ resources:
     organization: Gospel in Life
     audience: intermediate
     duration_minutes: 28
-    summary: "A sermon on what makes Christmas unique: God came himself to save us, instead of only
+    summary: "A sermon on what makes Christmas unique: God came Himself to save us, instead of only
       sending a teacher."
 related:
   - slug: why-did-god-become-a-man
@@ -87,5 +93,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

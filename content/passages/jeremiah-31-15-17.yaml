@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: jeremiah-31-15-17
+reference: Jeremiah 31:15–17
+book: jeremiah
+chapter: 31
+verse_start: 15
+verse_end: 17
+focus_verses:
+  - 15
+  - 16
+  - 17
+translation: BSB
+passage_verses:
+  - number: 15
+    text: "This is what the LORD says: “A voice is heard in Ramah, mourning and great weeping, Rachel
+      weeping for her children and refusing to be comforted, because they are no more.”"
+  - number: 16
+    text: "This is what the LORD says: “Keep your voice from weeping and your eyes from tears, for the
+      reward for your work will come, declares the LORD. Then your children will return from the
+      land of the enemy."
+  - number: 17
+    text: So there is hope for your future, declares the LORD, and your children will return to their
+      own land.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Jeremiah 31
+    source_url: https://biblehub.com/commentaries/jfb/jeremiah/31.htm
+    text: The Jamieson-Fausset-Brown commentary explains that captives were gathered at Ramah before
+      they were taken to Babylon. Rachel, buried near Bethlehem, is pictured weeping for them. God
+      answers with a promise that her children will return. Matthew applies the verse to the
+      children Herod killed.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Jeremiah 31
+    source_url: https://biblehub.com/commentaries/mhc/jeremiah/31.htm
+    text: Henry says Rachel is pictured rising from her grave and refusing to be comforted. What Herod
+      did in Bethlehem fulfilled these words in part, but it isn't their full meaning. God gives His
+      people hope that their troubles won't last.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

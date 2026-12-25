@@ -5,11 +5,11 @@ kind: manuscript
 date: about 125–100 BC
 found: Qumran, near the Dead Sea, 1947
 shows: This copy of Isaiah was made a century or more before Jesus was born, so its prophecies
-  weren't written after his life. It agrees closely with the Hebrew text behind our English Bibles,
+  weren't written after His life. It agrees closely with the Hebrew text behind our English Bibles,
   which was known before only from copies about a thousand years younger.
 does_not_show: It isn't letter-perfect. It has many differences in spelling and wording, and the
   scribe made mistakes and corrected them. Its age shows that Isaiah's words came before Jesus, but
-  not by itself that he fulfilled them.
+  not by itself that He fulfilled them.
 sources:
   - name: Crossway (John Meade and Peter Gurry)
     title: 5 Myths about How We Got the Bible
@@ -22,5 +22,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

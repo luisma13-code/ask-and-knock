@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: acts-5-1-4
+reference: Acts 5:1–4
+book: acts
+chapter: 5
+verse_start: 1
+verse_end: 4
+focus_verses:
+  - 3
+  - 4
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Now a man named Ananias, together with his wife Sapphira, also sold a piece of property.
+  - number: 2
+    text: With his wife’s full knowledge, he kept back some of the proceeds for himself, but brought a
+      portion and laid it at the apostles’ feet.
+  - number: 3
+    text: Then Peter said, “Ananias, how is it that Satan has filled your heart to lie to the Holy
+      Spirit and withhold some of the proceeds from the land?
+  - number: 4
+    text: Did it not belong to you before it was sold? And after it was sold, was it not at your
+      disposal? How could you conceive such a deed in your heart? You have not lied to men, but to
+      God!”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Acts 5
+    source_url: https://biblehub.com/commentaries/barnes/acts/5.htm
+    text: Barnes points out that Ananias lied to the Holy Spirit, and that you can lie to a person but
+      not to a quality or a force. Peter then says the lie was told to God. So the Spirit is a
+      person, distinct from the Father, and He is God.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Acts 5
+    source_url: https://biblehub.com/commentaries/mhc/acts/5.htm
+    text: Henry explains that Ananias was free to keep the land or the money. His sin was pretending to
+      give everything, so that he would look more devoted than he was. In trying to fool the
+      apostles, he tried to deceive the Holy Spirit.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,111 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-is-the-trinity-and-is-it-biblical
+question: What is the Trinity, and is it biblical?
+also_asked:
+  - Is the Trinity in the Bible?
+  - How can God be three in one?
+  - Does the Trinity mean three gods?
+  - Is the Holy Spirit God?
+category: character-of-god
+answer_summary: "The Trinity means that **there is one God, who exists as three persons**: Father,
+  Son and Holy Spirit. The word isn't in the Bible, but the teaching is. First, [there is only one
+  God](/passages/deuteronomy-6-4-9). Second, each person is God. The Father is God. John says [the
+  Word was God](/passages/john-1-1-14), and the Word is Jesus. Peter says that lying to the Holy
+  Spirit is [lying to God](/passages/acts-5-1-4). Third, they are distinct. Jesus prayed to the
+  Father and said [the Father would send the Spirit](/passages/john-14-25-27). He put all three
+  together when He sent His followers to baptize in one name, \"[of the Father and of the Son and of
+  the Holy Spirit](/passages/matthew-28-16-20).\" Is that a contradiction? R.C. Sproul answers that
+  it would be if God were one and three in the same way. But He is one in essence and three in
+  person. So there aren't three gods, or one God playing three parts. Tim Barnett calls it a mystery
+  beyond reason, not against it. It matters because all three save us. The Father sent the Son, the
+  Son died for us and rose again, and the Spirit gives us new life. **When we come to Jesus, we come
+  to God Himself**."
+sources:
+  - name: Stand to Reason (Tim Barnett)
+    title: What Is the Trinity?
+    url: https://www.str.org/w/what-is-the-trinity-
+  - name: Ligonier Ministries (R.C. Sproul)
+    title: The Trinity Is Not a Contradiction
+    url: https://learn.ligonier.org/articles/trinity-not-contradiction
+  - name: Got Questions Ministries
+    title: What does the Bible teach about the Trinity?
+    url: https://www.gotquestions.org/Trinity-Bible.html
+verses:
+  - reference: Deuteronomy 6:4
+    translation: BSB
+    text: "Hear, O Israel: The LORD our God, the LORD is One."
+    context_page_slug: deuteronomy-6-4-9
+  - reference: Matthew 28:19
+    translation: BSB
+    text: Therefore go and make disciples of all nations, baptizing them in the name of the Father and
+      of the Son and of the Holy Spirit,
+    context_page_slug: matthew-28-16-20
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
+  - reference: Acts 5:3–4
+    translation: BSB
+    text: Then Peter said, “Ananias, how is it that Satan has filled your heart to lie to the Holy
+      Spirit and withhold some of the proceeds from the land? Did it not belong to you before it was
+      sold? And after it was sold, was it not at your disposal? How could you conceive such a deed
+      in your heart? You have not lied to men, but to God!”
+    context_page_slug: acts-5-1-4
+resources:
+  - slug: barnett-what-is-the-trinity
+    title: What Is the Trinity?
+    url: https://www.str.org/w/what-is-the-trinity-
+    type: article
+    role: start_here
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: A short definition that explains the difference between a person and a being.
+  - slug: got-questions-trinity-bible
+    title: What does the Bible teach about the Trinity?
+    url: https://www.gotquestions.org/Trinity-Bible.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Gathers the Bible passages behind each part of the teaching.
+  - slug: sproul-trinity-not-contradiction
+    title: The Trinity Is Not a Contradiction
+    url: https://learn.ligonier.org/articles/trinity-not-contradiction
+    type: article
+    role: go_deeper
+    creator: R.C. Sproul
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Shows why "one in essence, three in person" does not break the rules of logic.
+  - slug: koukl-trinity-is-biblical
+    title: The Trinity Is Biblical
+    url: https://www.str.org/w/the-trinity-is-biblical
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: intermediate
+    duration_minutes: null
+    summary: Answers an objection from John 20 and explains how the teaching is drawn from Scripture as
+      a whole.
+related:
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: does-elohim-mean-more-than-one-god
+    title: Does "Elohim" mean the Bible teaches more than one God?
+  - slug: how-are-jehovahs-witness-beliefs-different-from-the-bible
+    title: How are Jehovah's Witness beliefs different from what the Bible teaches?
+  - slug: do-christians-and-muslims-worship-the-same-god
+    title: Do Christians and Muslims worship the same God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

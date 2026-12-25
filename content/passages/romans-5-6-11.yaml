@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-5-6-11
+reference: Romans 5:6–11
+book: romans
+chapter: 5
+verse_start: 6
+verse_end: 11
+focus_verses:
+  - 8
+translation: BSB
+passage_verses:
+  - number: 6
+    text: For at just the right time, while we were still powerless, Christ died for the ungodly.
+  - number: 7
+    text: Very rarely will anyone die for a righteous man, though for a good man someone might possibly
+      dare to die.
+  - number: 8
+    text: "But God proves His love for us in this: While we were still sinners, Christ died for us."
+  - number: 9
+    text: Therefore, since we have now been justified by His blood, how much more shall we be saved from
+      wrath through Him!
+  - number: 10
+    text: For if, when we were enemies of God, we were reconciled to Him through the death of His Son,
+      how much more, having been reconciled, shall we be saved through His life!
+  - number: 11
+    text: Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have
+      now received reconciliation.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 5
+    source_url: https://biblehub.com/commentaries/barnes/romans/5.htm
+    text: Barnes says this is the strongest proof of God's love. We had no way to put ourselves right
+      with God, and Christ died in our place while we were still sinners. If God did that when we
+      were His enemies, we can be sure He will finish saving us now that we are His friends.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 5
+    source_url: https://biblehub.com/commentaries/mhc/romans/5.htm
+    text: Henry says Christ died for people who were guilty, not for people who deserved it, and He died
+      to free us from sin rather than leave us in it. The living Christ will keep those His blood
+      has made right with God. That gives us joy even when we suffer.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

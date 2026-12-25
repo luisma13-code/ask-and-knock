@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-5-12-19
+reference: Romans 5:12–19
+book: romans
+chapter: 5
+verse_start: 12
+verse_end: 19
+focus_verses:
+  - 12
+  - 19
+translation: BSB
+passage_verses:
+  - number: 12
+    text: Therefore, just as sin entered the world through one man, and death through sin, so also death
+      was passed on to all men, because all sinned.
+  - number: 13
+    text: For sin was in the world before the law was given; but sin is not taken into account when
+      there is no law.
+  - number: 14
+    text: Nevertheless, death reigned from Adam until Moses, even over those who did not sin in the way
+      that Adam transgressed. He is a pattern of the One to come.
+  - number: 15
+    text: But the gift is not like the trespass. For if the many died by the trespass of the one man,
+      how much more did God’s grace and the gift that came by the grace of the one man, Jesus
+      Christ, abound to the many!
+  - number: 16
+    text: "Again, the gift is not like the result of the one man’s sin: The judgment that followed one
+      sin brought condemnation, but the gift that followed many trespasses brought justification."
+  - number: 17
+    text: For if, by the trespass of the one man, death reigned through that one man, how much more will
+      those who receive the abundance of grace and of the gift of righteousness reign in life
+      through the one man, Jesus Christ!
+  - number: 18
+    text: So then, just as one trespass brought condemnation for all men, so also one act of
+      righteousness brought justification and life for all men.
+  - number: 19
+    text: For just as through the disobedience of the one man the many were made sinners, so also
+      through the obedience of the one man the many will be made righteous.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 5
+    source_url: https://biblehub.com/commentaries/barnes/romans/5.htm
+    text: Barnes says Paul's aim is to show that being made right with God by faith answers an evil that
+      reached everyone. Sin came into the world through one man, and death came with it, because all
+      have sinned. What Christ did reaches Jews and Gentiles alike and goes further than the harm
+      Adam caused.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 5
+    source_url: https://biblehub.com/commentaries/mhc/romans/5.htm
+    text: Henry says Adam's nature was corrupted when he sinned, and that this passed to his children,
+      so death ruled over everyone. Christ is the greater Adam. Those who trust Him are made right
+      with God and end up safer than Adam was. Christ won't turn away anyone who comes to Him.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

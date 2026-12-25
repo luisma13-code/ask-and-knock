@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: hebrews-9-24-28
+reference: Hebrews 9:24–28
+book: hebrews
+chapter: 9
+verse_start: 24
+verse_end: 28
+focus_verses:
+  - 27
+  - 28
+translation: BSB
+passage_verses:
+  - number: 24
+    text: For Christ did not enter a man-made copy of the true sanctuary, but He entered heaven itself,
+      now to appear on our behalf in the presence of God.
+  - number: 25
+    text: Nor did He enter heaven to offer Himself again and again, as the high priest enters the Most
+      Holy Place every year with blood that is not his own.
+  - number: 26
+    text: Otherwise, Christ would have had to suffer repeatedly since the foundation of the world. But
+      now He has appeared once for all at the end of the ages to do away with sin by the sacrifice
+      of Himself.
+  - number: 27
+    text: Just as man is appointed to die once, and after that to face judgment,
+  - number: 28
+    text: so also Christ was offered once to bear the sins of many; and He will appear a second time,
+      not to bear sin, but to bring salvation to those who eagerly await Him.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Hebrews 9
+    source_url: https://biblehub.com/commentaries/jfb/hebrews/9.htm
+    text: This commentary points out the parallel. We die once and then face judgment. Christ died once,
+      bearing the sins of many, and then He will appear again. When He returns He won't need to deal
+      with sin a second time. He will bring full salvation, including new life for the body.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Hebrews 9
+    source_url: https://biblehub.com/commentaries/mhc/hebrews/9.htm
+    text: Henry says the old sacrifices couldn't take away sin, but Christ's one sacrifice did. Only
+      what He did can save us from being condemned at the judgment. Those who trust Him wait for His
+      return with faith and patience.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

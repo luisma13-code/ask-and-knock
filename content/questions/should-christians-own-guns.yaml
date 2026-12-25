@@ -3,34 +3,51 @@ slug: should-christians-own-guns
 question: What does the Bible say about guns and self-defense?
 category: society-and-politics
 answer_summary: The Bible was written long before guns. Got Questions says it neither forbids owning
-  weapons nor commands it. Jesus' disciples [carried swords](/passages/luke-22-35-38), and travelers
-  used weapons against robbers. But Scripture does speak to the heart of the person holding the
-  weapon. It says to live at peace with everyone as far as we can and [never to take
-  revenge](/passages/romans-12-17-21). John Piper admits that self-defense raises difficult cases,
-  but he worries about an attitude that is ready to kill. Christians who trust the Bible also differ
-  on gun laws. In a debate hosted by The Gospel Coalition, Bob Thune argued that loving our
-  neighbors includes protecting their right to defend themselves, with guns if needed. Andrew Wilson
-  answered that tighter limits would save lives. All of them agree that **life is precious and that
-  we must love our neighbors**. They differ on how best to protect them.
+  weapons nor commands it. It does allow self-defense. In the law of Moses, someone who killed a
+  thief breaking in at night [wasn't guilty of bloodshed](/passages/exodus-22-1-4), but in daylight
+  he was. So deadly force is a last resort. Jesus also told His disciples to [buy a
+  sword](/passages/luke-22-35-38), and readers differ on what He meant. Got Questions takes it as a
+  warning of danger ahead, not a call to fight, because that same night Jesus told Peter, "[Put your
+  sword back in its place](/passages/matthew-26-47-56)." Scripture also speaks to the heart of the
+  person holding the weapon. Live at peace with everyone as far as you can, and [never take
+  revenge](/passages/romans-12-17-21). John Piper worries about an attitude that is ready to kill.
+  Christians who trust the Bible also differ on gun laws. Bob Thune argues that loving our neighbors
+  includes protecting their right to defend themselves. Andrew Wilson answers that tighter limits
+  would save lives. They agree that **life is precious and that we must love our neighbors**.
+  Whether or not we own a gun, **our trust belongs in God, not in a weapon**.
 sources:
   - name: Got Questions Ministries
     title: Should a Christian own weapons?
     url: https://www.gotquestions.org/Christian-weapons.html
+  - name: Got Questions Ministries
+    title: What does the Bible say about self-defense?
+    url: https://www.gotquestions.org/self-defense.html
+  - name: Got Questions Ministries
+    title: Why did Jesus tell His disciples to sell a cloak and buy a sword (Luke 22:36)?
+    url: https://www.gotquestions.org/sell-cloak-buy-sword.html
   - name: Desiring God (John Piper)
     title: Should Christians Be Encouraged to Arm Themselves?
     url: https://www.desiringgod.org/articles/should-christians-be-encouraged-to-arm-themselves
   - name: The Gospel Coalition (Bob Thune and Andrew Wilson)
     title: How Should Christians Think About Gun Control?
     url: https://www.thegospelcoalition.org/video/good-faith-debate-gun-control/
-  - name: Got Questions Ministries
-    title: How should a Christian view gun control?
-    url: https://www.gotquestions.org/Christian-gun-control-Bible.html
 verses:
+  - reference: Exodus 22:2–3
+    translation: BSB
+    text: If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed.
+      But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full
+      restitution; if he has nothing, he himself shall be sold for his theft.
+    context_page_slug: exodus-22-1-4
   - reference: Luke 22:36
     translation: BSB
     text: “Now, however,” He told them, “the one with a purse should take it, and likewise a bag; and
       the one without a sword should sell his cloak and buy one.
     context_page_slug: luke-22-35-38
+  - reference: Matthew 26:52
+    translation: BSB
+    text: “Put your sword back in its place,” Jesus said to him. “For all who draw the sword will die by
+      the sword.
+    context_page_slug: matthew-26-47-56
   - reference: Romans 12:18–19
     translation: BSB
     text: "If it is possible on your part, live at peace with everyone. Do not avenge yourselves,
@@ -101,5 +118,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

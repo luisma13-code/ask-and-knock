@@ -9,11 +9,14 @@ category: science-and-faith
 answer_summary: "No. Evolution, if true, describes how living things changed over time. It doesn't
   answer [why there is a universe at all](/questions/does-god-exist), why it has laws that allow
   life, or where those laws came from. The Bible is clear on the main point: **God made everything,
-  and he made people in his image**. Christians who trust the Bible differ on how he did it.
+  and He made people in His image**. Christians who trust the Bible differ on how He did it.
   Young-earth creationists reject evolution, and many old-earth creationists accept an old earth but
   not common descent. Others, called theistic evolutionists, believe God worked through evolution.
   Got Questions, which favors special creation, says that view is hard to fit with [a literal
-  reading of Genesis 1 and 2](/questions/how-old-does-the-bible-say-the-earth-is). What would rule
+  reading of Genesis 1 and 2](/questions/how-old-does-the-bible-say-the-earth-is). One question
+  matters for all of them: was Adam real? Guy Prentiss Waters answers that Paul treats Adam as a man
+  in history, just as Jesus is. [Sin and death came through Adam, and life comes through
+  Christ](/passages/romans-5-12-19). So **the fall is real, and so is the rescue**. What would rule
   out God is not evolution but naturalism, the belief that nature is all there is. That is a
   philosophical claim, not a scientific finding."
 sources:
@@ -23,23 +26,31 @@ sources:
   - name: Got Questions Ministries
     title: What is theistic evolution?
     url: https://www.gotquestions.org/theistic-evolution.html
+  - name: Crossway (Guy Prentiss Waters)
+    title: 8 New Testament Passages That Support a Historical Adam and Eve
+    url: https://www.crossway.org/articles/8-new-testament-passages-that-support-a-historical-adam-and-eve/
 verses:
   - reference: Genesis 2:7
     translation: BSB
     text: Then the LORD God formed man from the dust of the ground and breathed the breath of life into
       his nostrils, and the man became a living being.
     context_page_slug: genesis-2-4-9
-  - reference: Psalm 139:13–14
-    translation: BSB
-    text: For You formed my inmost being; You knit me together in my mother’s womb. I praise You, for I
-      am fearfully and wonderfully made. Marvelous are Your works, and I know this very well.
-    context_page_slug: psalm-139-13-16
   - reference: Colossians 1:16–17
     translation: BSB
     text: For in Him all things were created, things in heaven and on earth, visible and invisible,
       whether thrones or dominions or rulers or authorities. All things were created through Him and
       for Him. He is before all things, and in Him all things hold together.
     context_page_slug: colossians-1-15-20
+  - reference: Romans 5:12
+    translation: BSB
+    text: Therefore, just as sin entered the world through one man, and death through sin, so also death
+      was passed on to all men, because all sinned.
+    context_page_slug: romans-5-12-19
+  - reference: Romans 5:19
+    translation: BSB
+    text: For just as through the disobedience of the one man the many were made sinners, so also
+      through the obedience of the one man the many will be made righteous.
+    context_page_slug: romans-5-12-19
 resources:
   - slug: turek-if-evolution-is-true
     title: If Evolution Is True, Does That Disprove God?
@@ -103,5 +114,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

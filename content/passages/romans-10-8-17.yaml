@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-10-8-17
+reference: Romans 10:8–17
+book: romans
+chapter: 10
+verse_start: 8
+verse_end: 17
+focus_verses:
+  - 9
+  - 13
+  - 14
+translation: BSB
+passage_verses:
+  - number: 8
+    text: "But what does it say? “The word is near you; it is in your mouth and in your heart,” that is,
+      the word of faith we are proclaiming:"
+  - number: 9
+    text: that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God
+      raised Him from the dead, you will be saved.
+  - number: 10
+    text: For with your heart you believe and are justified, and with your mouth you confess and are
+      saved.
+  - number: 11
+    text: "It is just as the Scripture says: “Anyone who believes in Him will never be put to shame.”"
+  - number: 12
+    text: "For there is no difference between Jew and Greek: The same Lord is Lord of all, and gives
+      richly to all who call on Him,"
+  - number: 13
+    text: for, “Everyone who calls on the name of the Lord will be saved.”
+  - number: 14
+    text: How then can they call on the One in whom they have not believed? And how can they believe in
+      the One of whom they have not heard? And how can they hear without someone to preach?
+  - number: 15
+    text: "And how can they preach unless they are sent? As it is written: “How beautiful are the feet
+      of those who bring good news!”"
+  - number: 16
+    text: But not all of them welcomed the good news. For Isaiah says, “Lord, who has believed our
+      message?”
+  - number: 17
+    text: Consequently, faith comes by hearing, and hearing by the word of Christ.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 10
+    source_url: https://biblehub.com/commentaries/barnes/romans/10.htm
+    text: Barnes explains that confessing Jesus as Lord means openly agreeing with what God says about
+      Him, and that the belief must be sincere. He links verse 13 to the prophet Joel, whose words
+      about calling on the LORD are applied here to Christ. No one who calls on Him this way is left
+      out.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 10
+    source_url: https://biblehub.com/commentaries/mhc/romans/10.htm
+    text: Henry says we don't have to climb to heaven or search the deep to find Christ. He is near, in
+      the message that is preached. Everyone who calls on Him is offered the same salvation, but
+      people must hear about Him first, so messengers must be sent. Faith begins and grows by
+      hearing God's word.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

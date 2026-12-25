@@ -4,15 +4,18 @@ question: Why does the Bible say "LORD" in capital letters?
 category: hebrew-and-greek-words
 answer_summary: "When an English Old Testament prints LORD in capitals, **the Hebrew has God's
   personal name**, written with four letters: YHWH. \"Lord\" in ordinary letters usually stands for
-  a different word, Adonai, a title meaning master. The difference is easy to miss in English.
-  \"[The LORD is our God](/passages/deuteronomy-6-4-9)\" doesn't just say that God is in charge. It
-  gives his name. Out of reverence, Jewish readers stopped saying the name aloud and said Adonai
-  instead. The old Greek translation did something similar with Kurios, \"Lord,\" and most English
-  Bibles follow that custom. Hebrew was first written without vowels, so nobody is certain how the
-  name was said. Got Questions and the Brown-Driver-Briggs lexicon both give Yahweh as the likely
-  form. \"Jehovah\" is a later form that mixes the four letters with the vowels of Adonai. In
-  [Exodus 3](/passages/exodus-3-13-15), God links the name to the words \"I AM.\" Jesus later
-  [applied those words to himself](/passages/john-8-48-59): \"before Abraham was born, I am.\""
+  a different word, Adonai, a title meaning master. \"[The LORD is our
+  God](/passages/deuteronomy-6-4-9)\" doesn't just say that God is in charge. It gives His name. Out
+  of reverence, Jewish readers stopped saying the name aloud and said Adonai instead. The old Greek
+  translation did something similar with Kurios, \"Lord,\" and most English Bibles follow that
+  custom. Hebrew was first written without vowels, so nobody is certain how the name was said. Got
+  Questions and the Brown-Driver-Briggs lexicon both give Yahweh as the likely form. \"Jehovah\" is
+  a later form that mixes the four letters with the vowels of Adonai. In [Exodus
+  3](/passages/exodus-3-13-15), God links the name to the words \"I AM.\" Jesus later said,
+  \"[before Abraham was born, I am](/passages/john-8-48-59).\" His listeners picked up stones,
+  because **He was claiming to be the LORD Himself**. The prophet Joel promised that everyone who
+  calls on the name of the LORD will be saved, and [Paul applies that promise to
+  Jesus](/passages/romans-10-8-17). So when we call Jesus \"Lord,\" we are calling Him God."
 sources:
   - name: Got Questions Ministries
     title: What do LORD, GOD, Lord, God, etc., stand for in the Bible?
@@ -35,6 +38,14 @@ verses:
     translation: BSB
     text: "Hear, O Israel: The LORD our God, the LORD is One."
     context_page_slug: deuteronomy-6-4-9
+  - reference: John 8:58
+    translation: BSB
+    text: “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”
+    context_page_slug: john-8-48-59
+  - reference: Romans 10:13
+    translation: BSB
+    text: for, “Everyone who calls on the name of the Lord will be saved.”
+    context_page_slug: romans-10-8-17
 language_notes:
   - word: יהוה
     transliteration: YHWH
@@ -72,7 +83,7 @@ related:
   - slug: does-elohim-mean-more-than-one-god
     title: Does "Elohim" mean the Bible teaches more than one God?
   - slug: if-his-name-was-yeshua-why-do-we-say-jesus
-    title: If his name was Yeshua, why do we say Jesus?
+    title: If His name was Yeshua, why do we say Jesus?
   - slug: is-jesus-really-god
     title: Is Jesus really God?
 status: published
@@ -80,5 +91,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

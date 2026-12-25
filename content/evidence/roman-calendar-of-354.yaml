@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: roman-calendar-of-354
+name: The Roman calendar of 354
+kind: ancient_writing
+date: AD 354
+shows: This calendar, made in Rome, lists December 25 as the day Christ was born in Bethlehem of
+  Judea. It confirms that Christians there were marking the day by the middle of the 4th century.
+does_not_show: It doesn't tell us the day Jesus was really born, or why this date was chosen. Some
+  writers seem to have linked December 25 to His birth more than a century earlier, but specialists
+  debate whether one of those lines is original.
+sources:
+  - name: Biblical Archaeology Society (Andrew McGowan)
+    title: How December 25 Became Christmas
+    url: https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/how-december-25-became-christmas/
+  - name: Stand to Reason
+    title: A Very Pagan Christmas?
+    url: https://www.str.org/w/a-very-pagan-christmas-
+  - name: The Gospel Coalition (Patrick Schreiner)
+    title: Was Christmas Originally a Pagan Holiday? New Evidence from the 3rd Century
+    url: https://www.thegospelcoalition.org/article/christmas-originally-pagan-evidence/
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

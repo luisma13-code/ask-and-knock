@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-2-36-40
+reference: Luke 2:36–40
+book: luke
+chapter: 2
+verse_start: 36
+verse_end: 40
+focus_verses:
+  - 39
+translation: BSB
+passage_verses:
+  - number: 36
+    text: There was also a prophetess named Anna, the daughter of Phanuel, of the tribe of Asher, who
+      was well along in years. She had been married for seven years,
+  - number: 37
+    text: and then was a widow to the age of eighty-four. She never left the temple, but worshiped night
+      and day, fasting and praying.
+  - number: 38
+    text: Coming forward at that moment, she gave thanks to God and spoke about the Child to all who
+      were waiting for the redemption of Jerusalem.
+  - number: 39
+    text: When Jesus’ parents had done everything required by the Law of the Lord, they returned to
+      Galilee, to their own town of Nazareth.
+  - number: 40
+    text: And the Child grew and became strong. He was filled with wisdom, and the grace of God was upon
+      Him.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 2
+    source_url: https://biblehub.com/commentaries/barnes/luke/2.htm
+    text: Barnes says the return to Galilee came after some time, not right away. Luke leaves out the
+      escape to Egypt that Matthew records, but he doesn't deny it. Barnes compares it to the way
+      Acts and Galatians each tell part of what Paul did after he was converted.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 2
+    source_url: https://biblehub.com/commentaries/mhc/luke/2.htm
+    text: Henry describes Anna as a woman who was always praying and always at the temple. He says that
+      anyone who has come to know Christ has great reason to thank God, and she went on to tell
+      others about Him.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-suicide
+question: What does the Bible say about suicide?
+also_asked:
+  - Is suicide a sin?
+  - Is suicide unforgivable?
+  - Do people who die by suicide go to heaven?
+  - Does God still love me if I want to die?
+category: suffering-and-evil
+answer_summary: If you are thinking about ending your life, please talk to someone right now. **Your
+  life matters to God**, and you don't have to face this alone. The Bible teaches that God [made
+  each of us in His image](/passages/genesis-1-26-31). Our lives are His gift, so ending one is
+  wrong. But the Bible is honest about despair. The prophet [Elijah once asked God to let him
+  die](/passages/1-kings-19-3-8). God sent him food and gave him strength to go on. Pain can make it
+  seem that nothing will change, but God is [near to the brokenhearted](/passages/psalm-34-15-22),
+  and Jesus knows what it is to suffer. Asking a friend, a doctor or a pastor for help isn't weak
+  faith. Has someone you love died this way? Sam Storms says suicide is a serious sin, but not an
+  unforgivable one. We are saved by what Jesus did, not by how our last day went. Not even death
+  [can separate those who trust Him from God's love](/passages/romans-8-35-39). That is comfort for
+  those who grieve, and never a reason to give up. If you are the one hurting, Jesus invites you to
+  come to Him as you are. **There is hope for you, and there is help today**.
+sources:
+  - name: Got Questions Ministries
+    title: What does the Bible say about suicide?
+    url: https://www.gotquestions.org/suicide-Bible-Christian.html
+  - name: The Gospel Coalition (Sam Storms)
+    title: Is Suicide the Unpardonable Sin?
+    url: https://www.thegospelcoalition.org/article/is-suicide-the-unpardonable-sin/
+verses:
+  - reference: Psalm 34:18
+    translation: BSB
+    text: The LORD is near to the brokenhearted; He saves the contrite in spirit.
+    context_page_slug: psalm-34-15-22
+  - reference: Romans 8:38–39
+    translation: BSB
+    text: For I am convinced that neither death nor life, neither angels nor principalities, neither the
+      present nor the future, nor any powers, neither height nor depth, nor anything else in all
+      creation, will be able to separate us from the love of God that is in Christ Jesus our Lord.
+    context_page_slug: romans-8-35-39
+  - reference: 1 Kings 19:4–5
+    translation: BSB
+    text: while he himself went a day’s journey into the wilderness. He sat down under a broom tree and
+      prayed that he might die. “I have had enough, LORD,” he said. “Take my life, for I am no
+      better than my fathers.” Then he lay down under the broom tree and fell asleep. Suddenly an
+      angel touched him and said, “Get up and eat.”
+    context_page_slug: 1-kings-19-3-8
+  - reference: Genesis 1:27
+    translation: BSB
+    text: So God created man in His own image; in the image of God He created him; male and female He
+      created them.
+    context_page_slug: genesis-1-26-31
+show_crisis_line: true
+resources:
+  - slug: got-questions-why-not-suicide
+    title: Why should I not commit suicide?
+    url: https://www.gotquestions.org/why-not-commit-suicide.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Written to someone who is thinking about ending their life, with hope in Jesus and where to
+      get help now.
+  - slug: got-questions-bible-suicide
+    title: What does the Bible say about suicide?
+    url: https://www.gotquestions.org/suicide-Bible-Christian.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Looks at people in the Bible who felt despair, and why suicide is not beyond forgiveness.
+  - slug: storms-suicide-unpardonable-sin
+    title: Is Suicide the Unpardonable Sin?
+    url: https://www.thegospelcoalition.org/article/is-suicide-the-unpardonable-sin/
+    type: article
+    role: go_deeper
+    creator: Sam Storms
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: A careful answer for people who have lost someone and wonder where they stand with God.
+related:
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

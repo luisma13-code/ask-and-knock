@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-thessalonians-4-13-18
+reference: 1 Thessalonians 4:13–18
+book: 1-thessalonians
+chapter: 4
+verse_start: 13
+verse_end: 18
+focus_verses:
+  - 14
+  - 16
+translation: BSB
+passage_verses:
+  - number: 13
+    text: Brothers, we do not want you to be uninformed about those who sleep in death, so that you will
+      not grieve like the rest, who are without hope.
+  - number: 14
+    text: For since we believe that Jesus died and rose again, we also believe that God will bring with
+      Jesus those who have fallen asleep in Him.
+  - number: 15
+    text: By the word of the Lord, we declare to you that we who are alive and remain until the coming
+      of the Lord will by no means precede those who have fallen asleep.
+  - number: 16
+    text: For the Lord Himself will descend from heaven with a loud command, with the voice of an
+      archangel, and with the trumpet of God, and the dead in Christ will be the first to rise.
+  - number: 17
+    text: After that, we who are alive and remain will be caught up together with them in the clouds to
+      meet the Lord in the air. And so we will always be with the Lord.
+  - number: 18
+    text: Therefore encourage one another with these words.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Thessalonians 4
+    source_url: https://biblehub.com/commentaries/barnes/1_thessalonians/4.htm
+    text: 'Barnes explains that Paul calls death "sleep" because it is a rest we will wake from, not the
+      end of us. The reason for hope is what happened to Jesus: He died and rose, so those who
+      belong to Him will be raised too.'
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Thessalonians 4
+    source_url: https://biblehub.com/commentaries/mhc/1_thessalonians/4.htm
+    text: Henry says it is right to grieve when someone we love dies, but not like people who have no
+      hope. Those who belong to Christ will be together again. The best part of heaven, though, is
+      being with the Lord.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: exodus-22-1-4
+reference: Exodus 22:1–4
+book: exodus
+chapter: 22
+verse_start: 1
+verse_end: 4
+focus_verses:
+  - 2
+  - 3
+translation: BSB
+passage_verses:
+  - number: 1
+    text: “If a man steals an ox or a sheep and slaughters or sells it, he must repay five oxen for an
+      ox and four sheep for a sheep.
+  - number: 2
+    text: If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed.
+  - number: 3
+    text: But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full
+      restitution; if he has nothing, he himself shall be sold for his theft.
+  - number: 4
+    text: If what was stolen is actually found alive in his possession—whether ox or donkey or sheep—he
+      must pay back double.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Exodus 22
+    source_url: https://biblehub.com/commentaries/barnes/exodus/22.htm
+    text: Barnes explains that if a thief was killed while breaking in at night, the person who killed
+      him wasn't guilty of bloodshed. In daylight he was guilty. Barnes suggests the reason is that
+      in daylight the thief could more easily be recognized and caught.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Exodus 22
+    source_url: https://biblehub.com/commentaries/jfb/exodus/22.htm
+    text: This commentary says a robber breaking in at night could be killed in self-defense without
+      penalty. After sunrise it counted as murder, because an attack on the people in the house was
+      then thought unlikely. The thief who lived had to pay back more than he stole.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-24
+locale: en

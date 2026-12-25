@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-matthew-and-luke-contradict-each-other-about-jesus-birth
+question: Do Matthew and Luke contradict each other about Jesus' birth?
+also_asked:
+  - Why are the Christmas stories in Matthew and Luke different?
+  - Did Jesus' family go to Egypt or Nazareth?
+  - Why are Jesus' genealogies different?
+  - In what order did the Christmas story happen?
+category: the-bible
+seasons:
+  - christmas
+answer_summary: "No. They tell different parts of one story. Both say Jesus was born in Bethlehem to
+  the virgin Mary and grew up in Nazareth. Matthew adds the Magi and the escape to Egypt. Luke adds
+  the shepherds and the visit to the temple. The main objection is about what came next. Luke says
+  that after the temple the family [returned to Nazareth](/passages/luke-2-36-40). Matthew says
+  [they fled to Egypt](/passages/matthew-2-13-23) first. Tim Barnett answers that Luke never says
+  they went home right away. **Leaving something out isn't denying it**. The events fit in this
+  order: the birth, the shepherds, the temple, back to Bethlehem, the Magi, Egypt, then Nazareth.
+  What about the two family trees? Got Questions says the best answer is that Matthew follows
+  Joseph's line and Luke follows Mary's, though the Bible doesn't say so directly. The two accounts
+  even fill in each other's gaps. J.W. Wartick notes that Luke never tells us how Joseph took the
+  news that Mary was pregnant, but [Matthew does](/passages/matthew-1-18-25). Honest reports of real
+  events often do this. And they agree on what matters most: **Jesus is the Savior God promised**.
+  He came to save us from our sins. Trust Him."
+sources:
+  - name: Got Questions Ministries
+    title: Do the narratives of Jesus' birth contradict each other?
+    url: https://www.gotquestions.org/Jesus-birth.html
+  - name: Stand to Reason (Tim Barnett)
+    title: How Can We Reconcile Differences Between the Accounts of Jesus' Birth?
+    url: https://www.str.org/w/how-can-we-reconcile-differences-between-the-accounts-of-jesus-birth-
+  - name: CrossExamined (J.W. Wartick)
+    title: "Jesus' Birth: How undesigned coincidences give evidence for the truth of the Gospel accounts"
+    url: https://crossexamined.org/jesus-birth-undesigned-coincidences-give-evidence-truth-gospel-accounts/
+verses:
+  - reference: Luke 2:39
+    translation: BSB
+    text: When Jesus’ parents had done everything required by the Law of the Lord, they returned to
+      Galilee, to their own town of Nazareth.
+    context_page_slug: luke-2-36-40
+  - reference: Matthew 2:14–15
+    translation: BSB
+    text: "So he got up, took the Child and His mother by night, and withdrew to Egypt, where he stayed
+      until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of
+      Egypt I called My Son.”"
+    context_page_slug: matthew-2-13-23
+  - reference: Matthew 2:22–23
+    translation: BSB
+    text: "But when he learned that Archelaus was reigning in Judea in place of his father Herod, he was
+      afraid to go there. And having been warned in a dream, he withdrew to the district of Galilee,
+      and he went and lived in a town called Nazareth. So was fulfilled what was spoken through the
+      prophets: “He will be called a Nazarene.”"
+    context_page_slug: matthew-2-13-23
+resources:
+  - slug: str-differences-jesus-birth
+    title: How Can We Reconcile Differences Between the Accounts of Jesus' Birth?
+    url: https://www.str.org/w/how-can-we-reconcile-differences-between-the-accounts-of-jesus-birth-
+    type: article
+    role: start_here
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Answers Bart Ehrman's claim that Luke and Matthew can't both be right about Egypt and Nazareth.
+  - slug: got-questions-jesus-birth
+    title: Do the narratives of Jesus' birth contradict each other?
+    url: https://www.gotquestions.org/Jesus-birth.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Puts the events of both Gospels in one timeline and explains the two family trees.
+  - slug: crossexamined-undesigned-coincidences-birth
+    title: "Jesus' Birth: How undesigned coincidences give evidence for the truth of the Gospel accounts"
+    url: https://crossexamined.org/jesus-birth-undesigned-coincidences-give-evidence-truth-gospel-accounts/
+    type: article
+    role: go_deeper
+    creator: J.W. Wartick
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: null
+    summary: Shows small details in one Gospel that explain something in another.
+related:
+  - slug: did-luke-get-the-census-wrong
+    title: Did Luke get the census wrong?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: doesnt-the-bible-contradict-itself
+    title: Doesn't the Bible contradict itself?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

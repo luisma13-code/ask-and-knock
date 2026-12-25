@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-kings-19-3-8
+reference: 1 Kings 19:3–8
+book: 1-kings
+chapter: 19
+verse_start: 3
+verse_end: 8
+focus_verses:
+  - 4
+  - 5
+translation: BSB
+passage_verses:
+  - number: 3
+    text: And Elijah was afraid and ran for his life. When he came to Beersheba in Judah, he left his
+      servant there,
+  - number: 4
+    text: while he himself went a day’s journey into the wilderness. He sat down under a broom tree and
+      prayed that he might die. “I have had enough, LORD,” he said. “Take my life, for I am no
+      better than my fathers.”
+  - number: 5
+    text: Then he lay down under the broom tree and fell asleep. Suddenly an angel touched him and said,
+      “Get up and eat.”
+  - number: 6
+    text: And he looked around, and there by his head was a cake of bread baked over hot coals, and a
+      jar of water. So he ate and drank and lay down again.
+  - number: 7
+    text: A second time the angel of the LORD returned and touched him, saying, “Get up and eat, or the
+      journey will be too much for you.”
+  - number: 8
+    text: So he got up and ate and drank. And strengthened by that food, he walked forty days and forty
+      nights until he reached Horeb, the mountain of God.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Kings 19
+    source_url: https://biblehub.com/commentaries/barnes/1_kings/19.htm
+    text: "Barnes explains Elijah's despair by what he had been through: exhaustion, hunger, heat, the
+      shock after a day of great excitement, and being alone in the desert. An angel woke him twice
+      and gave him bread and water, because the road ahead was too much for him without it."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 1 Kings 19
+    source_url: https://biblehub.com/commentaries/mhc/1_kings/19.htm
+    text: Henry says even strong faith can waver, and Elijah learned here that his earlier courage had
+      come from God. He adds that God knows what He is preparing His servants for, and gives enough
+      grace for the trials they face.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-8-35-39
+reference: Romans 8:35–39
+book: romans
+chapter: 8
+verse_start: 35
+verse_end: 39
+focus_verses:
+  - 38
+  - 39
+translation: BSB
+passage_verses:
+  - number: 35
+    text: Who shall separate us from the love of Christ? Shall trouble or distress or persecution or
+      famine or nakedness or danger or sword?
+  - number: 36
+    text: "As it is written: “For Your sake we face death all day long; we are considered as sheep to be
+      slaughtered.”"
+  - number: 37
+    text: No, in all these things we are more than conquerors through Him who loved us.
+  - number: 38
+    text: For I am convinced that neither death nor life, neither angels nor principalities, neither the
+      present nor the future, nor any powers,
+  - number: 39
+    text: neither height nor depth, nor anything else in all creation, will be able to separate us from
+      the love of God that is in Christ Jesus our Lord.
+study_notes:
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Romans 8
+    source_url: https://biblehub.com/commentaries/jfb/romans/8.htm
+    text: This commentary says these verses are about Christ's love for us, not ours for Him. Hard times
+      aren't a sign that God is angry or has stopped loving us. Our assurance rests on His love,
+      which doesn't change, and not on how steady we are.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 8
+    source_url: https://biblehub.com/commentaries/mhc/romans/8.htm
+    text: Henry says that troubles don't lessen God's love, and that death itself brings the believer
+      closer to Christ. He urges anyone full of doubt to stop wrestling alone and run to Christ, who
+      makes the ungodly right with God.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

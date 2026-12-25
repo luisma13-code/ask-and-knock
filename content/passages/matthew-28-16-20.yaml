@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-28-16-20
+reference: Matthew 28:16–20
+book: matthew
+chapter: 28
+verse_start: 16
+verse_end: 20
+focus_verses:
+  - 19
+translation: BSB
+passage_verses:
+  - number: 16
+    text: Meanwhile, the eleven disciples went to Galilee, to the mountain Jesus had designated.
+  - number: 17
+    text: When they saw Him, they worshiped Him, but some doubted.
+  - number: 18
+    text: Then Jesus came to them and said, “All authority in heaven and on earth has been given to Me.
+  - number: 19
+    text: Therefore go and make disciples of all nations, baptizing them in the name of the Father and
+      of the Son and of the Holy Spirit,
+  - number: 20
+    text: and teaching them to obey all that I have commanded you. And surely I am with you always, even
+      to the end of the age.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 28
+    source_url: https://biblehub.com/commentaries/barnes/matthew/28.htm
+    text: Barnes explains that being baptized into a name means openly receiving someone's teaching and
+      belonging to them. He adds that it would make no sense to set a created being's name beside
+      God's in this command. So the Son and the Spirit must be equal with the Father.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 28
+    source_url: https://biblehub.com/commentaries/mhc/matthew/28.htm
+    text: Henry notes that Jesus sends His followers to every nation, with salvation for anyone who will
+      come. He describes coming to faith as turning to the Father's mercy, the Son's sacrifice and
+      the Spirit's work of making us holy. Jesus' promise to be with us always means that God is
+      never far from His people.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-23-39-43
+reference: Luke 23:39–43
+book: luke
+chapter: 23
+verse_start: 39
+verse_end: 43
+focus_verses:
+  - 43
+translation: BSB
+passage_verses:
+  - number: 39
+    text: One of the criminals who hung there heaped abuse on Him. “Are You not the Christ?” he said.
+      “Save Yourself and us!”
+  - number: 40
+    text: But the other one rebuked him, saying, “Do you not even fear God, since you are under the same
+      judgment?
+  - number: 41
+    text: We are punished justly, for we are receiving what our actions deserve. But this man has done
+      nothing wrong.”
+  - number: 42
+    text: Then he said, “Jesus, remember me when You come into Your kingdom!”
+  - number: 43
+    text: And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 23
+    source_url: https://biblehub.com/commentaries/barnes/luke/23.htm
+    text: Barnes says the man probably hoped to be remembered at some distant time, but Jesus promised
+      him that very day. Paradise is a word for the place where God's people are blessed. Barnes
+      concludes that the soul lives on apart from the body, and that being with Christ is the best
+      part.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 23
+    source_url: https://biblehub.com/commentaries/mhc/luke/23.htm
+    text: Henry says the two men show two answers to Jesus. One mocked Him to the end. The other
+      admitted his guilt, saw that Jesus was innocent and asked for mercy. No one should put off
+      turning to God until death, Henry warns, but no one should give up hope of mercy either.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-6-20-23
+reference: Romans 6:20–23
+book: romans
+chapter: 6
+verse_start: 20
+verse_end: 23
+focus_verses:
+  - 23
+translation: BSB
+passage_verses:
+  - number: 20
+    text: For when you were slaves to sin, you were free of obligation to righteousness.
+  - number: 21
+    text: What fruit did you reap at that time from the things of which you are now ashamed? The outcome
+      of those things is death.
+  - number: 22
+    text: But now that you have been set free from sin and have become slaves to God, the fruit you reap
+      leads to holiness, and the outcome is eternal life.
+  - number: 23
+    text: For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Romans 6
+    source_url: https://biblehub.com/commentaries/barnes/romans/6.htm
+    text: "Barnes explains that \"wages\" was the word for a soldier's pay. Death is what sin has
+      earned, and it is what God had warned would follow. Eternal life is the opposite of a wage: no
+      one earns it. It is a gift, and it comes through Jesus Christ."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 6
+    source_url: https://biblehub.com/commentaries/mhc/romans/6.htm
+    text: Henry says the pleasures of sin don't deserve to be called fruit, because they end in death.
+      Eternal life is God's gift. Christ paid for it, and He prepares those who trust Him for it and
+      keeps them for it.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

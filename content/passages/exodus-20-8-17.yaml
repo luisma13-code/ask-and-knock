@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: exodus-20-8-17
+reference: Exodus 20:8–17
+book: exodus
+chapter: 20
+verse_start: 8
+verse_end: 17
+focus_verses:
+  - 11
+  - 13
+translation: BSB
+passage_verses:
+  - number: 8
+    text: Remember the Sabbath day by keeping it holy.
+  - number: 9
+    text: Six days you shall labor and do all your work,
+  - number: 10
+    text: but the seventh day is a Sabbath to the LORD your God, on which you must not do any
+      work—neither you, nor your son or daughter, nor your manservant or maidservant or livestock,
+      nor the foreigner within your gates.
+  - number: 11
+    text: For in six days the LORD made the heavens and the earth and the sea and all that is in them,
+      but on the seventh day He rested. Therefore the LORD blessed the Sabbath day and set it apart
+      as holy.
+  - number: 12
+    text: Honor your father and mother, so that your days may be long in the land that the LORD your God
+      is giving you.
+  - number: 13
+    text: You shall not murder.
+  - number: 14
+    text: You shall not commit adultery.
+  - number: 15
+    text: You shall not steal.
+  - number: 16
+    text: You shall not bear false witness against your neighbor.
+  - number: 17
+    text: You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, or his
+      manservant or maidservant, or his ox or donkey, or anything that belongs to your neighbor.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Exodus 20
+    source_url: https://biblehub.com/commentaries/barnes/exodus/20.htm
+    text: Barnes explains that "sabbath" means rest after labor, and that verse 11 ties the day to God's
+      own rest after He made the world. He adds that Israel was meant to keep these commands because
+      God had rescued them, not only out of fear of being punished.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Exodus 20
+    source_url: https://biblehub.com/commentaries/mhc/exodus/20.htm
+    text: Henry says the command against murder teaches us to care about other people's lives and safety
+      as we do our own. It doesn't rule out lawful self-defense. But some killing that human law
+      allows is still murder before God, and the command reaches down to hatred and cruel words. It
+      calls us to kindness, patience and forgiveness.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

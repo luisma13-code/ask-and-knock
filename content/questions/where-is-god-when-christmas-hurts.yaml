@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: where-is-god-when-christmas-hurts
+question: Where is God when Christmas hurts?
+also_asked:
+  - Why do I feel sad at Christmas?
+  - How do I get through Christmas while grieving?
+  - What does the Bible say about being lonely at Christmas?
+  - What if I don't feel joyful at Christmas?
+category: suffering-and-evil
+seasons:
+  - christmas
+answer_summary: He is close to you. The Bible says [the LORD is near to the
+  brokenhearted](/passages/psalm-34-15-22), and you don't have to feel cheerful to come to Him.
+  Sarah Walton went through a Christmas when her family was sick and had lost their income. She
+  writes that God doesn't expect us to hide the ache. The first Christmas wasn't easy either. Mary
+  gave birth far from home and laid her baby in a manger. Then an angel came [at night to frightened
+  shepherds](/passages/luke-2-1-14) and said, "Do not be afraid!" Joe Allen points out that the
+  angel brought news, not advice. He didn't tell them to cheer up. He told them a Savior had been
+  born. In Jesus, **God came into our sorrow Himself**. When His friend Lazarus died, [Jesus
+  wept](/passages/john-11-32-37) with the family. Later He died for our sins and rose again, so
+  grief won't have the last word for anyone who trusts Him. One day God [will wipe away every
+  tear](/passages/revelation-21-1-5). Until then, tell Him honestly how you feel, even if all you
+  can say is "help." Let someone you trust know too, and reach out to others who are hurting. **You
+  don't have to carry this alone**.
+sources:
+  - name: Crossway (Sarah Walton)
+    title: Your Joy and Grief at Christmastime Are a Shadow of Something Greater
+    url: https://www.crossway.org/articles/your-joy-and-grief-at-christmastime-are-a-shadow-of-something-greater/
+  - name: Desiring God (Joe M. Allen III)
+    title: Good News for the Christmas Blues
+    url: https://www.desiringgod.org/articles/good-news-for-the-christmas-blues
+verses:
+  - reference: Psalm 34:18
+    translation: BSB
+    text: The LORD is near to the brokenhearted; He saves the contrite in spirit.
+    context_page_slug: psalm-34-15-22
+  - reference: Luke 2:10–11
+    translation: BSB
+    text: "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy
+      that will be for all the people: Today in the city of David a Savior has been born to you. He
+      is Christ the Lord!"
+    context_page_slug: luke-2-1-14
+  - reference: John 11:33–35
+    translation: BSB
+    text: When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply
+      moved in spirit and troubled. “Where have you put him?” He asked. “Come and see, Lord,” they
+      answered. Jesus wept.
+    context_page_slug: john-11-32-37
+  - reference: Revelation 21:4
+    translation: BSB
+    text: ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
+      crying or pain, for the former things have passed away.”
+    context_page_slug: revelation-21-1-5
+show_crisis_line: true
+resources:
+  - slug: walton-joy-and-grief-at-christmastime
+    title: Your Joy and Grief at Christmastime Are a Shadow of Something Greater
+    url: https://www.crossway.org/articles/your-joy-and-grief-at-christmastime-are-a-shadow-of-something-greater/
+    type: article
+    role: start_here
+    creator: Sarah Walton
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: A mother tells of a Christmas marked by illness and job loss, and where she found hope.
+  - slug: allen-christmas-blues
+    title: Good News for the Christmas Blues
+    url: https://www.desiringgod.org/articles/good-news-for-the-christmas-blues
+    type: article
+    role: go_deeper
+    creator: Joe M. Allen III
+    organization: Desiring God
+    audience: beginner
+    duration_minutes: null
+    summary: Walks through the angel's words to the shepherds, phrase by phrase, for people who feel low
+      at Christmas.
+  - slug: risner-the-manger
+    title: "The Manger: A Sign for the Suffering"
+    url: https://www.desiringgod.org/articles/the-manger
+    type: article
+    role: go_deeper
+    creator: Vaneetha Rendall Risner
+    organization: Desiring God
+    audience: beginner
+    duration_minutes: null
+    summary: A writer who lives with disability reflects on God being with us when our plans fall apart.
+related:
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: why-did-god-become-a-man
+    title: Why did God become a man?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

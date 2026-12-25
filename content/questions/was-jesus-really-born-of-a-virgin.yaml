@@ -4,16 +4,21 @@ question: Was Jesus really born of a virgin?
 category: jesus-and-the-resurrection
 seasons:
   - christmas
-answer_summary: "Yes. Matthew and Luke both say plainly that he was. [Mary herself asks how it could
-  happen](/passages/luke-1-26-38), and the angel says it will be God's work. This is a claim about a
-  miracle, so it can't be tested like an ordinary event. If God made the world, though, [it isn't
+answer_summary: "Yes. Matthew and Luke both say plainly that He was. [Mary herself asks how it could
+  happen](/passages/luke-1-26-38), and the angel says it will be God's work. Matthew adds that it
+  [fulfilled what God had said through the prophet Isaiah](/passages/matthew-1-18-25): a virgin
+  would have a son called Immanuel, \"God with us\" ([why we call Him
+  Jesus](/questions/why-do-we-call-him-jesus-and-not-immanuel), and [more on Isaiah's
+  words](/questions/does-isaiah-7-14-say-virgin-or-young-woman)). This is a claim about a miracle,
+  so it can't be tested like an ordinary event. If God made the world, though, [it isn't
   impossible](/questions/are-miracles-possible). George Sinclair points out that people then knew
-  how babies are made, and that [Joseph didn't believe it at first](/passages/matthew-1-18-25).
-  Skeptics often reply that a miracle can't count as history, but that assumes the answer before
-  looking. There is a larger reason to believe it too: [if Jesus rose from the
-  dead](/questions/is-the-resurrection-historical), his birth fits who he is. Got Questions explains
-  why it matters. Jesus had a human mother, yet he came from heaven, so his birth shows that he is
-  **fully human and fully God**."
+  how babies are made, and that Joseph didn't believe it at first. Skeptics often reply that a
+  miracle can't count as history, but that assumes the answer before looking. There is a larger
+  reason to believe it too: [if Jesus rose from the
+  dead](/questions/is-the-resurrection-historical), His birth fits who He is. Got Questions explains
+  why it matters. Jesus had a human mother, yet He came from heaven, so He is **fully human and
+  fully God**. He also had no sin of His own, so He could take our place on the cross. That is why
+  the angel said **He would save His people from their sins**."
 sources:
   - name: Got Questions Ministries
     title: Why is the virgin birth so important?
@@ -28,11 +33,12 @@ verses:
       Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One
       to be born will be called the Son of God.
     context_page_slug: luke-1-26-38
-  - reference: Matthew 1:24–25
+  - reference: Matthew 1:21–23
     translation: BSB
-    text: When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as
-      his wife. But he had no union with her until she gave birth to a Son. And he gave Him the name
-      Jesus.
+    text: "She will give birth to a Son, and you are to give Him the name Jesus, because He will save
+      His people from their sins.” All this took place to fulfill what the Lord had said through the
+      prophet: “Behold, the virgin will be with child and will give birth to a son, and they will
+      call Him Immanuel” (which means, “God with us”)."
     context_page_slug: matthew-1-18-25
 resources:
   - slug: tgc-canada-naively-accept-virgin-birth
@@ -72,10 +78,12 @@ related:
     title: Are miracles possible?
   - slug: can-we-trust-the-gospels
     title: Can we trust the Gospels?
+  - slug: why-do-we-call-him-jesus-and-not-immanuel
+    title: Why do we call Him Jesus and not Immanuel?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

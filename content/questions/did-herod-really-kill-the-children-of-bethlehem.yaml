@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: did-herod-really-kill-the-children-of-bethlehem
+question: Did Herod really kill the children of Bethlehem?
+also_asked:
+  - Did the Massacre of the Innocents happen?
+  - Why doesn't Josephus mention Herod killing the babies?
+  - How many children did Herod kill?
+  - Why did Jesus' family flee to Egypt?
+category: the-bible
+seasons:
+  - christmas
+answer_summary: Matthew says he did, and **what we know about Herod fits**. Afraid of a newborn
+  king, Herod [ordered the death of the boys two and under](/passages/matthew-2-13-23) in and around
+  Bethlehem. No other writer of that time mentions it. Why not? Gordon Franz says Josephus, the
+  Jewish historian who recorded many of Herod's murders, may not have known about it, or may have
+  thought it minor beside the rest. Bethlehem was a small town. Franz estimates six or seven boys,
+  and Got Questions says no more than 20 to 40, not the thousands of later legends. The order was
+  also in character. Herod had his own wife and some of his sons killed. History can't settle it
+  alone, but silence doesn't show that Matthew was wrong, and [there are good reasons to trust the
+  Gospels](/questions/can-we-trust-the-gospels). Why did God allow it? Matthew doesn't tell us. He
+  quotes Jeremiah, who pictured Rachel weeping for her children. In the next lines, [God promises
+  her hope](/passages/jeremiah-31-15-17). Jesus escaped Herod, but not because He came to avoid
+  death. He later gave His life for our sins and rose again. **Everyone who trusts Him has His
+  promise** of a day with [no more death or crying](/passages/revelation-21-1-5).
+sources:
+  - name: Associates for Biblical Research (Gordon Franz)
+    title: "The Slaughter of the Innocents: Historical Fact or Legendary Fiction?"
+    url: https://biblearchaeology.org/research-articles/the-slaughter-of-the-innocents-historical-fact-or-legendary-fiction/
+  - name: Got Questions Ministries
+    title: What is the Massacre of the Innocents?
+    url: https://www.gotquestions.org/Massacre-of-the-Innocents.html
+verses:
+  - reference: Matthew 2:16–18
+    translation: BSB
+    text: "When Herod saw that he had been outwitted by the Magi, he was filled with rage. Sending
+      orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and
+      under, according to the time he had learned from the Magi. Then what was spoken through the
+      prophet Jeremiah was fulfilled: “A voice is heard in Ramah, weeping and great mourning, Rachel
+      weeping for her children and refusing to be comforted, because they are no more.”"
+    context_page_slug: matthew-2-13-23
+  - reference: Jeremiah 31:16–17
+    translation: BSB
+    text: "This is what the LORD says: “Keep your voice from weeping and your eyes from tears, for the
+      reward for your work will come, declares the LORD. Then your children will return from the
+      land of the enemy. So there is hope for your future, declares the LORD, and your children will
+      return to their own land."
+    context_page_slug: jeremiah-31-15-17
+  - reference: Revelation 21:4
+    translation: BSB
+    text: ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
+      crying or pain, for the former things have passed away.”
+    context_page_slug: revelation-21-1-5
+resources:
+  - slug: got-questions-massacre-of-the-innocents
+    title: What is the Massacre of the Innocents?
+    url: https://www.gotquestions.org/Massacre-of-the-Innocents.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short summary of what happened, how many children may have died and why Matthew quotes
+      Jeremiah.
+  - slug: abr-slaughter-of-the-innocents
+    title: "The Slaughter of the Innocents: Historical Fact or Legendary Fiction?"
+    url: https://biblearchaeology.org/research-articles/the-slaughter-of-the-innocents-historical-fact-or-legendary-fiction/
+    type: article
+    role: go_deeper
+    creator: Gordon Franz
+    organization: Associates for Biblical Research
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks at Herod's last years, the size of Bethlehem and why Josephus may have said nothing.
+related:
+  - slug: who-were-the-wise-men
+    title: Who were the wise men?
+  - slug: why-does-god-allow-suffering-and-evil
+    title: Why does God allow suffering and evil?
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

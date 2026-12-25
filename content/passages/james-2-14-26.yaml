@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: james-2-14-26
+reference: James 2:14–26
+book: james
+chapter: 2
+verse_start: 14
+verse_end: 26
+focus_verses:
+  - 17
+  - 24
+  - 26
+translation: BSB
+passage_verses:
+  - number: 14
+    text: What good is it, my brothers, if someone claims to have faith, but has no deeds? Can such
+      faith save him?
+  - number: 15
+    text: Suppose a brother or sister is without clothes and daily food.
+  - number: 16
+    text: If one of you tells him, “Go in peace; stay warm and well fed,” but does not provide for his
+      physical needs, what good is that?
+  - number: 17
+    text: So too, faith by itself, if it does not result in action, is dead.
+  - number: 18
+    text: But someone will say, “You have faith and I have deeds.” Show me your faith without deeds, and
+      I will show you my faith by my deeds.
+  - number: 19
+    text: You believe that God is one. Good for you! Even the demons believe that—and shudder.
+  - number: 20
+    text: O foolish man, do you want evidence that faith without deeds is worthless?
+  - number: 21
+    text: Was not our father Abraham justified by what he did when he offered his son Isaac on the altar?
+  - number: 22
+    text: You see that his faith was working with his actions, and his faith was perfected by what he
+      did.
+  - number: 23
+    text: And the Scripture was fulfilled that says, “Abraham believed God, and it was credited to him
+      as righteousness,” and he was called a friend of God.
+  - number: 24
+    text: As you can see, a man is justified by his deeds and not by faith alone.
+  - number: 25
+    text: In the same way, was not even Rahab the prostitute justified by her actions when she welcomed
+      the spies and sent them off on another route?
+  - number: 26
+    text: As the body without the spirit is dead, so faith without deeds is dead.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on James 2
+    source_url: https://biblehub.com/commentaries/barnes/james/2.htm
+    text: Barnes says James is asking what kind of faith is real. Faith is the reason God accepts us,
+      and works are the evidence that our faith is alive. He sees no conflict with Paul, only with
+      people who misuse Paul to say that how we live doesn't matter.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on James 2
+    source_url: https://biblehub.com/commentaries/mhc/james/2.htm
+    text: Henry says that agreeing with the facts of the gospel isn't yet saving faith. True faith takes
+      hold of Christ with the whole heart, and it shows in what we do. He compares faith to the root
+      and good works to the fruit, and points to Abraham and Rahab as examples.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-24
+locale: en

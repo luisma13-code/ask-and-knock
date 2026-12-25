@@ -5,24 +5,27 @@ category: jesus-and-the-resurrection
 seasons:
   - christmas
 answer_summary: "**Christmas celebrates the birth of Jesus, not a pagan god**. The Bible doesn't
-  give the date, and it doesn't tell us to keep the day. A common claim is that the church borrowed
-  December 25 from Roman festivals such as Saturnalia. Kevin DeYoung, drawing on the historian
-  Andrew McGowan, says nobody made that link until the 12th century. He thinks the date more likely
-  came from an old belief that Jesus was conceived and died on the same day, March 25. Greg Koukl
-  accepts that the church chose the season to stand in contrast to a pagan feast, and sees nothing
-  wrong with that. Some customs, such as candles, may have older pagan roots. What matters is what
-  they mean to the people who use them now. Paul leaves each of us [free to keep a special day or
-  not](/passages/romans-14-1-9)."
+  give the date, and it doesn't tell us to keep the day. So where did it come from? Around AD 200,
+  Clement of Alexandria wrote that people had already suggested several dates for Jesus' birth. By
+  the middle of the 300s, a Roman calendar listed December 25 as the day Christ was born in
+  Bethlehem, and churches were celebrating the Feast of the Nativity. A common claim is that the
+  church borrowed the date from Roman festivals such as Saturnalia. Kevin DeYoung says nobody made
+  that link until the 12th century. He thinks the date more likely came from an old belief that
+  Jesus was conceived and died on the same day, March 25. Some customs, such as candles, may have
+  older pagan roots. What matters is what they mean to the people who use them now. Paul leaves each
+  of us [free to keep a special day or not](/passages/romans-14-1-9). Whatever you do on December
+  25, [the meaning of Christmas](/questions/what-is-the-real-meaning-of-christmas) is that **God
+  sent His Son to save us**."
 sources:
   - name: The Gospel Coalition (Kevin DeYoung)
     title: Is Christmas a Pagan Rip-off?
     url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/is-christmas-a-pagan-rip-off/
-  - name: Stand to Reason (Greg Koukl)
-    title: Is Christmas Pagan?
-    url: https://www.str.org/w/is-christmas-pagan-
   - name: Got Questions Ministries
     title: Do some Christmas traditions have pagan origins?
     url: https://www.gotquestions.org/Christmas-traditions.html
+  - name: Biblical Archaeology Society (Andrew McGowan)
+    title: How December 25 Became Christmas
+    url: https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/how-december-25-became-christmas/
 verses:
   - reference: Romans 14:5–6
     translation: BSB
@@ -37,6 +40,8 @@ verses:
       that will be for all the people: Today in the city of David a Savior has been born to you. He
       is Christ the Lord!"
     context_page_slug: luke-2-1-14
+evidence:
+  - roman-calendar-of-354
 resources:
   - slug: str-no-christmas-is-not-pagan
     title: No, Christmas Is NOT Pagan | Red Pen Logic
@@ -91,5 +96,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

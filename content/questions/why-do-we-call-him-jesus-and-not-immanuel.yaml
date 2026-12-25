@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-do-we-call-him-jesus-and-not-immanuel
+question: Why do we call Him Jesus and not Immanuel?
+also_asked:
+  - Why wasn't Jesus named Immanuel?
+  - What does Immanuel mean?
+  - Did Isaiah get the name of the Messiah wrong?
+  - Is Immanuel another name for Jesus?
+category: jesus-and-the-resurrection
+seasons:
+  - christmas
+answer_summary: "Because [the angel told Joseph](/passages/matthew-1-18-25) to name Him Jesus. Right
+  after that, Matthew quotes Isaiah: the virgin's son will be called
+  [Immanuel](/passages/isaiah-7-10-16), which means \"God with us.\" Matthew saw no conflict. He put
+  the two names side by side. **Jesus is His name, and Immanuel tells us who He is**. Isaiah also
+  said the promised child would be called [Wonderful Counselor, Mighty God and Prince of
+  Peace](/passages/isaiah-9-6-7). Got Questions points out that no one in Galilee used those as His
+  everyday name either. They are titles that describe Him. The name Jesus means \"[the LORD
+  saves](/questions/if-his-name-was-yeshua-why-do-we-say-jesus),\" and the angel gave the reason for
+  it: \"He will save His people from their sins.\" David Schrock explains why that matters. \"God
+  with us\" could be bad news for sinners, because God is holy and judges sin. The name Jesus tells
+  us that He came to save. So Isaiah's words came true. In Jesus, [God became a
+  man](/questions/why-did-god-become-a-man) and lived among us. He died for our sins and rose again,
+  and His last words in Matthew's Gospel sound like Immanuel: \"[surely I am with you
+  always](/passages/matthew-28-16-20).\" **Trust Jesus to save you, and God is with you**."
+sources:
+  - name: Got Questions Ministries
+    title: Why wasn’t Jesus named Immanuel?
+    url: https://www.gotquestions.org/Immanuel-Jesus.html
+  - name: The Gospel Coalition (David Schrock)
+    title: The Bad and Good News of Immanuel
+    url: https://www.thegospelcoalition.org/article/the-bad-and-good-news-of-immanuel/
+verses:
+  - reference: Matthew 1:21–23
+    translation: BSB
+    text: "She will give birth to a Son, and you are to give Him the name Jesus, because He will save
+      His people from their sins.” All this took place to fulfill what the Lord had said through the
+      prophet: “Behold, the virgin will be with child and will give birth to a son, and they will
+      call Him Immanuel” (which means, “God with us”)."
+    context_page_slug: matthew-1-18-25
+  - reference: Isaiah 7:14
+    translation: BSB
+    text: "Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and
+      give birth to a son, and will call Him Immanuel."
+    context_page_slug: isaiah-7-10-16
+  - reference: Isaiah 9:6
+    translation: BSB
+    text: For unto us a child is born, unto us a son is given, and the government will be upon His
+      shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince
+      of Peace.
+    context_page_slug: isaiah-9-6-7
+  - reference: Matthew 28:20
+    translation: BSB
+    text: and teaching them to obey all that I have commanded you. And surely I am with you always, even
+      to the end of the age.”
+    context_page_slug: matthew-28-16-20
+resources:
+  - slug: got-questions-immanuel-jesus
+    title: Why wasn’t Jesus named Immanuel?
+    url: https://www.gotquestions.org/Immanuel-Jesus.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short answer that compares Immanuel with the other titles the prophets gave the Messiah.
+  - slug: tgc-schrock-immanuel
+    title: The Bad and Good News of Immanuel
+    url: https://www.thegospelcoalition.org/article/the-bad-and-good-news-of-immanuel/
+    type: article
+    role: go_deeper
+    creator: David Schrock
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Explains why "God with us" is good news only because the child is also named Jesus, the one
+      who saves.
+related:
+  - slug: was-jesus-really-born-of-a-virgin
+    title: Was Jesus really born of a virgin?
+  - slug: if-his-name-was-yeshua-why-do-we-say-jesus
+    title: If His name was Yeshua, why do we say Jesus?
+  - slug: does-isaiah-7-14-say-virgin-or-young-woman
+    title: Does Isaiah 7:14 say "virgin" or "young woman"?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

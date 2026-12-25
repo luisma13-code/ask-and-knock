@@ -53,7 +53,7 @@ language_notes:
     language: greek
     reference: Galatians 3:28
     text: The Greek word for a slave, the opposite of a free person. Some Bibles soften it to "servant."
-      It's also used for people who belong to God and serve him.
+      It's also used for people who belong to God and serve Him.
     source:
       name: Thayer's Greek Lexicon
       title: doulos (Strong's Greek 1401)
@@ -124,5 +124,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

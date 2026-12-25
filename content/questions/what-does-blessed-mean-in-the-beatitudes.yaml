@@ -10,7 +10,7 @@ answer_summary: "In [the Beatitudes](/passages/matthew-5-1-12), \"blessed\" tran
   the Hebrew behind it as \"the good life,\" and Jonathan Pennington prefers \"flourishing.\" The
   surprise is whom Jesus calls blessed: the poor in spirit, those who mourn, the persecuted. He
   gives the reason each time: the kingdom of heaven is theirs, and they will be comforted. Brandon
-  Crowe points out that Jesus announces the kingdom before he describes how its people live. So the
+  Crowe points out that Jesus announces the kingdom before He describes how its people live. So the
   Beatitudes aren't a way to earn God's favor. They are **a gift and a way of life**."
 sources:
   - name: Ligonier Ministries (Brandon Crowe)
@@ -44,8 +44,8 @@ language_notes:
     language: greek
     reference: Matthew 5:3
     text: The lexicon gives "blessed" and "happy." It links the pattern "blessed is the one who…" to the
-      Hebrew ashre in Psalm 1:1. Jesus uses the same word in John 20:29 for those who believe in him
-      without having seen him.
+      Hebrew ashre in Psalm 1:1. Jesus uses the same word in John 20:29 for those who believe in Him
+      without having seen Him.
     source:
       name: Thayer's Greek Lexicon
       title: makarios (Strong's Greek 3107)
@@ -103,7 +103,7 @@ resources:
     organization: Ligonier Ministries
     audience: intermediate
     duration_minutes: null
-    summary: Reads the Beatitudes alongside Psalm 1 and Deuteronomy, and shows how Jesus himself lives
+    summary: Reads the Beatitudes alongside Psalm 1 and Deuteronomy, and shows how Jesus Himself lives
       them out.
   - slug: tgc-beatitudes-human-flourishing
     title: How the Beatitudes Invite You to Experience True Human Flourishing
@@ -138,5 +138,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

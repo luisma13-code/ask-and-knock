@@ -5,16 +5,20 @@ also_asked:
   - What happens to people who never heard of Jesus?
   - Do people who never heard the gospel go to hell?
 category: other-religions
-answer_summary: This is one of the hardest questions people ask. The Bible is clear on a few things.
-  **God is perfectly just and loving**, and he will not treat anyone unfairly. Paul says everyone
-  has some [knowledge of God through creation](/passages/romans-1-18-23) and conscience, and is
-  responsible for how they respond to that light. And [salvation comes only through
-  Jesus](/questions/isnt-it-arrogant-to-say-jesus-is-the-only-way). Got Questions concludes that
-  people must hear and believe the gospel, which is why the church sends missionaries. Others,
-  called inclusivists, think God may save some who never heard of Jesus, through Jesus' work, if
-  they respond in faith to what they do know. Either way, the question for each of us is how we
-  respond to what we now know, and those of us who have heard about Jesus must decide what we will
-  do with him.
+answer_summary: This is one of the hardest questions people ask, and the Bible gives us solid
+  ground. **God is perfectly just**, and He will not treat anyone unfairly. Paul says everyone has
+  some [knowledge of God through creation](/passages/romans-1-18-23) and conscience, and we have all
+  turned away from what we know. So no one is condemned for not having heard about Jesus. Matt
+  Smethurst explains that people are judged for rebelling against the God they do know. And
+  [salvation comes only through Jesus](/questions/isnt-it-arrogant-to-say-jesus-is-the-only-way).
+  Everyone who calls on Him will be saved, but Paul asks [how people can believe in someone they
+  have never heard of](/passages/romans-10-8-17). That is why the church sends missionaries. Got
+  Questions points to Cornelius, a Roman officer who prayed and gave to the poor. His devotion
+  didn't save him, but God sent Peter to tell him about Jesus. Others, called inclusivists, think
+  God may save some through Jesus who never heard His name. Got Questions and Smethurst both answer
+  that Scripture doesn't promise this, and Cornelius points the other way. We can trust the Judge of
+  all the earth to do right. **If you are reading this, you have heard**. What will you do with
+  Jesus?
 sources:
   - name: Got Questions Ministries
     title: What happens to those who have never heard about Jesus?
@@ -29,6 +33,12 @@ verses:
       righteous and the wicked are treated alike. Far be it from You! Will not the Judge of all the
       earth do what is right?”
     context_page_slug: genesis-18-22-33
+  - reference: Romans 1:20
+    translation: BSB
+    text: For since the creation of the world God’s invisible qualities, His eternal power and divine
+      nature, have been clearly seen, being understood from His workmanship, so that men are without
+      excuse.
+    context_page_slug: romans-1-18-23
   - reference: Acts 17:26–27
     translation: BSB
     text: From one man He made every nation of men, that they should inhabit the whole earth; and He
@@ -36,12 +46,12 @@ verses:
       would seek Him and perhaps reach out for Him and find Him, though He is not far from each one
       of us.
     context_page_slug: acts-17-22-31
-  - reference: Romans 1:20
+  - reference: Romans 10:13–14
     translation: BSB
-    text: For since the creation of the world God’s invisible qualities, His eternal power and divine
-      nature, have been clearly seen, being understood from His workmanship, so that men are without
-      excuse.
-    context_page_slug: romans-1-18-23
+    text: for, “Everyone who calls on the name of the Lord will be saved.” How then can they call on the
+      One in whom they have not believed? And how can they believe in the One of whom they have not
+      heard? And how can they hear without someone to preach?
+    context_page_slug: romans-10-8-17
 resources:
   - slug: tgc-those-who-never-hear
     title: What Happens to Those Who Never Hear the Gospel?
@@ -108,5 +118,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-happens-when-we-die
+question: What happens when we die?
+also_asked:
+  - Is there life after death?
+  - Do we go to heaven right away when we die?
+  - What does the Bible say about the afterlife?
+  - Will I see my loved ones again?
+category: jesus-and-the-resurrection
+answer_summary: Death is not the end. The Bible says that we [die once, and after that we face
+  judgment](/passages/hebrews-9-24-28). Those who trust Jesus go to be with Him right away. He told
+  the man dying beside Him, "[Today you will be with Me in Paradise](/passages/luke-23-39-43)," and
+  Paul says that to be away from the body is to be [at home with the
+  Lord](/passages/2-corinthians-5-6-10). But that isn't the whole story. When Jesus returns, [He
+  will raise the dead](/passages/1-thessalonians-4-13-18), and His people will live with God in new
+  bodies, in [a new creation with no more death or pain](/passages/revelation-21-1-5). Those who
+  refuse Him will be raised to face judgment, and [hell is separation from
+  God](/questions/how-can-a-loving-god-send-people-to-hell) forever. Some hope for another chance
+  after death. Ligonier Ministries answers that the Bible doesn't offer one, so what we do with
+  Jesus now matters. How can we know any of this? Because [Jesus died and rose
+  again](/questions/is-the-resurrection-historical). **He has been through death and beaten it**.
+  That is why we can grieve and still have hope. He took the judgment we deserve, and He offers us
+  eternal life as a gift. **Trust Him today, and death can't keep you from Him**.
+sources:
+  - name: Got Questions Ministries
+    title: What happens after death?
+    url: https://www.gotquestions.org/what-happens-after-death.html
+  - name: Ligonier Ministries
+    title: What Is the Intermediate State?
+    url: https://learn.ligonier.org/articles/what-is-the-intermediate-state
+verses:
+  - reference: Hebrews 9:27–28
+    translation: BSB
+    text: Just as man is appointed to die once, and after that to face judgment, so also Christ was
+      offered once to bear the sins of many; and He will appear a second time, not to bear sin, but
+      to bring salvation to those who eagerly await Him.
+    context_page_slug: hebrews-9-24-28
+  - reference: Luke 23:42–43
+    translation: BSB
+    text: Then he said, “Jesus, remember me when You come into Your kingdom!” And Jesus said to him,
+      “Truly I tell you, today you will be with Me in Paradise.”
+    context_page_slug: luke-23-39-43
+  - reference: 2 Corinthians 5:8
+    translation: BSB
+    text: We are confident, then, and would prefer to be away from the body and at home with the Lord.
+    context_page_slug: 2-corinthians-5-6-10
+  - reference: 1 Thessalonians 4:14
+    translation: BSB
+    text: For since we believe that Jesus died and rose again, we also believe that God will bring with
+      Jesus those who have fallen asleep in Him.
+    context_page_slug: 1-thessalonians-4-13-18
+show_crisis_line: true
+resources:
+  - slug: got-questions-what-happens-after-death
+    title: What happens after death?
+    url: https://www.gotquestions.org/what-happens-after-death.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Walks through what the Bible says happens at death and at the resurrection.
+  - slug: riddlebarger-what-happens-when-you-die
+    title: What Happens to Your Soul When You Die?
+    url: https://learn.ligonier.org/articles/what-happens-when-you-die
+    type: article
+    role: go_deeper
+    creator: Kim Riddlebarger
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains why Scripture is a better guide than stories of visits to heaven.
+  - slug: ligonier-intermediate-state
+    title: What Is the Intermediate State?
+    url: https://learn.ligonier.org/articles/what-is-the-intermediate-state
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Ligonier Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Covers the time between death and the resurrection, and why the soul does not sleep.
+related:
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+  - slug: am-i-more-than-my-brain
+    title: Am I more than my brain?
+  - slug: where-is-god-when-i-am-suffering
+    title: Where is God when I'm suffering?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

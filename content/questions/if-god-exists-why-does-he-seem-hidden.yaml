@@ -1,19 +1,19 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: if-god-exists-why-does-he-seem-hidden
-question: If God exists, why does he seem hidden?
+question: If God exists, why does He seem hidden?
 also_asked:
-  - Why doesn't God show himself?
+  - Why doesn't God show Himself?
   - Why is God silent?
   - Why can't I feel God?
 category: character-of-god
-answer_summary: "Many honest people wish God would make himself obvious. The philosopher J. L.
-  Schellenberg argues that a loving God would make sure anyone open to him could believe. J. Warner
+answer_summary: "Many honest people wish God would make Himself obvious. The philosopher J. L.
+  Schellenberg argues that a loving God would make sure anyone open to Him could believe. J. Warner
   Wallace, a former atheist, argues that love needs freedom: if God were overwhelmingly visible,
-  people might obey out of fear rather than love. God hasn't left himself without evidence, though.
-  The Bible says [he can be known through creation](/passages/romans-1-18-23), and [Paul told the
-  Athenians](/passages/acts-17-22-31) God placed people where they would seek him and find him. The
-  Bible also says people tend to suppress what they know of God. Above all, **God showed himself in
-  Jesus**. Feeling that God is far away is common, even for people who trust him. But Paul says he
+  people might obey out of fear rather than love. God hasn't left Himself without evidence, though.
+  The Bible says [He can be known through creation](/passages/romans-1-18-23), and [Paul told the
+  Athenians](/passages/acts-17-22-31) God placed people where they would seek Him and find Him. The
+  Bible also says people tend to suppress what they know of God. Above all, **God showed Himself in
+  Jesus**. Feeling that God is far away is common, even for people who trust Him. But Paul says He
   is not far from any one of us."
 sources:
   - name: Got Questions Ministries
@@ -98,5 +98,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

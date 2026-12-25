@@ -6,16 +6,19 @@ also_asked:
   - Is abortion murder?
   - When does life begin according to the Bible?
 category: society-and-politics
-answer_summary: "The Bible never mentions abortion by name, but it teaches that human life belongs
-  to God, including life in the womb. People are [made in God's image](/passages/genesis-1-26-31),
-  so **every human life has great worth**, and taking an innocent life is wrong. [Psalm
-  139](/passages/psalm-139-13-16) describes God at work in the womb, and Luke tells of John the
-  Baptist leaping for joy before he was born. Scott Klusendorf adds an argument from science: from
-  the start, an embryo is a living, whole human being, and size, stage of development, environment
-  or dependence don't change its worth. Hard cases are truly hard. Got Questions says a child
-  conceived through rape still bears God's image, and calls a real danger to the mother's life the
-  most difficult question of all. The Bible also has a word for anyone carrying regret: abortion is
-  no less forgivable than any other sin, and **forgiveness is offered in Christ**."
+answer_summary: "The Bible never mentions abortion by name, but what it teaches gives a clear
+  answer: **abortion is wrong, because it takes an innocent human life**. God says, \"[You shall not
+  murder](/passages/exodus-20-8-17).\" People are [made in God's image](/passages/genesis-1-26-31),
+  and that includes life in the womb. [Psalm 139](/passages/psalm-139-13-16) describes God at work
+  there, and Luke tells of John the Baptist leaping for joy before he was born. Scott Klusendorf
+  adds an argument from science: from the start, an embryo is a living, whole human being, and size,
+  stage of development, environment or dependence don't change its worth. Hard cases are truly hard.
+  Got Questions says a child conceived through rape still bears God's image, and calls a real danger
+  to the mother's life the most difficult question of all. A woman facing this may be afraid or
+  under pressure, and she needs real help, not scorn. If you carry regret over an abortion, whatever
+  your part in it was, Jesus died for this sin too. \"[If we confess our sins, He is faithful and
+  just to forgive us](/passages/1-john-1-5-10).\" **Forgiveness is offered to you in Christ**, and
+  He will not turn you away."
 sources:
   - name: Got Questions Ministries
     title: What does the Bible say about abortion?
@@ -27,6 +30,10 @@ sources:
     title: 10 Things You Should Know about Abortion
     url: https://www.crossway.org/articles/10-things-you-should-know-about-abortion/
 verses:
+  - reference: Exodus 20:13
+    translation: BSB
+    text: You shall not murder.
+    context_page_slug: exodus-20-8-17
   - reference: Psalm 139:13
     translation: BSB
     text: For You formed my inmost being; You knit me together in my mother’s womb.
@@ -36,6 +43,11 @@ verses:
     text: So God created man in His own image; in the image of God He created him; male and female He
       created them.
     context_page_slug: genesis-1-26-31
+  - reference: 1 John 1:9
+    translation: BSB
+    text: If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from
+      all unrighteousness.
+    context_page_slug: 1-john-1-5-10
 resources:
   - slug: str-bible-and-abortion
     title: What Does the Bible Have to Say about Abortion?
@@ -109,5 +121,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

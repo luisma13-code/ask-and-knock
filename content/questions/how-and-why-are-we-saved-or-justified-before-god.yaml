@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: how-and-why-are-we-saved-or-justified-before-god
+question: How and why are we saved, or justified before God?
+also_asked:
+  - How can I be saved?
+  - What does it mean to be justified?
+  - Are we saved by faith or by works?
+  - How do I become a Christian?
+category: character-of-god
+answer_summary: "We are saved by God's grace, through faith in Jesus, not by anything we do to earn
+  it. Why do we need saving? [All of us have sinned](/passages/romans-3-21-26), and [the wages of
+  sin is death](/passages/romans-6-20-23). A just God can't pretend it didn't happen. Why does He
+  save us? Because He loves us: \"[While we were still sinners, Christ died for
+  us](/passages/romans-5-6-11).\" To be justified means that God declares us right with Him, like a
+  judge giving a verdict. Got Questions says this is more than being let off. Jesus took our sin,
+  and **His righteousness is counted as ours**. It is a gift we receive by faith, \"[not by works,
+  so that no one can boast](/passages/ephesians-2-4-10).\" Faith is more than agreeing with the
+  facts. Alan Shlemon calls it trust: relying on Jesus. Do good works matter, then? Yes. James says
+  [faith without deeds is dead](/passages/james-2-14-26). Kevin DeYoung explains that Paul tells us
+  how we are made right with God, and James tells us what real faith looks like. Good works are the
+  fruit, not the cause. So turn from your sin, [confess that Jesus is Lord and believe that God
+  raised Him from the dead](/passages/romans-10-8-17), and **you will be saved**."
+sources:
+  - name: Got Questions Ministries
+    title: What is justification? What does it mean to be justified?
+    url: https://www.gotquestions.org/justification.html
+  - name: Stand to Reason (Alan Shlemon)
+    title: What Is the Role of Faith Given That We Are Saved by Grace?
+    url: https://www.str.org/w/what-is-the-role-of-faith-given-that-we-are-saved-by-grace-
+  - name: Crossway (Kevin DeYoung)
+    title: Does James Contradict Paul?
+    url: https://www.crossway.org/articles/does-james-contradict-paul/
+verses:
+  - reference: Romans 3:23–24
+    translation: BSB
+    text: for all have sinned and fall short of the glory of God, and are justified freely by His grace
+      through the redemption that is in Christ Jesus.
+    context_page_slug: romans-3-21-26
+  - reference: Romans 5:8
+    translation: BSB
+    text: "But God proves His love for us in this: While we were still sinners, Christ died for us."
+    context_page_slug: romans-5-6-11
+  - reference: Ephesians 2:8–9
+    translation: BSB
+    text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God, not by works, so that no one can boast.
+    context_page_slug: ephesians-2-4-10
+  - reference: Romans 10:9
+    translation: BSB
+    text: that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God
+      raised Him from the dead, you will be saved.
+    context_page_slug: romans-10-8-17
+resources:
+  - slug: str-role-of-faith-saved-by-grace
+    title: What Is the Role of Faith Given That We Are Saved by Grace?
+    url: https://www.str.org/w/what-is-the-role-of-faith-given-that-we-are-saved-by-grace-
+    type: article
+    role: start_here
+    creator: Alan Shlemon
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Explains grace and faith in plain words, with a debt we could never repay and an airplane
+      as pictures.
+  - slug: got-questions-justification
+    title: What is justification? What does it mean to be justified?
+    url: https://www.gotquestions.org/justification.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Defines justification and how it differs from becoming holy over time.
+  - slug: deyoung-does-james-contradict-paul
+    title: Does James Contradict Paul?
+    url: https://www.crossway.org/articles/does-james-contradict-paul/
+    type: article
+    role: go_deeper
+    creator: Kevin DeYoung
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Five reasons Paul and James agree about faith and works.
+  - slug: koukl-faith-and-works-paul-vs-james
+    title: "Faith and Works: Paul vs. James"
+    url: https://www.str.org/w/faith-and-works-paul-vs-james
+    type: article
+    role: go_deeper
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Uses two moments in the life of Abraham to show how faith saves and works make it visible.
+  - slug: mcfadden-ten-things-justification
+    title: 10 Things You Should Know about Justification by Faith
+    url: https://www.crossway.org/articles/10-things-you-should-know-about-justification-by-faith/
+    type: article
+    role: go_deeper
+    creator: Kevin W. McFadden
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Covers what faith does, what it rests on and why good works always follow.
+related:
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+  - slug: how-can-a-loving-god-send-people-to-hell
+    title: How can a loving God send people to hell?
+  - slug: isnt-it-arrogant-to-say-jesus-is-the-only-way
+    title: Isn't it arrogant to say Jesus is the only way?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-24
+updated_at: 2026-12-25
+locale: en

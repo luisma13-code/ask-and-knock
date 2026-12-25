@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-11-32-37
+reference: John 11:32–37
+book: john
+chapter: 11
+verse_start: 32
+verse_end: 37
+focus_verses:
+  - 33
+  - 35
+translation: BSB
+passage_verses:
+  - number: 32
+    text: When Mary came to Jesus and saw Him, she fell at His feet and said, “Lord, if You had been
+      here, my brother would not have died.”
+  - number: 33
+    text: When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply
+      moved in spirit and troubled.
+  - number: 34
+    text: “Where have you put him?” He asked. “Come and see, Lord,” they answered.
+  - number: 35
+    text: Jesus wept.
+  - number: 36
+    text: Then the Jews said, “See how He loved him!”
+  - number: 37
+    text: But some of them asked, “Could not this man who opened the eyes of the blind also have kept
+      Lazarus from dying?”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 11
+    source_url: https://biblehub.com/commentaries/barnes/john/11.htm
+    text: Barnes says Jesus was deeply shaken by grief and by sympathy for His friends. The verse "Jesus
+      wept" is short, but he calls it very tender, because it shows Jesus as a true friend. Barnes
+      says it is natural to grieve when someone we love dies, and right to share in the grief of
+      others.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 11
+    source_url: https://biblehub.com/commentaries/mhc/john/11.htm
+    text: Henry sees Christ's sympathy in His troubled spirit, in His tears and in His kind question
+      about where Lazarus was buried. When we weep out of compassion, he says, our tears are like
+      His.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en
