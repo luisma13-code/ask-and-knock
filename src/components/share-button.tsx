@@ -27,20 +27,9 @@ async function copy(text: string) {
   }
 }
 
-/** Plain links that open an app with the message filled in. Nothing loads from these sites. */
-function appLinks(title: string, url: string) {
-  const [t, u, both] = [title, url, `${title}\n${url}`].map(encodeURIComponent);
-  return [
-    { name: "Email", href: `mailto:?subject=${t}&body=${both}` },
-    { name: "WhatsApp", href: `https://wa.me/?text=${both}` },
-    { name: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
-    { name: "X", href: `https://x.com/intent/post?text=${t}&url=${u}` },
-  ];
-}
-
 /**
- * Opens a small window for sharing the page anywhere: the device's own share menu
- * where there is one, copying the link, a few common apps, or a tall story picture.
+ * Opens a small window for sharing the page anywhere: the device's own share menu,
+ * or copying the link in browsers without one, and a tall story picture.
  */
 export function ShareButton({ title, url, imagePath, className }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -127,44 +116,24 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
 
           <p className="text-muted-foreground mt-1 text-sm">{title}</p>
 
-          <div className="mt-4 grid gap-2">
-            {hasShareMenu && (
-              <Button className="h-11" onClick={shareLink}>
-                <Share aria-hidden />
-                Choose an app
-              </Button>
-            )}
-            <Button
-              variant="outline"
-              className="h-11"
-              onClick={async () => setCopied(await copy(url))}
-            >
-              {copied ? <Check aria-hidden /> : <Copy aria-hidden />}
-              {copied ? "Link copied" : "Copy link"}
+          {hasShareMenu ? (
+            <Button className="mt-4 h-11 w-full" onClick={shareLink}>
+              <Share aria-hidden />
+              Choose an app
             </Button>
-          </div>
+          ) : (
+            <>
+              <Button className="mt-4 h-11 w-full" onClick={async () => setCopied(await copy(url))}>
+                {copied ? <Check aria-hidden /> : <Copy aria-hidden />}
+                {copied ? "Link copied" : "Copy link"}
+              </Button>
+              {/* Selectable, for browsers that don't allow copying. */}
+              <p className="text-muted-foreground mt-3 text-sm break-all">{url}</p>
+            </>
+          )}
           <p className="sr-only" role="status">
             {copied && "Link copied"}
           </p>
-
-          <ul className="mt-2 grid grid-cols-2 gap-2">
-            {appLinks(title, url).map((app) => (
-              <li key={app.name}>
-                <a
-                  href={app.href}
-                  // The email link opens an app, not a page, so it needs no new tab.
-                  target={app.href.startsWith("https:") ? "_blank" : undefined}
-                  rel="noopener"
-                  className={cn(buttonVariants({ variant: "outline" }), "h-11 w-full")}
-                >
-                  {app.name}
-                </a>
-              </li>
-            ))}
-          </ul>
-
-          {/* Selectable, for browsers that don't allow copying. */}
-          <p className="text-muted-foreground mt-3 text-sm break-all">{url}</p>
 
           <div className="mt-4 flex gap-4 border-t pt-4">
             <div className="bg-night text-night-foreground flex aspect-9/16 w-24 shrink-0 items-center justify-center overflow-hidden rounded-lg text-center text-xs">
@@ -190,8 +159,8 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
                       className="h-10"
                       onClick={() => sharePicture(picture.file)}
                     >
-                      <ImageIcon aria-hidden />
-                      Share and copy link
+                      {copied ? <Check aria-hidden /> : <ImageIcon aria-hidden />}
+                      {copied ? "Link copied" : "Share and copy link"}
                     </Button>
                   )}
                   <a

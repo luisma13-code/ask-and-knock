@@ -19,8 +19,14 @@ test("/christmas opens the Christmas page", async ({ page }) => {
   await expect(page).toHaveURL(/\/seasons\/christmas$/);
 });
 
-test("Share copies the question's link and saves its picture", async ({ page, context }) => {
+test("without a share menu, Share copies the link and saves the picture", async ({
+  page,
+  context,
+}) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "share", { value: undefined });
+  });
   await page.goto("/questions/is-christmas-a-pagan-holiday");
   await page.getByRole("button", { name: "Share", exact: true }).click();
 
@@ -30,16 +36,6 @@ test("Share copies the question's link and saves its picture", async ({ page, co
   await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
     "https://askandknock.com/questions/is-christmas-a-pagan-holiday",
-  );
-
-  const email = await dialog.getByRole("link", { name: "Email" }).getAttribute("href");
-  expect(decodeURIComponent(email!)).toBe(
-    "mailto:?subject=Is Christmas a pagan holiday?&body=Is Christmas a pagan holiday?\n" +
-      "https://askandknock.com/questions/is-christmas-a-pagan-holiday",
-  );
-  await expect(dialog.getByRole("link", { name: "Facebook" })).toHaveAttribute(
-    "href",
-    /\?u=https%3A%2F%2Faskandknock\.com%2Fquestions%2Fis-christmas-a-pagan-holiday$/,
   );
 
   const download = page.waitForEvent("download");
@@ -64,6 +60,8 @@ test("the device's share menu gets the season's short link, or its picture", asy
   });
   await page.goto("/seasons/christmas");
   await page.getByRole("button", { name: "Share", exact: true }).click();
+  // The menu has its own way to copy, so there is no second button for it.
+  await expect(page.getByRole("button", { name: "Copy link", exact: true })).toBeHidden();
   await page.getByRole("button", { name: "Choose an app" }).click();
   await expect(page).toHaveTitle("shared https://askandknock.com/christmas");
 
