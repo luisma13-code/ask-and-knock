@@ -22,6 +22,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Changed
 
+- The preview picture that appears when a question's link is shared uses the site's heading font and shows only the question, without its topic.
 - On the private page, a draft that changes a live answer shows the live and new wording side by side, with the changed words marked and a list of everything else that changes: the crisis line, links, bold, verses, notes, sources, resources and topic. Links to a passage page that isn't published yet jump to it further down the draft. Links, bold and verses look the way readers will see them, there and in the comparison.
 - He, Him and His are capitalized when they mean God, Jesus or the Holy Spirit, on the home and About pages, in topic introductions and in the notes on Bible books. The content guide has the rule.
 - Answers may run to 200 words (it was 170) before the content check asks to shorten them, and the About page says so.

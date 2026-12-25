@@ -12,8 +12,5 @@ export async function generateStaticParams() {
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const q = await getPublishedQuestionBySlug((await params).slug);
-  return shareImage({
-    kicker: q?.categoryName ?? "Hard questions about Christianity",
-    heading: q?.title ?? "Bring your hard questions. The door is open.",
-  });
+  return shareImage({ heading: q?.title ?? "Bring your hard questions. The door is open." });
 }

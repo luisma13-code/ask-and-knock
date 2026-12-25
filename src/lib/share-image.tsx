@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { SITE } from "@/lib/site";
 
@@ -7,12 +9,15 @@ export const SHARE_IMAGE = {
   contentType: "image/png",
 } as const;
 
+// The site's heading font, read once. ImageResponse can't use the woff2 files next/font downloads.
+const headingFont = readFileSync(join(process.cwd(), "src/assets/fonts/fraunces-600.woff"));
+
 /**
  * The picture shown when a page is shared on social media or in a chat app:
  * the door logo, a heading and the site address, in the site's night colors.
- * Uses ImageResponse's built-in font, so nothing is downloaded at build time.
+ * The small line above the heading is optional.
  */
-export function shareImage({ heading, kicker }: { heading: string; kicker: string }) {
+export function shareImage({ heading, kicker }: { heading: string; kicker?: string }) {
   return new ImageResponse(
     <div
       style={{
@@ -24,6 +29,7 @@ export function shareImage({ heading, kicker }: { heading: string; kicker: strin
         padding: "72px 80px",
         background: "#16213f",
         color: "#f7f1e3",
+        fontFamily: "Fraunces",
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
@@ -34,20 +40,25 @@ export function shareImage({ heading, kicker }: { heading: string; kicker: strin
           <path d="M17 51V27C17 18 24 15.5 32 18V46Z" fill="#6480cc" />
           <circle cx="28" cy="33.5" r="2" fill="#ffefc4" />
         </svg>
-        <span style={{ fontSize: 40, fontWeight: 700 }}>{SITE.name}</span>
+        <span style={{ fontSize: 40 }}>{SITE.name}</span>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-        <span
-          style={{ fontSize: 28, color: "#ffcf70", textTransform: "uppercase", letterSpacing: 2 }}
-        >
-          {kicker}
-        </span>
-        <span style={{ fontSize: heading.length > 60 ? 60 : 72, fontWeight: 700, lineHeight: 1.1 }}>
-          {heading}
+        {kicker && (
+          <span
+            style={{ fontSize: 28, color: "#ffcf70", textTransform: "uppercase", letterSpacing: 2 }}
+          >
+            {kicker}
+          </span>
+        )}
+        <span style={{ fontSize: heading.length > 60 ? 68 : 80, lineHeight: 1.1 }}>
+          {heading.replaceAll("'", "’")}
         </span>
       </div>
       <span style={{ fontSize: 28, opacity: 0.75 }}>{SITE.url.replace("https://", "")}</span>
     </div>,
-    SHARE_IMAGE.size,
+    {
+      ...SHARE_IMAGE.size,
+      fonts: [{ name: "Fraunces", data: headingFont, weight: 600, style: "normal" }],
+    },
   );
 }
