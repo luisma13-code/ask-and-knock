@@ -88,6 +88,7 @@ export async function toQuestionPage(q: QuestionFile, draftEvidence: EvidenceFil
     ...toSummary(q),
     shortAnswer: plainAnswer(q.answer_summary),
     answerParts: parseAnswer(q.answer_summary),
+    seasons: q.seasons ?? [],
     crisisLine: showsCrisisLine(q),
     review: toReview(q),
     createdAt: q.created_at,

@@ -20,6 +20,13 @@ const hrefs = (props: Parameters<typeof QuestionArticle>[0]) =>
     .map(([, href]) => href)
     .filter((href) => /new-one|old-one|\/questions\/a$/.test(href));
 
+it("offers sharing only when the page asks for it, so never on a draft", () => {
+  const html = (share: boolean) =>
+    renderToStaticMarkup(createElement(QuestionArticle, { q, share }));
+  expect(html(true)).toContain("https://askandknock.com/questions/does-god-exist");
+  expect(html(false)).not.toContain("Share to your story");
+});
+
 it("links to the passage pages", () => {
   expect(hrefs({ q })).toEqual([
     "/passages/new-one",

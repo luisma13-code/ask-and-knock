@@ -25,6 +25,7 @@ export type Season = {
   window: (year: number) => { start: string; end: string };
 };
 
+// next.config.ts gives each of these a short link, such as /christmas.
 export const SEASON_SLUGS = ["christmas", "martin-luther-king-jr-day"] as const;
 export type SeasonSlug = (typeof SEASON_SLUGS)[number];
 
@@ -88,6 +89,9 @@ export const SEASONS: ReadonlyArray<Season & { slug: SeasonSlug }> = [
 export const MIN_SEASON_QUESTIONS = 3;
 /** The home page shows at most this many; the season's own page lists them all. */
 export const MAX_PANEL_QUESTIONS = { full: 6, light: 3 };
+
+/** The address to print and share, e.g. /christmas. next.config.ts sends it to the season's page. */
+export const seasonShortPath = (slug: string) => `/${slug}`;
 
 export function getSeason(slug: string) {
   return SEASONS.find((s) => s.slug === slug) ?? null;

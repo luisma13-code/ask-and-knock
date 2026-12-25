@@ -6,9 +6,11 @@ import { EvidenceCards } from "@/components/evidence-cards";
 import { CategoryIcon } from "@/components/icons";
 import { LanguageNotes } from "@/components/language-notes";
 import { ResourceCard, type ResourceCardData } from "@/components/resource-card";
+import { ShareButton } from "@/components/share-button";
 import { ReviewStatus } from "@/components/review-status";
 import { showSamplePages } from "@/lib/samples";
 import { ROLE_LABELS } from "@/lib/question-page";
+import { SITE } from "@/lib/site";
 import type { QuestionPageData } from "@/server/services/questions";
 
 const SECTION_INTROS = {
@@ -20,13 +22,16 @@ const SECTION_INTROS = {
 /**
  * Everything on a question page. Shared by the real pages, the sample reviewed answer and
  * drafts. A draft's new passages have no page yet, so `passageHref` can point elsewhere.
+ * Only published questions have a link worth sharing, so `share` turns the button on.
  */
 export function QuestionArticle({
   q,
   passageHref = (slug) => `/passages/${slug}`,
+  share = false,
 }: {
   q: QuestionPageData;
   passageHref?: PassageHref;
+  share?: boolean;
 }) {
   const { startHere, goDeeper, objection, otherView } = q.resources;
 
@@ -70,6 +75,15 @@ export function QuestionArticle({
             <div className="mt-4">
               <ReviewStatus review={q.review} />
             </div>
+          )}
+
+          {share && (
+            <ShareButton
+              title={q.title}
+              url={`${SITE.url}/questions/${q.slug}`}
+              imagePath={`/questions/${q.slug}/story.png`}
+              className="mt-5"
+            />
           )}
 
           <div className="border-highlight bg-card mt-8 rounded-2xl border-l-4 p-6 shadow-sm">

@@ -6,6 +6,8 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 
 ### Added
 
+- A Share button on every question and season page. It makes a tall picture for Instagram and other stories, with room for a link sticker, and copies the link.
+- Short links to the season pages, such as [askandknock.com/christmas](https://askandknock.com/christmas).
 - Each answer shows the other ways people ask its question ("Also asked") under the title.
 - Breadcrumb trails for search results on Bible and passage pages.
 - A private page where the owner reads, corrects and publishes draft answers. They go live in seconds, without a release.
