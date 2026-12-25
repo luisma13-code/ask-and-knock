@@ -49,6 +49,8 @@ The answer rests on Scripture, not on how many people agree. It also never speak
 
 Claim only what the evidence shows. "Points to" and "fits" suit an argument; keep "proves" for what is proven. "Christians" is still the right word for a named group, in history ("the earliest Christians"), in a comparison with another religion, or where "Christians who trust the Bible differ."
 
+Capitalize He, Him, His and Himself when they mean God, Jesus or the Holy Spirit, in every answer, note and page. Leave who, whom and you in lowercase. Never change a quotation: Bible text and other people's titles stay as their source prints them.
+
 Being clear isn't being harsh. Keep compassion in answers about pain, and be honest about hard passages.
 
 ## Bold text and links

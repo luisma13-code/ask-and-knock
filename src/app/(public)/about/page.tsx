@@ -30,7 +30,7 @@ export default function AboutPage() {
           <h2 id="believe">What we believe</h2>
           <p>
             We hold to the historic Christian faith: one God in three persons, Jesus Christ fully
-            God and fully man, and salvation by grace through faith in him. The Bible is God&rsquo;s
+            God and fully man, and salvation by grace through faith in Him. The Bible is God&rsquo;s
             word and our final authority. Every ministry we use to support an answer is checked
             against this standard.
           </p>
