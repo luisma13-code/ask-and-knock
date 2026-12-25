@@ -69,6 +69,64 @@ export function problemsWith(
   ];
 }
 
+// Publishing sets these itself.
+const SET_ON_PUBLISH = new Set(["status", "created_at", "updated_at"]);
+
+/** True when two values are the same apart from capital letters. Web addresses must match exactly. */
+function sameButCapitals(a: unknown, b: unknown): boolean {
+  if (typeof a === "string" && typeof b === "string") {
+    return a === b || (!/https?:/i.test(a) && a.toLowerCase() === b.toLowerCase());
+  }
+  if (Array.isArray(a) && Array.isArray(b)) {
+    return a.length === b.length && a.every((x, i) => sameButCapitals(x, b[i]));
+  }
+  if (a && b && typeof a === "object" && typeof b === "object") {
+    if (Array.isArray(a) || Array.isArray(b)) return false;
+    const [x, y] = [a as Record<string, unknown>, b as Record<string, unknown>];
+    return [...new Set([...Object.keys(x), ...Object.keys(y)])].every(
+      (k) => SET_ON_PUBLISH.has(k) || sameButCapitals(x[k], y[k]),
+    );
+  }
+  return a === b;
+}
+
+/** True when a draft says what the live entry says, with at most its capitals changed. */
+export function changesOnlyCapitals(draft: Draft, published: ContentSet): boolean {
+  const live = {
+    question: published.questions,
+    passage: published.passages,
+    evidence: published.evidence ?? [],
+  }[draft.kind].find((e) => e.slug === draft.slug);
+  return Boolean(live && draft.entry && sameButCapitals(live, draft.entry));
+}
+
+/**
+ * The questions that can go live together because nothing but capitals changes, in them or in
+ * what is published with them. Leaves out any that need another draft outside this group.
+ */
+export function capitalsOnlyGroup(
+  drafts: Draft[],
+  published: ContentSet,
+  publishers: Publisher[],
+): Set<string> {
+  let group = drafts
+    .filter((d) => d.kind === "question" && !d.note)
+    .map((question) => [question, ...attachedTo(question, drafts)])
+    .filter((set) => set.every((d) => changesOnlyCapitals(d, published)));
+  while (group.length > 0) {
+    const together = [...new Set(group.flat())];
+    const wrong = new Set(problemsWith(together, published, publishers));
+    if (wrong.size === 0) break;
+    const fits = group.filter(
+      (set) => !problemsWith(set, published, publishers).some((p) => wrong.has(p)),
+    );
+    // Something is wrong only in combination: leave them all for the owner to tick.
+    if (fits.length === group.length) return new Set();
+    group = fits;
+  }
+  return new Set(group.map(([question]) => question.slug));
+}
+
 /** The draft passages and finds a question needs, so they're published along with it. */
 export function attachedTo(question: Draft, drafts: Draft[]): Draft[] {
   if (question.kind !== "question" || !question.entry) return [];

@@ -1,6 +1,13 @@
 /** The rules a draft must pass before it can be published. */
 import { describe, expect, it } from "vitest";
-import { attachedTo, type DraftRow, parseDraft, problemsWith } from "@/server/admin/check-drafts";
+import {
+  attachedTo,
+  capitalsOnlyGroup,
+  changesOnlyCapitals,
+  type DraftRow,
+  parseDraft,
+  problemsWith,
+} from "@/server/admin/check-drafts";
 import { adminEnabled } from "@/server/admin/supabase";
 import { readBooks, readPublishers } from "@/server/content/files";
 import { fileContentSource } from "@/server/content/source";
@@ -56,6 +63,53 @@ describe("checking drafts", () => {
     const target = published.questions.find((q) => q.slug === linked.slug)!;
     const renamed = draft("question", { ...target, question: "A different title?" });
     expect(problems(renamed).join()).toContain("related title");
+  });
+});
+
+describe("drafts that only change capitals", () => {
+  const shout = (text: string) => text.replace(/\bGod\b/g, "GOD");
+  const capitals = draft("question", { ...base, answer_summary: shout(base.answer_summary) });
+  const only = (d: ReturnType<typeof draft>) => changesOnlyCapitals(d, published);
+  const group = (...drafts: ReturnType<typeof draft>[]) => [
+    ...capitalsOnlyGroup(drafts, published, publishers),
+  ];
+
+  it("spots them, and nothing else", () => {
+    expect(capitals.data).not.toEqual(base);
+    expect(only(capitals)).toBe(true);
+    expect(only(draft("question", { ...base, created_at: "2020-01-01" }))).toBe(true);
+    expect(only(question({}))).toBe(false); // not live yet
+    const longer = { ...base, answer_summary: `${base.answer_summary} More.` };
+    expect(only(draft("question", longer))).toBe(false);
+    expect(only(draft("question", { ...base, sources: base.sources.slice(1) }))).toBe(false);
+    const url = base.sources[0].url.toUpperCase();
+    const sources = [{ ...base.sources[0], url }, ...base.sources.slice(1)];
+    expect(only(draft("question", { ...base, sources }))).toBe(false);
+  });
+
+  it("leaves out a question whose passage changes more, or that was sent back", () => {
+    expect(group(capitals)).toEqual([base.slug]);
+    expect(group(capitals, draft("passage", { ...passage }))).toEqual([base.slug]);
+    const reworded = draft("passage", { ...passage, title: "Another title" });
+    expect(group(capitals, reworded)).toEqual([]);
+    expect(group({ ...capitals, note: "Please fix" })).toEqual([]);
+  });
+
+  it("takes a new title only together with the drafts that link to it", () => {
+    const slug = published.questions.flatMap((q) => q.related)[0].slug;
+    const target = published.questions.find((q) => q.slug === slug)!;
+    const title = target.question.toUpperCase();
+    const renamed = draft("question", { ...target, question: title });
+    const linking = published.questions
+      .filter((q) => q.slug !== slug && q.related.some((r) => r.slug === slug))
+      .map((q) =>
+        draft("question", {
+          ...q,
+          related: q.related.map((r) => (r.slug === slug ? { ...r, title } : r)),
+        }),
+      );
+    expect(group(renamed, capitals)).toEqual([base.slug]);
+    expect(group(renamed, ...linking)).toHaveLength(linking.length + 1);
   });
 });
 

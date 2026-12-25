@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Fragment } from "react";
 import { draftId } from "@/server/admin/check-drafts";
 import { type DraftSet, listDraftSets } from "@/server/admin/drafts";
 import { adminEnabled, ownerClient } from "@/server/admin/supabase";
@@ -15,7 +16,8 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
 
   const published = Number(count) || 0;
   const { sets, loose } = await listDraftSets(client);
-  const waiting = sets.filter((s) => !s.question.note);
+  const capitals = sets.filter((s) => s.capitalsOnly);
+  const waiting = sets.filter((s) => !s.question.note && !s.capitalsOnly);
   const sentBack = sets.filter((s) => s.question.note);
 
   return (
@@ -42,8 +44,12 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
         </p>
       )}
 
+      {capitals.length > 0 && <CapitalsOnly sets={capitals} />}
+
       {waiting.length === 0 ? (
-        <p className="text-muted-foreground mt-6">Nothing is waiting for you.</p>
+        <p className="text-muted-foreground mt-6">
+          {capitals.length > 0 ? "Nothing else" : "Nothing"} is waiting for you.
+        </p>
       ) : (
         <ActionForm action={publish} submit="Publish the ones I ticked" className="mt-6">
           <p className="text-muted-foreground">
@@ -78,9 +84,62 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
   );
 }
 
+/** Which version of each draft was on screen, so one that changed since isn't published. */
+function Versions({ set: { question, attached } }: { set: DraftSet }) {
+  return [question, ...attached].map((d) => (
+    <input key={draftId(d)} type="hidden" name="version" value={`${draftId(d)}|${d.updated_at}`} />
+  ));
+}
+
+const titleOf = ({ question: d }: DraftSet) =>
+  (d.kind === "question" && d.entry?.question) || d.slug;
+
+/** Drafts that read the same as the live page apart from capitals, published with one button. */
+function CapitalsOnly({ sets }: { sets: DraftSet[] }) {
+  const pages = new Set(sets.flatMap((s) => s.attached.map(draftId))).size;
+  return (
+    <section
+      aria-labelledby="capitals-only"
+      className="bg-card mt-6 rounded-2xl border p-5 shadow-sm"
+    >
+      <h2 id="capitals-only" className="text-2xl font-semibold">
+        Only capitals change
+      </h2>
+      <p className="text-muted-foreground mt-2">
+        {sets.length === 1 ? "1 question" : `${sets.length} questions`}
+        {pages > 0 && ` and ${pages} page${pages === 1 ? "" : "s"} they use`} say the same as the
+        live site, with nothing changed but capital letters.
+      </p>
+      <details className="mt-3">
+        <summary className="cursor-pointer font-medium">See which ones</summary>
+        <ul className="mt-2 list-disc space-y-1 pl-5">
+          {sets.map((set) => (
+            <li key={set.question.slug}>
+              <Link href={`/admin/drafts/${set.question.slug}`} className="hover:underline">
+                {titleOf(set)}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <ActionForm
+        action={publish}
+        submit={sets.length === 1 ? "Publish it" : `Publish all ${sets.length}`}
+      >
+        {sets.map((set) => (
+          <Fragment key={set.question.slug}>
+            <input type="hidden" name="slug" value={set.question.slug} />
+            <Versions set={set} />
+          </Fragment>
+        ))}
+      </ActionForm>
+    </section>
+  );
+}
+
 function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: boolean }) {
   const { question, attached, problems, needsOthers, live } = set;
-  const title = question.kind === "question" ? question.entry?.question : undefined;
+  const title = titleOf(set);
   const extras = attached.length;
   return (
     <li className="bg-card flex gap-4 rounded-2xl border p-5 shadow-sm">
@@ -91,17 +150,10 @@ function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: bo
             name="slug"
             value={question.slug}
             disabled={problems.length > 0}
-            aria-label={`Publish "${title ?? question.slug}"`}
+            aria-label={`Publish "${title}"`}
             className="accent-primary mt-1.5 size-5 shrink-0"
           />
-          {[question, ...attached].map((d) => (
-            <input
-              key={draftId(d)}
-              type="hidden"
-              name="version"
-              value={`${draftId(d)}|${d.updated_at}`}
-            />
-          ))}
+          <Versions set={set} />
         </>
       )}
       <div className="min-w-0">
@@ -109,7 +161,7 @@ function DraftItem({ set, selectable = false }: { set: DraftSet; selectable?: bo
           href={`/admin/drafts/${question.slug}`}
           className="font-heading text-xl font-semibold hover:underline"
         >
-          {title ?? question.slug}
+          {title}
         </Link>
         <p className="text-muted-foreground mt-1 text-sm">
           {live ? "Changes a live answer" : "New question"}
