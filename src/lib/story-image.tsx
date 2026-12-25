@@ -53,8 +53,8 @@ const SEASON_ART: Partial<Record<SeasonSlug, ReactNode>> = { christmas: STAR_OVE
 /**
  * A tall picture of a question, or of a season's heading, to post as a story.
  * Apps cover about the top 250 and bottom 340 pixels with their own buttons, so
- * all text stays between them, and the steps below the address are left empty for
- * the link sticker.
+ * all text stays between them. The light below the door is left empty for the link
+ * sticker, with the address small and faint under it.
  */
 export async function storyImage({
   heading,
@@ -144,7 +144,7 @@ export async function storyImage({
           {heading.replaceAll("'", "’")}
         </div>
       </div>
-      <div style={{ position: "absolute", top: 1392, fontSize: 40 }}>
+      <div style={{ position: "absolute", top: 1530, fontSize: 28, opacity: 0.6 }}>
         {SITE.url.replace("https://", "")}
       </div>
     </div>,
