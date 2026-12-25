@@ -2,6 +2,7 @@
 
 import { Check, Copy, ImageIcon, Share, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
+import { DoorOpening } from "@/components/page-loading";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -152,9 +153,18 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
                   />
                 </a>
               ) : (
-                <p className="p-2" role="status">
-                  {failed ? "The picture didn’t load." : "Loading…"}
-                </p>
+                <div role="status">
+                  {failed ? (
+                    <p className="p-2">The picture didn’t load.</p>
+                  ) : (
+                    <>
+                      <div className="scale-75">
+                        <DoorOpening />
+                      </div>
+                      <span className="sr-only">Loading…</span>
+                    </>
+                  )}
+                </div>
               )}
             </div>
             <div className="flex min-w-0 flex-1 flex-col">

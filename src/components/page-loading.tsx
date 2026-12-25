@@ -65,7 +65,7 @@ function DelayedDoor() {
 }
 
 /** The logo's door, swinging open. Styles and the reduced-motion version are in globals.css. */
-function DoorOpening() {
+export function DoorOpening() {
   return (
     <div className="door-opening" aria-hidden>
       <div className="door-opening-light" />

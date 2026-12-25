@@ -95,3 +95,20 @@ test("closing the share menu causes no error, and the window fits a narrow phone
   await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test("the opening door shows until the picture has loaded", async ({ page }) => {
+  let sendPicture = () => {};
+  const held = new Promise<void>((resolve) => (sendPicture = resolve));
+  await page.route("**/story.png", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("/questions/is-christmas-a-pagan-holiday");
+  await page.getByRole("button", { name: "Share", exact: true }).click();
+
+  const door = page.getByRole("dialog", { name: "Share" }).locator(".door-opening");
+  await expect(door).toBeVisible();
+  sendPicture();
+  await expect(page.getByRole("img", { name: /View the story picture/ })).toBeVisible();
+  await expect(door).toBeHidden();
+});
