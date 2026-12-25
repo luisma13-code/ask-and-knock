@@ -72,6 +72,7 @@ To deploy your own copy, import the repo in [Vercel](https://vercel.com), which 
 - **The public email address** is `SITE.email`. [ImprovMX](https://improvmx.com) forwards its mail, outside this code.
 - **Sample minister pages** are under `/samples`. They are made up, carry a banner and always show with `npm run dev`. The same flag (`showSamplePages()` in `src/lib/samples.ts`) turns on all review wording: the "Not yet reviewed by a minister." label under each question's title, the "Ministerial review is coming soon" notice and the About page's review paragraphs. With it off, visitors see no review labels or claims about review. Invitations for ministers to help (the contact page's "Help review answers" choice and the line at the end of About) always show. When real reviewers replace the samples, switch that wording to its own setting, then delete `src/app/(public)/samples/`, `src/lib/samples.ts`, their two test files and the sample link check in `tests/e2e/contact.spec.ts`.
 - **Search engines** get `/sitemap.xml` and `/robots.txt` (`src/app/sitemap.ts`, `src/app/robots.ts`). Share images come from `src/lib/share-image.tsx`, and structured data (JSON-LD) from `src/lib/structured-data.ts`. Every new page needs `alternates: { canonical: "/its-path" }` in its metadata.
+- **The Share button** (`src/components/share-button.tsx`) shares the link through the device's own share menu, which already lists the reader's apps. Browsers without one, such as Firefox on computers, get a Copy link button instead. It also offers a tall story picture, drawn in `src/lib/story-image.tsx` and served at the page's address plus `/story.png`. Some apps, such as Instagram, drop a link sent with a picture, so sharing the picture also copies the link. A season gets its own drawing in `SEASON_ART`; without one it uses the open door. The heading font is in `src/assets/fonts/`, because the image maker can't read the web font. Its usual "&", h, m, n and s are set as the defaults in that file: browsers swap them in by themselves (the font's `rvrn` feature), and the image maker doesn't.
 - **Visit counts** use Vercel Web Analytics, without cookies (`<Analytics />` in `src/app/layout.tsx`).
 
 ## Seasons
@@ -88,6 +89,7 @@ The home page can show one seasonal panel between the search box and "Explore by
   | `off`           | No season                           |
 
 - **Questions:** add `seasons: [christmas]` to a question's file. It keeps its topic and its own page all year. The full panel shows up to six and the light card three, starting with the season's `featured` list in `src/content/seasons.ts`, and `/seasons/christmas` lists them all, in or out of season.
+- **Short link:** every season gets one from its slug, such as `/christmas` for `/seasons/christmas` (`next.config.ts`). Don't give a page the same address as a season.
 - **Safety rule:** a season with fewer than three published questions stays hidden, even when `SEASON` names it.
 - **Dates, heading, verse and display** (`full` or `light`) are in `src/content/seasons.ts`. The drawings are in `src/components/season-panel.tsx`.
 

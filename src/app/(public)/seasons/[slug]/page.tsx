@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageLoadingSpace } from "@/components/page-loading";
 import { SeasonBanner } from "@/components/season-panel";
+import { ShareButton } from "@/components/share-button";
+import { seasonShortPath } from "@/content/seasons";
 import { SITE } from "@/lib/site";
 import { getSeasonBySlug, listSeasonSlugs } from "@/server/services/seasons";
 
@@ -48,7 +50,14 @@ async function SeasonContent({ params }: Pick<PageProps<"/seasons/[slug]">, "par
   return (
     <div className="mx-auto max-w-4xl px-4 pt-8 sm:px-6 sm:pt-12">
       <SeasonBanner season={season} label={season.name} headingLevel="h1" />
-      <h2 className="mt-12 text-2xl font-semibold">{season.name} questions</h2>
+      <div className="mt-12 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-2xl font-semibold">{season.name} questions</h2>
+        <ShareButton
+          title={season.heading}
+          url={`${SITE.url}${seasonShortPath(season.slug)}`}
+          imagePath={`/seasons/${season.slug}/story.png`}
+        />
+      </div>
       <p className="text-muted-foreground mt-2">
         Each has a short answer, Bible verses and a few trusted resources.
       </p>

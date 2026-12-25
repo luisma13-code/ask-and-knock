@@ -48,7 +48,7 @@ async function QuestionContent({ params }: Pick<PageProps<"/questions/[slug]">, 
   return (
     <>
       <JsonLd data={answerStructuredData(q)} />
-      <QuestionArticle q={q} />
+      <QuestionArticle q={q} share />
     </>
   );
 }
