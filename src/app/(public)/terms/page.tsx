@@ -94,7 +94,7 @@ export default function TermsPage() {
             . You may share and adapt them if you credit &ldquo;{SITE.name} (
             {SITE.url.replace("https://", "")})&rdquo;, link to the license, say what you changed,
             and share your version under the same license. The site&rsquo;s code is shared under the{" "}
-            <a href={`${SITE.repo}/blob/main/LICENSE`} rel="noopener" className={link}>
+            <a href="https://opensource.org/license/mit" rel="noopener" className={link}>
               MIT license
             </a>
             .
@@ -114,11 +114,10 @@ export default function TermsPage() {
         </section>
 
         <section aria-labelledby="messages">
-          <h2 id="messages">Messages and contributions</h2>
+          <h2 id="messages">Messages</h2>
           <p>
             Please be respectful in what you send us. We may use a question you suggest on the site
-            without naming you. Contributions on GitHub are covered by the licenses above, as
-            explained in the project&rsquo;s contributing guide. Our{" "}
+            without naming you. Our{" "}
             <Link href="/privacy" className={link}>
               privacy page
             </Link>{" "}

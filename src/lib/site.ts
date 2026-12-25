@@ -7,8 +7,6 @@ export const SITE = {
    * service set up in the domain's DNS (see docs/DEVELOPMENT.md).
    */
   email: "hello@askandknock.com",
-  /** The open-source code and content. */
-  repo: "https://github.com/luisma13-code/ask-and-knock",
   /** Where visitors can give toward hosting. Always show GIVING_NOTICE (src/lib/legal.ts) beside it. */
   giving: "https://ko-fi.com/askandknock",
   description:

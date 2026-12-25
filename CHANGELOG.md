@@ -41,6 +41,10 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 - Review labels and wording about ministers reviewing answers now show only in the minister demo (`SHOW_SAMPLE_PAGES`), and only once per question, under its title. The About page says every answer is checked against Scripture and the sources listed with it.
 - Answers put one or two key ideas in bold and link to the Bible passages and related answers they mention.
 
+### Removed
+
+- The "Contribute on GitHub" links and mentions on the footer, About and Terms pages. To suggest a question or report an error, use the [contact form](https://askandknock.com/contact).
+
 ## 0.1.0 - 2026-12-13
 
 The first public version.
