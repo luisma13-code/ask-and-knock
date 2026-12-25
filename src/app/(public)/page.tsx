@@ -45,14 +45,14 @@ const NEXT_STEPS = [
   {
     icon: BookOpenText,
     title: "Read it for yourself",
-    text: "Meet Jesus in the words of people who knew him. The Gospel of John is a good place to begin.",
+    text: "Meet Jesus in the words of people who knew Him. The Gospel of John is a good place to begin.",
     link: { href: "/bible/john/1", label: "Start with John 1" },
     external: null,
   },
   {
     icon: HandHeart,
     title: "Ask God",
-    text: "Jesus was talking about prayer when he said these words. You can tell God honestly what you doubt and what you hope for.",
+    text: "Jesus was talking about prayer when He said these words. You can tell God honestly what you doubt and what you hope for.",
     link: { href: THEME_VERSE.href, label: "Read Matthew 7:7 in context" },
     external: null,
   },

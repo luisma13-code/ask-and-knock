@@ -26,7 +26,7 @@ export const CATEGORIES = [
     slug: "jesus-and-the-resurrection",
     name: "Jesus and the resurrection",
     intro:
-      "Who was Jesus, and did he really rise from the dead? Answers on the history, the prophecies and who Jesus said he was.",
+      "Who was Jesus, and did He really rise from the dead? Answers on the history, the prophecies and who Jesus said He was.",
   },
   {
     slug: "other-religions",
@@ -44,7 +44,7 @@ export const CATEGORIES = [
     slug: "character-of-god",
     name: "The character of God",
     intro:
-      "What is God like? Answers on his justice, love and judgment, and on the hardest passages in the Old and New Testaments.",
+      "What is God like? Answers on His justice, love and judgment, and on the hardest passages in the Old and New Testaments.",
   },
   {
     slug: "society-and-politics",

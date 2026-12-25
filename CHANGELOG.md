@@ -23,6 +23,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 ### Changed
 
 - On the private page, a draft that changes a live answer shows the live and new wording side by side, with the changed words marked and a list of everything else that changes: the crisis line, links, bold, verses, notes, sources, resources and topic. Links to a passage page that isn't published yet jump to it further down the draft. Links, bold and verses look the way readers will see them, there and in the comparison.
+- He, Him and His are capitalized when they mean God, Jesus or the Holy Spirit, on the home and About pages, in topic introductions and in the notes on Bible books. The content guide has the rule.
 - Answers may run to 200 words (it was 170) before the content check asks to shorten them, and the About page says so.
 - Contributors: the first database prototype (Drizzle ORM, `src/server/db`, `drizzle/`) and an unused schemas file are gone; the `v0-db-prototype` tag keeps them. The old plans moved to `docs/archive/`, and Dependabot now proposes package updates each week, leaving out major versions except for Next.js.
 - The live site now reads its questions, passages and finds from history from a database, the first step toward editing answers without a new release. The pages look the same, and a copy of the site still runs from the files alone.
