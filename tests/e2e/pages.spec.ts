@@ -185,6 +185,18 @@ test("a question has its own share preview", async ({ page, request }) => {
   expect(res.headers()["content-type"]).toBe("image/png");
 });
 
+// Pages with their own title and description for sharing lose the general picture,
+// so each kind needs one of its own.
+for (const path of ["/seasons/christmas", "/topics/science-and-faith"]) {
+  test(`${path} has its own share preview`, async ({ page, request }) => {
+    await page.goto(path);
+    const image = await page.locator('meta[property="og:image"]').getAttribute("content");
+    expect(image).toContain(`${path}/opengraph-image`);
+    const res = await request.get(new URL(image!).pathname);
+    expect(res.headers()["content-type"]).toBe("image/png");
+  });
+}
+
 test("the home page headline fits on a small phone", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto("/");
