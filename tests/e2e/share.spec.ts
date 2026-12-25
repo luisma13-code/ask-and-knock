@@ -24,12 +24,22 @@ test("Share copies the question's link and saves its picture", async ({ page, co
   await page.goto("/questions/is-christmas-a-pagan-holiday");
   await page.getByRole("button", { name: "Share", exact: true }).click();
 
-  const dialog = page.getByRole("dialog", { name: "Share to your story" });
+  const dialog = page.getByRole("dialog", { name: "Share" });
   await expect(dialog.getByRole("img", { name: /Is Christmas a pagan holiday/ })).toBeVisible();
   await dialog.getByRole("button", { name: "Copy link" }).click();
   await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
     "https://askandknock.com/questions/is-christmas-a-pagan-holiday",
+  );
+
+  const email = await dialog.getByRole("link", { name: "Email" }).getAttribute("href");
+  expect(decodeURIComponent(email!)).toBe(
+    "mailto:?subject=Is Christmas a pagan holiday?&body=Is Christmas a pagan holiday?\n" +
+      "https://askandknock.com/questions/is-christmas-a-pagan-holiday",
+  );
+  await expect(dialog.getByRole("link", { name: "Facebook" })).toHaveAttribute(
+    "href",
+    /\?u=https%3A%2F%2Faskandknock\.com%2Fquestions%2Fis-christmas-a-pagan-holiday$/,
   );
 
   const download = page.waitForEvent("download");
@@ -40,7 +50,7 @@ test("Share copies the question's link and saves its picture", async ({ page, co
   await expect(dialog).toBeHidden();
 });
 
-test("a phone's share menu gets the picture, and the season's short link is copied", async ({
+test("the device's share menu gets the season's short link, or its picture", async ({
   page,
   context,
 }) => {
@@ -49,12 +59,15 @@ test("a phone's share menu gets the picture, and the season's short link is copi
   await page.addInitScript(() => {
     navigator.canShare = () => true;
     navigator.share = async (data) => {
-      document.title = `shared ${data?.files?.[0]?.name}`;
+      document.title = `shared ${data?.files?.[0]?.name ?? data?.url}`;
     };
   });
   await page.goto("/seasons/christmas");
   await page.getByRole("button", { name: "Share", exact: true }).click();
-  await page.getByRole("button", { name: "Share picture and copy link" }).click();
+  await page.getByRole("button", { name: "Choose an app" }).click();
+  await expect(page).toHaveTitle("shared https://askandknock.com/christmas");
+
+  await page.getByRole("button", { name: "Share and copy link" }).click();
   await expect(page).toHaveTitle("shared christmas-story.png");
   await expect(page.getByRole("button", { name: "Link copied" })).toBeVisible();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(

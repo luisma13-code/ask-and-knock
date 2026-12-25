@@ -24,7 +24,7 @@ it("offers sharing only when the page asks for it, so never on a draft", () => {
   const html = (share: boolean) =>
     renderToStaticMarkup(createElement(QuestionArticle, { q, share }));
   expect(html(true)).toContain("https://askandknock.com/questions/does-god-exist");
-  expect(html(false)).not.toContain("Share to your story");
+  expect(html(false)).not.toContain("Copy link");
 });
 
 it("links to the passage pages", () => {

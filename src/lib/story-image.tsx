@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import type { SeasonSlug } from "@/content/seasons";
 import { SITE } from "@/lib/site";
 
-/** Instagram and Facebook stories fill a phone screen: 1080×1920. */
+/** Stories fill a phone screen: 1080×1920 in every app that has them. */
 export const STORY_SIZE = { width: 1080, height: 1920 } as const;
 
 /** The site's dark colors as hex, because images can't use the CSS variables in globals.css. */
