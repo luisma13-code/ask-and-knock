@@ -76,6 +76,113 @@ definitions:
             - title
             - url
         description: 2–3 sources the summary draws on.
+      tests_box:
+        description: Optional. A box of historical tests and comparisons, under the short answer.
+        type: object
+        properties:
+          title:
+            type: string
+            minLength: 1
+            maxLength: 100
+          intro:
+            type: string
+            minLength: 1
+            maxLength: 400
+            description: In our words. May link to other pages of this site, like the answer.
+          tests:
+            minItems: 2
+            maxItems: 8
+            type: array
+            items:
+              type: object
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                  maxLength: 60
+                asks:
+                  type: string
+                  minLength: 1
+                  maxLength: 160
+                  description: The question the test asks.
+                result:
+                  type: string
+                  minLength: 1
+                  maxLength: 400
+                  description: "1–2 sentences: how the Bible does on it."
+              required:
+                - name
+                - asks
+                - result
+              additionalProperties: false
+          tables:
+            maxItems: 3
+            type: array
+            items:
+              type: object
+              properties:
+                title:
+                  type: string
+                  minLength: 1
+                  maxLength: 120
+                columns:
+                  minItems: 2
+                  maxItems: 4
+                  type: array
+                  items:
+                    type: string
+                    minLength: 1
+                    maxLength: 60
+                rows:
+                  minItems: 2
+                  maxItems: 8
+                  type: array
+                  items:
+                    type: array
+                    items:
+                      type: string
+                      minLength: 1
+                      maxLength: 200
+                note:
+                  description: What the reader should know about how the numbers were counted.
+                  type: string
+                  minLength: 1
+                  maxLength: 500
+              required:
+                - title
+                - columns
+                - rows
+              additionalProperties: false
+          sources:
+            minItems: 1
+            maxItems: 8
+            type: array
+            items:
+              type: object
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                  description: Ministry or site name, e.g. Stand to Reason.
+                title:
+                  type: string
+                  minLength: 1
+                  description: Title of the page or video.
+                url:
+                  type: string
+                  maxLength: 2048
+                  format: uri
+                  description: https link to the original.
+              required:
+                - name
+                - title
+                - url
+            description: Where the facts and numbers are from.
+        required:
+          - title
+          - tests
+          - sources
+        additionalProperties: false
       verses:
         type: array
         items:

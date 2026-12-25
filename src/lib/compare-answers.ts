@@ -129,6 +129,17 @@ const LISTS: { label: string; items: (q: QuestionFile) => Item[] }[] = [
     label: "Sources",
     items: (q) => q.sources.map((s) => ({ key: s.url, label: `${s.name}: ${s.title}`, fields: s })),
   },
+  {
+    label: "Box of historical tests",
+    items: ({ tests_box: box }) =>
+      box
+        ? [
+            { key: "box", label: box.title, fields: { ...box, tests: null, tables: null } },
+            ...box.tests.map((t) => ({ key: t.name, label: t.name, fields: t })),
+            ...(box.tables ?? []).map((t) => ({ key: t.title, label: t.title, fields: t })),
+          ]
+        : [],
+  },
   { label: "Evidence from history", items: (q) => (q.evidence ?? []).map(plain) },
   {
     // By address, because an article and a video can have the same title.

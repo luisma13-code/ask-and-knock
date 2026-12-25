@@ -94,6 +94,7 @@ export async function toQuestionPage(q: QuestionFile, draftEvidence: EvidenceFil
     createdAt: q.created_at,
     updatedAt: q.updated_at,
     sources: q.sources,
+    testsBox: q.tests_box ?? null,
     verses: q.verses.map((v) => ({
       reference: v.reference,
       translation: v.translation,

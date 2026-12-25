@@ -11,6 +11,7 @@ import { ReviewStatus } from "@/components/review-status";
 import { showSamplePages } from "@/lib/samples";
 import { ROLE_LABELS } from "@/lib/question-page";
 import { SITE } from "@/lib/site";
+import { TestsBox } from "@/components/tests-box";
 import type { QuestionPageData } from "@/server/services/questions";
 
 const SECTION_INTROS = {
@@ -122,6 +123,8 @@ export function QuestionArticle({
       </header>
 
       <div className="mx-auto max-w-3xl space-y-14 px-4 pt-12 sm:px-6">
+        {q.testsBox && <TestsBox box={q.testsBox} passageHref={passageHref} />}
+
         {q.verses.length > 0 && (
           <section aria-labelledby="verses" className="space-y-4">
             <h2 id="verses" className="inline-flex items-center gap-2 text-2xl font-semibold">

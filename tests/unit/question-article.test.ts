@@ -27,6 +27,34 @@ it("offers sharing only when the page asks for it, so never on a draft", () => {
   expect(html(false)).not.toContain("Copy link");
 });
 
+it("shows the box of historical tests only when a question has one", async () => {
+  const tests_box = {
+    title: "The tests",
+    tests: [
+      { name: "Early", asks: "How early?", result: "See [Luke](/passages/new-one)." },
+      { name: "Copies", asks: "How many?", result: "Many." },
+    ],
+    tables: [
+      {
+        title: "Copies compared",
+        columns: ["Work", "Copies"],
+        rows: [
+          ["Iliad", "1,750"],
+          ["New Testament", "5,000"],
+        ],
+      },
+    ],
+    sources: file.sources,
+  };
+  const withBox = await toQuestionPage({ ...file, tests_box });
+  const passageHref = (slug: string) => `#${slug}`;
+  const html = renderToStaticMarkup(createElement(QuestionArticle, { q: withBox, passageHref }));
+  expect(html).toContain("Early.</strong> How early?");
+  expect(html).toContain('href="#new-one"');
+  expect(html).toMatch(/<th[^>]*scope="row"[^>]*>Iliad<\/th>/);
+  expect(renderToStaticMarkup(createElement(QuestionArticle, { q }))).not.toContain('id="tests"');
+});
+
 it("links to the passage pages", () => {
   expect(hrefs({ q })).toEqual([
     "/passages/new-one",
