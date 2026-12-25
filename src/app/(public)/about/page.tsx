@@ -134,31 +134,6 @@ export default function AboutPage() {
           </p>
         </section>
 
-        <section aria-labelledby="contribute">
-          <h2 id="contribute">Help build it</h2>
-          <p>
-            {SITE.name} is open source. The code and every answer live in a public repository, so
-            anyone can suggest a fix, a new question or a better source. The team reviews each
-            change before it goes live.{" "}
-            <a
-              href={SITE.repo}
-              rel="noopener"
-              className="text-primary underline underline-offset-4"
-            >
-              Contribute on GitHub
-            </a>
-            .
-          </p>
-          <p>
-            The code is shared under the MIT license and the written answers under Creative Commons
-            Attribution-ShareAlike 4.0. See the{" "}
-            <Link href="/terms" className="text-primary underline underline-offset-4">
-              terms of use
-            </Link>{" "}
-            for details.
-          </p>
-        </section>
-
         <section aria-labelledby="support">
           <h2 id="support">Support the site</h2>
           <p>

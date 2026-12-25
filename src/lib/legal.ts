@@ -31,4 +31,4 @@ export const mentionsCrisis = (q: { question: string; answer_summary: string }) 
   CRISIS_WORDS.test(`${q.question} ${q.answer_summary}`);
 
 /** When the privacy page and terms page last changed. Update it with any change to them. */
-export const POLICIES_UPDATED = "2026-12-12";
+export const POLICIES_UPDATED = "2026-12-25";

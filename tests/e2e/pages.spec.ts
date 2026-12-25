@@ -74,13 +74,9 @@ test("visitors can reach the about page from the top bar and the home page", asy
   await expect(page).toHaveURL(/\/about$/);
 });
 
-test("the footer links to privacy, terms and GitHub", async ({ page }) => {
+test("the footer links to privacy, terms and Ko-fi", async ({ page }) => {
   await page.goto("/");
   const footer = page.getByRole("contentinfo");
-  await expect(footer.getByRole("link", { name: "Contribute on GitHub" })).toHaveAttribute(
-    "href",
-    "https://github.com/luisma13-code/ask-and-knock",
-  );
   await expect(footer.getByText(/doesn’t mean they endorse this site/)).toBeVisible();
   await expect(footer.getByRole("link", { name: "Support on Ko-fi" })).toHaveAttribute(
     "href",
@@ -92,6 +88,15 @@ test("the footer links to privacy, terms and GitHub", async ({ page }) => {
   await page.getByRole("contentinfo").getByRole("link", { name: "Terms of use" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Terms of use" })).toBeVisible();
   await expect(page.getByRole("main").getByText(/not tax-deductible/)).toBeVisible();
+});
+
+test("public pages don't mention or link to GitHub", async ({ page }) => {
+  for (const path of ["/", "/about", "/terms", "/privacy", "/contact", "/standard"]) {
+    await page.goto(path);
+    await expect(page.getByRole("contentinfo")).toBeVisible();
+    await expect(page.locator('a[href*="github.com"]')).toHaveCount(0);
+    await expect(page.getByText(/github/i)).toHaveCount(0);
+  }
 });
 
 test("the suffering answer shows the crisis line", async ({ page }) => {

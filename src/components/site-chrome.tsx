@@ -65,7 +65,6 @@ const FOOTER_LINKS = [
   { href: "/about", label: "How answers are made" },
   { href: "/standard", label: "What we believe" },
   { href: "/contact", label: "Contact us" },
-  { href: SITE.repo, label: "Contribute on GitHub", external: true },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms of use" },
 ];
@@ -92,19 +91,9 @@ export function SiteFooter() {
           <ul aria-label="Site links" className="space-y-2 pt-2">
             {FOOTER_LINKS.map((l) => (
               <li key={l.href}>
-                {l.external ? (
-                  <a
-                    href={l.href}
-                    rel="noopener"
-                    className="underline underline-offset-4 hover:opacity-100"
-                  >
-                    {l.label}
-                  </a>
-                ) : (
-                  <Link href={l.href} className="underline underline-offset-4 hover:opacity-100">
-                    {l.label}
-                  </Link>
-                )}
+                <Link href={l.href} className="underline underline-offset-4 hover:opacity-100">
+                  {l.label}
+                </Link>
               </li>
             ))}
           </ul>
