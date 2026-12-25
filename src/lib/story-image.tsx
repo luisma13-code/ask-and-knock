@@ -56,15 +56,7 @@ const SEASON_ART: Partial<Record<SeasonSlug, ReactNode>> = { christmas: STAR_OVE
  * the heading stays between them and the light below the door is left empty for the
  * link sticker. Only the small address sits at the very bottom, where it may be covered.
  */
-export async function storyImage({
-  heading,
-  kicker,
-  season,
-}: {
-  heading: string;
-  kicker: string;
-  season?: SeasonSlug;
-}) {
+export async function storyImage({ heading, season }: { heading: string; season?: SeasonSlug }) {
   // The site's heading font. ImageResponse can't read the woff2 files next/font uses.
   const font = await readFile(join(process.cwd(), "src/assets/fonts/fraunces-600.woff"));
 
@@ -119,27 +111,8 @@ export async function storyImage({
         </svg>
         {SITE.name}
       </div>
-      {/* The text sits in the middle of the space between the logo and the door. */}
-      <div
-        style={{
-          height: 520,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          gap: 28,
-        }}
-      >
-        <div
-          style={{
-            fontSize: 32,
-            color: NIGHT.light,
-            textTransform: "uppercase",
-            letterSpacing: 3,
-          }}
-        >
-          {kicker}
-        </div>
+      {/* The heading sits in the middle of the space between the logo and the door. */}
+      <div style={{ height: 520, display: "flex", alignItems: "center" }}>
         <div style={{ fontSize: heading.length > 50 ? 80 : 98, lineHeight: 1.12 }}>
           {heading.replaceAll("'", "’")}
         </div>

@@ -6,14 +6,8 @@ import { getPublishedQuestionBySlug } from "@/server/services/questions";
 export async function GET(_request: Request, ctx: RouteContext<"/questions/[slug]/story.png">) {
   const q = await getPublishedQuestionBySlug((await ctx.params).slug);
   if (!q) return new Response("Not found", { status: 404 });
-  // A main season's questions carry its name and drawing. A light holiday's keep their topic,
-  // because they are shared all year.
+  // A main season's questions carry its drawing. A light holiday's don't, because they are
+  // shared all year.
   const season = q.seasons.map(getSeason).find((s) => s?.display === "full");
-  return storyImage({
-    kicker: season
-      ? `${season.name} questions`
-      : (q.categoryName ?? "Hard questions about Christianity"),
-    heading: q.title,
-    season: season?.slug,
-  });
+  return storyImage({ heading: q.title, season: season?.slug });
 }

@@ -7,7 +7,6 @@ export async function GET(_request: Request, ctx: RouteContext<"/seasons/[slug]/
   if (!data) return new Response("Not found", { status: 404 });
   const { season } = data;
   return storyImage({
-    kicker: `${season.name} questions`,
     heading: season.heading,
     season: season.slug,
   });
