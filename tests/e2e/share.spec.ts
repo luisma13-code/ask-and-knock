@@ -19,7 +19,7 @@ test("/christmas opens the Christmas page", async ({ page }) => {
   await expect(page).toHaveURL(/\/seasons\/christmas$/);
 });
 
-test("without a share menu, Share copies the link and saves the picture", async ({
+test("without a share menu, Share copies the link and opens the picture", async ({
   page,
   context,
 }) => {
@@ -38,9 +38,9 @@ test("without a share menu, Share copies the link and saves the picture", async 
     "https://askandknock.com/questions/is-christmas-a-pagan-holiday",
   );
 
-  const download = page.waitForEvent("download");
-  await dialog.getByRole("link", { name: "Save picture" }).click();
-  expect((await download).suggestedFilename()).toBe("is-christmas-a-pagan-holiday-story.png");
+  const opened = page.waitForEvent("popup");
+  await dialog.getByRole("link", { name: /View the story picture full size/ }).click();
+  await expect(await opened).toHaveURL(/\/is-christmas-a-pagan-holiday\/story\.png$/);
 
   await dialog.getByRole("button", { name: "Close" }).click();
   await expect(dialog).toBeHidden();
@@ -71,4 +71,27 @@ test("the device's share menu gets the season's short link, or its picture", asy
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
     "https://askandknock.com/christmas",
   );
+});
+
+test("closing the share menu causes no error, and the window fits a narrow phone", async ({
+  page,
+}) => {
+  const errors: Error[] = [];
+  page.on("pageerror", (error) => errors.push(error));
+  await page.addInitScript(() => {
+    navigator.canShare = () => true;
+    navigator.share = () => Promise.reject(new DOMException("Closed", "AbortError"));
+    // Copying finishes after the menu has closed.
+    navigator.clipboard.writeText = () => new Promise((done) => setTimeout(done, 200));
+  });
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto("/questions/is-christmas-a-pagan-holiday");
+  await page.getByRole("button", { name: "Share", exact: true }).click();
+
+  const dialog = page.getByRole("dialog", { name: "Share" });
+  await expect(dialog.getByRole("button", { name: "Share and copy link" })).toBeVisible();
+  expect(await dialog.evaluate((d) => d.scrollWidth - d.clientWidth)).toBe(0);
+  await dialog.getByRole("button", { name: "Share and copy link" }).click();
+  await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
+  expect(errors).toEqual([]);
 });

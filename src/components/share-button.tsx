@@ -1,8 +1,8 @@
 "use client";
 
-import { Check, Copy, Download, ImageIcon, Share, X } from "lucide-react";
+import { Check, Copy, ImageIcon, Share, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -72,9 +72,9 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
     // Some apps drop a link sent with a picture, so it is copied, ready to paste.
     // Both start in the same tap; waiting for the first would block the second.
     const copying = copy(url);
-    const sharing = navigator.share({ files: [file] });
+    const sharing = navigator.share({ files: [file] }).catch(() => {});
     setCopied(await copying);
-    await sharing.catch(() => {});
+    await sharing;
   }
 
   // Only read once a picture has loaded, so never on the server.
@@ -138,8 +138,19 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
           <div className="mt-4 flex gap-4 border-t pt-4">
             <div className="bg-night text-night-foreground flex aspect-9/16 w-24 shrink-0 items-center justify-center overflow-hidden rounded-lg text-center text-xs">
               {picture ? (
-                // eslint-disable-next-line @next/next/no-img-element -- already loaded, in memory
-                <img src={picture.preview} alt={`Story picture: ${title}`} className="size-full" />
+                // The browser's own picture view, where people can zoom in and save it.
+                <a
+                  href={imagePath}
+                  target="_blank"
+                  className="focus-visible:outline-ring size-full rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element -- already loaded, in memory */}
+                  <img
+                    src={picture.preview}
+                    alt={`View the story picture full size: ${title}`}
+                    className="size-full"
+                  />
+                </a>
               ) : (
                 <p className="p-2" role="status">
                   {failed ? "The picture didn’t load." : "Loading…"}
@@ -149,29 +160,19 @@ export function ShareButton({ title, url, imagePath, className }: Props) {
             <div className="flex min-w-0 flex-1 flex-col">
               <h3 className="font-semibold">Post it as a story</h3>
               <p className="text-muted-foreground mt-1 text-sm">
-                A tall picture, with room under the door for a link.
+                A tall picture, with room under the door for a link. Click or tap it to see it full
+                size.
               </p>
-              {picture && (
-                <div className="mt-auto grid gap-2 pt-3">
-                  {canSharePicture && (
-                    <Button
-                      variant="outline"
-                      className="h-10"
-                      onClick={() => sharePicture(picture.file)}
-                    >
-                      {copied ? <Check aria-hidden /> : <ImageIcon aria-hidden />}
-                      {copied ? "Link copied" : "Share and copy link"}
-                    </Button>
-                  )}
-                  <a
-                    href={picture.preview}
-                    download={picture.file.name}
-                    className={cn(buttonVariants({ variant: "outline" }), "h-10")}
-                  >
-                    <Download aria-hidden />
-                    Save picture
-                  </a>
-                </div>
+              {picture && canSharePicture && (
+                <Button
+                  variant="outline"
+                  // The label wraps on the narrowest phones instead of widening the window.
+                  className="mt-auto h-auto min-h-10 shrink whitespace-normal"
+                  onClick={() => sharePicture(picture.file)}
+                >
+                  {copied ? <Check aria-hidden /> : <ImageIcon aria-hidden />}
+                  {copied ? "Link copied" : "Share and copy link"}
+                </Button>
               )}
             </div>
           </div>
