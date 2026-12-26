@@ -269,6 +269,17 @@ describe("the box of historical tests", () => {
     expect(errors({})).toBe("");
     expect(errors({ intro: "[Here](/passages/none)" })).toContain("/passages/none");
     expect(errors({ intro: "Most scholars agree." })).toContain("Most scholars");
+    expect(errors({ title: "What most scholars say" })).toContain("most scholars");
+    const rows = [
+      ["1", "2"],
+      ["3", "4"],
+    ];
+    for (const words of [
+      { title: "What most scholars say", columns: ["A", "B"] },
+      { title: "T", columns: ["A", "Most scholars"] },
+    ]) {
+      expect(errors({ tables: [{ ...words, rows }] })).toMatch(/most scholars/i);
+    }
     expect(errors({}, readPublishers())).toContain("tests box source https://example.org/a");
   });
 

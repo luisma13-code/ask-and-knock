@@ -167,9 +167,11 @@ export function checkContent(
     }
 
     const boxWords = [
+      box?.title ?? "",
       ...boxTexts.map(plainAnswer),
       ...(box?.tests.map((t) => t.name) ?? []),
-      ...(box?.tables?.flatMap((t) => [...t.rows.flat(), t.note ?? ""]) ?? []),
+      ...(box?.tables?.flatMap((t) => [t.title, ...t.columns, ...t.rows.flat(), t.note ?? ""]) ??
+        []),
     ].join(" ");
     if (/\*\*|\]\(/.test(boxWords)) {
       errors.push(`${at}: the tests box has a bold mark or link that isn't closed.`);
