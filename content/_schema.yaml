@@ -100,7 +100,9 @@ definitions:
                   type: string
                   minLength: 1
                   maxLength: 80
-                  description: "The test as a requirement, e.g. Required: eyewitness testimony"
+                  description:
+                    "The criterion and its rule, e.g. Early attestation: the sources date from close to the
+                    events"
                 points:
                   minItems: 1
                   maxItems: 3

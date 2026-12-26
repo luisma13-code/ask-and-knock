@@ -172,7 +172,9 @@ export const testsBoxSchema = z
               .string()
               .min(1)
               .max(80)
-              .describe("The test as a requirement, e.g. Required: eyewitness testimony"),
+              .describe(
+                "The criterion and its rule, e.g. Early attestation: the sources date from close to the events",
+              ),
             points: z
               .array(testsBoxText)
               .min(1)
