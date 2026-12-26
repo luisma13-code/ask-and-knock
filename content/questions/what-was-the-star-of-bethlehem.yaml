@@ -68,6 +68,17 @@ resources:
     audience: intermediate
     duration_minutes: 16
     summary: Danny Faulkner goes through the scientific possibilities for the star.
+  - slug: pour-over-star-witnesses
+    title: Star Witnesses
+    url: https://thepourover.org/star-witnesses/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: The Pour Over
+    audience: beginner
+    duration_minutes: null
+    summary: Compares four ideas about the star, from planets and a comet to a miracle, and leaves the
+      question open.
 related:
   - slug: who-were-the-wise-men
     title: Who were the wise men?

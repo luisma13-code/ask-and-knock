@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: romans-1-24-27
+reference: Romans 1:24–27
+book: romans
+chapter: 1
+verse_start: 24
+verse_end: 27
+focus_verses:
+  - 26
+  - 27
+translation: BSB
+passage_verses:
+  - number: 24
+    text: Therefore God gave them over in the desires of their hearts to impurity for the dishonoring of
+      their bodies with one another.
+  - number: 25
+    text: They exchanged the truth of God for a lie, and worshiped and served the creature rather than
+      the Creator, who is forever worthy of praise! Amen.
+  - number: 26
+    text: For this reason God gave them over to dishonorable passions. Even their women exchanged
+      natural relations for unnatural ones.
+  - number: 27
+    text: Likewise, the men abandoned natural relations with women and burned with lust for one another.
+      Men committed indecent acts with other men and received in themselves the due penalty for
+      their error.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Romans 1
+    source_url: https://biblehub.com/commentaries/mhc/romans/1.htm
+    text: Henry says people could see God's power in creation, yet turned from the Creator to created
+      things. God then let them have what they wanted, which is its own kind of slavery. He adds
+      that human nature is the same in every age, so the chapter should lead each of us to look at
+      our own heart and see our need for rescue.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Romans 1
+    source_url: https://biblehub.com/commentaries/jfb/romans/1.htm
+    text: This commentary notes that "God gave them over" comes three times in this chapter. God stopped
+      holding people back and let them follow their desires. It reads verses 26 and 27 as describing
+      a departure from natural relations between men and women, with consequences built into the
+      moral order God made.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: philippians-2-5-11
+reference: Philippians 2:5–11
+book: philippians
+chapter: 2
+verse_start: 5
+verse_end: 11
+focus_verses:
+  - 7
+  - 8
+translation: BSB
+passage_verses:
+  - number: 5
+    text: "Let this mind be in you which was also in Christ Jesus:"
+  - number: 6
+    text: Who, existing in the form of God, did not consider equality with God something to be grasped,
+  - number: 7
+    text: but emptied Himself, taking the form of a servant, being made in human likeness.
+  - number: 8
+    text: And being found in appearance as a man, He humbled Himself and became obedient to death—even
+      death on a cross.
+  - number: 9
+    text: Therefore God exalted Him to the highest place and gave Him the name above all names,
+  - number: 10
+    text: that at the name of Jesus every knee should bow, in heaven and on earth and under the earth,
+  - number: 11
+    text: and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Philippians 2
+    source_url: https://biblehub.com/commentaries/barnes/philippians/2.htm
+    text: Barnes says Paul points to Jesus as our example of humility. Jesus didn't stop being God,
+      which would be impossible. He laid aside the outward display of His glory, chose the place of
+      a servant, and willingly obeyed all the way to a shameful death. God then raised Him to the
+      highest place.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Philippians 2
+    source_url: https://biblehub.com/commentaries/jfb/philippians/2.htm
+    text: This commentary says Jesus emptied Himself by taking the place of a servant, yet He was fully
+      God the whole time. His humble life included obeying His parents and working as a carpenter,
+      and it ended in a slave's death. Because He humbled Himself, God raised Him up, and one day
+      everyone will bow to Him.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

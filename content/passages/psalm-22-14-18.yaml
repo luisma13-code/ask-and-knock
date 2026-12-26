@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: psalm-22-14-18
+reference: Psalm 22:14–18
+book: psalms
+chapter: 22
+verse_start: 14
+verse_end: 18
+focus_verses:
+  - 16
+  - 18
+translation: BSB
+passage_verses:
+  - number: 14
+    text: I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts
+      away within me.
+  - number: 15
+    text: My strength is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay
+      me in the dust of death.
+  - number: 16
+    text: For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet.
+  - number: 17
+    text: I can count all my bones; they stare and gloat over me.
+  - number: 18
+    text: They divide my garments among them and cast lots for my clothing.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Psalm 22
+    source_url: https://biblehub.com/commentaries/barnes/psalms/22.htm
+    text: Barnes discusses the other reading of verse 16, "like a lion," and prefers "they have
+      pierced." He says nothing like this is known to have happened to David, and that it matches
+      the way people were nailed to a cross. The soldiers divided Jesus' clothes and cast lots for
+      them (John 19:23–24), and no one being put to death could arrange that.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Psalm 22
+    source_url: https://biblehub.com/commentaries/mhc/psalms/22.htm
+    text: Henry reads these verses as Christ suffering on the cross, with His hands and feet pierced and
+      His strength gone. He says Christ was stripped so that we could be clothed with His
+      righteousness. When we can't feel joy, Henry tells us to lean on God and think about what
+      Christ went through and how He rose.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

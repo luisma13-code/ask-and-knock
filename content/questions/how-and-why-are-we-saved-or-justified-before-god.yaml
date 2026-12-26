@@ -4,7 +4,6 @@ question: How and why are we saved, or justified before God?
 also_asked:
   - How can I be saved?
   - What does it mean to be justified?
-  - Are we saved by faith or by works?
   - How do I become a Christian?
 category: character-of-god
 answer_summary: "We are saved by God's grace, through faith in Jesus, not by anything we do to earn
@@ -103,6 +102,8 @@ resources:
     duration_minutes: null
     summary: Covers what faith does, what it rests on and why good works always follow.
 related:
+  - slug: are-we-saved-by-faith-alone-or-by-works-too
+    title: Are we saved by faith alone, or by works too?
   - slug: why-did-jesus-have-to-die
     title: Why did Jesus have to die?
   - slug: how-can-a-loving-god-send-people-to-hell
@@ -114,5 +115,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-24
-updated_at: 2026-12-25
+updated_at: 2026-12-26
 locale: en

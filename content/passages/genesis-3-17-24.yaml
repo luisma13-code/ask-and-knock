@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-3-17-24
+reference: Genesis 3:17–24
+book: genesis
+chapter: 3
+verse_start: 17
+verse_end: 24
+focus_verses:
+  - 19
+  - 23
+translation: BSB
+passage_verses:
+  - number: 17
+    text: "And to Adam He said: “Because you have listened to the voice of your wife and have eaten from
+      the tree of which I commanded you not to eat, cursed is the ground because of you; through
+      toil you will eat of it all the days of your life."
+  - number: 18
+    text: Both thorns and thistles it will yield for you, and you will eat the plants of the field.
+  - number: 19
+    text: By the sweat of your brow you will eat your bread, until you return to the ground—because out
+      of it were you taken. For dust you are, and to dust you shall return.”
+  - number: 20
+    text: And Adam named his wife Eve, because she would be the mother of all the living.
+  - number: 21
+    text: And the LORD God made garments of skin for Adam and his wife, and He clothed them.
+  - number: 22
+    text: Then the LORD God said, “Behold, the man has become like one of Us, knowing good and evil. And
+      now, lest he reach out his hand and take also from the tree of life, and eat, and live
+      forever...”
+  - number: 23
+    text: Therefore the LORD God banished him from the Garden of Eden to work the ground from which he
+      had been taken.
+  - number: 24
+    text: So He drove out the man and stationed cherubim on the east side of the Garden of Eden, along
+      with a whirling sword of flame to guard the way to the tree of life.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 3
+    source_url: https://biblehub.com/commentaries/mhc/genesis/3.htm
+    text: Henry notes that God cursed the ground, not Adam himself. The way to the tree of life was
+      closed, but not to drive Adam to despair. It was to turn him toward hope in the Savior God had
+      promised, who would bear thorns, sweat, sorrow and death for us.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Genesis 3
+    source_url: https://biblehub.com/commentaries/jfb/genesis/3.htm
+    text: "This commentary says that here people became mortal: the body began to decay, and their union
+      with God was cut. It sees mercy too. God clothed Adam and Eve with skins, which it takes as a
+      sign of sacrifice and of a Redeemer to come."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

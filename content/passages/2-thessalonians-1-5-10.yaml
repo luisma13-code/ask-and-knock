@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-thessalonians-1-5-10
+reference: 2 Thessalonians 1:5–10
+book: 2-thessalonians
+chapter: 1
+verse_start: 5
+verse_end: 10
+focus_verses:
+  - 9
+translation: BSB
+passage_verses:
+  - number: 5
+    text: All this is clear evidence of God’s righteous judgment. And so you will be counted worthy of
+      the kingdom of God, for which you are suffering.
+  - number: 6
+    text: After all, it is only right for God to repay with affliction those who afflict you,
+  - number: 7
+    text: and to grant relief to you who are oppressed and to us as well. This will take place when the
+      Lord Jesus is revealed from heaven with His mighty angels
+  - number: 8
+    text: in blazing fire, inflicting vengeance on those who do not know God and do not obey the gospel
+      of our Lord Jesus.
+  - number: 9
+    text: They will suffer the penalty of eternal destruction, separated from the presence of the Lord
+      and the glory of His might,
+  - number: 10
+    text: on the day He comes to be glorified in His saints and regarded with wonder by all who have
+      believed, including you who have believed our testimony.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Thessalonians 1
+    source_url: https://biblehub.com/commentaries/barnes/2_thessalonians/1.htm
+    text: Barnes says "destruction" here doesn't mean that a person stops existing. It means ruin, the
+      loss of everything a soul was made for. Part of that loss is being sent away from the presence
+      of the Lord. God is present everywhere, Barnes notes, but heaven is where He is with His
+      people directly, and that is what is lost.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Thessalonians 1
+    source_url: https://biblehub.com/commentaries/mhc/2_thessalonians/1.htm
+    text: "Henry says God's judgment will be right: trouble for those who troubled His people, and rest
+      for those who suffered for Him. He warns that many hear the gospel and neither believe nor
+      obey it. For those who do believe, that day will be one of joy, because Christ will be honored
+      in them."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

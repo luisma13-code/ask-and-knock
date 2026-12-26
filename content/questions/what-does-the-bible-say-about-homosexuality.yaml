@@ -9,16 +9,19 @@ also_asked:
   - Can a Christian be gay?
 category: society-and-politics
 answer_summary: "The Bible teaches that **sex belongs in marriage between one man and one woman**.
-  When Jesus was asked about marriage, [he went back to creation](/passages/matthew-19-3-9): God
-  made them male and female. Paul also lists same-sex sexual activity among many sins, next to
-  greed, theft and drunkenness. Got Questions makes an important distinction: the Bible never says
-  it is a sin to be tempted. And [Paul's list ends with hope](/passages/1-corinthians-6-9-11),
-  because some of his readers had been washed and made new. Some people argue that these passages
-  only had abusive relationships in view. Kevin DeYoung answers that they point back to God's design
-  in creation, and that the ancient world knew of lasting same-sex relationships too. Whatever
-  someone's attractions, they are made in God's image and loved by him. All of us need [the
+  When Jesus was asked about marriage, [He went back to creation](/passages/matthew-19-3-9): God
+  made them male and female. Paul does the same. He writes about [same-sex
+  relations](/passages/romans-1-24-27) right after describing the Creator and what He made, and
+  calls them a turning from what is natural. Some people say these passages only had abusive
+  relationships in view. But Paul's own words don't say that. He describes men who \"burned with
+  lust for one another,\" a desire on both sides, and he includes women. Teachers such as Kevin
+  DeYoung point to the same design in creation, because that is what the text says. No one has a
+  reason to look down on others. Paul lists this among many sins, next to greed and drunkenness, and
+  being tempted is not a sin, since [Jesus Himself was tempted](/passages/hebrews-4-14-16). [His
+  list ends with hope](/passages/1-corinthians-6-9-11): some of his readers had lived this way and
+  were made new. Every person is made in God's image and loved by Him. All of us need [the
   forgiveness that Christ offers](/questions/why-did-jesus-have-to-die), and **it is open to
-  everyone**."
+  everyone who turns to Him**."
 sources:
   - name: Got Questions Ministries
     title: What does the Bible say about homosexuality?
@@ -37,16 +40,27 @@ verses:
       his wife, and the two will become one flesh’? So they are no longer two, but one flesh.
       Therefore what God has joined together, let man not separate.”
     context_page_slug: matthew-19-3-9
-  - reference: 1 Corinthians 6:11
+  - reference: Romans 1:26–27
     translation: BSB
-    text: And that is what some of you were. But you were washed, you were sanctified, you were
-      justified, in the name of the Lord Jesus Christ and by the Spirit of our God.
+    text: For this reason God gave them over to dishonorable passions. Even their women exchanged
+      natural relations for unnatural ones. Likewise, the men abandoned natural relations with women
+      and burned with lust for one another. Men committed indecent acts with other men and received
+      in themselves the due penalty for their error.
+    context_page_slug: romans-1-24-27
+  - reference: 1 Corinthians 6:9–11
+    translation: BSB
+    text: "Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived:
+      Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform
+      homosexual acts, nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor
+      swindlers, will inherit the kingdom of God. And that is what some of you were. But you were
+      washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by
+      the Spirit of our God."
     context_page_slug: 1-corinthians-6-9-11
-  - reference: John 3:16
+  - reference: Hebrews 4:15
     translation: BSB
-    text: For God so loved the world that He gave His one and only Son, that everyone who believes in
-      Him shall not perish but have eternal life.
-    context_page_slug: john-3-16-21
+    text: For we do not have a high priest who is unable to sympathize with our weaknesses, but we have
+      one who was tempted in every way that we are, yet was without sin.
+    context_page_slug: hebrews-4-14-16
 resources:
   - slug: got-questions-homosexuality
     title: What does the Bible say about homosexuality?
@@ -133,5 +147,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

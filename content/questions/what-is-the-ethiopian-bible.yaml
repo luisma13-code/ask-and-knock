@@ -1,36 +1,65 @@
 # yaml-language-server: $schema=../_schema.yaml#/definitions/Question
 slug: what-is-the-ethiopian-bible
-question: What is the Ethiopian Bible?
+question: What is the Ethiopian Bible and should Christians read it?
+also_asked:
+  - What is the Ethiopian Bible?
+  - Should Christians read the Ethiopian Bible?
+  - Why does the Ethiopian Bible have 81 books?
+  - Should Christians read the Book of Enoch?
+  - Is the Book of Enoch Scripture?
+  - Why isn't the Book of Enoch in the Bible?
 category: the-bible
-answer_summary: It is the Bible of the Ethiopian and Eritrean Orthodox churches, one of the oldest
-  Christian traditions. It has more books than the 66 in Protestant Bibles, usually counted as 81,
-  including 1 Enoch and Jubilees. It isn't a secret or banned Bible. So why aren't the extra books
-  canon? Canon means [the books God gave and His people
-  recognized](/questions/what-does-it-mean-for-a-book-to-be-canon). Matthew Harmon finds no evidence
-  from Jewish sources that 1 Enoch was received as Scripture. Tertullian, an early Christian writer,
-  did call it Scripture, but the wider church didn't accept it. [Jude uses
-  words](/passages/jude-1-12-16) also found in 1 Enoch. But Paul quotes Greek poets, and that
-  doesn't make their poems Scripture. Jude also says the faith was "[entrusted once for
-  all](/passages/jude-1-1-4)." So these books can teach us about the ancient world, but **they don't
-  carry God's authority**. Test them by Scripture. In Acts 8, [an Ethiopian
-  official](/passages/acts-8-26-35) reads Isaiah, and Philip shows him that it points to Jesus.
+answer_summary: It is the Bible of the Ethiopian and Eritrean Orthodox churches. King Ezana became a
+  Christian in the 300s, and monks helped translate the Bible into Ge'ez. It is usually counted as
+  81 books, not 66, and includes 1 Enoch and Jubilees. **You can read the extra books, but test them
+  by Scripture**. Where they disagree with it, trust Scripture. Why? Because Scripture is enough. It
+  is [God-breathed](/passages/2-timothy-3-14-17), Paul wrote, so that we may be "complete, fully
+  equipped for every good work." Why can we trust that? Jesus trusted it, and [He rose from the
+  dead](/questions/is-the-resurrection-historical). He told His Father, "[Your word is
+  truth](/passages/john-17-14-19)," and He promised that the Holy Spirit would [remind His apostles
+  of everything He said](/passages/john-14-25-27). The extra books don't have that support. They are
+  old, and the Dead Sea Scrolls community may have treated some as Scripture. But no New Testament
+  writer cites them that way, and the wider church didn't receive them as
+  [canon](/questions/what-does-it-mean-for-a-book-to-be-canon). [Jude uses
+  words](/passages/jude-1-12-16) found in 1 Enoch, but Paul quotes Greek poets too. In Acts 8, [an
+  Ethiopian official](/passages/acts-8-26-35) read Isaiah, and Philip showed him Jesus. **Jesus died
+  for our sins and rose again** to save everyone who trusts Him.
 sources:
   - name: Got Questions Ministries
     title: What is the Ethiopian Bible, and how does it differ from the Protestant Bible?
     url: https://www.gotquestions.org/Ethiopian-Bible.html
+  - name: Themelios (Abeneazer G. Urga)
+    title: "Ethiopian Christianity: History, Theology, Practice"
+    url: https://www.thegospelcoalition.org/themelios/review/ethiopian-christianity-history-theology-practice/
+  - name: Crossway (Norman L. Geisler and Frank Turek)
+    title: What Did Jesus Teach about the Bible?
+    url: https://www.crossway.org/articles/what-did-jesus-teach-about-the-bible/
   - name: The Gospel Coalition (Matthew Harmon)
     title: What Is 1 Enoch and Why Does Jude Quote It?
     url: https://www.thegospelcoalition.org/article/enoch-why-jude-quote/
+  - name: The Gospel Coalition (Michael J. Kruger)
+    title: The Biblical Canon
+    url: https://www.thegospelcoalition.org/essay/the-biblical-canon/
+  - name: Biblical Archaeology Society (George W. E. Nickelsburg)
+    title: "Dead Sea Scrolls Spotlight: The Book of Enoch"
+    url: https://library.biblicalarchaeology.org/sidebar/dead-sea-scrolls-spotlight-the-book-of-enoch/
+  - name: Got Questions Ministries
+    title: What is the Book of Jubilees and should it be in the Bible?
+    url: https://www.gotquestions.org/book-of-Jubilees.html
   - name: Biola University (Sean McDowell and Joel Muddamalle)
     title: The Truth Behind 1 Enoch
     url: https://www.biola.edu/blogs/think-biblically/2026/the-truth-behind-1-enoch
 verses:
-  - reference: Jude 1:3
+  - reference: 2 Timothy 3:16–17
     translation: BSB
-    text: Beloved, although I made every effort to write to you about the salvation we share, I felt it
-      necessary to write and urge you to contend earnestly for the faith entrusted once for all to
-      the saints.
-    context_page_slug: jude-1-1-4
+    text: All Scripture is God-breathed and is useful for instruction, for conviction, for correction,
+      and for training in righteousness, so that the man of God may be complete, fully equipped for
+      every good work.
+    context_page_slug: 2-timothy-3-14-17
+  - reference: John 17:17
+    translation: BSB
+    text: Sanctify them by the truth; Your word is truth.
+    context_page_slug: john-17-14-19
   - reference: Jude 1:14–15
     translation: BSB
     text: "Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with
@@ -41,6 +70,10 @@ verses:
     translation: BSB
     text: Then Philip began with this very Scripture and told him the good news about Jesus.
     context_page_slug: acts-8-26-35
+evidence:
+  - garima-gospels
+  - enoch-among-the-dead-sea-scrolls
+  - josephus-on-the-22-books
 resources:
   - slug: got-questions-ethiopian-bible-video
     title: What Is the Ethiopian Bible? (81 vs 66 Books)
@@ -62,6 +95,28 @@ resources:
     audience: beginner
     duration_minutes: null
     summary: Compares the two lists of books, and how each church sees Scripture and tradition.
+  - slug: got-questions-book-of-enoch
+    title: What is the book of Enoch and should it be in the Bible?
+    url: https://www.gotquestions.org/book-of-Enoch.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Explains what the book is, why Jude's quotation doesn't make it Scripture, and how to read
+      it with care.
+  - slug: crossway-should-protestants-read-the-apocrypha
+    title: Should Protestants Read the Apocrypha?
+    url: https://www.crossway.org/articles/should-protestants-read-the-apocrypha/
+    type: article
+    role: go_deeper
+    creator: Peter J. Gurry and John D. Meade
+    organization: Crossway
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks at how the church has treated the books outside the canon, and why we can read them
+      without fear and without having to.
   - slug: got-questions-book-of-jubilees
     title: What is the Book of Jubilees and should it be in the Bible?
     url: https://www.gotquestions.org/book-of-Jubilees.html
@@ -84,6 +139,17 @@ resources:
     duration_minutes: null
     summary: A review of Philip Esler's book on the history and worship of Ethiopia's churches, from the
       300s to today.
+  - slug: kruger-the-biblical-canon
+    title: The Biblical Canon
+    url: https://www.thegospelcoalition.org/essay/the-biblical-canon/
+    type: article
+    role: go_deeper
+    creator: Michael J. Kruger
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Walks through the historical evidence for the books in our Bible, from Josephus and the New
+      Testament writers to the early church.
   - slug: tgc-harmon-why-jude-quotes-enoch
     title: What Is 1 Enoch and Why Does Jude Quote It?
     url: https://www.thegospelcoalition.org/article/enoch-why-jude-quote/
@@ -106,6 +172,8 @@ resources:
     summary: A conversation about what 1 Enoch says, which early Christian writers valued it, and how to
       read it without treating it as Scripture.
 related:
+  - slug: why-trust-the-bible-as-the-final-authority
+    title: Why trust the Bible as the final authority?
   - slug: which-books-are-not-in-the-bible-and-why
     title: Which books are not in the Bible, and why?
   - slug: what-does-it-mean-for-a-book-to-be-canon

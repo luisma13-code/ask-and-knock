@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: enoch-among-the-dead-sea-scrolls
+name: 1 Enoch among the Dead Sea Scrolls
+kind: manuscript
+date: from the 3rd century BC to the 1st century AD, the range of the scrolls as a whole
+found: Qumran, near the Dead Sea, Cave 4
+shows: Pieces of 11 Aramaic copies of parts of 1 Enoch were found here. They confirm that much of
+  the book is older than Christianity and that the Qumran community valued it, perhaps as Scripture.
+does_not_show: They cover only about a fifth of the book, and one whole section, the Book of
+  Parables, is missing. The complete collection survives only in Ethiopic. Copies show that a book
+  was read, not that Enoch wrote it or that God inspired it. Qumran was also one Jewish group, not
+  all of Judaism.
+sources:
+  - name: Biblical Archaeology Society (George W. E. Nickelsburg)
+    title: "Dead Sea Scrolls Spotlight: The Book of Enoch"
+    url: https://library.biblicalarchaeology.org/sidebar/dead-sea-scrolls-spotlight-the-book-of-enoch/
+  - name: The Israel Museum, Jerusalem
+    title: The Dead Sea Scrolls
+    url: https://www.imj.org.il/en/node/165
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

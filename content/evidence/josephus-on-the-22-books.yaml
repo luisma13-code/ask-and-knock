@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: josephus-on-the-22-books
+name: Josephus on the 22 sacred books
+kind: ancient_writing
+date: about AD 100
+shows: "In Against Apion (1.38–42), the Jewish historian Josephus says his people have only 22
+  sacred books: five by Moses, thirteen by the prophets and four of hymns and wisdom. Counted the
+  way Jews grouped them, these appear to match the 39 books of our Old Testament."
+does_not_show: Josephus doesn't name each book, so the match is a careful conclusion, not a list we
+  can check. He is one writer, and some early Christian lists of the Old Testament did include extra
+  books.
+sources:
+  - name: The Gospel Coalition (Michael J. Kruger)
+    title: The Biblical Canon
+    url: https://www.thegospelcoalition.org/essay/the-biblical-canon/
+  - name: The Gospel Coalition Australia (Andrew Judd)
+    title: Why Do Different Bibles Include Different Books in the Old Testament?
+    url: https://au.thegospelcoalition.org/article/why-do-different-bibles-include-different-books-in-the-old-testament/
+  - name: Southern Seminary (John Meade and Peter Gurry)
+    title: Some Missteps in Narrating the Bible's History
+    url: https://cf.sbts.edu/equip/uploads/2021/07/SBJT-24.3-Meade-Gurry-Some-Missteps-in-Narrating-the-Bibles-History.pdf
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

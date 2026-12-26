@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: revelation-1-12-18
+reference: Revelation 1:12–18
+book: revelation
+chapter: 1
+verse_start: 12
+verse_end: 18
+focus_verses:
+  - 17
+  - 18
+translation: BSB
+passage_verses:
+  - number: 12
+    text: Then I turned to see the voice that was speaking with me. And having turned, I saw seven
+      golden lampstands,
+  - number: 13
+    text: and among the lampstands was One like the Son of Man, dressed in a long robe, with a golden
+      sash around His chest.
+  - number: 14
+    text: The hair of His head was white like wool, as white as snow, and His eyes were like a blazing
+      fire.
+  - number: 15
+    text: His feet were like polished bronze refined in a furnace, and His voice was like the roar of
+      many waters.
+  - number: 16
+    text: He held in His right hand seven stars, and a sharp double-edged sword came from His mouth. His
+      face was like the sun shining at its brightest.
+  - number: 17
+    text: When I saw Him, I fell at His feet like a dead man. But He placed His right hand on me and
+      said, “Do not be afraid. I am the First and the Last,
+  - number: 18
+    text: the Living One. I was dead, and behold, now I am alive forever and ever! And I hold the keys
+      of Death and of Hades.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Revelation 1
+    source_url: https://biblehub.com/commentaries/mhc/revelation/1.htm
+    text: Henry explains the words Jesus says to John. "First and Last" shows that He is God. "I was
+      dead" points to the cross, and "alive forever" to His resurrection and victory over death.
+      Holding the keys shows that He has authority to judge.
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Revelation 1
+    source_url: https://biblehub.com/commentaries/barnes/revelation/1.htm
+    text: In his notes on this chapter, Barnes says the title "the First and the Last" speaks of
+      eternity and can apply only to the true God. Jesus tells John that He died, that He is now
+      alive forever, and that He holds the keys of death.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

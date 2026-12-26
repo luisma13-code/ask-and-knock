@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: ephesians-4-25-32
+reference: Ephesians 4:25–32
+book: ephesians
+chapter: 4
+verse_start: 25
+verse_end: 32
+focus_verses:
+  - 25
+translation: BSB
+passage_verses:
+  - number: 25
+    text: Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are
+      all members of one another.
+  - number: 26
+    text: “Be angry, yet do not sin.” Do not let the sun set upon your anger,
+  - number: 27
+    text: and do not give the devil a foothold.
+  - number: 28
+    text: He who has been stealing must steal no longer, but must work, doing good with his own hands,
+      that he may have something to share with the one in need.
+  - number: 29
+    text: Let no unwholesome talk come out of your mouths, but only what is helpful for building up the
+      one in need and bringing grace to those who listen.
+  - number: 30
+    text: And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.
+  - number: 31
+    text: Get rid of all bitterness, rage and anger, outcry and slander, along with every form of malice.
+  - number: 32
+    text: Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave
+      you.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Ephesians 4
+    source_url: https://biblehub.com/commentaries/barnes/ephesians/4.htm
+    text: Barnes points out that lying isn't only a plain false statement. We also mislead people by
+      what we leave out, by passing on rumors and by making promises we don't keep. Paul's reason is
+      that we belong to each other like parts of one body, and a body can't work if its parts
+      deceive each other.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Ephesians 4
+    source_url: https://biblehub.com/commentaries/mhc/ephesians/4.htm
+    text: Henry tells us to watch out for everything that goes against the truth, and for anger that
+      gets out of control. He also calls us to be kind, and says God's forgiveness of us is what
+      moves us to forgive others.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: does-the-bible-mention-santa
+question: Does the Bible mention Santa?
+also_asked:
+  - Should we tell children that Santa is real?
+  - Is it wrong to teach kids about Santa?
+  - Is Santa Claus in the Bible?
+  - Was Saint Nicholas a real person?
+  - Is it a sin to celebrate Santa?
+  - What should I tell my kids about Santa?
+category: society-and-politics
+seasons:
+  - christmas
+answer_summary: "No, the Bible never mentions Santa Claus. The story grew from a real man, Nicholas,
+  a church leader in the 300s in Myra, in what is now Turkey, who was remembered for giving to the
+  poor. Much of the rest is legend. So should we tell children that Santa is real? The Bible tells
+  us to [speak the truth to each other](/passages/ephesians-4-25-32) and to [teach our children
+  about God](/passages/deuteronomy-6-4-9). So **enjoy the story, but don't teach it as fact**. John
+  Piper would leave him out, because the true story of Jesus is far better. William Lane Craig
+  suggests a middle way: tell children about the real Nicholas, and let them play make-believe. Got
+  Questions leaves the choice to parents. It also joins Craig in a warning: children who find out
+  they were misled about Santa may wonder if the same is true of Jesus. If your children know the
+  truth, Craig adds, teach them not to spoil it for other families. Santa's presents are supposed to
+  be for good children. **God's gift is for sinners**. He [gave His only
+  Son](/passages/john-3-16-21), who died for our sins and rose again. We receive it by trusting
+  Jesus, and children can too."
+sources:
+  - name: Desiring God (John Piper)
+    title: What Should I Tell My Kids About Santa?
+    url: https://www.desiringgod.org/interviews/what-should-i-tell-my-kids-about-santa
+  - name: Biola University (William Lane Craig)
+    title: Should Parents Let their Children Believe in Santa Claus?
+    url: https://www.biola.edu/blogs/good-book-blog/2015/should-parents-let-their-children-believe-in-santa-claus
+  - name: Got Questions Ministries
+    title: What should parents tell their children about Santa Claus?
+    url: https://www.gotquestions.org/Santa-Claus.html
+  - name: Got Questions Ministries
+    title: Who was Saint Nicholas?
+    url: https://www.gotquestions.org/Saint-Nicholas.html
+verses:
+  - reference: Ephesians 4:25
+    translation: BSB
+    text: Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are
+      all members of one another.
+    context_page_slug: ephesians-4-25-32
+  - reference: Deuteronomy 6:6–7
+    translation: BSB
+    text: These words I am commanding you today are to be upon your hearts. And you shall teach them
+      diligently to your children and speak of them when you sit at home and when you walk along the
+      road, when you lie down and when you get up.
+    context_page_slug: deuteronomy-6-4-9
+  - reference: John 3:16
+    translation: BSB
+    text: For God so loved the world that He gave His one and only Son, that everyone who believes in
+      Him shall not perish but have eternal life.
+    context_page_slug: john-3-16-21
+resources:
+  - slug: got-questions-santa-claus
+    title: What should parents tell their children about Santa Claus?
+    url: https://www.gotquestions.org/Santa-Claus.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Weighs the fun of Santa against the cost, and suggests a way to keep him as a game.
+  - slug: craig-children-believe-in-santa
+    title: Should Parents Let their Children Believe in Santa Claus?
+    url: https://www.biola.edu/blogs/good-book-blog/2015/should-parents-let-their-children-believe-in-santa-claus
+    type: article
+    role: go_deeper
+    creator: William Lane Craig
+    organization: Biola University
+    audience: beginner
+    duration_minutes: null
+    summary: Explains what his own family did with Saint Nicholas and why honesty matters for a child's
+      faith.
+  - slug: piper-kids-about-santa
+    title: What Should I Tell My Kids About Santa?
+    url: https://www.desiringgod.org/interviews/what-should-i-tell-my-kids-about-santa
+    type: article
+    role: go_deeper
+    creator: John Piper
+    organization: Desiring God
+    audience: beginner
+    duration_minutes: null
+    summary: Makes the case for leaving Santa out, with advice for parents who disagree about it.
+  - slug: got-questions-saint-nicholas
+    title: Who was Saint Nicholas?
+    url: https://www.gotquestions.org/Saint-Nicholas.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Separates what is known about Nicholas of Myra from the legends that grew into Santa.
+related:
+  - slug: what-is-the-real-meaning-of-christmas
+    title: What is the real meaning of Christmas?
+  - slug: is-christmas-a-pagan-holiday
+    title: Is Christmas a pagan holiday?
+  - slug: isnt-faith-just-believing-without-evidence
+    title: Isn't faith just believing without evidence?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

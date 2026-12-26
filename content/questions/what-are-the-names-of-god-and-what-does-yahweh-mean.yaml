@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-are-the-names-of-god-and-what-does-yahweh-mean
+question: What are the names of God, and what does Yahweh mean?
+also_asked:
+  - What does Yahweh mean?
+  - What is God's name?
+  - What does "I AM WHO I AM" mean?
+  - What are the different names of God in the Bible?
+  - Is Jehovah God's name?
+category: hebrew-and-greek-words
+answer_summary: God has one personal name in the Bible, and many other names and titles that tell us
+  what He is like. The personal name is **Yahweh**, written YHWH in Hebrew and printed as [LORD in
+  capital letters](/questions/why-does-the-bible-say-lord-in-capital-letters). At the burning bush
+  God told Moses, "[I AM WHO I AM](/passages/exodus-3-13-15)," and then gave this name. Jonathan
+  Atkinson explains that both likely come from the Hebrew verb "to be," so Yahweh can mean "He is."
+  God simply is, and He is there with His people to rescue them. The other names add to the picture.
+  Elohim is the mighty Creator of [Genesis 1](/passages/genesis-1-1-5). Adonai means Lord or Master.
+  El Shaddai means [God Almighty](/passages/genesis-17-1-8), the name God used when He made His
+  covenant with Abraham. Hagar, alone in the desert, called Him El Roi, "[the God who sees
+  me](/passages/genesis-16-7-14)." Got Questions lists more, such as Yahweh-Jireh, "the LORD will
+  provide." All of them lead to Jesus, whose own name means "the LORD saves." He said, "[before
+  Abraham was born, I am](/passages/john-8-48-59)," because [He is
+  God](/questions/is-jesus-really-god). He died for our sins and rose again, and **everyone who
+  calls on His name will be saved**.
+sources:
+  - name: Got Questions Ministries
+    title: What are the different names of God, and what do they mean?
+    url: https://www.gotquestions.org/names-of-God.html
+  - name: The Gospel Coalition (Jonathan Atkinson)
+    title: What Does yhwh Mean?
+    url: https://www.thegospelcoalition.org/article/what-yhwy-mean/
+verses:
+  - reference: Exodus 3:14–15
+    translation: BSB
+    text: "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has
+      sent me to you.’” God also told Moses, “Say to the Israelites, ‘The LORD, the God of your
+      fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This
+      is My name forever, and this is how I am to be remembered in every generation."
+    context_page_slug: exodus-3-13-15
+  - reference: Genesis 17:1
+    translation: BSB
+    text: When Abram was ninety-nine years old, the LORD appeared to him and said, “I am God Almighty.
+      Walk before Me and be blameless.
+    context_page_slug: genesis-17-1-8
+  - reference: Genesis 16:13
+    translation: BSB
+    text: "So Hagar gave this name to the LORD who had spoken to her: “You are the God who sees me,” for
+      she said, “Here I have seen the One who sees me!”"
+    context_page_slug: genesis-16-7-14
+  - reference: John 8:58
+    translation: BSB
+    text: “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”
+    context_page_slug: john-8-48-59
+resources:
+  - slug: got-questions-names-of-god
+    title: What are the different names of God, and what do they mean?
+    url: https://www.gotquestions.org/names-of-God.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A list of the main Hebrew names and titles of God, with what each one means and a verse
+      where it appears.
+  - slug: tgc-atkinson-yhwh
+    title: What Does yhwh Mean?
+    url: https://www.thegospelcoalition.org/article/what-yhwy-mean/
+    type: article
+    role: go_deeper
+    creator: Jonathan Atkinson
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks closely at Exodus 3 and at how God's name, YHWH, is tied to "I AM" and to His promise
+      to be with His people.
+  - slug: str-jesus-is-jehovah
+    title: Jesus is Jehovah
+    url: https://www.str.org/w/jesus-is-jehovah
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: A chart that sets Old Testament titles of God, such as Creator, Judge, Savior and Shepherd,
+      next to the New Testament verses that give them to Jesus.
+related:
+  - slug: why-does-the-bible-say-lord-in-capital-letters
+    title: Why does the Bible say "LORD" in capital letters?
+  - slug: is-jesus-really-god
+    title: Is Jesus really God?
+  - slug: does-elohim-mean-more-than-one-god
+    title: Does "Elohim" mean the Bible teaches more than one God?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

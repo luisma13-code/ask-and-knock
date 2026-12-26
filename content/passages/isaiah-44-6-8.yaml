@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-44-6-8
+reference: Isaiah 44:6–8
+book: isaiah
+chapter: 44
+verse_start: 6
+verse_end: 8
+focus_verses:
+  - 6
+translation: BSB
+passage_verses:
+  - number: 6
+    text: "Thus says the LORD, the King and Redeemer of Israel, the LORD of Hosts: “I am the first and I
+      am the last, and there is no God but Me."
+  - number: 7
+    text: Who then is like Me? Let him say so! Let him declare his case before Me, since I established
+      an ancient people. Let him foretell the things to come, and what is to take place.
+  - number: 8
+    text: Do not tremble or fear. Have I not told you and declared it long ago? You are My witnesses! Is
+      there any God but Me? There is no other Rock; I know not one.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Isaiah 44
+    source_url: https://biblehub.com/commentaries/barnes/isaiah/44.htm
+    text: Barnes says "the first and the last" means that God existed before all things and will exist
+      forever. He connects the words with Revelation 1:8, where the same idea is expressed as "the
+      Alpha and the Omega."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Isaiah 44
+    source_url: https://biblehub.com/commentaries/mhc/isaiah/44.htm
+    text: Henry says no one can compare with Israel's Redeemer and King, and no other rock can protect
+      His people. Only God could tell the future through the prophets, because He had already set
+      His purposes in order.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

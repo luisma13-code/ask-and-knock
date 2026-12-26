@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: what-does-the-bible-say-about-tithing
+question: What does the Bible say about tithing?
+also_asked:
+  - Do I have to tithe?
+  - Are we still required to give 10 percent?
+  - How much should I give to church?
+  - Is tithing in the New Testament?
+  - Is it a sin not to tithe?
+category: society-and-politics
+answer_summary: '**The Old Testament required a tithe. The New Testament asks for free, generous and
+  cheerful giving**. A tithe is a tenth. Under the law of Moses it worked much like a tax: every
+  Israelite owed a tenth of their crops and animals, which [supported the
+  Levites](/passages/numbers-18-20-24), who served in worship and had no land. Holding it back was
+  [robbing God](/passages/malachi-3-6-12). Jesus told the Pharisees [not to neglect
+  it](/passages/matthew-23-23-24), but they still lived under that law. After His death and
+  resurrection, the New Testament never sets a percentage. John Piper explains that the tithe
+  supported a priesthood that ended with Christ. Paul writes that each of us should give what we
+  have decided in our heart, "[not out of regret or compulsion. For God loves a cheerful
+  giver](/passages/2-corinthians-9-6-9)." So how much? Wayne Grudem calls 10 percent a wise starting
+  point, not a rule. Some can give less, and many can give far more. Ligonier Ministries still sees
+  tithing as a duty, noting that Abraham tithed before Moses. We give because Jesus gave first:
+  "[though He was rich, yet for your sake He became poor](/passages/2-corinthians-8-1-9)." **Receive
+  that gift by trusting Him**, and let your giving be your thanks.'
+sources:
+  - name: Desiring God (John Piper)
+    title: Can a Church Require Tithing?
+    url: https://www.desiringgod.org/interviews/can-a-church-require-tithing
+  - name: Crossway (Wayne Grudem)
+    title: How Much Should Christians Tithe?
+    url: https://www.crossway.org/articles/how-much-should-christians-tithe/
+  - name: Ligonier Ministries
+    title: Should I Tithe?
+    url: https://learn.ligonier.org/articles/should-i-tithe
+  - name: Got Questions Ministries
+    title: What does the Bible say about Christian tithing? Should a Christian tithe?
+    url: https://www.gotquestions.org/tithing-Christian.html
+verses:
+  - reference: Malachi 3:10
+    translation: BSB
+    text: Bring the full tithe into the storehouse, so that there may be food in My house. Test Me in
+      this,” says the LORD of Hosts. “See if I will not open the windows of heaven and pour out for
+      you blessing without measure.
+    context_page_slug: malachi-3-6-12
+  - reference: Matthew 23:23
+    translation: BSB
+    text: "Woe to you, scribes and Pharisees, you hypocrites! You pay tithes of mint, dill, and cumin.
+      But you have disregarded the weightier matters of the law: justice, mercy, and faithfulness.
+      You should have practiced the latter, without neglecting the former."
+    context_page_slug: matthew-23-23-24
+  - reference: 2 Corinthians 9:7
+    translation: BSB
+    text: Each one should give what he has decided in his heart to give, not out of regret or
+      compulsion. For God loves a cheerful giver.
+    context_page_slug: 2-corinthians-9-6-9
+  - reference: 2 Corinthians 8:9
+    translation: BSB
+    text: For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He
+      became poor, so that you through His poverty might become rich.
+    context_page_slug: 2-corinthians-8-1-9
+resources:
+  - slug: got-questions-christian-tithing
+    title: What does the Bible say about Christian tithing? Should a Christian tithe?
+    url: https://www.gotquestions.org/tithing-Christian.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short overview of the Old Testament tithe and how the New Testament talks about giving.
+  - slug: grudem-how-much-should-christians-tithe
+    title: How Much Should Christians Tithe?
+    url: https://www.crossway.org/articles/how-much-should-christians-tithe/
+    type: article
+    role: go_deeper
+    creator: Wayne Grudem
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Explains why 10 percent is a good place to start and why generosity matters more than a number.
+  - slug: piper-can-a-church-require-tithing
+    title: Can a Church Require Tithing?
+    url: https://www.desiringgod.org/interviews/can-a-church-require-tithing
+    type: article
+    role: go_deeper
+    creator: John Piper
+    organization: Desiring God
+    audience: intermediate
+    duration_minutes: null
+    summary: Shows how the tithe was tied to the Old Testament priesthood and why giving is now free.
+  - slug: ligonier-should-i-tithe
+    title: Should I Tithe?
+    url: https://learn.ligonier.org/articles/should-i-tithe
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Makes the case that tithing is still both a duty and a privilege.
+  - slug: got-questions-windows-of-heaven
+    title: Why does God say, “I will open the windows of heaven” in Malachi 3:10?
+    url: https://www.gotquestions.org/I-will-open-the-windows-of-heaven.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the claim that Malachi promises riches to anyone who tithes.
+related:
+  - slug: does-the-bible-support-socialism-or-capitalism
+    title: Does the Bible support socialism or capitalism?
+  - slug: is-the-old-testament-god-different-from-the-new
+    title: Is the God of the Old Testament different from the God of the New?
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

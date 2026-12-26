@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-16-7-14
+reference: Genesis 16:7–14
+book: genesis
+chapter: 16
+verse_start: 7
+verse_end: 14
+focus_verses:
+  - 13
+translation: BSB
+passage_verses:
+  - number: 7
+    text: Now the angel of the LORD found Hagar by a spring of water in the desert—the spring along the
+      road to Shur.
+  - number: 8
+    text: “Hagar, servant of Sarai,” he said, “where have you come from, and where are you going?” “I am
+      running away from my mistress Sarai,” she replied.
+  - number: 9
+    text: So the angel of the LORD told her, “Return to your mistress and submit to her authority.”
+  - number: 10
+    text: Then the angel added, “I will greatly multiply your offspring so that they will be too
+      numerous to count.”
+  - number: 11
+    text: "The angel of the LORD proceeded: “Behold, you have conceived and will bear a son. And you
+      shall name him Ishmael, for the LORD has heard your cry of affliction."
+  - number: 12
+    text: He will be a wild donkey of a man, and his hand will be against everyone, and everyone’s hand
+      against him; he will live in hostility toward all his brothers.”
+  - number: 13
+    text: "So Hagar gave this name to the LORD who had spoken to her: “You are the God who sees me,” for
+      she said, “Here I have seen the One who sees me!”"
+  - number: 14
+    text: Therefore the well was called Beer-lahai-roi. It is located between Kadesh and Bered.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 16
+    source_url: https://biblehub.com/commentaries/mhc/genesis/16.htm
+    text: "Henry says it was a great mercy that God stopped Hagar on the wrong road. She was amazed that
+      the Lord would visit someone who felt so unworthy. Henry wishes we would always keep her
+      thought in mind: God sees me."
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 16
+    source_url: https://biblehub.com/commentaries/barnes/genesis/16.htm
+    text: Barnes explains that Hagar's name for God, El-roi, is linked to seeing. She was surprised to
+      have seen God and lived. He notes that the promise the angel makes, to multiply her children,
+      is one that only the Lord Himself could make.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

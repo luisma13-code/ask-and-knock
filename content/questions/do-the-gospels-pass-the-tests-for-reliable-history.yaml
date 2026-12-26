@@ -1,0 +1,211 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: do-the-gospels-pass-the-tests-for-reliable-history
+question: Do the Gospels pass the tests for reliable history?
+also_asked:
+  - What are the tests for historical reliability?
+  - How do historians test ancient documents?
+  - Are the Gospels eyewitness accounts?
+  - Can we trust the New Testament manuscripts?
+category: the-bible
+answer_summary: 'Yes. J. Warner Wallace, a cold-case detective, tests the Gospels with four
+  questions that juries ask about a witness. First, were they there? Peter says, "[we were
+  eyewitnesses of His majesty](/passages/2-peter-1-16-21)," and Luke [investigated eyewitness
+  accounts](/passages/luke-1-1-4). Second, can they be verified? Archaeology and writers outside the
+  Bible confirm [people and places they name](/questions/does-archaeology-support-the-bible). Third,
+  are they honest and accurate? They kept details that embarrass them, like Peter denying Jesus. And
+  their words reached us: more than 5,000 Greek manuscripts of the New Testament survive, far more
+  than for any other ancient work ([more on copying](/questions/hasnt-the-bible-been-changed)).
+  Fourth, did they have a reason to lie? It brought them arrest and threats, and still they said,
+  "[We must obey God rather than men](/passages/acts-5-27-32)." Got Questions describes three tests
+  historians use for any ancient book: how good the copies are, whether the accounts agree, and
+  whether outside evidence supports them. No test can confirm every line, but **the Gospels hold up
+  as honest, early testimony**. That matters because of what they say: Jesus died for our sins and
+  [rose from the dead](/questions/is-the-resurrection-historical). They were written so that **you
+  would believe in Him and have life**.'
+sources:
+  - name: bethinking.org (Chris Knight)
+    title: "Cold-Case Christianity: a review"
+    url: https://www.bethinking.org/bible/review-of-cold-case-christianity
+  - name: bethinking.org (J.P. Moreland)
+    title: The Historicity of the New Testament
+    url: https://www.bethinking.org/is-the-bible-reliable/the-historicity-of-the-new-testament
+  - name: Got Questions Ministries
+    title: Is the Bible accurate?
+    url: https://www.gotquestions.org/Bible-accurate.html
+tests_box:
+  title: The tests historians use
+  tests:
+    - name: "Eyewitness testimony: the account comes from people who were there"
+      points:
+        - Luke [gathered his account from eyewitnesses](/passages/luke-1-1-4).
+        - Peter says, "[we were eyewitnesses](/passages/2-peter-1-16-21)."
+    - name: "Early attestation: the sources date from close to the events"
+      points:
+        - The Gospels were written within about 60 years of Jesus' life.
+        - Paul's [summary of the resurrection](/passages/1-corinthians-15-1-11) is dated to within
+          about five years of the cross.
+    - name: "Multiple attestation: separate sources report the same event"
+      points:
+        - Mark, Matthew and John each report the empty tomb.
+        - Acts and Paul's early summary point to it too.
+    - name: "Criterion of embarrassment: the writers keep details that hurt their case"
+      points:
+        - Peter denies Jesus, and the disciples hide.
+        - Women find the empty tomb first, though courts then gave their word little weight.
+    - name: "External corroboration: evidence outside the text supports it"
+      points:
+        - The historians Tacitus and Josephus both mention Jesus.
+        - More than 30 people in the New Testament are also known from sources outside it.
+    - name: "Bibliographical test: the surviving copies are many and early"
+      points:
+        - More than 5,000 Greek manuscripts of the New Testament survive.
+        - A small piece of John is usually dated to the 100s.
+  tables:
+    - title: How the copies compare
+      columns:
+        - Work
+        - Copies
+        - Oldest copy
+      rows:
+        - - New Testament
+          - More than 5,000 in Greek, plus a few thousand in Latin, Syriac, Coptic and other early
+            translations
+          - From the 100s, a piece of John
+        - - Old Testament, in Hebrew
+          - About 240 among the Dead Sea Scrolls, plus later copies
+          - From about 200 BC, pieces of scrolls
+        - - Homer's Iliad
+          - About 1,750
+          - Hundreds of years after Homer
+        - - Caesar's Gallic Wars
+          - About 12 main copies
+          - About 900 years after Caesar
+      note: The New Testament's Greek number counts every copy, even scraps. The Old Testament number
+        counts only the Dead Sea Scrolls, also mostly scraps; its oldest complete Hebrew copy is
+        from AD 1008. Caesar's counts only the main copies editors use, and more late ones exist.
+    - title: How the records of people compare
+      columns:
+        - Person
+        - Main writers
+        - How long after
+      rows:
+        - - Jesus
+          - Matthew, Mark, Luke, John, Paul
+          - 20 to 60 years
+        - - King Hezekiah
+          - Isaiah, 2 Kings, Sennacherib of Assyria
+          - Two in his lifetime, 2 Kings over 100 years
+        - - King David
+          - 1 and 2 Samuel, the Tel Dan stone
+          - The stone about 130 years, Samuel's date is debated
+        - - Tiberius Caesar
+          - Velleius, Tacitus, Suetonius, Dio
+          - One in his lifetime, the others 80 years or more
+        - - Julius Caesar
+          - Caesar, Cicero, Sallust, Suetonius, Plutarch
+          - Three in his lifetime or soon after, two over 100 years
+        - - Alexander the Great
+          - Plutarch, Arrian
+          - More than 400 years
+  sources:
+    - name: The Gospel Coalition (Darrell Bock)
+      title: Sources for Caesar and Jesus Compared
+      url: https://www.thegospelcoalition.org/article/sources-for-caesar-and-jesus-compared/
+    - name: Sean McDowell
+      title: The Historical Evidence for Jesus vs. Tiberius Caesar
+      url: https://seanmcdowell.org/blog/the-historical-evidence-for-jesus-is-greater-than-for-caesar
+    - name: Stand to Reason (Amy K. Hall)
+      title: Updated Numbers for Ancient Manuscripts
+      url: https://www.str.org/w/updated-numbers-for-ancient-manuscripts
+    - name: Reasonable Faith (William Lane Craig)
+      title: The Evidence for Jesus
+      url: https://www.reasonablefaith.org/writings/popular-writings/jesus-of-nazareth/the-evidence-for-jesus
+    - name: Crossway (Norman L. Geisler and Frank Turek)
+      title: 10 Things You Should Know about the Reliability of the New Testament Writers
+      url: https://www.crossway.org/articles/10-things-you-should-know-about-the-reliability-of-the-new-testament-writers/
+    - name: CrossExamined
+      title: What Criteria Do Historians Use to Get To The Minimal Facts About The Historical Jesus?
+      url: https://crossexamined.org/what-criteria-do-historians-use-to-get-to-the-minimal-facts-about-the-historical-jesus/
+    - name: The Gospel Coalition (Justin Taylor)
+      title: "A Help for Apologists and the Rest of Us: Myths and Mistakes in New Testament Textual
+        Criticism"
+      url: https://www.thegospelcoalition.org/blogs/justin-taylor/help-apologists-rest-us-myths-mistakes-new-testament-textual-criticism/
+    - name: The Gospel Coalition
+      title: The Dead-Sea-Scroll Discovery—75 Years Later
+      url: https://www.thegospelcoalition.org/article/dead-sea-scrolls-75-years/
+    - name: Biblical Archaeology Society
+      title: 53 People in the Bible Confirmed Archaeologically
+      url: https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/50-people-in-the-bible-confirmed-archaeologically/
+    - name: Associates for Biblical Research
+      title: The Evidence for King David and an Update on the Tel Dan Stela
+      url: https://biblearchaeology.org/research/chronological-categories/united-monarchy/5246-the-evidence-for-king-david-and-an-update-on-the-tel-dan-stela
+verses:
+  - reference: Luke 1:3–4
+    translation: BSB
+    text: Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+  - reference: 2 Peter 1:16
+    translation: BSB
+    text: For we did not follow cleverly devised fables when we made known to you the power and coming
+      of our Lord Jesus Christ, but we were eyewitnesses of His majesty.
+    context_page_slug: 2-peter-1-16-21
+  - reference: Acts 5:29
+    translation: BSB
+    text: But Peter and the other apostles replied, “We must obey God rather than men.
+    context_page_slug: acts-5-27-32
+evidence:
+  - rylands-fragment-of-john
+  - tacitus-on-christ
+  - pilate-stone
+resources:
+  - slug: got-questions-bible-accurate
+    title: Is the Bible accurate?
+    url: https://www.gotquestions.org/Bible-accurate.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Walks through three tests historians use for ancient documents and applies each one to the
+      Bible.
+  - slug: knight-cold-case-review
+    title: "Cold-Case Christianity: a review"
+    url: https://www.bethinking.org/bible/review-of-cold-case-christianity
+    type: article
+    role: go_deeper
+    creator: Chris Knight
+    organization: bethinking.org (UCCF)
+    audience: beginner
+    duration_minutes: null
+    summary: Summarizes J. Warner Wallace's book, in which a homicide detective examines the Gospel
+      writers the way he would examine witnesses in an old case.
+  - slug: moreland-historicity-new-testament
+    title: The Historicity of the New Testament
+    url: https://www.bethinking.org/is-the-bible-reliable/the-historicity-of-the-new-testament
+    type: article
+    role: go_deeper
+    creator: J.P. Moreland
+    organization: bethinking.org (UCCF)
+    audience: advanced
+    duration_minutes: null
+    summary: A longer chapter on the manuscripts, the eyewitnesses and the early date of the New
+      Testament records.
+related:
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+  - slug: is-the-bible-reliable
+    title: Is the Bible reliable?
+  - slug: is-the-resurrection-historical
+    title: Is the resurrection historical?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

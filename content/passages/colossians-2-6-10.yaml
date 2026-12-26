@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: colossians-2-6-10
+reference: Colossians 2:6–10
+book: colossians
+chapter: 2
+verse_start: 6
+verse_end: 10
+focus_verses:
+  - 9
+translation: BSB
+passage_verses:
+  - number: 6
+    text: Therefore, just as you have received Christ Jesus as Lord, continue to walk in Him,
+  - number: 7
+    text: rooted and built up in Him, established in the faith as you were taught, and overflowing with
+      thankfulness.
+  - number: 8
+    text: See to it that no one takes you captive through philosophy and empty deception, which are
+      based on human tradition and the spiritual forces of the world rather than on Christ.
+  - number: 9
+    text: For in Christ all the fullness of the Deity dwells in bodily form.
+  - number: 10
+    text: And you have been made complete in Christ, who is the head over every ruler and authority.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Colossians 2
+    source_url: https://biblehub.com/commentaries/barnes/colossians/2.htm
+    text: Barnes calls this the central truth about Christ. It isn't only one of God's qualities, such
+      as His knowledge or power, that lives in Him, but the whole of God's nature. He became a real
+      man with a real body. Barnes adds that many false teachings began by denying this.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Colossians 2
+    source_url: https://biblehub.com/commentaries/mhc/colossians/2.htm
+    text: Henry says that in Christ we have everything we need to be saved. Religious ceremonies were
+      only shadows, and Christ is the real thing they pointed to. We are complete by being joined to
+      Him through faith, not by adding human rules to Him.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

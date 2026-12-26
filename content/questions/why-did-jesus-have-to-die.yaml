@@ -6,15 +6,21 @@ also_asked:
   - What does it mean that Jesus died for our sins?
   - Why did God need a sacrifice?
 category: character-of-god
-answer_summary: "Historically, Jesus died because religious leaders opposed him and the Romans
-  crucified him. But the Bible says his death was also God's plan. Sin is serious: it separates us
-  from a holy God, and a judge who simply ignored wrongdoing wouldn't be just. God didn't overlook
-  our sin, and he didn't leave us to pay for it. **Jesus, who had no sin, took our place**. Brian
-  Rosner points to two reasons in the New Testament: Jesus died to bring us near to God, and to show
-  God's character. At the cross [God proves both his justice](/passages/romans-3-21-26), because sin
-  is paid for, and his love, because he paid it himself. Isaiah wrote centuries earlier of a servant
-  \"[pierced for our transgressions](/passages/isaiah-53-1-6).\" Forgiveness is free to us because
-  it was costly to him."
+answer_summary: "Historically, Jesus died because religious leaders opposed Him and the Romans
+  crucified Him. But the Bible says His death was also God's plan. Sin cuts us off from the holy God
+  who gives us life, so [its wages are death](/passages/romans-6-20-23) ([why
+  death?](/questions/why-is-death-the-wages-of-sin)). A judge who simply ignored wrongdoing wouldn't
+  be just. God didn't overlook our sin, and He didn't leave us to pay for it. **Jesus, who had no
+  sin, took our place**. Got Questions explains that the lambs sacrificed for sin pointed ahead to
+  Him, and Isaiah wrote centuries earlier of a servant \"[pierced for our
+  transgressions](/passages/isaiah-53-1-6).\" Brian Rosner points to two reasons in the New
+  Testament: Jesus died to bring us near to God, and to show God's character. At the cross [God
+  proves both His justice](/passages/romans-3-21-26), because sin is paid for, and His love, because
+  He paid it Himself. And Jesus didn't stay dead. [God raised Him on the third
+  day](/passages/1-corinthians-15-1-11), which shows that His sacrifice was accepted. Forgiveness is
+  free to us because it was costly to Him. How do we receive it? Turn from sin and trust Him:
+  [confess that Jesus is Lord and believe that God raised Him](/passages/romans-10-8-17), and **you
+  will be saved**."
 sources:
   - name: Got Questions Ministries
     title: Why did Jesus have to die?
@@ -35,6 +41,15 @@ verses:
     text: But He was pierced for our transgressions, He was crushed for our iniquities; the punishment
       that brought us peace was upon Him, and by His stripes we are healed.
     context_page_slug: isaiah-53-1-6
+  - reference: Romans 6:23
+    translation: BSB
+    text: For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.
+    context_page_slug: romans-6-20-23
+  - reference: Romans 10:9
+    translation: BSB
+    text: that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God
+      raised Him from the dead, you will be saved.
+    context_page_slug: romans-10-8-17
 language_notes:
   - word: ἱλαστήριον
     transliteration: hilasterion
@@ -77,7 +92,7 @@ resources:
     organization: Give Me An Answer
     audience: beginner
     duration_minutes: 28
-    summary: Cliffe talks with college students about who Jesus is and why his death matters.
+    summary: Cliffe talks with college students about who Jesus is and why His death matters.
   - slug: got-questions-why-jesus-die
     title: Why did Jesus have to die?
     url: https://www.gotquestions.org/why-Jesus-die.html
@@ -93,10 +108,12 @@ related:
     title: Is the resurrection historical?
   - slug: how-can-a-loving-god-send-people-to-hell
     title: How can a loving God send people to hell?
+  - slug: why-is-death-the-wages-of-sin
+    title: Why is death the wages of sin?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en

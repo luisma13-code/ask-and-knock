@@ -2,16 +2,19 @@
 slug: how-are-jehovahs-witness-beliefs-different-from-the-bible
 question: How are Jehovah's Witness beliefs different from what the Bible teaches?
 category: other-religions
-answer_summary: Jehovah's Witnesses take the Bible seriously. They accept all 66 books, honor Jesus
-  as Savior and work hard to share what they believe. **The main difference is who Jesus is**. Their
-  website says that Jesus is not Almighty God and that the Trinity has no basis in Scripture. The
-  Bible says, "[the Word was God](/passages/john-1-1-14)," and Thomas called the risen Jesus "[My
-  Lord and my God!](/passages/john-20-24-31)" Jesus didn't correct him. Their own translation says
-  "the Word was a god" in John 1:1. Got Questions explains that the Greek doesn't support this. They
-  also teach that Jesus began ruling in heaven in 1914 and that only 144,000 people will go to
-  heaven. On salvation, they say it can't be earned, but Got Questions says their teaching still
-  joins works to faith. These are sincere people, so listen first. Then open John's Gospel together
-  and ask who Jesus is.
+answer_summary: Jehovah's Witnesses take the Bible seriously. They honor Jesus as Savior and work
+  hard to share what they believe. **The main difference is who Jesus is**. Their website says that
+  Jesus is not Almighty God and that the Trinity has no basis in Scripture. Got Questions explains
+  that they believe He is Michael the archangel, a created being. The Bible says, "[the Word was
+  God](/passages/john-1-1-14)." Their translation says "a god," because the Greek has no "the"
+  before "God" there. Got Questions answers that the grammar doesn't work that way. And when Thomas
+  called the risen Jesus "[My Lord and my God!](/passages/john-20-24-31)" the Greek does say "the
+  God," and Jesus didn't correct him. Tim Barnett adds that they teach Jesus rose only as a spirit.
+  Yet He told His disciples, "[a spirit does not have flesh and bones, as you see I
+  have](/passages/luke-24-36-43)." They see the Holy Spirit as God's power, not a person, though
+  Jesus said [He would teach the disciples](/passages/john-14-25-27). On salvation, Got Questions
+  says they join works to faith. This matters because **no created being could pay for our sins.
+  Only God could**. Listen first. Then open John's Gospel together and ask who Jesus is.
 sources:
   - name: Got Questions Ministries
     title: Who are the Jehovah's Witnesses and what are their beliefs?
@@ -20,8 +23,11 @@ sources:
     title: What Do Jehovah's Witnesses Believe?
     url: https://www.jw.org/en/jehovahs-witnesses/faq/jehovah-witness-beliefs/
   - name: Got Questions Ministries
-    title: Is the New World Translation a valid version of the Bible?
-    url: https://www.gotquestions.org/New-World-Translation.html
+    title: Why is “the Word was a god” not a valid translation of John 1:1?
+    url: https://www.gotquestions.org/the-Word-was-a-god.html
+  - name: Stand to Reason (Tim Barnett)
+    title: Did Jesus Rise Physically from the Dead?
+    url: https://www.str.org/w/did-jesus-rise-physically-from-the-dead-
 verses:
   - reference: John 1:1
     translation: BSB
@@ -32,6 +38,11 @@ verses:
     text: Thomas replied, “My Lord and my God!” Jesus said to him, “Because you have seen Me, you have
       believed; blessed are those who have not seen and yet have believed.”
     context_page_slug: john-20-24-31
+  - reference: Luke 24:39
+    translation: BSB
+    text: Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have
+      flesh and bones, as you see I have.”
+    context_page_slug: luke-24-36-43
   - reference: Ephesians 2:8–9
     translation: BSB
     text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
@@ -68,6 +79,17 @@ resources:
     audience: intermediate
     duration_minutes: null
     summary: Looks at places where their translation differs from others, especially John 1:1.
+  - slug: got-questions-the-word-was-a-god
+    title: Why is “the Word was a god” not a valid translation of John 1:1?
+    url: https://www.gotquestions.org/the-Word-was-a-god.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Answers the point about the missing Greek article in John 1:1, with other verses in John
+      where the same grammar appears.
 related:
   - slug: is-jesus-really-god
     title: Is Jesus really God?
@@ -80,5 +102,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

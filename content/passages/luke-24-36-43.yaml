@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: luke-24-36-43
+reference: Luke 24:36–43
+book: luke
+chapter: 24
+verse_start: 36
+verse_end: 43
+focus_verses:
+  - 39
+translation: BSB
+passage_verses:
+  - number: 36
+    text: While they were describing these events, Jesus Himself stood among them and said, “Peace be
+      with you.”
+  - number: 37
+    text: But they were startled and frightened, thinking they had seen a spirit.
+  - number: 38
+    text: “Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts?
+  - number: 39
+    text: Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have
+      flesh and bones, as you see I have.”
+  - number: 40
+    text: And when He had said this, He showed them His hands and feet.
+  - number: 41
+    text: While they were still in disbelief because of their joy and amazement, He asked them, “Do you
+      have anything here to eat?”
+  - number: 42
+    text: So they gave Him a piece of broiled fish,
+  - number: 43
+    text: and He took it and ate it in front of them.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Luke 24
+    source_url: https://biblehub.com/commentaries/barnes/luke/24.htm
+    text: Barnes says Jesus proved He wasn't a spirit without a body. The disciples could see the marks
+      of the nails, they were invited to touch Him, and He ate ordinary food in front of them. These
+      are things a spirit can't do.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Luke 24
+    source_url: https://biblehub.com/commentaries/mhc/luke/24.htm
+    text: "Henry points out that Jesus greeted His friends with peace, though they had just deserted
+      Him. Their fear came from a mistake about Him: they thought He was a spirit. So He showed them
+      His hands and feet and invited them to touch Him."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

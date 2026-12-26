@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 2-corinthians-8-1-9
+reference: 2 Corinthians 8:1–9
+book: 2-corinthians
+chapter: 8
+verse_start: 1
+verse_end: 9
+focus_verses:
+  - 8
+  - 9
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Now, brothers, we want you to know about the grace that God has given the churches of
+      Macedonia.
+  - number: 2
+    text: In the terrible ordeal they suffered, their abundant joy and deep poverty overflowed into rich
+      generosity.
+  - number: 3
+    text: For I testify that they gave according to their ability and even beyond it. Of their own
+      accord,
+  - number: 4
+    text: they earnestly pleaded with us for the privilege of sharing in this service to the saints.
+  - number: 5
+    text: And not only did they do as we expected, but they gave themselves first to the Lord and then
+      to us, through the will of God.
+  - number: 6
+    text: So we urged Titus to help complete your act of grace, just as he had started it.
+  - number: 7
+    text: But just as you excel in everything—in faith, in speech, in knowledge, in complete
+      earnestness, and in the love we inspired in you—see that you also excel in this grace of
+      giving.
+  - number: 8
+    text: I am not giving a command, but I am testing the sincerity of your love through the earnestness
+      of others.
+  - number: 9
+    text: For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He
+      became poor, so that you through His poverty might become rich.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 2 Corinthians 8
+    source_url: https://biblehub.com/commentaries/barnes/2_corinthians/8.htm
+    text: Barnes says the Macedonians show that people can be generous even when they are poor. They
+      first gave themselves and all they had to the Lord. Paul chose not to command the Corinthians
+      to give. He appealed to their hearts, and to Jesus, who became poor for our sake and not His
+      own.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on 2 Corinthians 8
+    source_url: https://biblehub.com/commentaries/mhc/2_corinthians/8.htm
+    text: Henry says that God's grace is the source of anything good in us, including the wish to give.
+      We give ourselves to the Lord first, and our gifts follow. The best reason to do what is right
+      is the grace and love of Christ.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

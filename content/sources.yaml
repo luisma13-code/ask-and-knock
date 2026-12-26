@@ -323,6 +323,12 @@ publishers:
     note: Linked only as the source for a historical piece it holds. Approved by the site owner for that
       use.
     checked_at: 2026-12-13
+  - name: The Pour Over
+    kind: reference
+    sites:
+      - thepourover.org
+    statement: https://thepourover.org/beliefs/
+    checked_at: 2026-12-25
   - name: Themelios (The Gospel Coalition)
     kind: approved
     sites:

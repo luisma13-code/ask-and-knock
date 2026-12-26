@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-4-19-26
+reference: John 4:19–26
+book: john
+chapter: 4
+verse_start: 19
+verse_end: 26
+focus_verses:
+  - 24
+translation: BSB
+passage_verses:
+  - number: 19
+    text: “Sir,” the woman said, “I see that You are a prophet.
+  - number: 20
+    text: Our fathers worshiped on this mountain, but you Jews say that the place where one must worship
+      is in Jerusalem.”
+  - number: 21
+    text: “Believe Me, woman,” Jesus replied, “a time is coming when you will worship the Father neither
+      on this mountain nor in Jerusalem.
+  - number: 22
+    text: You worship what you do not know; we worship what we do know, for salvation is from the Jews.
+  - number: 23
+    text: But a time is coming and has now come when the true worshipers will worship the Father in
+      spirit and in truth, for the Father is seeking such as these to worship Him.
+  - number: 24
+    text: God is Spirit, and His worshipers must worship Him in spirit and in truth.”
+  - number: 25
+    text: The woman said, “I know that Messiah” (called Christ) “is coming. When He comes, He will
+      explain everything to us.”
+  - number: 26
+    text: Jesus answered, “I who speak to you am He.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 4
+    source_url: https://biblehub.com/commentaries/barnes/john/4.htm
+    text: Barnes says "God is Spirit" means that God has no body. He isn't made of parts, and He isn't
+      held in any temple. He is invisible and present everywhere. That is why He wants worship from
+      the heart, not only outward ceremony.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 4
+    source_url: https://biblehub.com/commentaries/mhc/john/4.htm
+    text: Henry says the argument over which mountain was the right place to worship was about to lose
+      its weight, because God isn't tied to one location. True worship comes from the human spirit,
+      moved by the Holy Spirit. Jesus then told this woman plainly that He is the Messiah, and her
+      past didn't keep her from coming to Him.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

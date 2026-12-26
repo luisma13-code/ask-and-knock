@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-25-41-46
+reference: Matthew 25:41–46
+book: matthew
+chapter: 25
+verse_start: 41
+verse_end: 46
+focus_verses:
+  - 41
+  - 46
+translation: BSB
+passage_verses:
+  - number: 41
+    text: Then He will say to those on His left, ‘Depart from Me, you who are cursed, into the eternal
+      fire prepared for the devil and his angels.
+  - number: 42
+    text: For I was hungry and you gave Me nothing to eat, I was thirsty and you gave Me nothing to
+      drink,
+  - number: 43
+    text: I was a stranger and you did not take Me in, I was naked and you did not clothe Me, I was sick
+      and in prison and you did not look after Me.’
+  - number: 44
+    text: And they too will reply, ‘Lord, when did we see You hungry or thirsty or a stranger or naked
+      or sick or in prison, and did not minister to You?’
+  - number: 45
+    text: Then the King will answer, ‘Truly I tell you, whatever you did not do for one of the least of
+      these, you did not do for Me.’
+  - number: 46
+    text: And they will go away into eternal punishment, but the righteous into eternal life.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Matthew 25
+    source_url: https://biblehub.com/commentaries/barnes/matthew/25.htm
+    text: Barnes says the fire is a picture of great suffering, and that the point is how certain and
+      lasting it is. He notes that it was prepared for the devil and his angels, not first of all
+      for people. The same Greek word describes both the punishment and the life, so if one lasts
+      forever, so does the other.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 25
+    source_url: https://biblehub.com/commentaries/mhc/matthew/25.htm
+    text: Henry says the wicked are justly told to depart, because they turned down Christ when He
+      called them to come. After this judgment their state can't be changed. The kingdom the
+      righteous receive isn't earned by good works. God provided it, Christ paid for it, and it is
+      given as an inheritance.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

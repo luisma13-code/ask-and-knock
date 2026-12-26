@@ -2,37 +2,48 @@
 slug: how-are-latter-day-saint-beliefs-different-from-the-bible
 question: How are Latter-day Saint beliefs different from what the Bible teaches?
 category: other-religions
-answer_summary: Latter-day Saints, often called Mormons, honor Jesus as Lord and Redeemer, and many
-  are kind and devoted neighbors. Their church says they are Christians. But it teaches different
-  things on questions that matter most. On God, it teaches that the Father has a body, and it
-  doesn't accept the creeds that confess one God in three persons. The Bible teaches that **there is
-  one God, who is spirit and has always been God**. On Scripture, it adds the Book of Mormon and two
-  other books, and looks to living prophets. [The Bible is complete without
-  them](/questions/which-books-are-not-in-the-bible-and-why). On salvation, its Articles of Faith
-  say people may be saved through Christ's atonement "by obedience to the laws and ordinances of the
-  Gospel." Paul says we are saved by grace through faith, "[not by
-  works](/passages/ephesians-2-4-10)." The kindest thing is to listen well, be honest about the
-  differences and read the Bible together.
+answer_summary: "Latter-day Saints, often called Mormons, honor Jesus as Lord, and many are kind
+  neighbors. Their church says they are Christians. But it teaches different things on the questions
+  that matter most. On God, it teaches that the Father has a body. The Bible teaches that [God is
+  Spirit](/passages/john-4-19-26) and that **there is only one God, who has always been God**:
+  \"[Before Me no god was formed, and after Me none will come](/passages/isaiah-43-8-13).\" On
+  Jesus, it teaches that He is Jehovah, the God of the Old Testament, but also the firstborn spirit
+  child of the Father, not one eternal God with Him. John says that [the Word was with God and was
+  God](/passages/john-1-1-14) in the beginning. On Scripture, it adds the Book of Mormon, the
+  Doctrine and Covenants and the Pearl of Great Price. [The Bible is complete without
+  them](/questions/which-books-are-not-in-the-bible-and-why). On salvation, it teaches that everyone
+  will be raised as a free gift, but that eternal life in God's presence, called exaltation, also
+  takes obedience to laws and ordinances. Paul says we are saved by grace through faith, \"[not by
+  works](/passages/ephesians-2-4-10).\" **Only the real Jesus can save us**, so these differences
+  matter. Listen well, be honest and read the Bible together."
 sources:
   - name: Got Questions Ministries
     title: What is Mormonism? What do Mormons believe?
     url: https://www.gotquestions.org/Mormons.html
   - name: The Church of Jesus Christ of Latter-day Saints
-    title: Are “Mormons” Christian?
-    url: https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/christians?lang=eng
+    title: "Chapter 4: Jesus Christ, the Son of God"
+    url: https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual/4-jesus-christ?lang=eng
   - name: The Church of Jesus Christ of Latter-day Saints
-    title: Articles of Faith 1
-    url: https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng
+    title: Eternal Life
+    url: https://www.churchofjesuschrist.org/study/manual/gospel-topics/eternal-life?lang=eng
+  - name: The Gospel Coalition (Justin Taylor)
+    title: An FAQ on the Difference between Mormonism and Biblical Christianity
+    url: https://www.thegospelcoalition.org/blogs/justin-taylor/an-faq-on-the-difference-between-mormonism-and-biblical-christianity/
 verses:
-  - reference: Deuteronomy 6:4
+  - reference: Isaiah 43:10
     translation: BSB
-    text: "Hear, O Israel: The LORD our God, the LORD is One."
-    context_page_slug: deuteronomy-6-4-9
-  - reference: Psalm 90:2
+    text: “You are My witnesses,” declares the LORD, “and My servant whom I have chosen, so that you may
+      consider and believe Me and understand that I am He. Before Me no god was formed, and after Me
+      none will come.
+    context_page_slug: isaiah-43-8-13
+  - reference: John 4:24
     translation: BSB
-    text: Before the mountains were born or You brought forth the earth and the world, from everlasting
-      to everlasting You are God.
-    context_page_slug: psalm-90-1-4
+    text: God is Spirit, and His worshipers must worship Him in spirit and in truth.”
+    context_page_slug: john-4-19-26
+  - reference: John 1:1
+    translation: BSB
+    text: In the beginning was the Word, and the Word was with God, and the Word was God.
+    context_page_slug: john-1-1-14
   - reference: Ephesians 2:8–9
     translation: BSB
     text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
@@ -81,5 +92,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

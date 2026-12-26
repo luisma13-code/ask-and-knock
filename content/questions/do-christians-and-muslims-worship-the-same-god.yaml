@@ -2,21 +2,29 @@
 slug: do-christians-and-muslims-worship-the-same-god
 question: Do Christians and Muslims worship the same God?
 category: other-religions
-answer_summary: "Christians and Muslims share a lot: both believe in one eternal God who created
-  everything, knows everything and will judge the world. But **they don't say the same thing about
-  who he is**. The Bible teaches that the one God is Father, Son and Holy Spirit, and that Jesus is
-  God's Son who [died and rose again](/questions/is-the-resurrection-historical). It also says that
-  [no one who denies the Son has the Father](/passages/1-john-2-20-25). The Qur'an denies that God
-  has a son and that Jesus was crucified. Alan Shlemon puts it simply: Christians worship Jesus as
-  God, and for a Muslim that would be the gravest sin. Talking honestly about these differences
-  shows more respect for both faiths than pretending they aren't there."
+answer_summary: "No. Christians and Muslims do share a lot: both believe in one eternal God who
+  created everything and will judge the world. But **they don't worship the same God, because they
+  disagree about who He is**. The Bible teaches that the one God is Father, Son and Holy Spirit, and
+  that Jesus is God's Son who [died and rose again](/questions/is-the-resurrection-historical). The
+  Qur'an denies that God has a son and that Jesus was crucified. Both can't be true. The Qur'an also
+  faces what is called the Islamic dilemma. It says the Gospel holds \"guidance and light\" and
+  tells Christians to judge by it (5:46–47). If the Gospel is true, the Qur'an is wrong about Jesus.
+  If the Gospel is false, the Qur'an was wrong to affirm it. A common reply is that the Gospel was
+  corrupted, but Tim Barnett notes that the text people had in Muhammad's day matches ours. And it
+  matters: [no one who denies the Son has the Father](/passages/1-john-2-20-25), and whoever
+  [doesn't honor the Son doesn't honor the Father](/passages/john-5-19-24). We all need the
+  forgiveness that only Jesus can give. God loves Muslims, and **He invites every one of us to know
+  Him through His Son**."
 sources:
   - name: Got Questions Ministries
     title: Do Christians and Muslims worship the same God?
     url: https://www.gotquestions.org/same-God.html
-  - name: Stand to Reason (Alan Shlemon)
-    title: Do Christians and Muslims Worship the Same God?
-    url: https://www.str.org/blog/do-christians-and-muslims-worship-same-god
+  - name: Stand to Reason (Tim Barnett)
+    title: If the Qur’an Is True, Then It’s False
+    url: https://www.str.org/w/if-the-quran-is-true-then-it-s-false
+  - name: Got Questions Ministries
+    title: What is the Islamic dilemma?
+    url: https://www.gotquestions.org/Islamic-dilemma.html
 verses:
   - reference: 1 John 2:23
     translation: BSB
@@ -83,6 +91,17 @@ resources:
     duration_minutes: 4
     summary: David Wood outlines what Islam and Christianity share and where their views of God sharply
       differ.
+  - slug: got-questions-islamic-dilemma
+    title: What is the Islamic dilemma?
+    url: https://www.gotquestions.org/Islamic-dilemma.html
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Got Questions Ministries
+    audience: intermediate
+    duration_minutes: null
+    summary: Lays out what the Qur'an says about the Torah and the Gospel, verse by verse, and why it
+      can't affirm them and contradict them at the same time.
 related:
   - slug: do-all-religions-lead-to-the-same-god
     title: Do all religions lead to the same God?
@@ -93,5 +112,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

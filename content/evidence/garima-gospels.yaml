@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Evidence
+slug: garima-gospels
+name: The Garima Gospels
+kind: manuscript
+date: between the 4th and 7th centuries AD
+found: Abba Garima Monastery, northern Ethiopia, where they are still kept
+shows: These illustrated copies of the Gospels are written in Ge'ez, the ancient language of
+  Ethiopia. They show that Ethiopian Christians were reading Matthew, Mark, Luke and John, the same
+  four Gospels we have, in their own language very early.
+does_not_show: They contain only the Gospels, so they can't tell us when the Ethiopian Bible came to
+  have 81 books, and they aren't a copy of the whole Bible. Their dates come from radiocarbon tests
+  and are still discussed.
+sources:
+  - name: The British Museum
+    title: "Historical city travel guide: Aksum, 6th century AD"
+    url: https://www.britishmuseum.org/blog/historical-city-travel-guide-aksum-6th-century-ad
+  - name: Bible Hub
+    title: What are the Garima Gospels?
+    url: https://www.biblehub.com/q/what_are_the_garima_gospels.htm
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

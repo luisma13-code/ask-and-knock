@@ -9,13 +9,17 @@ also_asked:
 category: suffering-and-evil
 answer_summary: "The Bible doesn't tell us every reason, but there are good ones we can see. First,
   love requires real freedom: God made people able to choose good or evil, and much suffering
-  follows from human choices whose effects spread to others. Second, a God who stopped every wrong
-  would have to stop all of us, since everyone does wrong. Third, our view is limited. A God who
-  sees all of history could have good reasons for permitting evils that look pointless to us. The
-  Bible also teaches that the purpose of life isn't comfort but knowing God, and that this life
-  isn't all there is. Above all, **God didn't stay distant from suffering**. [In Jesus he endured
-  it](/questions/where-is-god-when-i-am-suffering), and he promises [a day when every wrong is put
-  right](/passages/revelation-21-1-5)."
+  follows from human choices whose effects spread to others. That began with Adam: [sin and death
+  entered the world through him](/passages/romans-5-12-19). The damage reaches past people. [The
+  whole creation still groans under it](/passages/romans-8-18-25), and that is why there are
+  diseases and disasters no one chose ([more on natural
+  disasters](/questions/why-does-god-allow-natural-disasters)). Second, a God who stopped every
+  wrong would have to stop all of us, since everyone does wrong. Third, our view is limited. A God
+  who sees all of history could have good reasons for permitting evils that look pointless to us.
+  The Bible also teaches that the purpose of life isn't comfort but knowing God, and that this life
+  isn't all there is. Above all, **God didn't stay distant from suffering**. [In Jesus He endured
+  it](/questions/where-is-god-when-i-am-suffering), dying for our sins and rising again. To all who
+  trust Him, He promises [a day when every wrong is put right](/passages/revelation-21-1-5)."
 sources:
   - name: Got Questions Ministries
     title: Why does God allow evil?
@@ -24,10 +28,10 @@ sources:
     title: The Problem of Evil
     url: https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-problem-of-evil
 verses:
-  - reference: Romans 8:18
+  - reference: Romans 8:22
     translation: BSB
-    text: I consider that our present sufferings are not comparable to the glory that will be revealed
-      in us.
+    text: We know that the whole creation has been groaning together in the pains of childbirth until
+      the present time.
     context_page_slug: romans-8-18-25
   - reference: John 16:33
     translation: BSB
@@ -39,6 +43,11 @@ verses:
     text: ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or
       crying or pain, for the former things have passed away.”
     context_page_slug: revelation-21-1-5
+  - reference: Romans 5:12
+    translation: BSB
+    text: Therefore, just as sin entered the world through one man, and death through sin, so also death
+      was passed on to all men, because all sinned.
+    context_page_slug: romans-5-12-19
 resources:
   - slug: got-questions-why-does-god-allow-evil
     title: Why does God allow evil?
@@ -127,5 +136,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

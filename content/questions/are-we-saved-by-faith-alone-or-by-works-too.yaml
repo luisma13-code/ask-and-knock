@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: are-we-saved-by-faith-alone-or-by-works-too
+question: Are we saved by faith alone, or by works too?
+also_asked:
+  - Are we saved by faith or by works?
+  - Does James contradict Paul?
+  - What does "faith without works is dead" mean?
+  - Do good works get you to heaven?
+  - Why do Catholics and Protestants disagree about faith and works?
+  - Is "faith alone" in the Bible?
+category: character-of-god
+answer_summary: The Bible teaches that we are saved **by faith alone**, but real faith never stays
+  alone. It changes how we live. Paul says that God [counts us righteous](/passages/romans-4-1-8)
+  when we trust Him, apart from works. If we earned it, it would be a wage, not a gift. The criminal
+  beside Jesus had no time to do good works, yet Jesus [promised him
+  Paradise](/passages/luke-23-39-43). Why, then, does James say a man is justified "[by his deeds
+  and not by faith alone](/passages/james-2-14-26)"? James is correcting people who claim to have
+  faith but won't help a brother in need. His example is Abraham. God counted Abraham righteous
+  years before he offered Isaac, so that act didn't earn God's acceptance. It showed that his faith
+  was real. Catholics and Protestants agree that no one can earn God's first gift of grace. But the
+  Catholic Church teaches that, helped by grace, our works can then merit eternal life. Protestants
+  answer that God accepts us only because of Jesus' righteousness, and [good works
+  follow](/passages/ephesians-2-4-10). So **don't trust your own record**. Jesus died for our sins
+  and rose again. Turn to Him, trust Him, and let your good works be your thanks.
+sources:
+  - name: Stand to Reason (Greg Koukl)
+    title: "Faith and Works: Paul vs. James"
+    url: https://www.str.org/w/faith-and-works-paul-vs-james
+  - name: Got Questions Ministries
+    title: How can you believe in salvation by faith alone when the only occurrence of “faith alone” in
+      the Bible (James 2:24) says that salvation is not by faith alone?
+    url: https://www.gotquestions.org/faith-alone.html
+  - name: The Gospel Coalition (Kevin DeYoung)
+    title: "Protestant and Catholic: What’s the Difference?"
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/protestant-and-catholic-whats-the-difference/
+verses:
+  - reference: Romans 4:4–5
+    translation: BSB
+    text: Now the wages of the worker are not credited as a gift, but as an obligation. However, to the
+      one who does not work, but believes in Him who justifies the ungodly, his faith is credited as
+      righteousness.
+    context_page_slug: romans-4-1-8
+  - reference: James 2:24
+    translation: BSB
+    text: As you can see, a man is justified by his deeds and not by faith alone.
+    context_page_slug: james-2-14-26
+  - reference: Ephesians 2:8–10
+    translation: BSB
+    text: For it is by grace you have been saved through faith, and this not from yourselves; it is the
+      gift of God, not by works, so that no one can boast. For we are God’s workmanship, created in
+      Christ Jesus to do good works, which God prepared in advance as our way of life.
+    context_page_slug: ephesians-2-4-10
+  - reference: Luke 23:43
+    translation: BSB
+    text: And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”
+    context_page_slug: luke-23-39-43
+language_notes:
+  - word: δικαιόω
+    transliteration: dikaioo
+    language: greek
+    reference: James 2:24
+    text: "This word, translated \"justified,\" can mean to declare someone free of blame. It can also
+      mean to show that someone is in the right. Paul uses it the first way, about how God accepts
+      us. Greg Koukl says that James uses it the second way: Abraham's deeds showed that he already
+      trusted God."
+    source:
+      name: Stand to Reason (Greg Koukl)
+      title: "Faith and Works: Paul vs. James"
+      url: https://www.str.org/w/faith-and-works-paul-vs-james
+resources:
+  - slug: koukl-faith-and-works-paul-vs-james
+    title: "Faith and Works: Paul vs. James"
+    url: https://www.str.org/w/faith-and-works-paul-vs-james
+    type: article
+    role: start_here
+    creator: Greg Koukl
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Uses two moments in the life of Abraham to show how faith saves and works make it visible.
+  - slug: deyoung-does-james-contradict-paul
+    title: Does James Contradict Paul?
+    url: https://www.crossway.org/articles/does-james-contradict-paul/
+    type: article
+    role: go_deeper
+    creator: Kevin DeYoung
+    organization: Crossway
+    audience: beginner
+    duration_minutes: null
+    summary: Shows that Paul and James answer different concerns and agree about faith and works.
+  - slug: ligonier-james-versus-paul
+    title: James Versus Paul?
+    url: https://learn.ligonier.org/devotionals/james-versus-paul
+    type: article
+    role: go_deeper
+    creator: null
+    organization: Ligonier Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short devotional on how James 2:24 was used in the Reformation debate and why James and
+      Paul agree.
+  - slug: deyoung-protestant-and-catholic-difference
+    title: "Protestant and Catholic: What’s the Difference?"
+    url: https://www.thegospelcoalition.org/blogs/kevin-deyoung/protestant-and-catholic-whats-the-difference/
+    type: article
+    role: go_deeper
+    creator: Kevin DeYoung
+    organization: The Gospel Coalition
+    audience: intermediate
+    duration_minutes: null
+    summary: A Protestant pastor compares the two on justification, merit and other teachings, with
+      quotes from the Catholic Catechism.
+  - slug: got-questions-faith-alone-james-2-24
+    title: How can you believe in salvation by faith alone when the only occurrence of “faith alone” in
+      the Bible (James 2:24) says that salvation is not by faith alone?
+    url: https://www.gotquestions.org/faith-alone.html
+    type: article
+    role: objection
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: Takes on the verse most often raised against faith alone and reads it in its context.
+related:
+  - slug: how-and-why-are-we-saved-or-justified-before-god
+    title: How and why are we saved, or justified before God?
+  - slug: why-did-jesus-have-to-die
+    title: Why did Jesus have to die?
+  - slug: isnt-faith-just-believing-without-evidence
+    title: Isn't faith just believing without evidence?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

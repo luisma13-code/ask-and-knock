@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: matthew-23-37-39
+reference: Matthew 23:37–39
+book: matthew
+chapter: 23
+verse_start: 37
+verse_end: 39
+focus_verses:
+  - 37
+translation: BSB
+passage_verses:
+  - number: 37
+    text: O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have
+      longed to gather your children together, as a hen gathers her chicks under her wings, but you
+      were unwilling!
+  - number: 38
+    text: Look, your house is left to you desolate.
+  - number: 39
+    text: For I tell you that you will not see Me again until you say, ‘Blessed is He who comes in the
+      name of the Lord.’”
+study_notes:
+  - source_name: Ellicott's Commentary for English Readers
+    source_title: Ellicott's Commentary on Matthew 23
+    source_url: https://biblehub.com/commentaries/ellicott/matthew/23.htm
+    text: "Ellicott compares the hen and her chicks with the eagle caring for its young in Deuteronomy
+      32:11. He says the people's refusal shows how serious human freedom is: they could turn away
+      even from God's love and pity."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Matthew 23
+    source_url: https://biblehub.com/commentaries/mhc/matthew/23.htm
+    text: Henry sees the hen as a picture of Christ's tender love and protection for those who trust
+      Him. He calls sinners to take shelter under His care, and says that what keeps them from
+      salvation is their own proud and unbelieving unwillingness.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

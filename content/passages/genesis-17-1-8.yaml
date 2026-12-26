@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-17-1-8
+reference: Genesis 17:1–8
+book: genesis
+chapter: 17
+verse_start: 1
+verse_end: 8
+focus_verses:
+  - 1
+translation: BSB
+passage_verses:
+  - number: 1
+    text: When Abram was ninety-nine years old, the LORD appeared to him and said, “I am God Almighty.
+      Walk before Me and be blameless.
+  - number: 2
+    text: I will establish My covenant between Me and you, and I will multiply you exceedingly.”
+  - number: 3
+    text: Then Abram fell facedown, and God said to him,
+  - number: 4
+    text: "“As for Me, this is My covenant with you: You will be the father of many nations."
+  - number: 5
+    text: No longer will you be called Abram, but your name will be Abraham, for I have made you a
+      father of many nations.
+  - number: 6
+    text: I will make you exceedingly fruitful; I will make nations of you, and kings will descend from
+      you.
+  - number: 7
+    text: I will establish My covenant as an everlasting covenant between Me and you and your
+      descendants after you, to be your God and the God of your descendants after you.
+  - number: 8
+    text: And to you and your descendants I will give the land where you are residing—all the land of
+      Canaan—as an eternal possession; and I will be their God.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 17
+    source_url: https://biblehub.com/commentaries/barnes/genesis/17.htm
+    text: Barnes says the name God Almighty, El Shaddai, speaks of power that nothing can resist. God
+      uses it both to judge sin and to restore what is broken. When that power is joined to a
+      promise, Abram has solid ground for faith.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 17
+    source_url: https://biblehub.com/commentaries/mhc/genesis/17.htm
+    text: Henry says God would keep this covenant in His own time. The promised descendant is Christ,
+      and everyone who shares Abraham's faith shares the blessing. Those who want the Lord to be
+      their God must also be willing to be His people.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

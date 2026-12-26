@@ -4,15 +4,21 @@ question: Did Jesus fulfill Old Testament prophecy?
 category: jesus-and-the-resurrection
 seasons:
   - christmas
-answer_summary: "Yes. After his resurrection, Jesus taught that [the Old Testament Scriptures were
-  about him](/passages/luke-24-25-32), and **the texts themselves point to him**. Some prophecies
-  are specific: [Micah names Bethlehem](/passages/micah-5-1-5) as the Messiah's birthplace, and
-  [Isaiah 53](/passages/isaiah-53-1-6), written centuries earlier, describes a servant rejected and
-  wounded for others' sins. Other links are patterns and themes rather than predictions. Some people
-  object that Jesus or his followers arranged the fulfillments. But no one chooses their birthplace
-  or the way they're executed. Jewish readers often understand Isaiah's servant as the people of
-  Israel, and that view deserves a fair hearing. Still, the passage describes an innocent individual
-  who suffers silently in others' place, a remarkable fit for Jesus."
+answer_summary: Yes. After His resurrection, Jesus taught that [the Old Testament Scriptures were
+  about Him](/passages/luke-24-25-32), and **the texts themselves point to Him**. [Micah names
+  Bethlehem](/passages/micah-5-1-5) as the Messiah's birthplace. [Isaiah
+  53](/passages/isaiah-53-1-6) describes a servant rejected and wounded for others' sins. The Great
+  Isaiah Scroll was copied a century or more before Jesus was born, so these words weren't added
+  later. [Psalm 22](/passages/psalm-22-14-18) describes a sufferer with pierced hands and feet,
+  whose clothes are divided by casting lots. Later Hebrew copies mostly read "like a lion" instead
+  of "pierced." But Got Questions points out that the much older Greek translation says "pierced,"
+  and so do the Dead Sea Scrolls. Could Jesus or His followers have arranged all this? No one
+  chooses their birthplace or the way they're executed. Jewish readers often understand Isaiah's
+  servant as the people of Israel. Still, the passage describes an innocent individual who suffers
+  silently in others' place. An Ethiopian official once asked Philip who Isaiah meant, and Philip
+  [started there and told him the good news about Jesus](/passages/acts-8-26-35). That is what the
+  prophecies are for. They help us recognize the Savior, **who was pierced for our sins so that we
+  could be forgiven**.
 sources:
   - name: Got Questions Ministries
     title: How many prophecies did Jesus fulfill?
@@ -20,6 +26,9 @@ sources:
   - name: Reasons to Believe (Hugh Ross)
     title: "Fulfilled Prophecy: Evidence for the Reliability of the Bible"
     url: https://reasons.org/christianity/bible/fulfilled-prophecy-evidence-for-the-reliability-of-the-bible
+  - name: Got Questions Ministries
+    title: What is the correct translation of Psalm 22:16?
+    url: https://www.gotquestions.org/Psalm-22-16-lion-pierced.html
 verses:
   - reference: Isaiah 53:5
     translation: BSB
@@ -32,11 +41,19 @@ verses:
       forth for Me One to be ruler over Israel—One whose origins are of old, from the days of
       eternity.
     context_page_slug: micah-5-1-5
-  - reference: Luke 24:27
+  - reference: Psalm 22:16–18
     translation: BSB
-    text: And beginning with Moses and all the Prophets, He explained to them what was written in all
-      the Scriptures about Himself.
-    context_page_slug: luke-24-25-32
+    text: For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet. I
+      can count all my bones; they stare and gloat over me. They divide my garments among them and
+      cast lots for my clothing.
+    context_page_slug: psalm-22-14-18
+  - reference: Acts 8:34–35
+    translation: BSB
+    text: “Tell me,” said the eunuch, “who is the prophet talking about, himself or someone else?” Then
+      Philip began with this very Scripture and told him the good news about Jesus.
+    context_page_slug: acts-8-26-35
+evidence:
+  - great-isaiah-scroll
 resources:
   - slug: got-questions-prophecies-of-jesus
     title: How many prophecies did Jesus fulfill?
@@ -81,5 +98,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

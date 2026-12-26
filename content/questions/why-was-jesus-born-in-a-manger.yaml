@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: why-was-jesus-born-in-a-manger
+question: Why was Jesus born in a manger?
+also_asked:
+  - Was Jesus born in a stable?
+  - What is a manger?
+  - Why was there no room at the inn?
+  - Why did the angel appear to the shepherds?
+  - What does the manger mean?
+category: jesus-and-the-resurrection
+seasons:
+  - christmas
+answer_summary: Luke says Mary laid Him in a manger, a feeding trough for animals, [because there
+  was no room in the inn](/passages/luke-2-1-14). But was it an inn? The Greek word can also mean a
+  guest room. Luke uses it for the room where Jesus ate the Last Supper, and he uses a different
+  word for the Good Samaritan's inn. So Got Questions suggests Jesus may have been born in a crowded
+  house, on the lower level where animals were kept. Luke never mentions a stable. The manger was no
+  accident. The angel told the shepherds it would be their sign. Vaneetha Risner points out that no
+  other baby would be lying in one, so they would know they had found the right Child. [They hurried
+  to Him](/passages/luke-2-15-20). The manger also shows us what God is like. The King came without
+  a palace or guards, so anyone could come near. **He humbled Himself for us**, from the manger [all
+  the way to the cross](/passages/philippians-2-5-11). There He died for our sins, and then He rose
+  again. His first guests were shepherds. **You can come to Him just as you are**, and trust Him to
+  save you.
+sources:
+  - name: Got Questions Ministries
+    title: Why was Jesus born in a manger?
+    url: https://www.gotquestions.org/Jesus-manger.html
+  - name: Associates for Biblical Research (Gordon Mellish)
+    title: There Wasn't Any Inn
+    url: https://biblearchaeology.org/research-articles/there-wasnt-any-inn/
+  - name: Desiring God (Vaneetha Rendall Risner)
+    title: "The Manger: A Sign for the Suffering"
+    url: https://www.desiringgod.org/articles/the-manger
+verses:
+  - reference: Luke 2:7
+    translation: BSB
+    text: And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him
+      in a manger, because there was no room for them in the inn.
+    context_page_slug: luke-2-1-14
+  - reference: Luke 2:12
+    translation: BSB
+    text: "And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in
+      a manger.”"
+    context_page_slug: luke-2-1-14
+  - reference: Luke 2:16
+    translation: BSB
+    text: So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger.
+    context_page_slug: luke-2-15-20
+  - reference: Philippians 2:7–8
+    translation: BSB
+    text: but emptied Himself, taking the form of a servant, being made in human likeness. And being
+      found in appearance as a man, He humbled Himself and became obedient to death—even death on a
+      cross.
+    context_page_slug: philippians-2-5-11
+language_notes:
+  - word: κατάλυμα
+    transliteration: kataluma
+    language: greek
+    reference: Luke 2:7
+    text: The lexicon gives "inn" and "lodging place," and also a room for eating. Luke uses the same
+      word in Luke 22:11, where it's the guest room for the Last Supper. For the Good Samaritan's
+      inn, in Luke 10:34, he uses a different word, pandocheion. So the word can mean a guest room,
+      but it doesn't settle the question by itself.
+    source:
+      name: Thayer's Greek Lexicon
+      title: kataluma (Strong's Greek 2646)
+      url: https://biblehub.com/greek/2646.htm
+resources:
+  - slug: got-questions-jesus-manger
+    title: Why was Jesus born in a manger?
+    url: https://www.gotquestions.org/Jesus-manger.html
+    type: article
+    role: start_here
+    creator: null
+    organization: Got Questions Ministries
+    audience: beginner
+    duration_minutes: null
+    summary: A short look at where Jesus was born and what His humble birth tells us about God.
+  - slug: risner-the-manger
+    title: "The Manger: A Sign for the Suffering"
+    url: https://www.desiringgod.org/articles/the-manger
+    type: article
+    role: go_deeper
+    creator: Vaneetha Rendall Risner
+    organization: Desiring God
+    audience: beginner
+    duration_minutes: null
+    summary: A writer who lives with disability reflects on why God chose a manger as the sign.
+  - slug: abr-there-wasnt-any-inn
+    title: There Wasn't Any Inn
+    url: https://biblearchaeology.org/research-articles/there-wasnt-any-inn/
+    type: article
+    role: go_deeper
+    creator: Gordon Mellish
+    organization: Associates for Biblical Research
+    audience: intermediate
+    duration_minutes: null
+    summary: Makes the case that Jesus was born in the home of relatives, and imagines how the days
+      around His birth unfolded.
+  - slug: pour-over-myths-in-the-manger
+    title: Myths in the Manger
+    url: https://thepourover.org/myths-in-the-manger/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: The Pour Over
+    audience: beginner
+    duration_minutes: null
+    summary: Walks through a home of that time to show why Jesus was probably born in a house, not a
+      barn. It doesn't discuss the early tradition of a cave.
+related:
+  - slug: why-did-god-become-a-man
+    title: Why did God become a man?
+  - slug: who-were-the-wise-men
+    title: Who were the wise men?
+  - slug: did-luke-get-the-census-wrong
+    title: Did Luke get the census wrong?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

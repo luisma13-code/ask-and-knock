@@ -6,23 +6,30 @@ also_asked:
   - Is there proof Jesus existed?
   - Was Jesus a myth?
 category: jesus-and-the-resurrection
-answer_summary: Yes, and **the evidence comes from his followers and from people who weren't**. Our
-  earliest sources are the letters of Paul, written within about 20 to 30 years of Jesus' death, and
-  Paul says [he met Peter and James](/passages/galatians-1-11-24), Jesus' brother. Outside the New
-  Testament, the Roman historian Tacitus mentions Christ being executed under Pontius Pilate, and
-  the Jewish historian Josephus refers to James as "the brother of Jesus, who was called Christ."
-  Bart Ehrman, a skeptical scholar, wrote a whole book arguing that Jesus existed, and says he knows
-  of no scholar teaching early Christianity at a university who doubts it. For an ancient figure
-  from a small corner of the Roman Empire, that is good evidence. The real debate is not whether
-  Jesus lived, but [who he was](/questions/is-jesus-really-god).
+answer_summary: "Yes. **The evidence comes from people who followed Jesus and from people who
+  didn't**. Start with the four Gospels. They are separate accounts by different writers, and even
+  where they share material, each adds its own. Bart Ehrman, a skeptical scholar, counts several
+  independent sources behind them, so no single writer made Jesus up. They also pass the criterion
+  of embarrassment: people don't invent details that hurt their own cause. Yet the Gospels say that
+  Peter denied Jesus, His friends ran away, and He died on a cross like a criminal. Paul's letters
+  are earlier still. He says [he met Peter and James](/passages/galatians-1-11-24), Jesus' brother,
+  and [he quotes a creed](/passages/1-corinthians-15-1-11) that Christ died for our sins and was
+  raised on the third day. Timothy Paul Jones traces it to within five years of the crucifixion.
+  Outside the Bible, the Roman historian Tacitus says Christ was executed under Pontius Pilate, and
+  the Jewish historian Josephus calls James \"the brother of Jesus, who was called Christ.\" So the
+  real question is not whether Jesus lived, but [who He is](/questions/is-jesus-really-god). If the
+  creed is true, **He is alive, and you can know Him**."
 sources:
-  - name: Got Questions Ministries
-    title: Did Jesus really exist? Is there any historical evidence of Jesus Christ?
-    url: https://www.gotquestions.org/did-Jesus-exist.html
   - name: The Gospel Coalition (Justin Taylor)
     title: Why a Skeptical Historian Was Shocked to Discover Some People Don't Believe That Jesus Ever
       Existed
     url: https://www.thegospelcoalition.org/blogs/justin-taylor/the-historical-evidence-of-the-existence-of-jesus-of-nazareth/
+  - name: Crossway (Timothy Paul Jones)
+    title: "How to Be Confident in the Resurrection: Look to Its First Witnesses"
+    url: https://www.crossway.org/articles/how-to-be-confident-in-the-resurrection-look-to-its-first-witnesses/
+  - name: CrossExamined (Wintery Knight)
+    title: What Criteria Do Historians Use to Get To The Minimal Facts About The Historical Jesus?
+    url: https://crossexamined.org/what-criteria-do-historians-use-to-get-to-the-minimal-facts-about-the-historical-jesus/
 verses:
   - reference: Galatians 1:18–19
     translation: BSB
@@ -95,6 +102,17 @@ resources:
     audience: beginner
     duration_minutes: 4
     summary: A short video on the historical evidence for Jesus, inside and outside the Bible.
+  - slug: ehrman-gospel-evidence
+    title: Gospel Evidence that Jesus Existed
+    url: https://ehrmanblog.org/gospel-evidence-that-jesus-existed/
+    type: article
+    role: other_view
+    creator: Bart D. Ehrman
+    organization: The Bart Ehrman Blog
+    audience: intermediate
+    duration_minutes: null
+    summary: A skeptical scholar counts the independent sources behind the Gospels and the rest of the
+      New Testament, and explains why they show that Jesus lived.
 related:
   - slug: is-the-resurrection-historical
     title: Is the resurrection historical?
@@ -102,10 +120,12 @@ related:
     title: Was Jesus copied from pagan myths?
   - slug: can-we-trust-the-gospels
     title: Can we trust the Gospels?
+  - slug: do-the-gospels-pass-the-tests-for-reliable-history
+    title: Do the Gospels pass the tests for reliable history?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

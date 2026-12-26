@@ -7,23 +7,30 @@ also_asked:
   - Did Jesus really come back to life?
   - Is the empty tomb true?
 category: jesus-and-the-resurrection
-answer_summary: "Yes. The Bible presents the resurrection as an event that happened, with named
-  witnesses, and the evidence supports it. Jesus died by crucifixion. His followers sincerely
-  believed they saw him alive, and they were changed from frightened deserters into bold preachers.
-  [Paul quotes a creed](/passages/1-corinthians-15-1-11) listing the witnesses, and Amy K. Hall
-  explains that it can be traced to within a few years of the crucifixion. The Gospels say [women
-  found the tomb empty](/passages/matthew-28-1-10), an odd detail to invent when women's testimony
-  was given little weight. Other explanations, like a stolen body or hallucinations, struggle to
-  account for all of this together. History can't prove a miracle like a lab result, but **the
-  resurrection explains these facts best**. Paul said everything rests on it: [if Christ has not
-  been raised, our faith is futile](/passages/1-corinthians-15-12-20)."
+answer_summary: "Yes. The Bible presents the resurrection as an event that happened, and the
+  evidence supports it. Gary Habermas is known for the minimal facts approach. It uses only facts
+  that have strong evidence and that skeptical scholars accept too. Jesus died by crucifixion. His
+  disciples sincerely believed that He rose and appeared to them. Paul, who persecuted the church,
+  came to believe it too, and so did James, Jesus' skeptical brother. Alan Shlemon adds the empty
+  tomb, though Habermas says fewer scholars agree on that one. The reports are also early: [Paul
+  quotes a creed](/passages/1-corinthians-15-1-11) that Timothy Paul Jones traces to within five
+  years of the crucifixion. Could the disciples have stolen the body or hallucinated? Could Jesus
+  have survived? None of these explains all the facts together. **The resurrection explains them
+  best**. The Gospels that report it also [pass the usual tests for reliable
+  history](/questions/do-the-gospels-pass-the-tests-for-reliable-history). And everything rests on
+  it: [if Christ has not been raised, our faith is futile](/passages/1-corinthians-15-12-20). But He
+  has been raised. So our sins really can be forgiven, death doesn't get the last word, and **all
+  who trust Him will be raised too**."
 sources:
-  - name: Stand to Reason (Amy K. Hall)
-    title: The Resurrection Was a Real Event in History
-    url: https://www.str.org/w/the-resurrection-was-a-real-event-in-history
-  - name: Crossway (Neil Shenvi)
-    title: 4 Points of Evidence for the Resurrection
-    url: https://www.crossway.org/articles/4-points-of-evidence-for-the-resurrection/
+  - name: Gary Habermas
+    title: The Minimal Facts Approach to the Resurrection of Jesus
+    url: https://www.garyhabermas.com/articles/southeastern_theological_review/minimal-facts-methodology_08-02-2012.htm
+  - name: Stand to Reason (Alan Shlemon)
+    title: "Less Is More: A Case for the Resurrection"
+    url: https://www.str.org/w/less-is-more-a-case-for-the-resurrection
+  - name: Crossway (Timothy Paul Jones)
+    title: "How to Be Confident in the Resurrection: Look to Its First Witnesses"
+    url: https://www.crossway.org/articles/how-to-be-confident-in-the-resurrection-look-to-its-first-witnesses/
 verses:
   - reference: 1 Corinthians 15:3–8
     translation: BSB
@@ -34,15 +41,14 @@ verses:
       some have fallen asleep. Then He appeared to James, then to all the apostles. And last of all
       He appeared to me also, as to one of untimely birth."
     context_page_slug: 1-corinthians-15-1-11
-  - reference: Matthew 28:5–6
-    translation: BSB
-    text: But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus,
-      who was crucified. He is not here; He has risen, just as He said! Come, see the place where He
-      lay.
-    context_page_slug: matthew-28-1-10
   - reference: 1 Corinthians 15:17
     translation: BSB
     text: And if Christ has not been raised, your faith is futile; you are still in your sins.
+    context_page_slug: 1-corinthians-15-12-20
+  - reference: 1 Corinthians 15:20
+    translation: BSB
+    text: But Christ has indeed been raised from the dead, the firstfruits of those who have fallen
+      asleep.
     context_page_slug: 1-corinthians-15-12-20
 resources:
   - slug: str-resurrection-real-event
@@ -161,10 +167,12 @@ related:
     title: Is Jesus really God?
   - slug: was-jesus-copied-from-pagan-myths
     title: Was Jesus copied from pagan myths?
+  - slug: do-the-gospels-pass-the-tests-for-reliable-history
+    title: Do the Gospels pass the tests for reliable history?
 status: published
 author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-11-25
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: malachi-3-6-12
+reference: Malachi 3:6–12
+book: malachi
+chapter: 3
+verse_start: 6
+verse_end: 12
+focus_verses:
+  - 8
+  - 10
+translation: BSB
+passage_verses:
+  - number: 6
+    text: “Because I, the LORD, do not change, you descendants of Jacob have not been destroyed.
+  - number: 7
+    text: Yet from the days of your fathers, you have turned away from My statutes and have not kept
+      them. Return to Me, and I will return to you,” says the LORD of Hosts. “But you ask, ‘How can
+      we return?’
+  - number: 8
+    text: Will a man rob God? Yet you are robbing Me! But you ask, ‘How do we rob You?’ In tithes and
+      offerings.
+  - number: 9
+    text: You are cursed with a curse, yet you—the whole nation—are still robbing Me.
+  - number: 10
+    text: Bring the full tithe into the storehouse, so that there may be food in My house. Test Me in
+      this,” says the LORD of Hosts. “See if I will not open the windows of heaven and pour out for
+      you blessing without measure.
+  - number: 11
+    text: I will rebuke the devourer for you, so that it will not destroy the fruits of your land, and
+      the vine in your field will not fail to produce fruit,” says the LORD of Hosts.
+  - number: 12
+    text: “Then all the nations will call you blessed, for you will be a land of delight,” says the LORD
+      of Hosts.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Malachi 3
+    source_url: https://biblehub.com/commentaries/barnes/malachi/3.htm
+    text: This commentary says the people blamed hard times for not paying their tithes, when the hard
+      times had come because they turned from God. Bringing the whole tithe meant there would be
+      food for those who served in the temple. In Nehemiah's day the Levites had gone back to their
+      fields because their share wasn't given.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Malachi 3
+    source_url: https://biblehub.com/commentaries/mhc/malachi/3.htm
+    text: Henry points out that God still invites the people to return to Him, even after they turned
+      away. He urges us to put God's service first, and says we lose nothing by honoring the Lord
+      with what we have.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

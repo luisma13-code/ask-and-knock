@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-2-15-17
+reference: Genesis 2:15–17
+book: genesis
+chapter: 2
+verse_start: 15
+verse_end: 17
+focus_verses:
+  - 17
+translation: BSB
+passage_verses:
+  - number: 15
+    text: Then the LORD God took the man and placed him in the Garden of Eden to cultivate and keep it.
+  - number: 16
+    text: And the LORD God commanded him, “You may eat freely from every tree of the garden,
+  - number: 17
+    text: but you must not eat from the tree of the knowledge of good and evil; for in the day that you
+      eat of it, you will surely die.”
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 2
+    source_url: https://biblehub.com/commentaries/mhc/genesis/2.htm
+    text: Henry notes that God gave Adam great freedom and one test. Breaking the command would cost him
+      God's favor. It would bring pain, disease and the death of the body, and also the loss of
+      God's image and of the comfort of being right with Him.
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 2
+    source_url: https://biblehub.com/commentaries/barnes/genesis/2.htm
+    text: Barnes says that in Scripture death is more than the end of the body's life. It is often being
+      cut off from God's favor and the happiness that comes with it. Being kept from the tree of
+      life was a first taste of that sentence.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

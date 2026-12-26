@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-59-1-2
+reference: Isaiah 59:1–2
+book: isaiah
+chapter: 59
+verse_start: 1
+verse_end: 2
+focus_verses:
+  - 2
+translation: BSB
+passage_verses:
+  - number: 1
+    text: Surely the arm of the LORD is not too short to save, nor His ear too dull to hear.
+  - number: 2
+    text: But your iniquities have built barriers between you and your God, and your sins have hidden
+      His face from you, so that He does not hear.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Isaiah 59
+    source_url: https://biblehub.com/commentaries/barnes/isaiah/59.htm
+    text: Barnes says the fault was not with God, as if He were too weak to save or too distant to hear.
+      It was with the people. The Hebrew pictures sin as a dividing wall between them and God.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Isaiah 59
+    source_url: https://biblehub.com/commentaries/mhc/isaiah/59.htm
+    text: Henry says the worst thing sin does is separate us from God, and so from everything good. When
+      prayers seem to go unanswered, it isn't because God is tired of hearing them. No plan of our
+      own can save us if we turn away from the Redeemer.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-25
+updated_at: 2026-12-25
+locale: en

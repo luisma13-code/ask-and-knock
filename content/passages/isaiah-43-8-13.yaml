@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: isaiah-43-8-13
+reference: Isaiah 43:8–13
+book: isaiah
+chapter: 43
+verse_start: 8
+verse_end: 13
+focus_verses:
+  - 10
+  - 11
+translation: BSB
+passage_verses:
+  - number: 8
+    text: Bring out a people who have eyes but are blind, and who have ears but are deaf.
+  - number: 9
+    text: All the nations gather together and the peoples assemble. Who among them can declare this, and
+      proclaim to us the former things? Let them present their witnesses to vindicate them, so that
+      others may hear and say, “It is true.”
+  - number: 10
+    text: “You are My witnesses,” declares the LORD, “and My servant whom I have chosen, so that you may
+      consider and believe Me and understand that I am He. Before Me no god was formed, and after Me
+      none will come.
+  - number: 11
+    text: I, yes I, am the LORD, and there is no Savior but Me.
+  - number: 12
+    text: I alone decreed and saved and proclaimed—I, and not some foreign god among you. So you are My
+      witnesses,” declares the LORD, “that I am God.
+  - number: 13
+    text: Even from eternity I am He, and none can deliver out of My hand. When I act, who can reverse
+      it?”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Isaiah 43
+    source_url: https://biblehub.com/commentaries/barnes/isaiah/43.htm
+    text: Barnes explains that God is the first of all beings. No one made Him, His rule comes from no
+      one else, and He will never stop living. When He says there is no other Savior, Barnes takes
+      it to cover every kind of rescue, from exile and also from sin and hell.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Isaiah 43
+    source_url: https://biblehub.com/commentaries/mhc/isaiah/43.htm
+    text: "Henry says people who trust idols become like them: they have eyes and ears but don't
+      understand. God's people are different. They have seen His care and His faithfulness, so they
+      can tell others what He has done and help them know Him."
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-26
+updated_at: 2026-12-26
+locale: en

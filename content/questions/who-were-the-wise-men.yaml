@@ -67,6 +67,17 @@ resources:
     duration_minutes: 28
     summary: An archaeologist discusses the history of the Magi, later traditions about them, and where
       they might have come from.
+  - slug: pour-over-star-witnesses
+    title: Star Witnesses
+    url: https://thepourover.org/star-witnesses/
+    type: article
+    role: go_deeper
+    creator: null
+    organization: The Pour Over
+    audience: beginner
+    duration_minutes: null
+    summary: Sorts what Matthew says about the wise men from later tradition, such as their number,
+      their names and their crowns.
 related:
   - slug: what-was-the-star-of-bethlehem
     title: What was the star of Bethlehem?

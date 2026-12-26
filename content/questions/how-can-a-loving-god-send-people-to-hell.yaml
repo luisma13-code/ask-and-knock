@@ -7,15 +7,21 @@ also_asked:
   - Is hell forever?
   - Do good people go to hell?
 category: character-of-god
-answer_summary: "The question often assumes love means approving of whatever people do. But in the
-  Bible, love seeks someone's real good and doesn't ignore evil. A judge who let every criminal go
-  free would not be good. Tim Barnett notes that people choose sin, not hell, but hell is the just
-  penalty for sin, as prison is for a crime. God is the one who judges, yet people are not passive
-  victims. Jesus said God sent his Son [not to condemn the world but to save
-  it](/passages/john-3-16-21), and the verdict falls on those who prefer darkness to light. God is
-  patient and [doesn't want anyone to perish](/passages/2-peter-3-8-10). The cross is where his love
-  and justice meet: [Jesus took the penalty](/questions/why-did-jesus-have-to-die) so that **anyone
-  who trusts him can be forgiven**."
+answer_summary: Love doesn't mean approving of whatever people do. It seeks their real good, so it
+  doesn't ignore evil. A judge who let every criminal go free would not be good. **Hell is a place
+  separate from God**, away from the One every good thing comes from. Paul describes people there as
+  "[separated from the presence of the Lord](/passages/2-thessalonians-1-5-10)," and Jesus said [it
+  is forever](/passages/matthew-25-41-46). Two things are true together. God judges sin justly, as a
+  good judge gives a crime its penalty. And God doesn't force anyone to be with Him. Jesus told
+  Jerusalem He had longed to gather its people, "[but you were
+  unwilling](/passages/matthew-23-37-39)." He also said that people "[loved the darkness rather than
+  the Light](/passages/john-3-16-21)." But God [doesn't want anyone to
+  perish](/passages/2-peter-3-8-10). He loved us so much that He gave His Son to save us. On the
+  cross, [Jesus took the penalty we deserved](/questions/why-did-jesus-have-to-die) and then rose
+  again. Because of His sacrifice, we can be forgiven and
+  [justified](/questions/how-and-why-are-we-saved-or-justified-before-god), which means God declares
+  us right with Him. We don't earn it, and we don't have to clean ourselves up first. **It is a
+  gift, and all we have to do is accept it by trusting Jesus**.
 sources:
   - name: Got Questions Ministries
     title: How can a loving God send someone to hell?
@@ -23,7 +29,25 @@ sources:
   - name: Stand to Reason (Tim Barnett)
     title: Why Do People Go to Hell?
     url: https://www.str.org/w/why-do-people-go-to-hell-
+  - name: CrossExamined (Frank Turek)
+    title: Why Would a GOOD God Create People He Knew Would Go to Hell? Plus More Q&A
+    url: https://crossexamined.org/why-would-a-good-god-create-people-he-knew-would-go-to-hell-plus-more-qa/
 verses:
+  - reference: 2 Thessalonians 1:9
+    translation: BSB
+    text: They will suffer the penalty of eternal destruction, separated from the presence of the Lord
+      and the glory of His might,
+    context_page_slug: 2-thessalonians-1-5-10
+  - reference: Matthew 25:46
+    translation: BSB
+    text: And they will go away into eternal punishment, but the righteous into eternal life.”
+    context_page_slug: matthew-25-41-46
+  - reference: Matthew 23:37
+    translation: BSB
+    text: O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have
+      longed to gather your children together, as a hen gathers her chicks under her wings, but you
+      were unwilling!
+    context_page_slug: matthew-23-37-39
   - reference: John 3:17–19
     translation: BSB
     text: "For God did not send His Son into the world to condemn the world, but to save the world
@@ -32,11 +56,6 @@ verses:
       this is the verdict: The Light has come into the world, but men loved the darkness rather than
       the Light because their deeds were evil."
     context_page_slug: john-3-16-21
-  - reference: 2 Peter 3:9
-    translation: BSB
-    text: The Lord is not slow in keeping His promise as some understand slowness, but is patient with
-      you, not wanting anyone to perish but everyone to come to repentance.
-    context_page_slug: 2-peter-3-8-10
 language_notes:
   - word: γέεννα
     transliteration: geenna
@@ -111,5 +130,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-13
+updated_at: 2026-12-25
 locale: en
