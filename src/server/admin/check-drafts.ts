@@ -132,7 +132,9 @@ export function attachedTo(question: Draft, drafts: Draft[]): Draft[] {
   if (question.kind !== "question" || !question.entry) return [];
   const q = question.entry;
   const passages = new Set(q.verses.map((v) => v.context_page_slug));
-  for (const [, slug] of q.answer_summary.matchAll(/\]\(\/passages\/([a-z0-9-]+)\)/g)) {
+  const box = q.tests_box;
+  const linked = [q.answer_summary, box?.intro, ...(box?.tests.flatMap((t) => t.points) ?? [])];
+  for (const [, slug] of linked.join(" ").matchAll(/\]\(\/passages\/([a-z0-9-]+)\)/g)) {
     passages.add(slug);
   }
   const attached = drafts.filter((d) => d.kind === "passage" && passages.has(d.slug));

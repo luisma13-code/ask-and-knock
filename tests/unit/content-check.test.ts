@@ -5,6 +5,7 @@ import {
   type EvidenceFile,
   type Publisher,
   type QuestionFile,
+  testsBoxSchema,
 } from "@/content/schema";
 import { getVerseText } from "@/server/content/bible";
 import {
@@ -245,5 +246,52 @@ describe("evidence rules", () => {
     expect(evidenceSchema.safeParse({ ...find, sources: [] }).success).toBe(false);
     expect(evidenceSchema.safeParse({ ...find, date: "" }).success).toBe(false);
     expect(evidenceSchema.safeParse({ ...find, does_not_show: undefined }).success).toBe(false);
+  });
+});
+
+describe("the box of historical tests", () => {
+  const box = {
+    title: "Tests",
+    tests: [
+      { name: "Early attestation", points: ["Early."] },
+      { name: "Copies", points: ["Many."] },
+    ],
+    sources: [{ name: "Org", title: "T", url: "https://example.org/a" }],
+  };
+  const errors = (change: object, publishers?: Publisher[]) =>
+    checkContent(
+      { questions: [{ ...base, tests_box: { ...box, ...change } }], passages: [], books: [] },
+      undefined,
+      publishers,
+    ).errors.join();
+
+  it("checks its links, its wording and its sources", () => {
+    expect(errors({})).toBe("");
+    expect(errors({ intro: "[Here](/passages/none)" })).toContain("/passages/none");
+    expect(errors({ intro: "Most scholars agree." })).toContain("Most scholars");
+    expect(errors({ title: "What most scholars say" })).toContain("most scholars");
+    const rows = [
+      ["1", "2"],
+      ["3", "4"],
+    ];
+    for (const words of [
+      { title: "What most scholars say", columns: ["A", "B"] },
+      { title: "T", columns: ["A", "Most scholars"] },
+    ]) {
+      expect(errors({ tables: [{ ...words, rows }] })).toMatch(/most scholars/i);
+    }
+    expect(errors({}, readPublishers())).toContain("tests box source https://example.org/a");
+  });
+
+  it("needs a cell for every column", () => {
+    const table = (rows: string[][]) =>
+      testsBoxSchema.safeParse({ ...box, tables: [{ title: "T", columns: ["A", "B"], rows }] });
+    expect(
+      table([
+        ["1", "2"],
+        ["3", "4"],
+      ]).success,
+    ).toBe(true);
+    expect(table([["1", "2"], ["3"]]).success).toBe(false);
   });
 });

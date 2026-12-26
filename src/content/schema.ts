@@ -131,6 +131,65 @@ export const resourceSchema = z.object({
   summary: z.string().min(1).max(600).describe("40–80 words, in our words, never copied."),
 });
 
+const testsBoxText = z
+  .string()
+  .min(1)
+  .max(400)
+  .describe("In our words. May link to other pages of this site, like the answer.");
+
+/** A comparison under the tests. Every row has one cell per column. */
+const testsBoxTable = z
+  .object({
+    title: z.string().min(1).max(120),
+    columns: z.array(z.string().min(1).max(60)).min(2).max(4),
+    rows: z
+      .array(z.array(z.string().min(1).max(200)))
+      .min(2)
+      .max(8),
+    note: z
+      .string()
+      .min(1)
+      .max(500)
+      .optional()
+      .describe("What the reader should know about how the numbers were counted."),
+  })
+  .strict()
+  .refine((t) => t.rows.every((r) => r.length === t.columns.length), {
+    message: "Every row needs one cell per column.",
+    path: ["rows"],
+  });
+
+/** A box under the short answer: the tests historians use, and how the Bible does on each. */
+export const testsBoxSchema = z
+  .object({
+    title: z.string().min(1).max(100),
+    intro: testsBoxText.optional(),
+    tests: z
+      .array(
+        z
+          .object({
+            name: z
+              .string()
+              .min(1)
+              .max(80)
+              .describe(
+                "The criterion and its rule, e.g. Early attestation: the sources date from close to the events",
+              ),
+            points: z
+              .array(testsBoxText)
+              .min(1)
+              .max(3)
+              .describe("Short bullets, one sentence each: how the Bible meets it."),
+          })
+          .strict(),
+      )
+      .min(2)
+      .max(8),
+    tables: z.array(testsBoxTable).max(3).optional(),
+    sources: z.array(sourceSchema).min(1).max(10).describe("Where the facts and numbers are from."),
+  })
+  .strict();
+
 export const questionSchema = z
   .object({
     slug,
@@ -155,6 +214,9 @@ export const questionSchema = z
         "100–200 words in our words, synthesized from the sources below. May use **bold** for one or two key ideas and [words](/passages/slug) or [words](/questions/slug) links.",
       ),
     sources: z.array(sourceSchema).describe("2–3 sources the summary draws on."),
+    tests_box: testsBoxSchema
+      .optional()
+      .describe("Optional. A box of historical tests and comparisons, under the short answer."),
     verses: z.array(verseSchema).describe("2–4 key verses, quoted in full."),
     language_notes: z
       .array(languageNoteSchema)
@@ -252,6 +314,7 @@ export const publisherListSchema = z.object({ publishers: z.array(publisherSchem
 
 export type Publisher = z.infer<typeof publisherSchema>;
 export type QuestionFile = z.infer<typeof questionSchema>;
+export type TestsBox = z.infer<typeof testsBoxSchema>;
 export type LanguageNote = z.infer<typeof languageNoteSchema>;
 export type EvidenceFile = z.infer<typeof evidenceSchema>;
 export type ResourceEntry = z.infer<typeof resourceSchema>;

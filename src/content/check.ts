@@ -144,7 +144,9 @@ export function checkContent(
     if (parts.filter((p) => p.kind === "strong").length > MAX_BOLD) {
       errors.push(`${at}: bold at most ${MAX_BOLD} key ideas in the answer.`);
     }
-    for (const part of parts) {
+    const box = q.tests_box;
+    const boxTexts = box ? [box.intro ?? "", ...box.tests.flatMap((t) => t.points)] : [];
+    for (const part of [...parts, ...boxTexts.flatMap(parseAnswer)]) {
       if (part.kind !== "link") continue;
       const [, section, slug] = /^\/(questions|passages)\/([a-z0-9-]+)$/.exec(part.href) ?? [];
       const exists = section === "questions" ? questionTitles.has(slug) : passagesBySlug.has(slug);
@@ -162,6 +164,21 @@ export function checkContent(
       errors.push(
         `${at}: "${vague[0]}" rests on numbers or on "what Christians think". Say what the Bible teaches, give the evidence, or name who holds the view.`,
       );
+    }
+
+    const boxWords = [
+      box?.title ?? "",
+      ...boxTexts.map(plainAnswer),
+      ...(box?.tests.map((t) => t.name) ?? []),
+      ...(box?.tables?.flatMap((t) => [t.title, ...t.columns, ...t.rows.flat(), t.note ?? ""]) ??
+        []),
+    ].join(" ");
+    if (/\*\*|\]\(/.test(boxWords)) {
+      errors.push(`${at}: the tests box has a bold mark or link that isn't closed.`);
+    }
+    const vagueInBox = boxWords.match(VAGUE_AUTHORITY);
+    if (vagueInBox) {
+      errors.push(`${at}: "${vagueInBox[0]}" in the tests box rests on numbers. Name the source.`);
     }
 
     if (publishers) {

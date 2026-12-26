@@ -84,8 +84,11 @@ export type ListedItem = { label: string; show?: Shown };
 
 const plain = (text: string): Item => ({ key: text, label: text });
 
-/** In the order shown. The crisis line comes first because losing it matters most. */
-const LISTS: { label: string; items: (q: QuestionFile) => Item[] }[] = [
+/**
+ * In the order shown. The crisis line comes first because losing it matters most.
+ * `moved` is the line for a list whose own order readers see, such as numbered tests.
+ */
+const LISTS: { label: string; items: (q: QuestionFile) => Item[]; moved?: string }[] = [
   {
     label: "Crisis line",
     items: (q) => (showsCrisisLine(q) ? [plain("Crisis line under the answer")] : []),
@@ -129,6 +132,18 @@ const LISTS: { label: string; items: (q: QuestionFile) => Item[] }[] = [
     label: "Sources",
     items: (q) => q.sources.map((s) => ({ key: s.url, label: `${s.name}: ${s.title}`, fields: s })),
   },
+  {
+    label: "Box of historical tests",
+    moved: "The order of the tests or tables",
+    items: ({ tests_box: box }) =>
+      box
+        ? [
+            { key: "box", label: box.title, fields: { ...box, tests: null, tables: null } },
+            ...box.tests.map((t) => ({ key: t.name, label: t.name, fields: t })),
+            ...(box.tables ?? []).map((t) => ({ key: t.title, label: t.title, fields: t })),
+          ]
+        : [],
+  },
   { label: "Evidence from history", items: (q) => (q.evidence ?? []).map(plain) },
   {
     // By address, because an article and a video can have the same title.
@@ -160,6 +175,12 @@ function changedFields(before: object = {}, after: object = {}): string[] {
     .map((name) => name.replaceAll("_", " "));
 }
 
+/** True when the items both versions have come in a different order. */
+function reordered(before: Map<string, Item>, after: Map<string, Item>): boolean {
+  const kept = [...after.keys()].filter((key) => before.has(key));
+  return [...before.keys()].filter((key) => after.has(key)).some((key, i) => key !== kept[i]);
+}
+
 const listed = ({ label, show }: Item): ListedItem => (show ? { label, show } : { label });
 
 /** What a draft changes on the live answer: its wording, then what it adds, removes and edits. */
@@ -170,20 +191,23 @@ export function compareAnswers(live: QuestionFile, draft: QuestionFile) {
       before: withStyling(wording.before, live.answer_summary),
       after: withStyling(wording.after, draft.answer_summary),
     },
-    lists: LISTS.map(({ label, items }) => {
+    lists: LISTS.map(({ label, items, moved }) => {
       const before = new Map(items(live).map((x) => [x.key, x]));
       const after = new Map(items(draft).map((x) => [x.key, x]));
       return {
         label,
         added: [...after.values()].filter((x) => !before.has(x.key)).map(listed),
         removed: [...before.values()].filter((x) => !after.has(x.key)).map(listed),
-        changed: [...after.values()].flatMap((x) => {
-          const old = before.get(x.key);
-          const names = old ? changedFields(old.fields, x.fields) : [];
-          return names.length > 0
-            ? [{ ...listed(x), label: `${x.label}: ${names.join(", ")}` }]
-            : [];
-        }),
+        changed: [
+          ...(moved && reordered(before, after) ? [{ label: moved }] : []),
+          ...[...after.values()].flatMap((x) => {
+            const old = before.get(x.key);
+            const names = old ? changedFields(old.fields, x.fields) : [];
+            return names.length > 0
+              ? [{ ...listed(x), label: `${x.label}: ${names.join(", ")}` }]
+              : [];
+          }),
+        ],
       };
     }).filter((l) => l.added.length + l.removed.length + l.changed.length > 0),
   };

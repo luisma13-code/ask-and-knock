@@ -22,7 +22,7 @@ export function collectLinks(set: ContentSet): LinkUse[] {
 
   for (const q of set.questions) {
     const where = `questions/${q.slug}`;
-    for (const s of q.sources) add(s.url, where);
+    for (const s of [...q.sources, ...(q.tests_box?.sources ?? [])]) add(s.url, where);
     for (const n of q.language_notes ?? []) add(n.source.url, where);
     for (const r of q.resources) add(r.url, where);
   }

@@ -150,4 +150,19 @@ describe("comparing a draft with the live answer", () => {
       },
     ]);
   });
+
+  it("says when the numbered tests change places, but not when one is only added", () => {
+    const test = (name: string) => ({ name, points: ["A point."] });
+    const withTests = (...names: string[]) => ({
+      ...live,
+      tests_box: { title: "The tests", tests: names.map(test), sources: live.sources },
+    });
+    const list = { label: "Box of historical tests", added: [], removed: [], changed: [] };
+    expect(listLabels(withTests("A", "B"), withTests("B", "A"))).toEqual([
+      { ...list, changed: ["The order of the tests or tables"] },
+    ]);
+    expect(listLabels(withTests("A", "B"), withTests("C", "A", "B"))).toEqual([
+      { ...list, added: ["C"] },
+    ]);
+  });
 });

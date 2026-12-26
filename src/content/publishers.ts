@@ -37,7 +37,7 @@ export function checkEvidencePublishers(
 
 /** Problems with the publishers one question uses. Empty means every one is allowed. */
 export function checkPublishers(
-  q: Pick<QuestionFile, "sources" | "resources" | "language_notes">,
+  q: Pick<QuestionFile, "sources" | "resources" | "language_notes" | "tests_box">,
   publishers: Publisher[],
 ): string[] {
   const problems: string[] = [];
@@ -74,6 +74,12 @@ export function checkPublishers(
     const [publisher] = bySite(publishers, n.source.url);
     if (publisher?.kind !== "approved" && publisher?.kind !== "reference")
       problems.push(`language note source ${n.source.url} isn't approved or a reference.`);
+  }
+
+  for (const s of q.tests_box?.sources ?? []) {
+    const [publisher] = bySite(publishers, s.url);
+    if (publisher?.kind !== "approved" && publisher?.kind !== "reference")
+      problems.push(`tests box source ${s.url} isn't approved or a reference.`);
   }
 
   for (const r of q.resources) {

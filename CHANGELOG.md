@@ -21,6 +21,7 @@ Notable changes to [Ask & Knock](https://askandknock.com). The format follows [K
 - A "Suggest it" link under search results and at the end of the Questions page, for when your exact question isn't there.
 - Structured data that tells search engines and AI assistants what the site is, how to contact it and which sources each answer cites.
 - A friendly "We couldn’t find that page" page with links back to the questions, the Bible and the home page, in place of the plain default.
+- An answer can have a box under it with the tests historians use, how the Bible does on each one, and tables that compare it with other ancient records.
 - Season and topic pages show a preview picture when their link is shared.
 
 ### Changed
