@@ -31,8 +31,8 @@ it("shows the box of historical tests only when a question has one", async () =>
   const tests_box = {
     title: "The tests",
     tests: [
-      { name: "Early", asks: "How early?", result: "See [Luke](/passages/new-one)." },
-      { name: "Copies", asks: "How many?", result: "Many." },
+      { name: "Required: early", points: ["See [Luke](/passages/new-one)."] },
+      { name: "Required: copies", points: ["Many."] },
     ],
     tables: [
       {
@@ -49,7 +49,7 @@ it("shows the box of historical tests only when a question has one", async () =>
   const withBox = await toQuestionPage({ ...file, tests_box });
   const passageHref = (slug: string) => `#${slug}`;
   const html = renderToStaticMarkup(createElement(QuestionArticle, { q: withBox, passageHref }));
-  expect(html).toContain("Early.</strong> How early?");
+  expect(html).toContain("Required: early</p>");
   expect(html).toContain('href="#new-one"');
   expect(html).toMatch(/<th[^>]*scope="row"[^>]*>Iliad<\/th>/);
   expect(renderToStaticMarkup(createElement(QuestionArticle, { q }))).not.toContain('id="tests"');

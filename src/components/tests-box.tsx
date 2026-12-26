@@ -19,18 +19,20 @@ export function TestsBox({ box, passageHref }: { box: TestsBoxData; passageHref?
           <AnswerText parts={parseAnswer(box.intro)} passageHref={passageHref} />
         </p>
       )}
-      <ul className="marker:text-highlight-foreground mt-5 list-disc space-y-4 pl-5 leading-relaxed">
+      <ol className="mt-5 list-decimal space-y-4 pl-6 leading-relaxed marker:font-semibold">
         {box.tests.map((t) => (
           <li key={t.name}>
-            <p>
-              <strong className="font-semibold">{t.name}.</strong> {t.asks}
-            </p>
-            <p className="mt-1">
-              <AnswerText parts={parseAnswer(t.result)} passageHref={passageHref} />
-            </p>
+            <p className="font-semibold">{t.name}</p>
+            <ul className="marker:text-highlight-foreground mt-1 list-disc space-y-1 pl-5">
+              {t.points.map((point) => (
+                <li key={point}>
+                  <AnswerText parts={parseAnswer(point)} passageHref={passageHref} />
+                </li>
+              ))}
+            </ul>
           </li>
         ))}
-      </ul>
+      </ol>
 
       {box.tables?.map((t, n) => (
         <div key={t.title} className="mt-8">

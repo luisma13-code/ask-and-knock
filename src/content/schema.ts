@@ -168,9 +168,16 @@ export const testsBoxSchema = z
       .array(
         z
           .object({
-            name: z.string().min(1).max(60),
-            asks: z.string().min(1).max(160).describe("The question the test asks."),
-            result: testsBoxText.describe("1–2 sentences: how the Bible does on it."),
+            name: z
+              .string()
+              .min(1)
+              .max(80)
+              .describe("The test as a requirement, e.g. Required: eyewitness testimony"),
+            points: z
+              .array(testsBoxText)
+              .min(1)
+              .max(3)
+              .describe("Short bullets, one sentence each: how the Bible meets it."),
           })
           .strict(),
       )

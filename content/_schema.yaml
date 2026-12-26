@@ -99,21 +99,21 @@ definitions:
                 name:
                   type: string
                   minLength: 1
-                  maxLength: 60
-                asks:
-                  type: string
-                  minLength: 1
-                  maxLength: 160
-                  description: The question the test asks.
-                result:
-                  type: string
-                  minLength: 1
-                  maxLength: 400
-                  description: "1–2 sentences: how the Bible does on it."
+                  maxLength: 80
+                  description: "The test as a requirement, e.g. Required: eyewitness testimony"
+                points:
+                  minItems: 1
+                  maxItems: 3
+                  type: array
+                  items:
+                    type: string
+                    minLength: 1
+                    maxLength: 400
+                    description: In our words. May link to other pages of this site, like the answer.
+                  description: "Short bullets, one sentence each: how the Bible meets it."
               required:
                 - name
-                - asks
-                - result
+                - points
               additionalProperties: false
           tables:
             maxItems: 3

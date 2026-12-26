@@ -145,7 +145,7 @@ export function checkContent(
       errors.push(`${at}: bold at most ${MAX_BOLD} key ideas in the answer.`);
     }
     const box = q.tests_box;
-    const boxTexts = box ? [box.intro ?? "", ...box.tests.map((t) => t.result)] : [];
+    const boxTexts = box ? [box.intro ?? "", ...box.tests.flatMap((t) => t.points)] : [];
     for (const part of [...parts, ...boxTexts.flatMap(parseAnswer)]) {
       if (part.kind !== "link") continue;
       const [, section, slug] = /^\/(questions|passages)\/([a-z0-9-]+)$/.exec(part.href) ?? [];
@@ -168,7 +168,7 @@ export function checkContent(
 
     const boxWords = [
       ...boxTexts.map(plainAnswer),
-      ...(box?.tests.map((t) => t.asks) ?? []),
+      ...(box?.tests.map((t) => t.name) ?? []),
       ...(box?.tables?.flatMap((t) => [...t.rows.flat(), t.note ?? ""]) ?? []),
     ].join(" ");
     if (/\*\*|\]\(/.test(boxWords)) {

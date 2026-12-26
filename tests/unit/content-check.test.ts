@@ -253,8 +253,8 @@ describe("the box of historical tests", () => {
   const box = {
     title: "Tests",
     tests: [
-      { name: "Early", asks: "How early?", result: "Early." },
-      { name: "Copies", asks: "How many?", result: "Many." },
+      { name: "Required: early", points: ["Early."] },
+      { name: "Required: copies", points: ["Many."] },
     ],
     sources: [{ name: "Org", title: "T", url: "https://example.org/a" }],
   };
