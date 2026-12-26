@@ -157,7 +157,7 @@ definitions:
               additionalProperties: false
           sources:
             minItems: 1
-            maxItems: 8
+            maxItems: 10
             type: array
             items:
               type: object

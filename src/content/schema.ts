@@ -186,7 +186,7 @@ export const testsBoxSchema = z
       .min(2)
       .max(8),
     tables: z.array(testsBoxTable).max(3).optional(),
-    sources: z.array(sourceSchema).min(1).max(8).describe("Where the facts and numbers are from."),
+    sources: z.array(sourceSchema).min(1).max(10).describe("Where the facts and numbers are from."),
   })
   .strict();
 
