@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: joshua-6-20-25
+reference: Joshua 6:20–25
+book: joshua
+chapter: 6
+verse_start: 20
+verse_end: 25
+focus_verses:
+  - 21
+  - 25
+translation: BSB
+passage_verses:
+  - number: 20
+    text: So when the rams’ horns sounded, the people shouted. When they heard the blast of the horn,
+      the people gave a great shout, and the wall collapsed. Then all the people charged straight
+      into the city and captured it.
+  - number: 21
+    text: With the edge of the sword they devoted to destruction everything in the city—man and woman,
+      young and old, oxen, sheep, and donkeys.
+  - number: 22
+    text: Meanwhile, Joshua told the two men who had spied out the land, “Go into the house of the
+      prostitute and bring out the woman and all who are with her, just as you promised her.”
+  - number: 23
+    text: So the young spies went in and brought out Rahab, her father and mother and brothers, and all
+      who belonged to her. They brought out her whole family and settled them outside the camp of
+      Israel.
+  - number: 24
+    text: Then the Israelites burned up the city and everything in it. However, they put the silver and
+      gold and articles of bronze and iron into the treasury of the LORD’s house.
+  - number: 25
+    text: And Joshua spared Rahab the prostitute, with her father’s household and all who belonged to
+      her, because she hid the men Joshua had sent to spy out Jericho. So she has lived among the
+      Israelites to this day.
+study_notes:
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Joshua 6
+    source_url: https://biblehub.com/commentaries/mhc/joshua/6.htm
+    text: Henry reads the fall of Jericho as God's justice on people who had filled up the measure of
+      their sins. Rahab didn't die with those who refused to believe. Her whole household was saved
+      with her, and Henry sees in this a picture of the salvation that comes through faith in
+      Christ.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on Joshua 6
+    source_url: https://biblehub.com/commentaries/jfb/joshua/6.htm
+    text: The Jamieson-Fausset-Brown commentary sees mercy mixed with this judgment, because Jericho's
+      fall gave the other cities time to repent. Rahab's house was left standing until her family
+      was brought out, as the spies had promised. Because the text says she still lived among the
+      Israelites, the commentary concludes that the book was written not long after.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-27
+updated_at: 2026-12-27
+locale: en

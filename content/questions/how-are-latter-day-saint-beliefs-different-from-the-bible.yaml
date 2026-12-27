@@ -2,20 +2,20 @@
 slug: how-are-latter-day-saint-beliefs-different-from-the-bible
 question: How are Latter-day Saint beliefs different from what the Bible teaches?
 category: other-religions
-answer_summary: "Latter-day Saints, often called Mormons, honor Jesus as Lord, and many are kind
-  neighbors. Their church says they are Christians. But it teaches different things on the questions
-  that matter most. On God, it teaches that the Father has a body. The Bible teaches that [God is
-  Spirit](/passages/john-4-19-26) and that **there is only one God, who has always been God**:
-  \"[Before Me no god was formed, and after Me none will come](/passages/isaiah-43-8-13).\" On
-  Jesus, it teaches that He is Jehovah, the God of the Old Testament, but also the firstborn spirit
-  child of the Father, not one eternal God with Him. John says that [the Word was with God and was
-  God](/passages/john-1-1-14) in the beginning. On Scripture, it adds the Book of Mormon, the
-  Doctrine and Covenants and the Pearl of Great Price. [The Bible is complete without
-  them](/questions/which-books-are-not-in-the-bible-and-why). On salvation, it teaches that everyone
-  will be raised as a free gift, but that eternal life in God's presence, called exaltation, also
-  takes obedience to laws and ordinances. Paul says we are saved by grace through faith, \"[not by
-  works](/passages/ephesians-2-4-10).\" **Only the real Jesus can save us**, so these differences
-  matter. Listen well, be honest and read the Bible together."
+answer_summary: "Latter-day Saints, often called Mormons, honor Jesus as Lord, and their church says
+  they are Christians. But it differs on what matters most. On God, it teaches that the Father has a
+  body, and that Father, Son and Holy Spirit are three separate beings. The Bible teaches that [God
+  is Spirit](/passages/john-4-19-26), and Jesus said \"[a spirit does not have flesh and
+  bones](/passages/luke-24-36-43).\" The Bible also teaches that **there is only one God, who has
+  always been God**: \"[Before Me no god was formed, and after Me none will
+  come](/passages/isaiah-43-8-13).\" On Jesus, the church calls Him Jehovah, but also the Father's
+  firstborn spirit child. John says that [the Word was with God and was God](/passages/john-1-1-14).
+  On Scripture, it adds the Book of Mormon and other books. Paul says Scripture leaves us \"[fully
+  equipped for every good work](/passages/2-timothy-3-14-17).\" It says Christ's grace makes eternal
+  life with God possible, but that receiving it also takes obedience to laws and ordinances. Paul
+  says we are saved by grace through faith, \"[not by works](/passages/ephesians-2-4-10).\" **Only
+  the real Jesus can save us**. He died for our sins, rose again, and gives eternal life to all who
+  trust Him. Listen well and read the Bible together."
 sources:
   - name: Got Questions Ministries
     title: What is Mormonism? What do Mormons believe?
@@ -40,6 +40,11 @@ verses:
     translation: BSB
     text: God is Spirit, and His worshipers must worship Him in spirit and in truth.”
     context_page_slug: john-4-19-26
+  - reference: Luke 24:39
+    translation: BSB
+    text: Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have
+      flesh and bones, as you see I have.”
+    context_page_slug: luke-24-36-43
   - reference: John 1:1
     translation: BSB
     text: In the beginning was the Word, and the Word was with God, and the Word was God.

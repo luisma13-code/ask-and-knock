@@ -6,20 +6,20 @@ also_asked:
   - Is the earth 6,000 years old?
   - Young earth or old earth?
 category: science-and-faith
-answer_summary: "The Bible teaches that God made the heavens and the earth, but **it never states
-  the earth's age**. Those who trust it read [the days of Genesis 1](/passages/genesis-1-1-5) in
-  different ways. Young-earth creationists, like Answers in Genesis, read them as six ordinary days
-  and arrive at about 6,000 to 10,000 years. They point to the Ten Commandments, where [God's six
-  days of work](/passages/exodus-20-8-17) are the pattern for our week. Old-earth creationists, like
-  Reasons to Believe, read each day as a long period and accept about 4.6 billion years. Others see
-  the week as a framework that teaches who created and why. Scripture itself gives us reasons to be
-  patient with one another here. The sun and moon weren't set in place [to mark days and
-  years](/passages/genesis-1-14-19) until the fourth day, so readers have long wondered how the
-  first three were measured. And God isn't bound by our clocks: \"[With the Lord a day is like a
-  thousand years, and a thousand years are like a day](/passages/2-peter-3-8-10).\" What unites us
-  is the Bible's first verse, \"In the beginning God created the heavens and the earth.\" [By faith
-  we understand](/passages/hebrews-11-1-6) that **the universe was formed at God's command**, and
-  that includes you."
+answer_summary: God made the heavens and the earth, but **the Bible never states the earth's age**.
+  Those who trust it read [the days of Genesis 1](/passages/genesis-1-1-5) in different ways.
+  Young-earth creationists read them as six ordinary days, add up the Bible's family lists, and
+  arrive at about 6,000 to 10,000 years. Genesis gives each day an evening and a morning, and the
+  Ten Commandments make [God's six days of work](/passages/exodus-20-8-17) the pattern for our week.
+  Old-earth creationists often read each day as a long period and accept about 4.6 billion years.
+  The Hebrew word for "day" can mean a longer time, and the sun and moon weren't set in place [to
+  mark days and years](/passages/genesis-1-14-19) until the fourth day. Others see the week as a
+  framework that teaches who created and why. What unites us is the Bible's first verse, "In the
+  beginning God created the heavens and the earth." [By faith we
+  understand](/passages/hebrews-11-1-6) that the universe was formed at God's command. Paul says of
+  Jesus that "[all things were created through Him and for Him](/passages/colossians-1-15-20)." He
+  came into the world He made, died for our sins and rose again. **We can trust the Creator, because
+  He came to save us**.
 sources:
   - name: Got Questions Ministries
     title: What is the age of the earth? How old is the earth?
@@ -42,11 +42,12 @@ verses:
       but on the seventh day He rested. Therefore the LORD blessed the Sabbath day and set it apart
       as holy.
     context_page_slug: exodus-20-8-17
-  - reference: 2 Peter 3:8
+  - reference: Colossians 1:16
     translation: BSB
-    text: "Beloved, do not let this one thing escape your notice: With the Lord a day is like a thousand
-      years, and a thousand years are like a day."
-    context_page_slug: 2-peter-3-8-10
+    text: For in Him all things were created, things in heaven and on earth, visible and invisible,
+      whether thrones or dominions or rulers or authorities. All things were created through Him and
+      for Him.
+    context_page_slug: colossians-1-15-20
   - reference: Hebrews 11:3
     translation: BSB
     text: By faith we understand that the universe was formed at God’s command, so that what is seen was
@@ -138,5 +139,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-26
+updated_at: 2026-12-27
 locale: en

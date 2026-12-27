@@ -4,15 +4,17 @@ question: Why are some verses missing from newer Bibles?
 category: the-bible
 answer_summary: "Nobody is taking verses out of God's word. [Newer
   Bibles](/questions/why-do-bible-translations-differ) try to print what the biblical writers first
-  wrote. The King James Version of 1611 relied on the Greek copies known then. Since that time, much
-  older copies have been found, and a few verses, such as John 5:4 and Acts 8:37, aren't in some of
-  the oldest. Got Questions suggests that a copyist's note in the margin could later have been
+  wrote. The King James Version of 1611 relied on printed Greek texts made mostly from later copies.
+  Since that time, much older copies have been found, and a few verses, such as John 5:4 and Acts
+  8:37, aren't in our oldest Greek copies. A copyist's note in the margin could later have been
   copied into the text. Two longer passages are also questioned: Mark 16:9–20 and John 7:53–8:11.
-  Elijah Hixson notes that nearly all Greek copies of Mark have the longer ending, but two important
-  ones from the 300s don't, and the question has been known for centuries. Good Bibles mark these
-  places openly. Tim Barnett adds that **no major teaching depends on a disputed verse**. [Jesus'
-  resurrection](/questions/is-the-resurrection-historical), for example, is taught throughout the
-  New Testament."
+  Nearly all Greek copies of Mark have the longer ending, but two important ones from the 300s
+  don't, and the question has been known for centuries. Good Bibles mark these places openly. And
+  **no major teaching depends on a disputed verse**. Paul says that [Christ died for our sins and
+  was raised on the third day](/passages/1-corinthians-15-1-11), and the whole New Testament agrees.
+  John tells us why it was written down: \"[that you may believe that Jesus is the
+  Christ](/passages/john-20-24-31)\" and \"have life in His name.\" So open a good translation,
+  **read about Jesus with confidence**, and trust Him."
 sources:
   - name: Got Questions Ministries
     title: Why are the newer translations of the Bible missing verses?
@@ -32,6 +34,11 @@ verses:
     translation: BSB
     text: Heaven and earth will pass away, but My words will never pass away.
     context_page_slug: matthew-24-32-35
+  - reference: John 20:31
+    translation: BSB
+    text: But these are written so that you may believe that Jesus is the Christ, the Son of God, and
+      that by believing you may have life in His name.
+    context_page_slug: john-20-24-31
 resources:
   - slug: got-questions-missing-verses
     title: Why are the newer translations of the Bible missing verses?
@@ -85,5 +92,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

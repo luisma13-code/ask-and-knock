@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: genesis-15-12-16
+reference: Genesis 15:12–16
+book: genesis
+chapter: 15
+verse_start: 12
+verse_end: 16
+focus_verses:
+  - 16
+translation: BSB
+passage_verses:
+  - number: 12
+    text: As the sun was setting, Abram fell into a deep sleep, and suddenly great terror and darkness
+      overwhelmed him.
+  - number: 13
+    text: Then the LORD said to Abram, “Know for certain that your descendants will be strangers in a
+      land that is not their own, and they will be enslaved and mistreated four hundred years.
+  - number: 14
+    text: But I will judge the nation they serve as slaves, and afterward they will depart with many
+      possessions.
+  - number: 15
+    text: You, however, will go to your fathers in peace and be buried at a ripe old age.
+  - number: 16
+    text: In the fourth generation your descendants will return here, for the iniquity of the Amorites
+      is not yet complete.”
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on Genesis 15
+    source_url: https://biblehub.com/commentaries/barnes/genesis/15.htm
+    text: Barnes sees in verse 16 how God deals with nations. He knows their character beforehand, He
+      judges by what is right, and He spares them until their sin is full. The Amorites were the
+      main nation that Israel would later replace.
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on Genesis 15
+    source_url: https://biblehub.com/commentaries/mhc/genesis/15.htm
+    text: Henry notes that God told Abram ahead of time that his family would suffer as strangers, be
+      set free and come back to the land. He adds that the measure of sin fills up gradually, more
+      slowly for some than for others, and God's judgment waits until then.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-27
+updated_at: 2026-12-27
+locale: en

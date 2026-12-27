@@ -4,16 +4,18 @@ question: Did Luke get the census wrong?
 category: the-bible
 seasons:
   - christmas
-answer_summary: This is one of the harder questions about the Christmas story. [Luke links Jesus'
+answer_summary: "This is one of the harder questions about the Christmas story. [Luke links Jesus'
   birth to a census](/passages/luke-2-1-14) under Quirinius. Jesus was born before Herod died,
   usually dated to 4 BC, but the historian Josephus puts Quirinius in charge of Syria in AD 6.
   Critics say Luke made a mistake, but there are several possible explanations. Luke's Greek might
-  mean the census before Quirinius was governor. Quirinius may have served in the region twice.
-  Darrell Bock suggests the census began earlier and Quirinius finished it. Michael Kruger thinks
-  Quirinius may have run the first census in a lower office, and points to a papyrus that tells
-  people away from home to return there to register. We have few records from that time, so we can't
-  be sure which is right. But **an unsolved puzzle isn't a proven error**, and Luke's [care with
-  rulers and dates](/passages/luke-3-1-6) has held up well where we can check it.
+  mean the census before Quirinius was governor. Quirinius may have served in the region twice, or
+  run the first census in a lower office. Or the census began earlier and he finished it. We have
+  few records from that time, so we can't be sure which is right. But **an unsolved puzzle isn't a
+  proven error**, and Luke is careful where we can check him. He calls Gallio the [proconsul of
+  Achaia](/passages/acts-18-12-17), and a stone found at Delphi confirms that title. Luke wrote so
+  that we may [know the certainty](/passages/luke-1-1-4) of what we have been taught. And his main
+  point is who was born: \"a Savior,\" the angel says, \"Christ the Lord.\" Jesus lived, died for
+  our sins and rose again. **You can come to Him** before every puzzle is solved."
 sources:
   - name: The Gospel Coalition (Michael J. Kruger)
     title: Does the Census Account in Luke 2 Contain Errors?
@@ -37,6 +39,12 @@ verses:
       me to write an orderly account for you, most excellent Theophilus, so that you may know the
       certainty of the things you have been taught.
     context_page_slug: luke-1-1-4
+  - reference: Luke 2:11
+    translation: BSB
+    text: Today in the city of David a Savior has been born to you. He is Christ the Lord!
+    context_page_slug: luke-2-1-14
+evidence:
+  - gallio-inscription
 resources:
   - slug: biola-luke-census-timing
     title: Did Luke Mess Up on the Timing of the Christmas Story?
@@ -83,5 +91,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-13
-updated_at: 2026-12-13
+updated_at: 2026-12-26
 locale: en

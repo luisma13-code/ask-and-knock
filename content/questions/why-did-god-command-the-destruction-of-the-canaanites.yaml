@@ -2,17 +2,21 @@
 slug: why-did-god-command-the-destruction-of-the-canaanites
 question: Why did God command the destruction of the Canaanites?
 category: character-of-god
-answer_summary: "This is one of the hardest parts of the Bible, but the Bible gives its own reasons.
-  It presents the conquest as [judgment for centuries of evil](/passages/deuteronomy-9-1-6),
-  including child sacrifice, after God waited over 400 years for the Canaanites to turn back. It was
-  not about ethnicity: Rahab, a Canaanite, was spared, and Israel was later judged for the same
-  sins. The command was **limited to one time and place**, not a pattern for later wars. Philosopher
-  Paul Copan argues that phrases like \"you must not leave alive anything that breathes\" were
-  standard military exaggeration in ancient war reports, and the aim was mainly driving people out.
-  Clay Jones reads it more literally. Both hold that God alone has the right to give and take life.
-  And the story doesn't end in judgment. Rahab became an ancestor of Jesus, and at the cross [Jesus
-  took God's judgment on Himself](/questions/why-did-jesus-have-to-die), so that people from every
-  nation can be forgiven."
+answer_summary: "This is one of the hardest parts of the Bible, and the Bible doesn't hide it. At
+  Jericho, [young and old died](/passages/joshua-6-20-25). But it gives reasons. God judged these
+  nations [for their wickedness](/passages/deuteronomy-9-1-6), not because Israel was better. They
+  even burned their own children to their gods. And God had held back for generations. He told
+  Abraham that their sin was \"[not yet complete](/passages/genesis-15-12-16).\" It was not about
+  ethnicity: Rahab, a Canaanite, trusted God and was spared, and Israel was later judged for the
+  same sins. The command was **limited to one time and place**, not a pattern for later wars. Some
+  read \"[devote them to complete destruction](/passages/deuteronomy-7-1-6)\" as the strong war
+  language of that time, since the next verse forbids marrying them, which assumes some would live.
+  Others read it plainly. Either way, the hardest question is the children. The Bible doesn't
+  explain each death. It shows that life belongs to God, and that [the Judge of all the earth does
+  what is right](/passages/genesis-18-22-33). And the story doesn't end in judgment. Rahab became an
+  ancestor of Jesus, and at the cross [Jesus took God's judgment on
+  Himself](/questions/why-did-jesus-have-to-die), so that **people from every nation can trust Him
+  and be forgiven**."
 sources:
   - name: Got Questions Ministries
     title: Why did God command the extermination / genocide of the Canaanites, women and children
@@ -31,11 +35,35 @@ verses:
       because of their wickedness that the LORD your God is driving out these nations before you, to
       keep the promise He swore to your fathers, to Abraham, Isaac, and Jacob.
     context_page_slug: deuteronomy-9-1-6
-  - reference: 2 Peter 3:9
+  - reference: Deuteronomy 7:2–3
     translation: BSB
-    text: The Lord is not slow in keeping His promise as some understand slowness, but is patient with
-      you, not wanting anyone to perish but everyone to come to repentance.
-    context_page_slug: 2-peter-3-8-10
+    text: and when the LORD your God has delivered them over to you to defeat them, then you must devote
+      them to complete destruction. Make no treaty with them and show them no mercy. Do not
+      intermarry with them. Do not give your daughters to their sons or take their daughters for
+      your sons,
+    context_page_slug: deuteronomy-7-1-6
+  - reference: Genesis 15:16
+    translation: BSB
+    text: In the fourth generation your descendants will return here, for the iniquity of the Amorites
+      is not yet complete.”
+    context_page_slug: genesis-15-12-16
+  - reference: Joshua 6:21
+    translation: BSB
+    text: With the edge of the sword they devoted to destruction everything in the city—man and woman,
+      young and old, oxen, sheep, and donkeys.
+    context_page_slug: joshua-6-20-25
+  - reference: Joshua 6:25
+    translation: BSB
+    text: And Joshua spared Rahab the prostitute, with her father’s household and all who belonged to
+      her, because she hid the men Joshua had sent to spy out Jericho. So she has lived among the
+      Israelites to this day.
+    context_page_slug: joshua-6-20-25
+  - reference: Genesis 18:25
+    translation: BSB
+    text: Far be it from You to do such a thing—to kill the righteous with the wicked, so that the
+      righteous and the wicked are treated alike. Far be it from You! Will not the Judge of all the
+      earth do what is right?”
+    context_page_slug: genesis-18-22-33
 language_notes:
   - word: חֵרֶם
     transliteration: herem
@@ -112,5 +140,5 @@ author: Luis Alvarado (AI-assisted draft)
 reviewed_by: ""
 reviewed_at: null
 created_at: 2026-12-11
-updated_at: 2026-12-25
+updated_at: 2026-12-27
 locale: en
