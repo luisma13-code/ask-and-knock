@@ -63,12 +63,22 @@ export const readUrl = (versionId: number, passage: string) =>
 
 export const compareUrl = (passage: string) => `https://www.bible.com/bible/compare/${passage}`;
 
+/** YouVersion shows a not found page for a range longer than this (checked December 2026). */
+export const MAX_COMPARED_VERSES = 50;
+
 /**
- * YouVersion's compare page for a whole chapter. It needs a verse range
- * ("JHN.3.1-36"); a bare chapter ("JHN.3") gives an error page.
+ * Links to YouVersion's compare page that together cover a whole chapter. It
+ * needs a verse range ("JHN.3.1-36"; a bare "JHN.3" gives an error page) of at
+ * most 50 verses, so a longer chapter gets one link per part.
  */
-export const chapterCompareUrl = (bookSlug: string, chapter: number, lastVerse: number) =>
-  compareUrl(passageId(bookSlug, chapter, 1, lastVerse));
+export function chapterCompareLinks(bookSlug: string, chapter: number, lastVerse: number) {
+  const links: { from: number; to: number; url: string }[] = [];
+  for (let from = 1; from <= lastVerse; from += MAX_COMPARED_VERSES) {
+    const to = Math.min(from + MAX_COMPARED_VERSES - 1, lastVerse);
+    links.push({ from, to, url: compareUrl(passageId(bookSlug, chapter, from, to)) });
+  }
+  return links;
+}
 
 /** What /api/translations/[slug] returns. */
 export type Translation = {

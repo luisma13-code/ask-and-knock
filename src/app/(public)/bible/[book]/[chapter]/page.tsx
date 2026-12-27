@@ -10,7 +10,7 @@ import { StudyNotes } from "@/components/study-notes";
 import { VerseHighlight } from "@/components/verse-highlight";
 import { getTextNote } from "@/content/text-notes";
 import { breadcrumbStructuredData } from "@/lib/structured-data";
-import { chapterCompareUrl } from "@/lib/youversion";
+import { chapterCompareLinks } from "@/lib/youversion";
 import { getBibleChapter, listBibleChapterParams } from "@/server/services/bible";
 
 /** Every chapter of the Bible (1,189 pages) is rendered at build time. */
@@ -46,10 +46,14 @@ export default function ChapterPage({ params }: PageProps<"/bible/[book]/[chapte
   );
 }
 
+const verseLabel = ({ from, to }: { from: number; to: number }) =>
+  from === to ? `verse ${from}` : `verses ${from}–${to}`;
+
 async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter]">, "params">) {
   const ch = await load(params);
   if (!ch) notFound();
   const title = `${ch.book.name} ${ch.chapter}`;
+  const compareLinks = chapterCompareLinks(ch.book.slug, ch.chapter, ch.verses.at(-1)?.number ?? 1);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6 sm:pt-14">
@@ -88,16 +92,21 @@ async function ChapterContent({ params }: Pick<PageProps<"/bible/[book]/[chapter
         </h1>
         <p className="text-muted-foreground mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
           <span>Berean Standard Bible</span>
-          <a
-            href={chapterCompareUrl(ch.book.slug, ch.chapter, ch.verses.at(-1)?.number ?? 1)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-primary inline-flex items-center gap-1 font-medium underline-offset-4 hover:underline"
-          >
-            Compare translations on YouVersion
-            <ArrowUpRight className="size-3.5" aria-hidden />
-            <span className="sr-only">(opens in a new tab)</span>
-          </a>
+          {compareLinks.map((link) => (
+            <a
+              key={link.url}
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary inline-flex items-center gap-1 font-medium underline-offset-4 hover:underline"
+            >
+              {compareLinks.length === 1
+                ? "Compare translations on YouVersion"
+                : `Compare ${verseLabel(link)} on YouVersion`}
+              <ArrowUpRight className="size-3.5" aria-hidden />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          ))}
         </p>
 
         <VerseHighlight className="mt-8 space-y-1 text-lg leading-relaxed">

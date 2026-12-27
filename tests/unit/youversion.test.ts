@@ -1,8 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BIBLE_BOOKS } from "@/content/bible-books";
+import verseCounts from "@/content/verse-counts.json";
 import {
-  chapterCompareUrl,
+  chapterCompareLinks,
   compareUrl,
+  MAX_COMPARED_VERSES,
   passageId,
   readUrl,
   usfmCode,
@@ -40,9 +42,36 @@ describe("YouVersion references", () => {
   });
 });
 
-describe("chapterCompareUrl", () => {
+describe("chapterCompareLinks", () => {
+  const ranges = (slug: string, chapter: number, last: number) =>
+    chapterCompareLinks(slug, chapter, last).map((l) => l.url.split("/").pop());
+
   it("compares the whole chapter as a verse range, which YouVersion needs", () => {
-    expect(chapterCompareUrl("john", 3, 36)).toBe("https://www.bible.com/bible/compare/JHN.3.1-36");
+    expect(chapterCompareLinks("john", 3, 36)).toEqual([
+      { from: 1, to: 36, url: "https://www.bible.com/bible/compare/JHN.3.1-36" },
+    ]);
+    expect(ranges("psalms", 9, 50)).toEqual(["PSA.9.1-50"]);
+  });
+
+  it("splits a chapter YouVersion finds too long, without losing a verse", () => {
+    expect(ranges("luke", 24, 53)).toEqual(["LUK.24.1-50", "LUK.24.51-53"]);
+    expect(ranges("john", 1, 51)).toEqual(["JHN.1.1-50", "JHN.1.51"]);
+    expect(ranges("psalms", 119, 176)).toEqual([
+      "PSA.119.1-50",
+      "PSA.119.51-100",
+      "PSA.119.101-150",
+      "PSA.119.151-176",
+    ]);
+  });
+
+  it("never links to more verses than YouVersion shows, in any chapter", () => {
+    for (const [slug, counts] of Object.entries(verseCounts)) {
+      counts.forEach((last, i) => {
+        const links = chapterCompareLinks(slug, i + 1, last);
+        expect(links.at(-1)?.to).toBe(last);
+        for (const l of links) expect(l.to - l.from).toBeLessThan(MAX_COMPARED_VERSES);
+      });
+    }
   });
 });
 

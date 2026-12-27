@@ -215,3 +215,13 @@ test("a Bible chapter links to YouVersion to compare translations", async ({ pag
     page.getByRole("link", { name: /Compare translations on YouVersion/ }),
   ).toHaveAttribute("href", "https://www.bible.com/bible/compare/JHN.3.1-36");
 });
+
+test("a chapter too long for YouVersion's compare page links to it in parts", async ({ page }) => {
+  await page.goto("/bible/luke/24");
+  await expect(
+    page.getByRole("link", { name: /Compare verses 1–50 on YouVersion/ }),
+  ).toHaveAttribute("href", "https://www.bible.com/bible/compare/LUK.24.1-50");
+  await expect(
+    page.getByRole("link", { name: /Compare verses 51–53 on YouVersion/ }),
+  ).toHaveAttribute("href", "https://www.bible.com/bible/compare/LUK.24.51-53");
+});
