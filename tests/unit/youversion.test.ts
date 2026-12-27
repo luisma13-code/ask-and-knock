@@ -64,12 +64,16 @@ describe("chapterCompareLinks", () => {
     ]);
   });
 
-  it("never links to more verses than YouVersion shows, in any chapter", () => {
+  it("covers every verse of every chapter, within what YouVersion shows", () => {
     for (const [slug, counts] of Object.entries(verseCounts)) {
       counts.forEach((last, i) => {
         const links = chapterCompareLinks(slug, i + 1, last);
+        expect(links[0]?.from).toBe(1);
         expect(links.at(-1)?.to).toBe(last);
-        for (const l of links) expect(l.to - l.from).toBeLessThan(MAX_COMPARED_VERSES);
+        links.forEach((l, n) => {
+          expect(l.to - l.from).toBeLessThan(MAX_COMPARED_VERSES);
+          if (n > 0) expect(l.from).toBe(links[n - 1]!.to + 1);
+        });
       });
     }
   });
