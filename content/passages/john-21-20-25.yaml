@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: john-21-20-25
+reference: John 21:20–25
+book: john
+chapter: 21
+verse_start: 20
+verse_end: 25
+focus_verses:
+  - 24
+translation: BSB
+passage_verses:
+  - number: 20
+    text: Peter turned and saw the disciple whom Jesus loved following them. He was the one who had
+      leaned back against Jesus at the supper to ask, “Lord, who is going to betray You?”
+  - number: 21
+    text: When Peter saw him, he asked, “Lord, what about him?”
+  - number: 22
+    text: Jesus answered, “If I want him to remain until I return, what is that to you? You follow Me!”
+  - number: 23
+    text: Because of this, the rumor spread among the brothers that this disciple would not die.
+      However, Jesus did not say that he would not die, but only, “If I want him to remain until I
+      return, what is that to you?”
+  - number: 24
+    text: This is the disciple who testifies to these things and who has written them down. And we know
+      that his testimony is true.
+  - number: 25
+    text: There are many more things that Jesus did. If all of them were written down, I suppose that
+      not even the world itself would have space for the books that would be written.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on John 21
+    source_url: https://biblehub.com/commentaries/barnes/john/21.htm
+    text: "Barnes says verse 24 identifies the disciple Jesus loved as John, the writer of this Gospel.
+      He takes \"we know that his testimony is true\" to mean that John's honesty was widely known
+      and accepted. He reads the last verse as a figure of speech: Jesus did far more than John
+      could record."
+  - source_name: Matthew Henry's Concise Commentary
+    source_title: Matthew Henry's Concise Commentary on John 21
+    source_url: https://biblehub.com/commentaries/mhc/john/21.htm
+    text: Henry hears in Jesus' answer to Peter a call to attend to our own duty and not pry into what
+      God has kept secret. He notes that only a small part of what Jesus did was written down. What
+      we have is enough to guide our faith, and it was written so that we may believe and have life
+      in Jesus' name.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-27
+updated_at: 2026-12-27
+locale: en

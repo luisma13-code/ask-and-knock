@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Passage
+slug: 1-peter-5-10-14
+reference: 1 Peter 5:10–14
+book: 1-peter
+chapter: 5
+verse_start: 10
+verse_end: 14
+focus_verses:
+  - 12
+  - 13
+translation: BSB
+passage_verses:
+  - number: 10
+    text: And after you have suffered for a little while, the God of all grace, who has called you to
+      His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and
+      establish you.
+  - number: 11
+    text: To Him be the power forever and ever. Amen.
+  - number: 12
+    text: Through Silvanus, whom I regard as a faithful brother, I have written to you briefly,
+      encouraging you and testifying that this is the true grace of God. Stand firm in it.
+  - number: 13
+    text: The church in Babylon, chosen together with you, sends you greetings, as does my son Mark.
+  - number: 14
+    text: Greet one another with a kiss of love. Peace to all of you who are in Christ.
+study_notes:
+  - source_name: Barnes' Notes on the Bible
+    source_title: Barnes' Notes on 1 Peter 5
+    source_url: https://biblehub.com/commentaries/barnes/1_peter/5.htm
+    text: Barnes identifies Silvanus as Silas, the companion of Paul, who already knew these churches
+      well. He thinks the Mark named here is most likely John Mark. "My son" is a term of affection
+      from an older man, though Barnes allows that it could be another Mark whom Peter had led to
+      faith.
+  - source_name: Jamieson-Fausset-Brown Bible Commentary
+    source_title: Jamieson-Fausset-Brown on 1 Peter 5
+    source_url: https://biblehub.com/commentaries/jfb/1_peter/5.htm
+    text: The Jamieson-Fausset-Brown commentary also takes this to be John Mark. It cites Papias, an
+      early church leader, who said that Mark served as Peter's interpreter and wrote down Peter's
+      memories in his Gospel. Mark had once left Paul's company, but he was later restored, and here
+      he stands with Peter and Silvanus.
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-27
+updated_at: 2026-12-27
+locale: en

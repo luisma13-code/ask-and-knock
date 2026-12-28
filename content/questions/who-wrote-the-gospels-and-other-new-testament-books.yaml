@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../_schema.yaml#/definitions/Question
+slug: who-wrote-the-gospels-and-other-new-testament-books
+question: Who wrote the Gospels and other New Testament books?
+also_asked:
+  - Who wrote the New Testament?
+  - Who wrote the Gospels?
+  - Are the Gospels anonymous?
+  - Did Matthew, Mark, Luke and John really write the Gospels?
+  - Did Paul write all of his letters?
+  - Who wrote Hebrews?
+  - Who wrote the book of Acts?
+  - Who wrote Revelation?
+category: the-bible
+answer_summary: God used at least eight men, all apostles or close to them. **Matthew wrote Matthew,
+  and John wrote John**. Both were apostles. So why don't they say "I, Matthew" or "I, John" inside
+  the text? The name is in the title instead. The earliest copies with titles read "according to
+  Matthew" or "according to John," and none gives another name. Matthew was a tax collector when
+  Jesus called him. John's Gospel says that the disciple Jesus loved "[has written them
+  down](/passages/john-21-20-25)," and early Christian writers say this was John. Mark recorded what
+  the apostle Peter taught, and Peter called him "[my son](/passages/1-peter-5-10-14)." Luke, Paul's
+  companion, wrote Luke and Acts from [eyewitnesses](/passages/luke-1-1-4). Thirteen letters bear
+  Paul's name. Peter, John, and Jesus' brothers James and Jude wrote the others, and John wrote
+  Revelation. Critics doubt some letters because of their style, but helpers like Tertius could
+  shape the wording. Only Hebrews has a writer we can't name. Behind them all is God. Jesus promised
+  His apostles that the Holy Spirit would "[remind you of everything I have told
+  you](/passages/john-14-25-27)." They wrote so we would know Jesus, who died for our sins and rose
+  again, and **by believing have life in His name**.
+sources:
+  - name: Stand to Reason (Tim Barnett)
+    title: Do We Know Who Wrote the Gospels?
+    url: https://www.str.org/w/tim-barnett-responds-to-a-muslim-who-claims-the-gospels-were-not-written-by-matthew-mark-luke-and-john.
+  - name: The Gospel Coalition
+    title: Introduction to the Gospels and Acts
+    url: https://www.thegospelcoalition.org/essay/introduction-to-the-gospels-and-acts/
+  - name: Got Questions Ministries
+    title: Who were the authors of the books of the Bible?
+    url: https://www.gotquestions.org/Bible-authors.html
+  - name: CrossExamined (Brian Chilton)
+    title: Did Paul Write All Thirteen Letters Attributed to Him?
+    url: https://crossexamined.org/paul-write-thirteen-letters-attributed/
+  - name: CrossExamined (Ryan Leasure)
+    title: Did John Really Write John?
+    url: https://crossexamined.org/did-john-really-write-john/
+verses:
+  - reference: John 21:24
+    translation: BSB
+    text: This is the disciple who testifies to these things and who has written them down. And we know
+      that his testimony is true.
+    context_page_slug: john-21-20-25
+  - reference: Luke 1:1–4
+    translation: BSB
+    text: Many have undertaken to compose an account of the things that have been fulfilled among us,
+      just as they were handed down to us by the initial eyewitnesses and servants of the word.
+      Therefore, having carefully investigated everything from the beginning, it seemed good also to
+      me to write an orderly account for you, most excellent Theophilus, so that you may know the
+      certainty of the things you have been taught.
+    context_page_slug: luke-1-1-4
+  - reference: 1 Peter 5:13
+    translation: BSB
+    text: The church in Babylon, chosen together with you, sends you greetings, as does my son Mark.
+    context_page_slug: 1-peter-5-10-14
+  - reference: John 14:26
+    translation: BSB
+    text: But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all
+      things and will remind you of everything I have told you.
+    context_page_slug: john-14-25-27
+evidence:
+  - rylands-fragment-of-john
+resources:
+  - slug: str-gospels-not-late-or-anonymous
+    title: How We Know the Gospels Aren't Late or Anonymous Books
+    url: https://www.str.org/w/how-we-know-the-gospels-aren-t-late-or-anonymous-books
+    type: article
+    role: start_here
+    creator: Tim Barnett
+    organization: Stand to Reason
+    audience: beginner
+    duration_minutes: null
+    summary: Answers the claim that the Gospels were anonymous, using their titles, the early church and
+      the Gospels themselves.
+  - slug: crossexamined-who-wrote-matthew
+    title: Who Wrote the Gospel of Matthew?
+    url: https://crossexamined.org/wrote-gospel-matthew/
+    type: article
+    role: go_deeper
+    creator: Brian Chilton
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: null
+    summary: Looks at the title, the early church and the tax collector details that point to Matthew.
+  - slug: crossexamined-who-wrote-hebrews
+    title: Who Wrote the Book of Hebrews?
+    url: https://crossexamined.org/wrote-book-hebrews/
+    type: article
+    role: go_deeper
+    creator: Brian Chilton
+    organization: CrossExamined
+    audience: intermediate
+    duration_minutes: null
+    summary: Weighs the people who may have written Hebrews.
+  - slug: bethinking-forged-review
+    title: "Bart Ehrman's Forged: Writing in the Name of God – a review"
+    url: https://www.bethinking.org/is-the-bible-reliable/forged-writing-in-the-name-of-god
+    type: article
+    role: objection
+    creator: Michael Licona
+    organization: bethinking.org (UCCF)
+    audience: advanced
+    duration_minutes: null
+    summary: Responds to the claim that many New Testament letters were forged, and looks at how helpers
+      shaped their style.
+related:
+  - slug: can-we-trust-the-gospels
+    title: Can we trust the Gospels?
+  - slug: who-decided-which-books-are-in-the-bible
+    title: Who decided which books are in the Bible?
+  - slug: hasnt-the-bible-been-changed
+    title: Hasn't the Bible been changed over time?
+status: published
+author: Luis Alvarado (AI-assisted draft)
+reviewed_by: ""
+reviewed_at: null
+created_at: 2026-12-27
+updated_at: 2026-12-27
+locale: en
